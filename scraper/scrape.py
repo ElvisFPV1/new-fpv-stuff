@@ -35,9 +35,9 @@ SOURCES = [
     ("pyrodrone", "Pyrodrone", "https://pyrodrone.com/collections/new-products", "USD", 40, "shopify"),
     ("racedayquads", "RaceDayQuads", "https://www.racedayquads.com/collections/new-products", "USD", 40, "shopify"),
     ("newbeedrone", "NewBeeDrone", "https://newbeedrone.com/collections/all-new-arrivals", "USD", 40, "shopify"),
-    ("rotorriot", "Rotor Riot", "https://rotorriot.com/collections/new-arrivals", "USD", 40, "shopify"),
+    ("rotorriot", "Rotor Riot", "https://rotorriot.com/products", "USD", 40, "shopify"),
     ("rotorvillage", "RotorVillage", "https://rotorvillage.ca/new-arrivals/", "CAD", 40, "html"),
-    ("dfr", "Drone-FPV-Racer", "https://www.drone-fpv-racer.com/en/new-products", "EUR", 40, "html"),
+    ("dfr", "Drone-FPV-Racer", "https://www.drone-fpv-racer.com/en/501-new-products", "EUR", 40, "html"),
     ("fpv24", "FPV24", "https://www.fpv24.com/en/", "EUR", 30, "html"),
     ("hobbyrc", "HobbyRC", "https://www.hobbyrc.co.uk/newproducts", "GBP", 40, "html"),
     ("hobbyrc_fpv", "HobbyRC", "https://www.hobbyrc.co.uk/fpv", "GBP", 20, "html"),
@@ -45,9 +45,9 @@ SOURCES = [
     ("banggood", "Banggood", "https://www.banggood.com/Wholesale-FPV-System-c-2734.html", "USD", 30, "html"),
     ("aliexpress", "AliExpress", "https://www.aliexpress.com/w/wholesale-fpv.html?sortType=create_desc", "USD", 20, "html"),
     ("betafpv", "BETAFPV", "https://betafpv.com/collections/new-arrivals", "USD", 40, "shopify"),
-    ("iflight", "iFlight", "https://shop.iflight.com/new-arrivals", "USD", 40, "html"),
+    ("iflight", "iFlight", "https://shop.iflight.com/index.php?route=product/category&path=33&limit=100", "USD", 40, "html"),
     ("geprc", "GEPRC", "https://geprc.com/", "USD", 30, "woo"),
-    ("phaser", "Phaser FPV", "https://www.phaserfpv.com.au/collections/new-arrivals", "AUD", 40, "shopify"),
+    ("phaser", "Phaser FPV", "https://phaserfpv.com.au/collections/new-fpv-products", "AUD", 40, "shopify"),
     ("diyfpv", "DIYFPV", "https://www.diyfpv.com", "USD", 30, "html"),
 ]
 
@@ -55,12 +55,13 @@ FALLBACK_RATES = {"NOK": 1.0, "USD": 11.0, "EUR": 11.7, "GBP": 14.0, "CAD": 7.9,
 
 
 # ---------------------------------------------------------------- http
-def get(url, want_json=False, tries=2):
+def get(url, want_json=False, tries=3):
     last = None
     for attempt in range(tries):
         try:
             if creq is not None:
-                r = creq.get(url, headers=HEADERS, impersonate="chrome", timeout=40)
+                prof = ["chrome", "safari", "firefox"][attempt % 3]
+                r = creq.get(url, headers=HEADERS, impersonate=prof, timeout=40)
             else:
                 r = requests.get(url, headers=HEADERS, timeout=40)
             if r.status_code == 200:
@@ -163,9 +164,16 @@ def item(name, url, price, cur, image, date=None):
 def shopify(src):
     key, name, url, cur, lim, _ = src
     base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
-    j = get(url.rstrip("/") + f"/products.json?limit={min(lim, 250)}", want_json=True)
+    try:
+        j = get(url.rstrip("/") + f"/products.json?limit={min(lim, 250)}", want_json=True)
+        prods = j.get("products", [])
+    except Exception:
+        prods = []
+    if not prods:  # collection missing: newest products of the whole store
+        j = get(base + "/products.json?limit=250", want_json=True)
+        prods = sorted(j.get("products", []), key=lambda p: p.get("created_at") or "", reverse=True)
     out = []
-    for p in j.get("products", [])[:lim]:
+    for p in prods[:lim]:
         imgs = p.get("images") or []
         img = imgs[0]["src"] if imgs else ""
         if img:
@@ -183,13 +191,13 @@ def woo(src):
     base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
     api = base + "/wp-json/wc/store/v1/products"
     params = f"?orderby=date&order=desc&per_page={min(lim, 100)}"
-    m = re.search(r"/product-category/([^/]+)", url)
-    if m:
-        cats = get(base + "/wp-json/wc/store/v1/products/categories?per_page=100", want_json=True)
-        cid = next((c["id"] for c in cats if c.get("slug") == m.group(1)), None)
-        if cid:
-            params += f"&category={cid}"
     try:
+        m = re.search(r"/product-category/([^/]+)", url)
+        if m:
+            cats = get(base + "/wp-json/wc/store/v1/products/categories?per_page=100", want_json=True)
+            cid = next((c["id"] for c in cats if c.get("slug") == m.group(1)), None)
+            if cid:
+                params += f"&category={cid}"
         j = get(api + params, want_json=True)
     except Exception:
         return html(src)
@@ -273,18 +281,49 @@ def html_cards(soup, base, cur, lim):
         if key in seen:
             continue
         name = ""
-        for a in links:
+        for h in card.select("h2, h3, h4, [class*=product-title], [class*=product-name], [class*=product_name], .name, .title"):
+            t = clean(h.get_text(" "))
+            if 4 <= len(t) <= 200 and not PRICE_RE.fullmatch(t):
+                name = t; break
+        for a in ([] if name else links):
             t = clean(a.get("title") or a.get_text(" "))
             if len(t) > len(name) and not PRICE_RE.fullmatch(t):
                 name = t
         im = card.find("img")
         if len(name) < 4:
             name = clean((im.get("alt") if im else "") or "")
-        name = PRICE_RE.sub("", name).strip(" -|")
+        name = re.sub(r"^(show details for|view details for|details for)\s+", "", PRICE_RE.sub("", name), flags=re.I).strip(" -|")
         if len(name) < 4 or re.fullmatch(r"(add to cart|buy now|view|details|sold out|new|sale)", name, re.I):
             continue
         prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(card.get_text(" "))) if p]
         seen.add(key)
+        out.append(item(name, href, min(prices) if prices else None, cur, img_of(im, base)))
+        if len(out) >= lim:
+            break
+    return out
+
+
+LINK_PATTERNS = {"banggood": r"-p-\d+\.html", "aliexpress": r"/item/\d+\.html"}
+
+
+def link_cards(soup, base, cur, lim, pattern):
+    """Fallback when prices are filled in by JavaScript: product links with a picture."""
+    seen, out = set(), []
+    for a in soup.find_all("a", href=re.compile(pattern)):
+        href = urljoin(base, a["href"]).split("?")[0]
+        if href in seen:
+            continue
+        box = a
+        for _ in range(4):
+            if box.find("img"):
+                break
+            box = box.parent
+        im = box.find("img") if box else None
+        name = clean(a.get("title") or a.get_text(" ") or (im.get("alt") if im else ""))
+        if len(name) < 6:
+            continue
+        seen.add(href)
+        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(box.get_text(" "))) if p] if box else []
         out.append(item(name, href, min(prices) if prices else None, cur, img_of(im, base)))
         if len(out) >= lim:
             break
@@ -298,27 +337,44 @@ def html(src):
     res = jsonld_products(soup, url, cur)
     if len(res) < 4:
         res = html_cards(soup, url, cur, lim)
+    if len(res) < 4 and key in LINK_PATTERNS:
+        res = link_cards(soup, url, cur, lim, LINK_PATTERNS[key])
+    if key == "aliexpress":
+        res = [r for r in res if re.search(r"\bfpv\b", r["n"], re.I)]
     if not res:
         raise RuntimeError("no product cards found")
     return res[:lim]
 
 
 def elefun(src):
+    """Elefun lists products as table rows: tr.category_prod_bg."""
     key, name, url, cur, lim, _ = src
-    res = html(src)
-    # Elefun lists ~25 per page; follow page=2..5 until we have enough
-    p = 2
-    while len(res) < lim and p <= 6:
-        try:
-            more = html((key, name, f"{url}&page={p}", cur, lim, "html"))
-        except Exception:
+    soup = BeautifulSoup(get(url), "lxml")
+    out, seen = [], set()
+    for row in soup.select("tr.category_prod_bg"):
+        links = [a for a in row.find_all("a", href=True) if "/vare-" in a["href"]]
+        if not links:
+            continue
+        href = urljoin("https://www.elefun.no/", re.sub(r"^(\.\./)+", "", links[0]["href"]))
+        if href in seen:
+            continue
+        nm = ""
+        for a in links:
+            t = clean(a.get_text(" "))
+            if len(t) > len(nm) and t.lower() not in ("nyhet!", "overvåk", "se deleliste", "kjøp"):
+                nm = t
+        pe = row.select_one(".category_price_current") or row.select_one(".category_pricing")
+        price = parse_amount(pe.get_text(" "), "NOK") if pe else None
+        im = row.find("img")
+        img = urljoin("https://www.elefun.no/", re.sub(r"^(\.\./)+", "", im.get("src") or "")) if im and im.get("src") else ""
+        if nm:
+            seen.add(href)
+            out.append(item(nm, href, price, "NOK", img))
+        if len(out) >= lim:
             break
-        new = [m for m in more if m["u"] not in {r["u"] for r in res}]
-        if not new:
-            break
-        res += new
-        p += 1
-    return res[:lim]
+    if not out:
+        raise RuntimeError("no Elefun product rows found")
+    return out
 
 
 STRATS = {"shopify": shopify, "woo": woo, "html": html, "elefun": elefun}
