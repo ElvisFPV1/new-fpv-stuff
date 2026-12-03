@@ -363,12 +363,14 @@ def link_cards(soup, base, cur, lim, pattern):
         im = box.find("img") if box else None
         cands = [clean(x.get("title") or x.get_text(" ")) for x in soup.find_all("a", href=True)
                  if urljoin(base, x["href"]).split("?")[0] == href]
-        cands = [c for c in cands if c and not re.search(r"new user|bonus|reviews?$|% off", c, re.I)]
-        name = max(cands, key=len) if cands else clean(im.get("alt") if im else "")
-        if len(name) < 6:
+        cands = [c for c in cands if c and not re.search(r"new user|bonus|reviews?$|% off|^(view details|quick view|learn more|shop now|buy now)$", c, re.I)]
+        raw = max(cands, key=len) if cands else clean(im.get("alt") if im else "")
+        name = re.split(r"\s+(?:regular price|sale price|price)\b", raw, flags=re.I)[0]
+        name = re.sub(r"\s*\b(out of stock|sold out|quick view|view details|pre-?order|new)\b\s*$", "", name, flags=re.I).strip(" -|")
+        if len(name) < 4:
             continue
         seen.add(href)
-        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(box.get_text(" "))) if p] if box else []
+        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer((box.get_text(" ") if box else "") + " " + raw)) if p]
         out.append(item(name, href, min(prices) if prices else None, cur, img_of(im, base)))
         if len(out) >= lim:
             break
