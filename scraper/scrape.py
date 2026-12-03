@@ -517,19 +517,21 @@ def _bucket(ghz):
     return None
 
 
-def bands(text):
+def bands(text, strict=False):
+    """strict (descriptions): a bare "g" is too often grams, so require GHz/MHz."""
     t = (text or "").lower().replace(",", ".")
+    g = r"ghz" if strict else r"g(?:hz)?"
     t = re.sub(r"\b5g8\b", "5.8g", t)
     t = re.sub(r"\b2g4\b", "2.4g", t)
     found = []
     # ranges like 1.7g-2.2g, 4.9g~6g
-    for a, b2 in re.findall(r"\b(\d(?:\.\d+)?)\s*(?:g(?:hz)?)?\s*[-~–]\s*(\d(?:\.\d+)?)\s*g(?:hz)?\b", t):
+    for a, b2 in re.findall(r"\b(\d(?:\.\d+)?)\s*(?:g(?:hz)?)?\s*[-~–]\s*(\d(?:\.\d+)?)\s*" + g + r"\b", t):
         lo, hi = float(a), float(b2)
         if 0.3 <= lo < hi <= 9.6:
             for k, blo, bhi in BUCKETS:
                 if blo < hi and bhi > lo:
                     found.append(k)
-    for v in re.findall(r"\b(\d(?:\.\d+)?)\s*g(?:hz)?\b", t):
+    for v in re.findall(r"\b(\d(?:\.\d+)?)\s*" + g + r"\b", t):
         k = _bucket(float(v))
         if k:
             found.append(k)
@@ -561,7 +563,7 @@ def power_mw(text):
 
 def specs(r):
     name, desc = r["n"], r.pop("desc", "") or ""
-    fb = bands(name) or bands(desc[:800])
+    fb = bands(name) or bands(desc[:800], strict=True)
     pw = power_mw(name) or power_mw(desc[:800])
     if fb:
         r["fb"] = fb
