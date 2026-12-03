@@ -50,9 +50,41 @@ SOURCES = [
     ("geprc", "GEPRC", "https://geprc.com/", "USD", 30, "woo"),
     ("phaser", "Phaser FPV", "https://phaserfpv.com.au/collections/new-fpv-products", "AUD", 40, "shopify"),
     ("diyfpv", "DIYFPV", "https://www.diyfpv.com", "USD", 30, "html"),
+    # manufacturers and more shops: platform auto-detected, newest products first
+    ("tbs", "Team BlackSheep", "https://www.team-blacksheep.com/", "USD", 20, "auto"),
+    ("rushfpv", "RUSHFPV", "https://rushfpv.net/", "USD", 20, "auto"),
+    ("foxeer", "Foxeer", "https://www.foxeer.com/", "USD", 20, "auto"),
+    ("akktek", "AKK", "https://www.akktek.com/", "USD", 20, "auto"),
+    ("immersionrc", "ImmersionRC", "https://www.immersionrc.com/", "USD", 20, "auto"),
+    ("hglrc", "HGLRC", "https://www.hglrc.com/", "USD", 20, "auto"),
+    ("speedybee", "SpeedyBee", "https://www.speedybee.com/", "USD", 20, "auto"),
+    ("matek", "Matek Systems", "https://www.mateksys.com/", "USD", 20, "auto"),
+    ("darwinfpv", "DarwinFPV", "https://www.darwinfpv.com/", "USD", 20, "auto"),
+    ("eachine", "Eachine", "https://www.eachine.com/", "USD", 20, "auto"),
+    ("dji", "DJI", "https://www.dji.com/", "USD", 20, "auto"),
+    ("caddx", "CaddxFPV", "https://caddxfpv.com/", "USD", 20, "auto"),
+    ("hdzero", "HDZero", "https://www.hd-zero.com/", "USD", 20, "auto"),
+    ("openipc", "OpenIPC", "https://openipc.org/", "USD", 20, "auto"),
+    ("runcam", "RunCam", "https://www.runcam.com/", "USD", 20, "auto"),
+    ("emax", "EMAX USA", "https://emax-usa.com/", "USD", 20, "auto"),
+    ("betafpv_all", "BETAFPV", "https://betafpv.com/", "USD", 20, "auto"),
+    ("fatshark", "Fat Shark", "https://www.fatshark.com/", "USD", 20, "auto"),
+    ("siyi", "SIYI", "https://www.si-yi.com/", "USD", 20, "auto"),
+    ("herelink", "Herelink", "https://www.herelink.com/", "USD", 20, "auto"),
+    ("flymod", "Flymod", "https://flymod.net/", "UAH", 20, "auto"),
+    ("fpvua", "FPVUA", "https://fpvua.com/", "UAH", 20, "auto"),
+    ("drono", "Drono", "https://drono.store/", "UAH", 20, "auto"),
+    ("fpvkit", "FPVkit", "https://fpvkit.com.ua/", "UAH", 20, "auto"),
+    ("rcstore", "RC-Store", "https://rc-store.com.ua/", "UAH", 20, "auto"),
+    ("hobbyt", "Hobbyt", "https://hobbyt.com.ua/", "UAH", 20, "auto"),
+    ("flasharmy", "FlashArmy", "https://flasharmy.com.ua/", "UAH", 20, "auto"),
+    ("inkas", "INKAS", "https://shop.inkas.ua/", "UAH", 20, "auto"),
+    ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 20, "auto"),
 ]
+# sources that feed another source's listing (shown as one store)
+ALIAS = {"hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv"}
 
-FALLBACK_RATES = {"NOK": 1.0, "USD": 11.0, "EUR": 11.7, "GBP": 14.0, "CAD": 7.9, "AUD": 7.2}
+FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4}
 
 
 # ---------------------------------------------------------------- http
@@ -95,21 +127,22 @@ def rates_nok():
             rates.update(got); src = "Norges Bank"
     except Exception as e:
         print("Norges Bank rates failed:", e)
-        try:
-            j = get("https://open.er-api.com/v6/latest/NOK", want_json=True)
-            for c in ("USD", "EUR", "GBP", "CAD", "AUD"):
-                if j["rates"].get(c):
-                    rates[c] = 1 / j["rates"][c]
+    try:  # UAH etc. (and backup for the rest)
+        j = get("https://open.er-api.com/v6/latest/NOK", want_json=True)
+        for c in FALLBACK_RATES:
+            if c != "NOK" and j["rates"].get(c) and (src == "fallback" or c not in ("USD", "EUR", "GBP", "CAD", "AUD")):
+                rates[c] = 1 / j["rates"][c]
+        if src == "fallback":
             src = "open.er-api.com"
-        except Exception as e2:
-            print("backup rates failed:", e2)
+    except Exception as e2:
+        print("backup rates failed:", e2)
     return rates, src
 
 
 NUM = re.compile(r"\d[\d.,\s  ']*")
 PRICE_RE = re.compile(
     r"((?:kr|NOK|US\s?\$|C\$|CA\$|A\$|AU\$|\$|£|€|EUR|GBP|USD|CAD|AUD)\s?\d[\d.,\s ]*(?:,-)?"
-    r"|\d[\d.,\s ]*\s?(?:kr|NOK|€|EUR|£|,-))", re.I)
+    r"|\d[\d.,\s ]*\s?(?:kr|NOK|€|EUR|£|,-|грн|₴|UAH))", re.I)
 
 
 def parse_amount(s, cur):
@@ -180,8 +213,10 @@ def shopify(src):
         if img:
             img += ("&" if "?" in img else "?") + "width=500"
         v = (p.get("variants") or [{}])[0]
-        out.append(item(p["title"], f"{base}/products/{p['handle']}", parse_amount(v.get("price"), cur),
-                        cur, img, (p.get("published_at") or "")[:10] or None))
+        it = item(p["title"], f"{base}/products/{p['handle']}", parse_amount(v.get("price"), cur),
+                  cur, img, (p.get("published_at") or "")[:10] or None)
+        it["desc"] = BeautifulSoup(p.get("body_html") or "", "lxml").get_text(" ")[:1500] + " " + " ".join(p.get("tags") or [])
+        out.append(it)
     if not out:
         raise RuntimeError("no products in products.json")
     return out
@@ -211,7 +246,9 @@ def woo(src):
         c = pr.get("currency_code") or cur
         imgs = p.get("images") or []
         img = imgs[0].get("thumbnail") or imgs[0].get("src") if imgs else ""
-        out.append(item(BeautifulSoup(p.get("name", ""), "lxml").get_text(), p.get("permalink"), price, c, img))
+        it = item(BeautifulSoup(p.get("name", ""), "lxml").get_text(), p.get("permalink"), price, c, img)
+        it["desc"] = BeautifulSoup((p.get("short_description") or "") + " " + (p.get("description") or ""), "lxml").get_text(" ")[:1500]
+        out.append(it)
     if not out:
         return html(src)
     return out
@@ -376,7 +413,10 @@ def elefun(src):
         img = urljoin("https://www.elefun.no/", re.sub(r"^(\.\./)+", "", im.get("src") or "")) if im and im.get("src") else ""
         if nm:
             seen.add(href)
-            out.append(item(nm, href, price, "NOK", img))
+            it = item(nm, href, price, "NOK", img)
+            de = row.select_one(".category_description")
+            it["desc"] = clean(de.get_text(" ")) if de else ""
+            out.append(it)
         if len(out) >= lim:
             break
     if not out:
@@ -415,7 +455,31 @@ def iflight_home(src):
     return out
 
 
-STRATS = {"shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home}
+def auto(src):
+    """Unknown platform: try Shopify JSON, then WooCommerce Store API, then the page itself."""
+    key, name, url, cur, lim, _ = src
+    base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    errs = []
+    try:
+        j = get(base + "/products.json?limit=250", want_json=True, tries=1)
+        if j.get("products"):
+            return shopify((key, name, base + "/collections/all-products-none", cur, lim, "shopify"))
+    except Exception as e:
+        errs.append(f"shopify:{e}")
+    try:
+        j = get(base + f"/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page={lim}", want_json=True, tries=1)
+        if isinstance(j, list) and j:
+            return woo((key, name, base + "/", cur, lim, "woo"))
+    except Exception as e:
+        errs.append(f"woo:{e}")
+    try:
+        return html(src)
+    except Exception as e:
+        errs.append(f"html:{e}")
+    raise RuntimeError("; ".join(errs)[:280])
+
+
+STRATS = {"auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home}
 
 
 def run(src):
@@ -434,6 +498,42 @@ def run(src):
         return key, [], f"{type(e).__name__}: {e}"[:300], time.time() - t0
 
 
+BAND_RES = [("5.8", r"5[.,]8\s*g|\b5g8\b|\b5[678]\d\d\s*mhz"), ("4.9", r"4[.,]9\s*g"), ("3.3", r"3[.,]3\s*g"),
+             ("2.4", r"2[.,]4\s*g|\b2g4\b|\b24\d\d\s*mhz"), ("1.3", r"\b1[.,][23]\s*g|\b1[23]\d\d\s*mhz"),
+             ("900", r"\b(?:868|900|915)\s*m|\b(?:868|915)\b"), ("433", r"\b433\s*m")]
+
+
+def bands(text):
+    t = (text or "").lower()
+    out = [b for b, rx in BAND_RES if re.search(rx, t)]
+    if re.search(r"dual[- ]?band|gemini|xrossband", t) and re.search(r"elrs|expresslrs|receiver|crsf|tx module", t):
+        for b in ("2.4", "900"):
+            if b not in out:
+                out.append(b)
+    return out
+
+
+def power_mw(text):
+    t = (text or "").lower()
+    vals = []
+    for num, unit in re.findall(r"(\d+(?:\.\d+)?)\s*(mw|w)\b", t):
+        v = float(num) * (1 if unit == "mw" else 1000)
+        if 1 <= v <= 15000:
+            vals.append(v)
+    vals += [float(n) for n in re.findall(r"\bpa(\d{2,4})\b", t) if 10 <= int(n) <= 2000]
+    return int(max(vals)) if vals else None
+
+
+def specs(r):
+    name, desc = r["n"], r.pop("desc", "") or ""
+    fb = bands(name) or bands(desc[:800])
+    pw = power_mw(name) or power_mw(desc[:800])
+    if fb:
+        r["fb"] = fb
+    if pw:
+        r["pw"] = pw
+
+
 def main():
     only = set(sys.argv[1:])
     rates, rate_src = rates_nok()
@@ -445,12 +545,12 @@ def main():
         pass
     today = datetime.datetime.now(OSLO).date().isoformat()
     srcs = [s for s in SOURCES if not only or s[0] in only]
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=12) as ex:
         results = list(ex.map(run, srcs))
     items, report = [], []
     names = {s[0]: s[1] for s in SOURCES}
     for (key, res, err, dt) in results:
-        skey = {"hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight"}.get(key, key)
+        skey = ALIAS.get(key, key)
         print(f"{key:14s} {len(res):4d} items  {dt:5.1f}s  {err or ''}")
         report.append({"k": key, "name": names[key], "url": dict((s[0], s[2]) for s in SOURCES)[key],
                        "ok": bool(res), "count": len(res), "error": err})
@@ -460,6 +560,7 @@ def main():
             c = (r["c"] or "USD").upper()
             r["nok"] = round(r["pr"] * rates[c]) if r["pr"] and c in rates else None
             r["s"] = skey
+            specs(r)
             r["f"] = prev.get(r["u"]) or today
             items.append(r)
     # drop exact duplicate URLs (hobbyrc appears twice)
@@ -471,11 +572,11 @@ def main():
     data = {
         "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
         "rates": {k: round(v, 4) for k, v in rates.items()}, "rateSource": rate_src,
-        "sources": [r for r in report if r["k"] not in ("hobbyrc_fpv", "iflight_home")],
+        "sources": [r for r in report if r["k"] not in ALIAS],
         "items": uniq,
     }
-    for main_k in ("hobbyrc", "iflight"):
-        grp = [r for r in report if r["k"].startswith(main_k)]
+    for main_k in set(ALIAS.values()):
+        grp = [r for r in report if r["k"] == main_k or ALIAS.get(r["k"]) == main_k]
         for r in data["sources"]:
             if r["k"] == main_k:
                 r["ok"] = any(x["ok"] for x in grp); r["count"] = sum(x["count"] for x in grp)
