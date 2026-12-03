@@ -36,16 +36,17 @@ SOURCES = [
     ("racedayquads", "RaceDayQuads", "https://www.racedayquads.com/collections/new-products", "USD", 40, "shopify"),
     ("newbeedrone", "NewBeeDrone", "https://newbeedrone.com/collections/all-new-arrivals", "USD", 40, "shopify"),
     ("rotorriot", "Rotor Riot", "https://rotorriot.com/products", "USD", 40, "shopify"),
-    ("rotorvillage", "RotorVillage", "https://rotorvillage.ca/new-arrivals/", "CAD", 40, "html"),
+    ("rotorvillage", "RotorVillage", "https://rotorvillage.ca/shop-all/?sort=newest", "CAD", 40, "html"),
     ("dfr", "Drone-FPV-Racer", "https://www.drone-fpv-racer.com/en/501-new-products", "EUR", 40, "html"),
     ("fpv24", "FPV24", "https://www.fpv24.com/en/", "EUR", 30, "html"),
     ("hobbyrc", "HobbyRC", "https://www.hobbyrc.co.uk/newproducts", "GBP", 40, "html"),
     ("hobbyrc_fpv", "HobbyRC", "https://www.hobbyrc.co.uk/fpv", "GBP", 20, "html"),
-    ("unmanned", "Unmanned Tech", "https://www.unmannedtechshop.co.uk/product-category/fpv-racing/", "GBP", 40, "woo"),
+    ("unmanned", "Unmanned Tech", "https://www.unmannedtechshop.co.uk/collections/new-arrivals", "GBP", 40, "shopify"),
     ("banggood", "Banggood", "https://www.banggood.com/Wholesale-FPV-System-c-2734.html", "USD", 30, "html"),
     ("aliexpress", "AliExpress", "https://www.aliexpress.com/w/wholesale-fpv.html?sortType=create_desc", "USD", 20, "html"),
     ("betafpv", "BETAFPV", "https://betafpv.com/collections/new-arrivals", "USD", 40, "shopify"),
     ("iflight", "iFlight", "https://shop.iflight.com/index.php?route=product/category&path=33&limit=100", "USD", 40, "html"),
+    ("iflight_home", "iFlight", "https://shop.iflight.com/", "USD", 30, "iflight_home"),
     ("geprc", "GEPRC", "https://geprc.com/", "USD", 30, "woo"),
     ("phaser", "Phaser FPV", "https://phaserfpv.com.au/collections/new-fpv-products", "AUD", 40, "shopify"),
     ("diyfpv", "DIYFPV", "https://www.diyfpv.com", "USD", 30, "html"),
@@ -274,9 +275,11 @@ def html_cards(soup, base, cur, lim):
         if not links:
             continue
         hrefs = {urljoin(base, a["href"]).split("?")[0] for a in links}
-        if len(hrefs) > 3:  # climbed too far: a whole grid, not a card
+        if len(hrefs) > 6:  # climbed too far: a whole grid, not a card
             continue
-        href = urljoin(base, links[0]["href"])
+        best = next((a for a in links if a.find(["h2", "h3", "h4"]) or a.find_parent(["h2", "h3", "h4"])), None) \
+            or next((a for a in links if a.find("img")), None) or links[0]
+        href = urljoin(base, best["href"])
         key = href.split("?")[0]
         if key in seen:
             continue
@@ -303,6 +306,7 @@ def html_cards(soup, base, cur, lim):
     return out
 
 
+FPV_BRANDS = re.compile(r"\b(betafpv|iflight|geprc|happymodel|radiomaster|emax|foxeer|caddx|runcam|speedybee|flywoo|t-?motor|tbs|walksnail|hdzero|jumper|skyzone|fat ?shark|gemfan|hqprop|axisflying|diatone|rcinpower|sequre|holybro|matek|darwinfpv|hglrc|flycolor|brotherhobby|xing|tattu|cnhl|gnb|dji o[34]|avata|orqa|rushfpv|truerc|lumenier|eachine|xf c-|rate o4|ratel|zeus)\b", re.I)
 LINK_PATTERNS = {"banggood": r"-p-\d+\.html", "aliexpress": r"/item/\d+\.html"}
 
 
@@ -319,7 +323,10 @@ def link_cards(soup, base, cur, lim, pattern):
                 break
             box = box.parent
         im = box.find("img") if box else None
-        name = clean(a.get("title") or a.get_text(" ") or (im.get("alt") if im else ""))
+        cands = [clean(x.get("title") or x.get_text(" ")) for x in soup.find_all("a", href=True)
+                 if urljoin(base, x["href"]).split("?")[0] == href]
+        cands = [c for c in cands if c and not re.search(r"new user|bonus|reviews?$|% off", c, re.I)]
+        name = max(cands, key=len) if cands else clean(im.get("alt") if im else "")
         if len(name) < 6:
             continue
         seen.add(href)
@@ -339,8 +346,8 @@ def html(src):
         res = html_cards(soup, url, cur, lim)
     if len(res) < 4 and key in LINK_PATTERNS:
         res = link_cards(soup, url, cur, lim, LINK_PATTERNS[key])
-    if key == "aliexpress":
-        res = [r for r in res if re.search(r"\bfpv\b", r["n"], re.I)]
+    if key in ("aliexpress", "banggood"):
+        res = [r for r in res if FPV_BRANDS.search(r["n"])]
     if not res:
         raise RuntimeError("no product cards found")
     return res[:lim]
@@ -377,7 +384,38 @@ def elefun(src):
     return out
 
 
-STRATS = {"shopify": shopify, "woo": woo, "html": html, "elefun": elefun}
+def iflight_home(src):
+    key, name, url, cur, lim, _ = src
+    soup = BeautifulSoup(get(url), "lxml")
+    out, seen = [], set()
+    for badge in soup.find_all("a", href=True, string=re.compile(r"^\s*New\s*$")):
+        href = urljoin(url, badge["href"]).split("?")[0]
+        if href in seen or not re.search(r"-Pro\d+", href, re.I):
+            continue
+        card = badge
+        for _ in range(6):
+            if card.parent is None:
+                break
+            card = card.parent
+            if card.find("img") and len(clean(card.get_text(" "))) > 12:
+                break
+        names = [clean(a.get_text(" ")) for a in card.find_all("a", href=True)
+                 if urljoin(url, a["href"]).split("?")[0] == href]
+        names = [n for n in names if n.lower() != "new"]
+        nm = max(names, key=len) if names else clean((card.find("img") or {}).get("alt", ""))
+        if len(nm) < 4:
+            continue
+        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(card.get_text(" "))) if p]
+        seen.add(href)
+        out.append(item(nm, href, min(prices) if prices else None, cur, img_of(card.find("img"), url)))
+        if len(out) >= lim:
+            break
+    if not out:
+        raise RuntimeError("no New badges found")
+    return out
+
+
+STRATS = {"shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home}
 
 
 def run(src):
@@ -412,7 +450,7 @@ def main():
     items, report = [], []
     names = {s[0]: s[1] for s in SOURCES}
     for (key, res, err, dt) in results:
-        skey = "hobbyrc" if key == "hobbyrc_fpv" else key
+        skey = {"hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight"}.get(key, key)
         print(f"{key:14s} {len(res):4d} items  {dt:5.1f}s  {err or ''}")
         report.append({"k": key, "name": names[key], "url": dict((s[0], s[2]) for s in SOURCES)[key],
                        "ok": bool(res), "count": len(res), "error": err})
@@ -433,13 +471,15 @@ def main():
     data = {
         "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
         "rates": {k: round(v, 4) for k, v in rates.items()}, "rateSource": rate_src,
-        "sources": [r for r in report if r["k"] != "hobbyrc_fpv"],
+        "sources": [r for r in report if r["k"] not in ("hobbyrc_fpv", "iflight_home")],
         "items": uniq,
     }
-    hb = [r for r in report if r["k"].startswith("hobbyrc")]
-    for r in data["sources"]:
-        if r["k"] == "hobbyrc":
-            r["ok"] = any(x["ok"] for x in hb); r["count"] = sum(x["count"] for x in hb)
+    for main_k in ("hobbyrc", "iflight"):
+        grp = [r for r in report if r["k"].startswith(main_k)]
+        for r in data["sources"]:
+            if r["k"] == main_k:
+                r["ok"] = any(x["ok"] for x in grp); r["count"] = sum(x["count"] for x in grp)
+                r["error"] = None if r["ok"] else r["error"]
     ok = [r for r in data["sources"] if r["ok"]]
     print(f"TOTAL {len(uniq)} items, {len(ok)}/{len(data['sources'])} sources, rates from {rate_src}")
     if len(uniq) < 40 and not only:
