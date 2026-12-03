@@ -8,23 +8,42 @@
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a pilot's drop feed - quick, punchy, scannable on a phone at the field.
-   IDEA: the goggle OSD - crosshair wordmark, telemetry-style meta line, channel chips.
+   IDEA: the goggle view - banked horizon, OSD telemetry, a hovering quad, crosshair brackets on every photo.
    PICTURE: the feed itself; every card carries a drawn glyph for its part type.
    COLOUR and TYPE: prop orange on asphalt/paper; Chakra Petch (OSD lettering) + Barlow.
    LAYOUT: compact masthead, sticky search + chips, card grid, sources ledger at the end. */
 :root{color-scheme:light dark;
 --bg:light-dark(#f3f2ee,#0e1013);--card:light-dark(#ffffff,#171a1f);--ink:light-dark(#141414,#eef0f2);
 --mute:light-dark(#5d5f63,#9aa0a8);--line:light-dark(#e2e0da,#262a31);--acc:#ff4d00;--accink:light-dark(#c23a00,#ff7a3d);
---chip:light-dark(#e8e6e0,#1f232a);--tile:light-dark(#fbeee6,#241a15)}
+--chip:light-dark(#e8e6e0,#1f232a);--tile:light-dark(#fbeee6,#241a15);--grid:light-dark(rgba(0,0,0,.035),rgba(255,255,255,.03))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,-apple-system,sans-serif;overflow-x:clip}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-header.wrap{padding-top:28px;padding-bottom:18px}
+.hero{position:relative;overflow:hidden;color:#fff;background:#0b1622;min-height:230px;display:flex;align-items:flex-end}
+.sky{position:absolute;inset:-40%;background:linear-gradient(180deg,#0a1a2c 0%,#174563 48%,#3b2f22 48.2%,#1a1510 100%);transform:rotate(-6deg)}
+.ground{position:absolute;left:0;right:0;top:48.2%;bottom:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.05) 46px 48px)}
+.osd-art{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px)}
+.osd{position:absolute;z-index:2;font:700 15px "Chakra Petch",sans-serif;color:#fff;text-shadow:0 0 3px #000,0 0 1px #000;letter-spacing:.04em}
+.osd.tl{left:max(4vw,16px);top:14px}.osd.tr{right:max(4vw,16px);top:14px}.osd.bl{left:max(4vw,16px);top:40px;opacity:.85}.osd.br{right:max(4vw,16px);top:40px;opacity:.85}
+.batt{display:inline-flex;gap:2px;border:2px solid #fff;padding:2px;border-radius:3px;vertical-align:-2px;margin-right:4px}.batt i{width:4px;height:8px;background:#2fe07a}
+.hero .head{position:relative;z-index:2;width:100%;padding-top:70px;padding-bottom:18px}
+.hero h1{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+.hero .meta{color:#d7dde4}.hero .meta i{color:#fff}
+.hero .nav a{color:#d7dde4}.hero .nav a[aria-current=page]{color:#0b0d10;background:#fff}
+.prop{animation:spin .18s linear infinite;transform-box:fill-box;transform-origin:center}.prop.r{animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.quad{animation:hover 3.2s ease-in-out infinite}@keyframes hover{50%{transform:translate(880px,110px) scale(.85)}}
+@media(max-width:700px){.osd-art{display:none}.osd{font-size:13px}.hero{min-height:200px}}
+@media(prefers-reduced-motion:reduce){.prop,.quad{animation:none}}
+body{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px}
+.pic::before,.pic::after{content:"";position:absolute;z-index:1;width:14px;height:14px;border:2px solid var(--acc);pointer-events:none;opacity:.8}
+.pic::before{right:8px;top:8px;border-left:0;border-bottom:0}.pic::after{left:8px;bottom:8px;border-right:0;border-top:0}
 .mark{display:flex;align-items:center;gap:14px}
-.mark svg{width:52px;height:52px;flex:none}
+
 h1{font:700 clamp(34px,6vw,52px)/1.05 "Chakra Petch",system-ui,sans-serif;margin:0;letter-spacing:.01em}
 h1 b{color:var(--acc);font-weight:700}
 .meta{margin:10px 0 0;color:var(--mute);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 16px}
@@ -48,7 +67,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 .chips.spec span{flex:none;align-self:center;font-size:13px;color:var(--mute);padding-right:4px}
 .specs{display:flex;flex-wrap:wrap;gap:4px;margin:-2px 0 8px}.specs b{font:600 12px Barlow,sans-serif;background:var(--chip);border-radius:5px;padding:1px 6px;white-space:nowrap}
 .nav{display:flex;gap:6px;margin-left:auto}.nav a{font:600 15px Barlow,sans-serif;text-decoration:none;padding:8px 12px;border-radius:9px;color:var(--mute)}.nav a[aria-current=page]{color:var(--ink);background:var(--chip)}
-.mark{flex-wrap:wrap}
+.mark{flex-wrap:wrap;display:flex;align-items:center;gap:14px}
 #about{max-width:760px;padding:8px 0 48px}#about h2{font:700 26px/1.2 "Chakra Petch",sans-serif;margin:16px 0 8px}#about p{margin:0 0 12px}
 #about table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}#about td,#about th{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}#about td:last-child,#about th:last-child{text-align:right;white-space:nowrap}
 .st-ok{color:#2fb36d;font-weight:600}.st-off{color:var(--mute)}
@@ -92,18 +111,43 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 .dot{width:8px;height:8px;border-radius:50%;background:#2fb36d;flex:none}
 .dot.off{background:var(--mute);opacity:.5}
 .src a{color:var(--ink)}
-@media(max-width:600px){header.wrap{padding-top:20px;padding-bottom:12px}.row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none}.mark svg{width:42px;height:42px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.body{padding:10px}.card h2{font-size:14px}.price{font-size:15px}.go{height:34px;padding:0 10px}.foot{flex-direction:column;align-items:stretch}.go{justify-content:center}}
+@media(max-width:600px){.row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none}.mark svg{width:42px;height:42px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.body{padding:10px}.card h2{font-size:14px}.price{font-size:15px}.go{height:34px;padding:0 10px}.foot{flex-direction:column;align-items:stretch}.go{justify-content:center}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
 <body>
-<header class="wrap">
-  <div class="mark">
-    <svg viewBox="0 0 52 52" aria-hidden="true"><g fill="none" stroke="#ff4d00" stroke-width="2.4" stroke-linecap="round"><circle cx="26" cy="26" r="9"/><path d="M26 3v10M26 39v10M3 26h10M39 26h10"/><circle cx="26" cy="26" r="2" fill="#ff4d00"/><path d="M8 8l6 6M44 8l-6 6M8 44l6-6M44 44l-6-6" opacity=".45"/></g></svg>
-    <h1>NEW <b>FPV</b> STUFF</h1>
-    <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">Feed</a><a href="#about" id="nav-about">About</a></nav>
+<header class="hero">
+  <div class="sky" aria-hidden="true"><div class="ground"></div></div>
+  <svg class="osd-art" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="ladder" stroke="#fff" stroke-width="2" opacity=".55" fill="none">
+      <path d="M520 70h50M630 70h50M540 190h30M630 190h30M560 40h20M620 40h20"/>
+      <path d="M470 130h110M620 130h110" stroke-width="3" opacity=".9"/>
+    </g>
+    <g stroke="#fff" stroke-width="3" fill="none"><path d="M585 130h-20M615 130h20M600 115v-12M600 145v12"/><circle cx="600" cy="130" r="4" fill="#ff4d00" stroke="none"/></g>
+    <g class="quad" transform="translate(880 120) scale(.85)">
+      <g stroke="#0b0d10" stroke-width="10" stroke-linecap="round"><path d="M-62-46L62 46M62-46L-62 46"/></g>
+      <rect x="-26" y="-18" width="52" height="36" rx="8" fill="#0b0d10"/>
+      <rect x="-14" y="-28" width="28" height="12" rx="3" fill="#ff4d00"/>
+      <g fill="#ff4d00" opacity=".85">
+        <g transform="translate(-62 -46)"><ellipse class="prop" rx="44" ry="7"/></g>
+        <g transform="translate(62 -46)"><ellipse class="prop r" rx="44" ry="7"/></g>
+        <g transform="translate(-62 46)"><ellipse class="prop r" rx="44" ry="7"/></g>
+        <g transform="translate(62 46)"><ellipse class="prop" rx="44" ry="7"/></g>
+      </g>
+      <g fill="#20242b"><circle cx="-62" cy="-46" r="9"/><circle cx="62" cy="-46" r="9"/><circle cx="-62" cy="46" r="9"/><circle cx="62" cy="46" r="9"/></g>
+    </g>
+  </svg>
+  <div class="osd tl" aria-hidden="true"><span class="batt"><i></i><i></i><i></i><i></i></span> 16.4V</div>
+  <div class="osd tr" aria-hidden="true">LQ 100 · 250mW</div>
+  <div class="osd bl" aria-hidden="true">R1 5658</div>
+  <div class="osd br" aria-hidden="true"><span id="timer">00:00</span></div>
+  <div class="wrap head">
+    <div class="mark">
+      <h1>NEW <b>FPV</b> STUFF</h1>
+      <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">Feed</a><a href="#about" id="nav-about">About</a></nav>
+    </div>
+    <p class="meta" id="meta"><span>Arming… loading the latest drops</span></p>
   </div>
-  <p class="meta" id="meta"><span>Loading the latest drops…</span></p>
 </header>
 
 <div class="bar" id="barwrap">
@@ -112,18 +156,18 @@ main.wrap{padding-top:18px;padding-bottom:40px}
       <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
         <input id="q" type="search" placeholder="Search motors, O4, ELRS…" aria-label="Search products" autocomplete="off"></label>
       <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
-      <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="7">7 days</option><option value="1">24 hours</option></select>
-      <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price ↑</option><option value="hi">Price ↓</option><option value="pwh" data-spec>Power ↓</option><option value="pwl" data-spec>Power ↑</option><option value="fqh" data-spec>Frequency ↓</option><option value="fql" data-spec>Frequency ↑</option></select>
+      <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="90">3 months</option><option value="7">7 days</option><option value="1">24 hours</option></select>
+      <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price ↑</option><option value="hi">Price ↓</option><option value="pwh" data-spec="pw">Power ↓</option><option value="pwl" data-spec="pw">Power ↑</option><option value="fqh" data-spec="fq">Frequency ↓</option><option value="fql" data-spec="fq">Frequency ↑</option></select>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Category"></div>
-    <div class="chips spec" id="bands" role="group" aria-label="Frequency band" hidden></div>
+    <div class="chips spec" id="bands" role="group" aria-label="Filter" hidden></div>
   </div>
 </div>
 
 <section class="wrap" id="about" hidden>
   <h2>About NEW FPV STUFF</h2>
   <p>One page with the newest FPV gear from FPV shops and manufacturers. Every morning (around 05–06 Oslo time) a robot visits every source below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate, and rebuilds this page.</p>
-  <p>Products are sorted newest first by their launch date on the source: the date the store published the product when the store tells us, otherwise the time the store uploaded the product picture. Only when neither is available is the day this site first spotted the product used ("Spotted" instead of "Launched" on the card). The default view shows the last 30 days; you can narrow it to 7 days or 24 hours. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
+  <p>Products are sorted newest first by their launch date on the source: the date the store published the product when the store tells us, otherwise the time the store uploaded the product picture. Only when neither is available is the day this site first spotted the product used ("Spotted" instead of "Launched" on the card). The default view shows the last 30 days; you can widen it to 3 months or narrow it to 7 days or 24 hours. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
   <table><thead><tr><th>Source</th><th>Status</th><th>Products</th></tr></thead><tbody id="about-src"></tbody></table>
@@ -145,22 +189,43 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 <script>
 {
 const CATS=[
- ['charger','Chargers & power',/charger|power supply|\blader\b|powerstage|power adapter/],
- ['frame','Frames',/frame|canopy/],
- ['prop','Props',/\bprops?\b|propell|juicy|hurricane|fury \d|\d-?blade/],
- ['motor','Motors',/motor|\d{3,5} ?kv\b/],
- ['battery','Batteries',/mah|lipo|li-?ion|lihv|battery|batteri/],
- ['drone','Drones & kits',/\b(bnf|pnp|rtf)\b|quadcopter|whoop|cinewhoop|\bdrone\b|flying wing|airplane|glider|titan x\d|helion|chimera|specter|nazgul|tinyhawk|mobula|meteor ?\d+ pro ii (elrs|brushless|developer)|aquila|antigravity|avata|elegant50|tinygo|corsair|flylens|manta|curve micro p18|soccer|mojito gt|fpv kit/],
- ['antenna','Antennas',/antenna|antenne|matchstick|singularity|x-21|stubby|bardpole|lollipop|pagoda|patch/],
- ['fc','FC, ESC & GPS',/flight controller|\besc\b|\bstack\b|\baio\b|pixhawk|\bgps\b|\bbec\b|power module|baseboard|rtk|airspeed|4 ?in ?1|4-in-1/],
- ['vtx','VTX',/^(?!.*(filter|\blens|programmer|mount|antenna|cable|case|\bnd ?\d)).*(\bvtx\b|video transmitter|air unit|fpv transmitte|vtx\/camera|lite kit|\bunify\b|\bmaten\b|\bvista\b)/],
- ['vrx','VRX',/\bvrx\b|video receiver|rx port|receiver module|fpv receiver|analog receiver|5[.,]8 ?g\w* .*receiver|rapidfire|steadyview|sphere link/],
- ['radio','Radio transmitters',/^(?!.*(\bcase\b|\bbag\b|strap|lanyard|bracket|button|plug set|screw|airflow|cover|shell|screen|cnc parts|glove|holder|stand)).*(transmitter|literadio|tandem|\bnx\d+|ecos|ex14|velox|x14rs|x-lite|gx1\d|tx16s|nexradio|\bt1[45]\b|remote controller|tx module|jr module|nano tx|micro tx|\bradio\b|zorro|boxer|pocket|sender)/],
- ['rx','Radio receivers',/receiver|mottaker|\brx\b|lr\d\d|ghost hybrid|\ber\d+\b|\bep\d\b|crsf nano|tracer/],
- ['goggles','Goggles & monitors',/goggle|monitor|\bvr0\d|headset|videobriller|skyviz|dominator|\bhdo\b|\bhdo\+/],
- ['camera','Cameras & lenses',/camera|kamera|\blens\b|filter|gimbal|camlink|ratel|runcam|thumb|action cam|\bo4\b/],
+ ['detector','Drone detectors',/detector|detection|детектор|виявлен|chuika|чуйка|reconnaissance|розвідк|arrakis|dzyha|spectrum analy|сканер част|радар|radar/],
+ ['charger','Chargers & power',/charger|power supply|\blader\b|powerstage|power adapter|зарядн|блок живлення|перетворювач/],
+ ['frame','Frames',/frame|canopy|(^|\s)рама(\s|$)/],
+ ['prop','Props',/\bprops?\b|propell|juicy|hurricane|fury \d|\d-?blade|пропелер/],
+ ['motor','Motors',/motor|\d{3,5} ?kv\b|мотор|двигун/],
+ ['battery','Batteries',/mah|lipo|li-?ion|lihv|battery|batteri|акумулятор|батаре|батка/],
+ ['drone','Drones & kits',/\b(bnf|pnp|rtf)\b|quadcopter|whoop|cinewhoop|\bdrone\b|flying wing|airplane|glider|titan x\d|helion|chimera|specter|nazgul|tinyhawk|mobula|meteor ?\d+ pro ii (elrs|brushless|developer)|aquila|antigravity|avata|elegant50|tinygo|corsair|flylens|manta|curve micro p18|soccer|mojito gt|fpv kit|дрон|квадрокоптер|коптер|mavic|matrice|dji mini/],
+ ['antenna','Antennas',/antenna|antenne|matchstick|singularity|x-21|stubby|bardpole|lollipop|pagoda|patch|антен/],
+ ['fc','FC, ESC & GPS',/flight controller|\besc\b|\bstack\b|\baio\b|pixhawk|\bgps\b|\bbec\b|power module|baseboard|rtk|airspeed|4 ?in ?1|4-in-1|польотн|контрол\S* польоту|стек|регулятор|gps модуль/],
+ ['goggles','Goggles & monitors',/goggle|monitor|\bvr0\d|headset|videobriller|skyviz|dominator|\bhdo\b|\bhdo\+|окуляри|монітор|шолом/],
+ ['vtx','VTX',/^(?!.*(filter|\blens|programmer|mount|antenna|cable|case|\bnd ?\d)).*(\bvtx\b|video transmitter|air unit|fpv transmitte|vtx\/camera|lite kit|\bunify\b|\bmaten\b|\bvista\b|відеопередавач)/],
+ ['vrx','VRX',/\bvrx\b|video receiver|rx port|receiver module|fpv receiver|analog receiver|5[.,]8 ?g\w* .*receiver|rapidfire|steadyview|sphere link|відеоприймач/],
+ ['radio','Radio transmitters',/^(?!.*(\bcase\b|\bbag\b|strap|lanyard|bracket|button|plug set|screw|airflow|cover|shell|screen|cnc parts|glove|holder|stand)).*(transmitter|literadio|tandem|\bnx\d+|ecos|ex14|velox|x14rs|x-lite|gx1\d|tx16s|nexradio|\bt1[45]\b|remote controller|tx module|jr module|nano tx|micro tx|\bradio\b|zorro|boxer|pocket|sender|пульт|апаратур)/],
+ ['rx','Radio receivers',/receiver|mottaker|\brx\b|lr\d\d|ghost hybrid|\ber\d+\b|\bep\d\b|crsf nano|tracer|приймач/],
+ ['camera','Cameras & lenses',/camera|kamera|\blens\b|filter|gimbal|camlink|ratel|runcam|thumb|action cam|\bo4\b|камер/],
  ['gear','Tools & gear',/./]];
 const SPEC=new Set(['vtx','vrx','radio','rx']);
+const PWC=new Set(['vtx','radio','rx']),FQC=new Set(['vtx','vrx','radio','rx','antenna']);
+const num=v=>parseFloat(String(v).replace(',','.'));
+function cellsOf(n){const out=new Set();for(const m of n.matchAll(/(?:^|[^\w.])(\d{1,2})\s?s(?:\d?p)?(?![a-zа-я])/gi)){const c=+m[1];if(c>=1&&c<=14)out.add(c)}return [...out]}
+function inchLabel(v){if(!(v>0)||v>16)return null;if(v<2)return '<2"';if(v>=10)return '10"+';return (Math.round(v*2)/2)+'"'}
+function frameInch(n){const out=new Set();for(const m of n.matchAll(/(\d{1,2}(?:[.,]\d)?)\s*(?:"|”|″|''|-?\s?inch|\s?in\b|\s?zoll|\s?дюйм)/gi)){const l=inchLabel(num(m[1]));if(l)out.add(l)}return [...out]}
+function propInch(n){const t=n.toLowerCase();let v=null,m;
+  if((m=t.match(/(\d{1,2}(?:[.,]\d)?)\s*(?:"|”|″|-?\s?inch|\s?zoll|\s?дюйм)/)))v=num(m[1]);
+  else if((m=t.match(/(\d{1,2}(?:[.,]\d+)?)\s*[x×]\s*\d/)))v=num(m[1]);
+  else if((m=t.match(/(\d{2,3})\s?mm/)))v=+m[1]/25.4;
+  else if((m=t.match(/(?:^|[^\d.])(\d)(\d)(\d{2,3})f?(?![\d.])/))){v=m[1]==='1'&&+m[2]<=3&&m[3].length===2?+(m[1]+m[2]):+(m[1]+'.'+m[2])}
+  const l=inchLabel(v);return l?[l]:[]}
+const KVB=[[0,999,'<1000'],[1000,1499,'1000–1499'],[1500,1999,'1500–1999'],[2000,2999,'2000–2999'],[3000,4999,'3000–4999'],[5000,9999,'5000–9999'],[10000,99999,'10000+']];
+function kvOf(n){const out=new Set(),t=n.replace(/(\d{3,5})\s*\/\s*(?=\d{3,5}\s*kv)/gi,'$1kv/');for(const m of t.matchAll(/(\d{3,5})\s?kv/gi)){const k=+m[1];const b=KVB.find(x=>k>=x[0]&&k<=x[1]);if(b)out.add(b[2])}return [...out]}
+const ordIn=l=>l.startsWith('<')?0:parseFloat(l)||99;
+const bandF={label:'Band',get:o=>o.fb||[],name:k=>BAND[k]?.[0]||k,ord:k=>BAND[k]?.[1]||0};
+const FACETS={vtx:bandF,vrx:bandF,radio:bandF,rx:bandF,antenna:bandF,
+ battery:{label:'Cells',get:o=>cellsOf(o.n).map(c=>c+'S'),name:k=>k,ord:k=>parseInt(k)},
+ frame:{label:'Size',get:o=>frameInch(o.n),name:k=>k,ord:ordIn},
+ prop:{label:'Size',get:o=>propInch(o.n),name:k=>k,ord:ordIn},
+ motor:{label:'KV',get:o=>kvOf(o.n),name:k=>k,ord:k=>k.startsWith('<')?0:parseInt(k)}};
 const BAND={'433':['433 MHz',433],'900':['868–915 MHz',900],'1.3':['1.0–1.4 GHz',1200],'1.6':['1.4–1.9 GHz',1650],'2.1':['1.9–2.3 GHz',2100],'2.4':['2.4 GHz',2450],'3.3':['3.0–3.5 GHz',3300],'3.8':['3.5–4.2 GHz',3850],'4.4':['4.2–4.7 GHz',4450],'4.9':['4.7–5.3 GHz',5000],'5.8':['5.8 GHz',5800],'6.2':['6.0–7.2 GHz',6400]};
 const fmtPw=mw=>mw>=1000?(+(mw/1000).toFixed(2))+' W':mw+' mW';
 const ICON={
@@ -215,7 +280,7 @@ function build(d){
   return out;
 }
 const kr=v=>v==null?'':'kr\u00a0'+Math.round(v).toLocaleString('nb-NO').replace(/\u00a0/g,'\u202f');
-const orig=o=>o.pr==null||o.c==='NOK'?'':(o.c==='USD'?'$':o.c==='GBP'?'£':o.c==='EUR'?'€':o.c+' ')+(+o.pr).toFixed(2);
+const orig=o=>{if(o.pr==null||o.c==='NOK')return '';const v=(+o.pr).toLocaleString('en-US',{minimumFractionDigits:o.pr>=1000?0:2,maximumFractionDigits:o.pr>=1000?0:2});return o.c==='USD'?'$'+v:o.c==='GBP'?'£'+v:o.c==='EUR'?'€'+v:o.c==='UAH'?v+' ₴':o.c+' '+v};
 function card(o){
   const s=SRC[o.s]||{name:o.s},ele=o.s==='elefun',u=esc(okUrl(o.u));
   const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]}</svg></div>`;
@@ -233,11 +298,11 @@ function rel(t){const d=Math.floor((NOW-t)/DAY);return d<=0?'today':d===1?'yeste
 function apply(reset=true){
   if(reset)BASE=ALL.filter(inTime);
   const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),st=$('store').value;
-  view=BASE.filter(o=>(!cat||o.c2===cat)&&(!band||!SPEC.has(cat)||(o.fb||[]).includes(band))&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
+  view=BASE.filter(o=>(!cat||o.c2===cat)&&(!band||!FACETS[cat]||FACETS[cat].get(o).includes(band))&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
   const so=$('sort').value;
   if(!so)view.sort((a,b)=>(b.t0??-1)-(a.t0??-1)||a.i-b.i);
-  else if(SPEC.has(cat)&&(so==='pwh'||so==='pwl')){const d=so==='pwl'?1:-1;view.sort((a,b)=>(a.pw==null)-(b.pw==null)||d*((a.pw||0)-(b.pw||0)))}
-  else if(SPEC.has(cat)&&(so==='fqh'||so==='fql')){const d=so==='fql'?1:-1,f=o=>o.fb&&o.fb.length?Math[d>0?'min':'max'](...o.fb.map(b=>BAND[b]?.[1]||0)):null;view.sort((a,b)=>(f(a)==null)-(f(b)==null)||d*((f(a)||0)-(f(b)||0)))}
+  else if(PWC.has(cat)&&(so==='pwh'||so==='pwl')){const d=so==='pwl'?1:-1;view.sort((a,b)=>(a.pw==null)-(b.pw==null)||d*((a.pw||0)-(b.pw||0)))}
+  else if(FQC.has(cat)&&(so==='fqh'||so==='fql')){const d=so==='fql'?1:-1,f=o=>o.fb&&o.fb.length?Math[d>0?'min':'max'](...o.fb.map(b=>BAND[b]?.[1]||0)):null;view.sort((a,b)=>(f(a)==null)-(f(b)==null)||d*((f(a)||0)-(f(b)||0)))}
   else if(so==='lo'||so==='hi'){const d=so==='lo'?1:-1;view.sort((a,b)=>(a.nok==null)-(b.nok==null)||d*((a.nok||0)-(b.nok||0)))}
   if(reset){shown=0;$('grid').innerHTML=''}
   const next=view.slice(shown,shown+PAGE);shown+=next.length;
@@ -248,12 +313,13 @@ function apply(reset=true){
   try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,band,wh:$('when').value}))}catch(e){}
 }
 function bandChips(){
-  const el=$('bands'),on=SPEC.has(cat);el.hidden=!on;
-  document.querySelectorAll('#sort [data-spec]').forEach(o=>{o.hidden=!on;o.disabled=!on});
-  if(!on){band='';if($('sort').selectedOptions[0]?.dataset.spec!==undefined)$('sort').value='';return}
-  const n={};BASE.forEach(o=>{if(o.c2===cat)(o.fb||[]).forEach(b=>n[b]=(n[b]||0)+1)});
-  const keys=Object.keys(BAND).filter(b=>n[b]);if(band&&!n[band])band='';
-  el.innerHTML='<span>Band</span>'+[['','Any',BASE.filter(o=>o.c2===cat).length],...keys.map(k=>[k,BAND[k][0],n[k]])].map(([k,l,c])=>`<button type="button" data-b="${k}" aria-pressed="${k===band}">${esc(l)}<small>${c}</small></button>`).join('');
+  const el=$('bands'),F=FACETS[cat];el.hidden=!F;
+  document.querySelectorAll('#sort [data-spec]').forEach(o=>{const on=o.dataset.spec==='pw'?PWC.has(cat):FQC.has(cat);o.hidden=!on;o.disabled=!on});
+  const sel=$('sort').selectedOptions[0];if(sel&&sel.disabled)$('sort').value='';
+  if(!F){band='';return}
+  const n={},inCat=BASE.filter(o=>o.c2===cat);inCat.forEach(o=>F.get(o).forEach(b=>n[b]=(n[b]||0)+1));
+  const keys=Object.keys(n).sort((a,b)=>F.ord(a)-F.ord(b));if(band&&!n[band])band='';
+  el.innerHTML=`<span>${esc(F.label)}</span>`+[['','Any',inCat.length],...keys.map(k=>[k,F.name(k),n[k]])].map(([k,l,c])=>`<button type="button" data-b="${esc(k)}" aria-pressed="${k===band}">${esc(l)}<small>${c}</small></button>`).join('');
 }
 function chips(){if(cat&&!ALL.some(o=>o.c2===cat&&inTime(o)))cat='';
   BASE=ALL.filter(inTime);const n={};BASE.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);
@@ -268,6 +334,7 @@ $('more').addEventListener('click',()=>apply(false));
 function fill(){let n=0;while(n++<20&&shown<view.length&&!$('feed').hidden&&$('sentinel').getBoundingClientRect().top<innerHeight+1500)apply(false)}
 if('IntersectionObserver' in window){new IntersectionObserver(()=>fill(),{rootMargin:'1500px 0px'}).observe($('sentinel'))}
 let ft=0;addEventListener('scroll',()=>{if(!ft)ft=setTimeout(()=>{ft=0;fill()},150)},{passive:true});
+{const t0=Date.now(),el=$('timer');const tick=()=>{const s=Math.floor((Date.now()-t0)/1000);el.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};tick();setInterval(tick,1000)}
 function route(){const ab=location.hash==='#about';$('about').hidden=!ab;$('feed').hidden=ab;$('barwrap').hidden=ab;$('ledger').hidden=ab;$('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-feed').setAttribute('aria-current',ab?'false':'page');if(ab)window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
 fetch('products.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
