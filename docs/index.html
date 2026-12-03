@@ -34,11 +34,15 @@ a{color:inherit}
 .hero h1{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.35)}
 .hero .meta{color:#d7dde4}.hero .meta i{color:#fff}
 .hero .nav a{color:#d7dde4}.hero .nav a[aria-current=page]{color:#0b0d10;background:#fff}
-.prop{animation:spin .18s linear infinite;transform-box:fill-box;transform-origin:center}.prop.r{animation-direction:reverse}
+.spin{animation:spin .14s linear infinite;transform-box:fill-box;transform-origin:center}.spin.r{animation-direction:reverse}
+.rot{animation:spin 2.4s linear infinite}.rot.r{animation-direction:reverse}.loader.rot{animation-duration:.6s}
+.logo-prop{width:.82em;height:.82em;fill:var(--acc);vertical-align:-.06em;margin-left:.12em}
+.loader{display:inline-block;width:18px;height:18px;fill:#ff4d00;vertical-align:-4px;margin-right:8px}
+.props-rule{display:flex;justify-content:center;gap:22px;margin:0 0 18px}.props-rule svg{width:28px;height:28px;fill:var(--acc);opacity:.75}
 @keyframes spin{to{transform:rotate(360deg)}}
-.quad{animation:hover 3.2s ease-in-out infinite}@keyframes hover{50%{transform:translate(880px,110px) scale(.85)}}
+.quad{animation:hover 3.2s ease-in-out infinite}@keyframes hover{50%{transform:translate(905px,122px) scale(.78)}}
 @media(max-width:700px){.osd-art{display:none}.osd{font-size:13px}.hero{min-height:200px}}
-@media(prefers-reduced-motion:reduce){.prop,.quad{animation:none}}
+@media(prefers-reduced-motion:reduce){.spin,.rot,.quad{animation:none}}
 body{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px}
 .pic::before,.pic::after{content:"";position:absolute;z-index:1;width:14px;height:14px;border:2px solid var(--acc);pointer-events:none;opacity:.8}
 .pic::before{right:8px;top:8px;border-left:0;border-bottom:0}.pic::after{left:8px;bottom:8px;border-right:0;border-top:0}
@@ -116,6 +120,16 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="prop3" viewBox="-70 -70 140 140">
+      <g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/></g>
+      <circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/>
+    </symbol>
+    <radialGradient id="pd"><stop offset="0" stop-color="#ff4d00" stop-opacity=".05"/><stop offset=".75" stop-color="#ff4d00" stop-opacity=".22"/><stop offset="1" stop-color="#ff4d00" stop-opacity="0"/></radialGradient>
+    <pattern id="cf" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#16191e"/><rect width="3" height="6" fill="#1f232a"/></pattern>
+  </defs>
+</svg>
 <header class="hero">
   <div class="sky" aria-hidden="true"><div class="ground"></div></div>
   <svg class="osd-art" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -124,17 +138,24 @@ main.wrap{padding-top:18px;padding-bottom:40px}
       <path d="M470 130h110M620 130h110" stroke-width="3" opacity=".9"/>
     </g>
     <g stroke="#fff" stroke-width="3" fill="none"><path d="M585 130h-20M615 130h20M600 115v-12M600 145v12"/><circle cx="600" cy="130" r="4" fill="#ff4d00" stroke="none"/></g>
-    <g class="quad" transform="translate(880 120) scale(.85)">
-      <g stroke="#0b0d10" stroke-width="10" stroke-linecap="round"><path d="M-62-46L62 46M62-46L-62 46"/></g>
-      <rect x="-26" y="-18" width="52" height="36" rx="8" fill="#0b0d10"/>
-      <rect x="-14" y="-28" width="28" height="12" rx="3" fill="#ff4d00"/>
-      <g fill="#ff4d00" opacity=".85">
-        <g transform="translate(-62 -46)"><ellipse class="prop" rx="44" ry="7"/></g>
-        <g transform="translate(62 -46)"><ellipse class="prop r" rx="44" ry="7"/></g>
-        <g transform="translate(-62 46)"><ellipse class="prop r" rx="44" ry="7"/></g>
-        <g transform="translate(62 46)"><ellipse class="prop" rx="44" ry="7"/></g>
+    <g class="quad" transform="translate(905 130) scale(.78)">
+      <g stroke-linecap="round"><path d="M-88-78L88 78M88-78L-88 78" stroke="#0b0d10" stroke-width="26"/><path d="M-88-78L88 78M88-78L-88 78" stroke="url(#cf)" stroke-width="20"/></g>
+      <rect x="-36" y="-56" width="72" height="112" rx="12" fill="url(#cf)" stroke="#0b0d10" stroke-width="3"/>
+      <rect x="-15" y="-80" width="30" height="20" rx="5" fill="#ff4d00"/><rect x="-10" y="-86" width="20" height="16" rx="3" fill="#0b0d10"/><circle cy="-86" r="5.5" fill="#1d3550" stroke="#8fb4d9" stroke-width="2"/>
+      <path d="M0 56v24" stroke="#0b0d10" stroke-width="5"/><circle cy="86" r="8" fill="#ff4d00" stroke="#0b0d10" stroke-width="2"/>
+      <rect x="-27" y="-48" width="54" height="96" rx="7" fill="#262a31" stroke="#0b0d10" stroke-width="2"/>
+      <rect x="-27" y="-12" width="54" height="22" fill="#ff4d00"/><text y="5" text-anchor="middle" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15" fill="#0b0d10">6S</text>
+      <rect x="-36" y="22" width="72" height="9" rx="2" fill="#0b0d10"/><rect x="-36" y="-34" width="72" height="9" rx="2" fill="#0b0d10"/>
+      <g fill="#2a2f37" stroke="#0b0d10" stroke-width="3">
+        <circle cx="-88" cy="-78" r="20"/><circle cx="88" cy="-78" r="20"/><circle cx="-88" cy="78" r="20"/><circle cx="88" cy="78" r="20"/>
       </g>
-      <g fill="#20242b"><circle cx="-62" cy="-46" r="9"/><circle cx="62" cy="-46" r="9"/><circle cx="-62" cy="46" r="9"/><circle cx="62" cy="46" r="9"/></g>
+      <g fill="url(#pd)"><circle cx="-88" cy="-78" r="66"/><circle cx="88" cy="-78" r="66"/><circle cx="-88" cy="78" r="66"/><circle cx="88" cy="78" r="66"/></g>
+      <g fill="#ff4d00" fill-opacity=".9">
+        <g transform="translate(-88 -78)"><g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.12s" repeatCount="indefinite"/></g><circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/></g>
+        <g transform="translate(88 -78)"><g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="0.12s" repeatCount="indefinite"/></g><circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/></g>
+        <g transform="translate(-88 78)"><g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="0.12s" repeatCount="indefinite"/></g><circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/></g>
+        <g transform="translate(88 78)"><g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.12s" repeatCount="indefinite"/></g><circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/></g>
+      </g>
     </g>
   </svg>
   <div class="osd tl" aria-hidden="true"><span class="batt"><i></i><i></i><i></i><i></i></span> 16.4V</div>
@@ -143,10 +164,10 @@ main.wrap{padding-top:18px;padding-bottom:40px}
   <div class="osd br" aria-hidden="true"><span id="timer">00:00</span></div>
   <div class="wrap head">
     <div class="mark">
-      <h1>NEW <b>FPV</b> STUFF</h1>
+      <h1>NEW <b>FPV</b> STUFF<svg class="logo-prop rot" viewBox="-70 -70 140 140" aria-hidden="true"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg></h1>
       <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">Feed</a><a href="#about" id="nav-about">About</a></nav>
     </div>
-    <p class="meta" id="meta"><span>Arming… loading the latest drops</span></p>
+    <p class="meta" id="meta"><span><svg class="loader rot" viewBox="-70 -70 140 140" aria-hidden="true"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg>Arming… loading the latest drops</span></p>
   </div>
 </header>
 
@@ -165,6 +186,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 </div>
 
 <section class="wrap" id="about" hidden>
+  <div class="props-rule" style="justify-content:flex-start;margin-top:20px" aria-hidden="true"><svg viewBox="-70 -70 140 140" class="rot"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140" class="rot r"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg></div>
   <h2>About NEW FPV STUFF</h2>
   <p>One page with the newest FPV gear from FPV shops and manufacturers. Every morning (around 05–06 Oslo time) a robot visits every source below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate, and rebuilds this page.</p>
   <p>Products are sorted newest first by their launch date on the source: the date the store published the product when the store tells us, otherwise the time the store uploaded the product picture. Only when neither is available is the day this site first spotted the product used ("Spotted" instead of "Launched" on the card). The default view shows the last 30 days; you can widen it to 3 months or all time, or narrow it to 7 days or 24 hours. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
@@ -181,6 +203,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 </main>
 
 <footer class="wrap ledger" id="ledger">
+  <div class="props-rule" aria-hidden="true"><svg viewBox="-70 -70 140 140"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140" style="transform:rotate(40deg)"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140" style="transform:rotate(80deg)"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg></div>
   <h3>Sources</h3>
   <ul class="src" id="src"></ul>
   <p>Refreshed once a day. Newest first. A product listed by several stores is shown once, marked with the number of stores, with the others under "Also at". Prices are converted to NOK with today's exchange rate (<span id="rates"></span>) and exclude shipping, VAT and customs. Grey dots are stores that couldn't be read on the latest run.</p>
@@ -236,7 +259,7 @@ const ICON={
  drone:'<circle cx="10" cy="10" r="6"/><circle cx="38" cy="10" r="6"/><circle cx="10" cy="38" r="6"/><circle cx="38" cy="38" r="6"/><path d="M14 14l7 7M34 14l-7 7M14 34l7-7M34 34l-7-7"/><rect x="19" y="19" width="10" height="10" rx="2"/>',
  motor:'<ellipse cx="24" cy="12" rx="13" ry="4"/><path d="M11 12v20c0 2.2 5.8 4 13 4s13-1.8 13-4V12"/><path d="M24 4v8M17 22v8M24 23v9M31 22v8"/>',
  battery:'<rect x="8" y="12" width="30" height="24" rx="3"/><path d="M38 20h3v8h-3M16 24h6M19 21v6M27 24h5"/>',
- prop:'<circle cx="24" cy="24" r="3"/><path d="M27 22c6-6 14-8 16-6s-4 8-13 10M21 26c-6 6-14 8-16 6s4-8 13-10"/>',
+ prop:'<g transform="translate(24 24) scale(.33)"><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/></g><circle cx="24" cy="24" r="3"/>',
  frame:'<path d="M8 8l32 32M40 8L8 40"/><rect x="18" y="18" width="12" height="12" rx="2"/><circle cx="8" cy="8" r="3"/><circle cx="40" cy="8" r="3"/><circle cx="8" cy="40" r="3"/><circle cx="40" cy="40" r="3"/>',
  charger:'<rect x="9" y="10" width="30" height="28" rx="4"/><path d="M26 15l-7 10h7l-4 9 9-12h-7l3-7z"/>',
  antenna:'<ellipse cx="24" cy="13" rx="11" ry="7"/><path d="M24 20v22M19 42h10"/>',
@@ -258,7 +281,7 @@ function same(a,b){
   return i/(A.size+B.size-i)>=.6||(i===Math.min(A.size,B.size)&&i>=4);
 }
 const catOf=n=>{const s=n.toLowerCase(),h=s.split(/\s(?:for|w\/|with|til|compatible|kompatibel)\s/)[0];const a=CATS.find(c=>c[2].test(h))[0];return a!=='gear'?a:CATS.find(c=>c[2].test(s))[0]};
-let ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',band='',PAGE=60,SINCE='';const NOW=Date.now(),DAY=864e5;
+let SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',band='',PAGE=60,SINCE='';const NOW=Date.now(),DAY=864e5;
 function build(d){
   d.sources.forEach(s=>SRC[s.k]=s);
   const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
@@ -307,7 +330,11 @@ function apply(reset=true){
   if(reset){shown=0;$('grid').innerHTML=''}
   const next=view.slice(shown,shown+PAGE);shown+=next.length;
   $('grid').insertAdjacentHTML('beforeend',next.map(card).join(''));
-  if(!view.length)$('grid').innerHTML='<p class="empty">Nothing matches that. Try a longer time window, a shorter search or another category.</p>';
+  if(!view.length){
+    const older=st?ALL.filter(o=>(o.s===st||o.also.some(a=>a.s===st))&&(!cat||o.c2===cat)).length:0,nm=st?(SRC[st]?.name||st):'';
+    $('grid').innerHTML=`<p class="empty">${older&&$('when').value!=='100000'?`${esc(nm)} has ${older} product${older===1?'':'s'} here, but none launched in this time window.<br><button type="button" class="more" id="widen">Show all ${older} from ${esc(nm)}</button>`:'Nothing matches that. Try a longer time window, a shorter search or another category.'}</p>`;
+    $('widen')?.addEventListener('click',()=>{$('when').value='100000';chips();apply()});
+  }
   $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
   $('more').hidden=shown>=view.length||'IntersectionObserver' in window;
   try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,band,wh:$('when').value}))}catch(e){}
@@ -321,8 +348,13 @@ function bandChips(){
   const keys=Object.keys(n).sort((a,b)=>F.ord(a)-F.ord(b));if(band&&!n[band])band='';
   el.innerHTML=`<span>${esc(F.label)}</span>`+[['','Any',inCat.length],...keys.map(k=>[k,F.name(k),n[k]])].map(([k,l,c])=>`<button type="button" data-b="${esc(k)}" aria-pressed="${k===band}">${esc(l)}<small>${c}</small></button>`).join('');
 }
+function storeOpts(){
+  const el=$('store'),cur=el.value,n={};BASE.forEach(o=>{n[o.s]=(n[o.s]||0)+1;o.also.forEach(a=>n[a.s]=(n[a.s]||0)+1)});
+  el.innerHTML=`<option value="">All stores</option>`+SOURCES.filter(s=>s.ok).map(s=>`<option value="${esc(s.k)}">${esc(s.name)} (${n[s.k]||0})</option>`).join('');
+  el.value=cur;if(el.value!==cur)el.value='';
+}
 function chips(){if(cat&&!ALL.some(o=>o.c2===cat&&inTime(o)))cat='';
-  BASE=ALL.filter(inTime);const n={};BASE.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);
+  BASE=ALL.filter(inTime);storeOpts();const n={};BASE.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);
   const list=[['','All',BASE.length],...CATS.filter(c=>n[c[0]]).map(c=>[c[0],c[1],n[c[0]]])];
   bandChips();$('chips').innerHTML=list.map(([k,l,c])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}<small>${c}</small></button>`).join('');
 }
@@ -334,16 +366,19 @@ $('more').addEventListener('click',()=>apply(false));
 function fill(){let n=0;while(n++<20&&shown<view.length&&!$('feed').hidden&&$('sentinel').getBoundingClientRect().top<innerHeight+1500)apply(false)}
 if('IntersectionObserver' in window){new IntersectionObserver(()=>fill(),{rootMargin:'1500px 0px'}).observe($('sentinel'))}
 let ft=0;addEventListener('scroll',()=>{if(!ft)ft=setTimeout(()=>{ft=0;fill()},150)},{passive:true});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('svg').forEach(v=>v.pauseAnimations&&v.pauseAnimations());
 {const t0=Date.now(),el=$('timer');const tick=()=>{const s=Math.floor((Date.now()-t0)/1000);el.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};tick();setInterval(tick,1000)}
 function route(){const ab=location.hash==='#about';$('about').hidden=!ab;$('feed').hidden=ab;$('barwrap').hidden=ab;$('ledger').hidden=ab;$('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-feed').setAttribute('aria-current',ab?'false':'page');if(ab)window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
 fetch('products.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  d.sources.sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
+  SOURCES=d.sources;
   ALL=build(d);
   const ok=d.sources.filter(s=>s.ok);
   const dt=new Date(d.updated.replace(' ','T'));
   const when=isNaN(dt)?d.updated:dt.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', '+dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
   $('meta').innerHTML=`<span>Updated <i>${esc(when)}</i></span><span><i>${ALL.length}</i> products</span><span><i>${ok.length}</i> stores read</span><span>Newest first</span>`;
-  $('store').insertAdjacentHTML('beforeend',ok.map(s=>`<option value="${esc(s.k)}">${esc(s.name)}</option>`).join(''));
+
   $('src').innerHTML=d.sources.map(s=>`<li><span class="dot${s.ok?'':' off'}"></span><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok?` <small>${esc(s.count)}</small>`:''}</li>`).join('');
   if(d.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>d.rates[c]).map(c=>`1 ${c} = ${(+d.rates[c]).toFixed(2)} NOK`).join(', ')+(d.rateSource?' from '+d.rateSource:'');
   try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.band)band=m.band;if(m.st&&ok.some(s=>s.k===m.st))$('store').value=m.st}catch(e){}
