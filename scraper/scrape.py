@@ -31,7 +31,8 @@ HEADERS = {"User-Agent": UA, "Accept-Language": "en-GB,en;q=0.9,nb;q=0.8",
 # key, name, page url, currency, max items, strategy
 SOURCES = [
     ("elefun", "Elefun", "https://www.elefun.no/nyheter?type=Fpv", "NOK", 120, "elefun"),
-    ("getfpv", "GetFPV", "https://www.getfpv.com/new-arrivals-1.html", "USD", 40, "html"),
+    ("getfpv", "GetFPV", "https://www.getfpv.com/new-arrivals-1.html?product_list_limit=100", "USD", 100, "html"),
+    ("getfpv_p2", "GetFPV", "https://www.getfpv.com/new-arrivals-1.html?product_list_limit=100&p=2", "USD", 100, "html"),
     ("pyrodrone", "Pyrodrone", "https://pyrodrone.com/collections/new-products", "USD", 40, "shopify"),
     ("racedayquads", "RaceDayQuads", "https://www.racedayquads.com/collections/new-products", "USD", 40, "shopify"),
     ("newbeedrone", "NewBeeDrone", "https://newbeedrone.com/collections/all-new-arrivals", "USD", 40, "shopify"),
@@ -80,10 +81,10 @@ SOURCES = [
     ("hobbyt", "Hobbyt", "https://hobbyt.com.ua/", "UAH", 20, "auto"),
     ("flasharmy", "FlashArmy", "https://flasharmy.com.ua/", "UAH", 20, "auto"),
     ("inkas", "INKAS", "https://shop.inkas.ua/", "UAH", 20, "auto"),
-    ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 20, "auto"),
+    ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 60, "woo"),
 ]
 # sources that feed another source's listing (shown as one store)
-ALIAS = {"hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
+ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
 
 FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4}
 
@@ -641,6 +642,34 @@ def add_launch_dates(items, prev):
     print("launch dates:", n)
 
 
+def tidy_name(r, skey, names):
+    n = r["n"]
+    if skey == "banggood":  # Banggood answers in the visitor's language; the URL slug is always English
+        m = re.search(r"/([^/]+)-p-\d+\.html", r["u"])
+        if m:
+            slug = m.group(1)
+            for a, b in (("-or-", "/"), ("-and-", " & "), ("_", "."), ("+", "x"), ("-", " ")):
+                slug = slug.replace(a, b)
+            n = re.sub(r"\s+", " ", slug).strip()
+    n = re.sub(r"^(?:\d\s+){2,}", "", n)  # rating/badge digits glued in front (FPVUA)
+    return n.strip()
+
+
+JUNK = re.compile(r"zigbee|sonoff|tuya|ewelink|розумн\w* (автомат|розетка)|автомат .*wi-?fi|інвертор|tourniquet|турнікет|foot warmer|insole|gas spray|tactical medicine|first aid", re.I)
+FLASHARMY_KEEP = re.compile(r"drone|дрон|fpv|detector|детектор|chuika|чуйка|antenna|антен|reconnaissance|розвідк|mhz|ghz|arrakis|dzyha", re.I)
+
+
+def junk(r, skey, names):
+    n = r["n"]
+    if JUNK.search(n) or n.strip().lower() == names.get(skey, "").lower():
+        return True
+    if r.get("pr") is None and len(n.split()) <= 2 and not re.search(r"\d", n):  # category tiles
+        return True
+    if skey == "flasharmy" and not FLASHARMY_KEEP.search(n):
+        return True
+    return False
+
+
 def main():
     only = set(sys.argv[1:])
     rates, rate_src = rates_nok()
@@ -669,6 +698,9 @@ def main():
                        "ok": bool(res), "count": len(res), "error": err})
         for r in res:
             if not r["u"] or not r["n"]:
+                continue
+            r["n"] = tidy_name(r, skey, names)
+            if junk(r, skey, names):
                 continue
             c = (r["c"] or "USD").upper()
             r["nok"] = round(r["pr"] * rates[c]) if r["pr"] and c in rates else None
