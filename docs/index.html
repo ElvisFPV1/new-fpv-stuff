@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEW FPV STUFF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a pilot's drop feed - quick, punchy, scannable on a phone at the field.
+   IDEA: the goggle OSD - crosshair wordmark, telemetry-style meta line, channel chips.
+   PICTURE: the feed itself; every card carries a drawn glyph for its part type.
+   COLOUR and TYPE: prop orange on asphalt/paper; Chakra Petch (OSD lettering) + Barlow.
+   LAYOUT: compact masthead, sticky search + chips, card grid, sources ledger at the end. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f2ee,#0e1013);--card:light-dark(#ffffff,#171a1f);--ink:light-dark(#141414,#eef0f2);
+--mute:light-dark(#5d5f63,#9aa0a8);--line:light-dark(#e2e0da,#262a31);--acc:#ff4d00;--accink:light-dark(#c23a00,#ff7a3d);
+--chip:light-dark(#e8e6e0,#1f232a);--tile:light-dark(#fbeee6,#241a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,-apple-system,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header.wrap{padding-top:28px;padding-bottom:18px}
+.mark{display:flex;align-items:center;gap:14px}
+.mark svg{width:52px;height:52px;flex:none}
+h1{font:700 clamp(34px,6vw,52px)/1.05 "Chakra Petch",system-ui,sans-serif;margin:0;letter-spacing:.01em}
+h1 b{color:var(--acc);font-weight:700}
+.meta{margin:10px 0 0;color:var(--mute);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 16px}
+.meta span{white-space:nowrap}
+.meta i{font-style:normal;color:var(--ink);font-weight:600}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0}
+.row{display:flex;gap:8px;align-items:center}
+.search{flex:1;position:relative}
+.search input{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:16px Barlow,sans-serif;padding:0 14px 0 40px}
+.search svg{position:absolute;left:13px;top:13px;width:18px;height:18px;stroke:var(--mute)}
+select{height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:15px Barlow,sans-serif;padding:0 10px;max-width:42vw}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;height:36px;border:0;border-radius:18px;background:var(--chip);color:var(--ink);font:500 14px Barlow,sans-serif;padding:0 14px;cursor:pointer;white-space:nowrap}
+.chips button small{color:var(--mute);margin-left:5px;font-size:13px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chips button[aria-pressed=true] small{color:inherit;opacity:.7}
+main.wrap{padding-top:18px;padding-bottom:40px}
+.count{font-size:14px;color:var(--mute);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.pic{display:block;aspect-ratio:4/3;background:#fff;position:relative;border-bottom:1px solid var(--line)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px}
+.pic .tile{position:absolute;inset:0;width:auto;height:auto;border-radius:0}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.body h2{flex:1}
+.orig{font-size:13px;color:var(--mute);white-space:nowrap}
+.card:hover{border-color:color-mix(in srgb,var(--acc) 55%,var(--line));transform:translateY(-2px)}
+.tile{background:var(--tile);display:grid;place-items:center}
+.tile svg{width:40px;height:40px;stroke:var(--accink);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.top{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-bottom:2px}
+.store{font-weight:600;color:var(--ink)}
+.store.ele{color:var(--accink)}
+.new{background:var(--acc);color:#fff;font-weight:600;border-radius:5px;padding:0 6px;font-size:12px}
+.card h2{font:600 16px/1.3 Barlow,sans-serif;margin:0 0 8px;overflow-wrap:anywhere}
+.card h2 a{text-decoration:none}
+.card h2 a:hover{text-decoration:underline}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.price{font:700 17px "Chakra Petch",sans-serif;white-space:nowrap}
+.price.none{font:500 14px Barlow,sans-serif;color:var(--mute)}
+.go{display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 12px;border-radius:9px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+.go:hover{filter:brightness(1.08)}
+.also{font-size:13px;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px;margin-top:10px}
+.also a{color:var(--ink);font-weight:500;margin-right:10px;white-space:nowrap}
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+.more{display:block;margin:20px auto 0;height:44px;padding:0 22px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
+.ledger{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--mute);font-size:14px}
+.ledger h3{font:700 18px "Chakra Petch",sans-serif;color:var(--ink);margin:0 0 10px}
+.src{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:6px 18px;margin:0 0 14px;padding:0;list-style:none}
+.src li{display:flex;gap:8px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:#2fb36d;flex:none}
+.dot.off{background:var(--mute);opacity:.5}
+.src a{color:var(--ink)}
+@media(max-width:600px){header.wrap{padding-top:20px;padding-bottom:12px}.row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none}.mark svg{width:42px;height:42px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.body{padding:10px}.card h2{font-size:14px}.price{font-size:15px}.go{height:34px;padding:0 10px}.foot{flex-direction:column;align-items:stretch}.go{justify-content:center}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="mark">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><g fill="none" stroke="#ff4d00" stroke-width="2.4" stroke-linecap="round"><circle cx="26" cy="26" r="9"/><path d="M26 3v10M26 39v10M3 26h10M39 26h10"/><circle cx="26" cy="26" r="2" fill="#ff4d00"/><path d="M8 8l6 6M44 8l-6 6M8 44l6-6M44 44l-6-6" opacity=".45"/></g></svg>
+    <h1>NEW <b>FPV</b> STUFF</h1>
+  </div>
+  <p class="meta" id="meta"><span>Loading the latest drops…</span></p>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="row">
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" type="search" placeholder="Search motors, O4, ELRS…" aria-label="Search products" autocomplete="off"></label>
+      <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
+      <select id="sort" aria-label="Sort"><option value="">Elefun first</option><option value="new">Newest</option><option value="lo">Price ↑</option><option value="hi">Price ↓</option></select>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Category"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+  <button class="more" id="more" hidden>Show more</button>
+</main>
+
+<footer class="wrap ledger">
+  <h3>Sources</h3>
+  <ul class="src" id="src"></ul>
+  <p>Refreshed once a day. A product listed by several stores is shown once - from Elefun when Elefun has it - with the other stores under "Also at". Prices are converted to NOK with today's exchange rate (<span id="rates"></span>) and exclude shipping, VAT and customs. Grey dots are stores that couldn't be read on the latest run.</p>
+</footer>
+
+<script>
+{
+const CATS=[
+ ['charger','Chargers & power',/charger|power supply|\blader\b|powerstage|power adapter/],
+ ['frame','Frames',/frame|canopy/],
+ ['prop','Props',/\bprops?\b|propell|juicy|hurricane|fury \d|blade/],
+ ['motor','Motors',/motor|\d{3,5} ?kv\b/],
+ ['battery','Batteries',/mah|lipo|li-?ion|lihv|battery|batteri/],
+ ['drone','Drones & kits',/\b(bnf|pnp|rtf)\b|quadcopter|whoop|drone(?! motor)|flying wing|airplane|titan x\d|helion|chimera|specter|nazgul|tinyhawk|mobula|meteor ?\d+ pro ii (elrs|brushless|developer)|aquila|antigravity|avata|elegant50|tinygo|corsair|flylens|manta|curve micro p18|soccer|mojito gt/],
+ ['antenna','Antennas',/antenna|antenne|matchstick|singularity|x-21|stubby|bardpole/],
+ ['radio','Radios',/transmitter|literadio|tandem|\bnx\d+|ecos|ex14|velox|x14rs|x-lite|gx10|gx15|tx16s|nexradio|t14|remote controller|glove/],
+ ['rx','Receivers',/receiver|mottaker|\brx\b|lr20|tx module|ghost hybrid|\ber\d+\b/],
+ ['fc','FC, ESC & GPS',/flight controller|\besc\b|stack|\baio\b|pixhawk|\bgps\b|\bbec\b|power module|baseboard|rtk|airspeed|4in1/],
+ ['video','Video & cameras',/vtx|vrx|goggle|air unit|camera|walksnail|hdzero|\bo4\b|monitor|ratel|filter|gimbal|camlink|microscope/],
+ ['gear','Tools & gear',/./]];
+const ICON={
+ drone:'<circle cx="10" cy="10" r="6"/><circle cx="38" cy="10" r="6"/><circle cx="10" cy="38" r="6"/><circle cx="38" cy="38" r="6"/><path d="M14 14l7 7M34 14l-7 7M14 34l7-7M34 34l-7-7"/><rect x="19" y="19" width="10" height="10" rx="2"/>',
+ motor:'<ellipse cx="24" cy="12" rx="13" ry="4"/><path d="M11 12v20c0 2.2 5.8 4 13 4s13-1.8 13-4V12"/><path d="M24 4v8M17 22v8M24 23v9M31 22v8"/>',
+ battery:'<rect x="8" y="12" width="30" height="24" rx="3"/><path d="M38 20h3v8h-3M16 24h6M19 21v6M27 24h5"/>',
+ prop:'<circle cx="24" cy="24" r="3"/><path d="M27 22c6-6 14-8 16-6s-4 8-13 10M21 26c-6 6-14 8-16 6s4-8 13-10"/>',
+ frame:'<path d="M8 8l32 32M40 8L8 40"/><rect x="18" y="18" width="12" height="12" rx="2"/><circle cx="8" cy="8" r="3"/><circle cx="40" cy="8" r="3"/><circle cx="8" cy="40" r="3"/><circle cx="40" cy="40" r="3"/>',
+ charger:'<rect x="9" y="10" width="30" height="28" rx="4"/><path d="M26 15l-7 10h7l-4 9 9-12h-7l3-7z"/>',
+ antenna:'<ellipse cx="24" cy="13" rx="11" ry="7"/><path d="M24 20v22M19 42h10"/>',
+ video:'<path d="M5 18c0-3 2-5 5-5h28c3 0 5 2 5 5v8c0 3-2 5-5 5h-7l-3-4h-8l-3 4h-7c-3 0-5-2-5-5z"/><circle cx="15" cy="22" r="3"/><circle cx="33" cy="22" r="3"/>',
+ radio:'<rect x="7" y="18" width="34" height="22" rx="5"/><path d="M14 18V7M15 29a3 3 0 1 0 0 .1M33 29a3 3 0 1 0 0 .1"/><path d="M15 29v-6M33 29v-6"/>',
+ rx:'<rect x="12" y="20" width="20" height="16" rx="2"/><path d="M16 36v4M22 36v4M28 36v4M32 24c6 0 8-6 8-14"/><circle cx="18" cy="26" r="1.5"/>',
+ fc:'<rect x="10" y="10" width="28" height="28" rx="3"/><rect x="19" y="19" width="10" height="10"/><path d="M4 17h6M4 24h6M4 31h6M38 17h6M38 24h6M38 31h6M17 4v6M24 4v6M31 4v6"/>',
+ gear:'<path d="M30 8a8 8 0 0 0-8 10L8 32a4 4 0 0 0 6 6l14-14a8 8 0 0 0 10-8l-5 3-4-1-1-4z"/>'};
+const STOP=new Set('fpv drone drones quadcopter brushless the for with w and a of version edition pcs pc 1pc 1stk stk set pack 2 pcs - new'.split(' '));
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>/^https?:\/\//.test(u)?u:'#';
+const toks=n=>n.toLowerCase().replace(/caddxfpv|caddx fpv/g,'caddx').replace(/[()\[\],/&+"'″:–-]/g,' ').split(/\s+/).filter(t=>t&&!STOP.has(t)).map(t=>t.length>3&&!/\d/.test(t)?t.replace(/s$/,''):t);
+function same(a,b){
+  const da=a.t.filter(t=>/\d/.test(t)),db=b.t.filter(t=>/\d/.test(t));
+  const [sm,lg]=da.length<=db.length?[da,db]:[db,da];
+  if(!sm.every(t=>lg.includes(t))||!lg.every(t=>sm.includes(t)||/^\d+kv$/.test(t)))return false;
+  const A=new Set(a.t),B=new Set(b.t);let i=0;A.forEach(t=>B.has(t)&&i++);
+  return i/(A.size+B.size-i)>=.6||(i===Math.min(A.size,B.size)&&i>=4);
+}
+const catOf=n=>{const s=n.toLowerCase();return CATS.find(c=>c[2].test(s))[0]};
+let ALL=[],SRC={},view=[],shown=0,cat='',PAGE=60,newest='';
+function build(d){
+  d.sources.forEach(s=>SRC[s.k]=s);
+  const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
+  const order=[...(by.elefun||[])],rest=d.sources.map(s=>s.k).filter(k=>k!=='elefun'&&by[k]);
+  for(let i=0;rest.some(k=>by[k][i]);i++)rest.forEach(k=>by[k][i]&&order.push(by[k][i]));
+  const out=[];
+  order.forEach(it=>{
+    const x={...it,t:toks(it.n),also:[]};
+    const hit=out.find(o=>o.s!==x.s&&!o.also.some(a=>a.s===x.s)&&same(o,x));
+    if(hit){hit.also.push(x);if(x.f<hit.f)hit.f=x.f}
+    else out.push(x);
+  });
+  out.forEach((o,i)=>{o.c2=catOf(o.n);o.i=i;o.k=(o.n+' '+(SRC[o.s]?.name||'')+' '+o.also.map(a=>SRC[a.s]?.name).join(' ')).toLowerCase()});
+  const firsts=out.map(o=>o.f).sort();newest=firsts[0]!==firsts[firsts.length-1]?firsts[firsts.length-1]:'';
+  return out;
+}
+const kr=v=>v==null?'':'kr\u00a0'+Math.round(v).toLocaleString('nb-NO').replace(/\u00a0/g,'\u202f');
+const orig=o=>o.pr==null||o.c==='NOK'?'':(o.c==='USD'?'$':o.c==='GBP'?'£':o.c==='EUR'?'€':o.c+' ')+(+o.pr).toFixed(2);
+function card(o){
+  const s=SRC[o.s]||{name:o.s},ele=o.s==='elefun',u=esc(okUrl(o.u));
+  const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]}</svg></div>`;
+  const img=o.img?`<img src="${esc(okUrl(o.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove();this.parentNode&&(this.parentNode.querySelector('.tile').hidden=false)">`:'';
+  const price=o.nok!=null?`<span class="price">${kr(o.nok)}</span>${o.c!=='NOK'?` <span class="orig">${esc(orig(o))}</span>`:''}`:`<span class="price none">See price</span>`;
+  const also=o.also.length?`<div class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}${a.nok!=null?' · '+kr(a.nok):''}</a>`).join('')}</div>`:'';
+  return `<article class="card"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}${glyph}</a><div class="body">
+  <div class="top"><span class="store${ele?' ele':''}">${esc(s.name)}</span>${newest&&o.f===newest?'<span class="new">New today</span>':''}</div>
+  <h2><a href="${u}" target="_blank" rel="noopener">${esc(o.n)}</a></h2>
+  <div class="foot"><div>${price}</div><a class="go" href="${u}" target="_blank" rel="noopener" aria-label="View ${esc(o.n)} at ${esc(s.name)}">View ↗</a></div>${also}</div></article>`;
+}
+function apply(reset=true){
+  const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),st=$('store').value;
+  view=ALL.filter(o=>(!cat||o.c2===cat)&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
+  const so=$('sort').value;
+  if(so==='new')view.sort((a,b)=>b.f.localeCompare(a.f)||a.i-b.i);
+  else if(so==='lo'||so==='hi'){const d=so==='lo'?1:-1;view.sort((a,b)=>(a.nok==null)-(b.nok==null)||d*((a.nok||0)-(b.nok||0)))}
+  if(reset){shown=0;$('grid').innerHTML=''}
+  const next=view.slice(shown,shown+PAGE);shown+=next.length;
+  $('grid').insertAdjacentHTML('beforeend',next.map(card).join(''));
+  if(!view.length)$('grid').innerHTML='<p class="empty">Nothing matches that. Try a shorter search or another category.</p>';
+  $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
+  $('more').hidden=shown>=view.length;
+  try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value}))}catch(e){}
+}
+function chips(){
+  const n={};ALL.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);
+  const list=[['','All',ALL.length],...CATS.filter(c=>n[c[0]]).map(c=>[c[0],c[1],n[c[0]]])];
+  $('chips').innerHTML=list.map(([k,l,c])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}<small>${c}</small></button>`).join('');
+}
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;chips();apply();b.scrollIntoView({block:'nearest',inline:'center'})});
+let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
+$('store').addEventListener('change',()=>apply());$('sort').addEventListener('change',()=>apply());
+$('more').addEventListener('click',()=>apply(false));
+fetch('products.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  ALL=build(d);
+  const ok=d.sources.filter(s=>s.ok);
+  const dt=new Date(d.updated.replace(' ','T'));
+  const when=isNaN(dt)?d.updated:dt.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', '+dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
+  $('meta').innerHTML=`<span>Updated <i>${esc(when)}</i></span><span><i>${ALL.length}</i> products</span><span><i>${ok.length}</i> stores read</span><span>Elefun first</span>`;
+  $('store').insertAdjacentHTML('beforeend',ok.map(s=>`<option value="${esc(s.k)}">${esc(s.name)}</option>`).join(''));
+  $('src').innerHTML=d.sources.map(s=>`<li><span class="dot${s.ok?'':' off'}"></span><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok?` <small>${esc(s.count)}</small>`:''}</li>`).join('');
+  if(d.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>d.rates[c]).map(c=>`1 ${c} = ${(+d.rates[c]).toFixed(2)} NOK`).join(', ')+(d.rateSource?' from '+d.rateSource:'');
+  try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.st&&ok.some(s=>s.k===m.st))$('store').value=m.st}catch(e){}
+  chips();apply();
+}).catch(err=>{$('meta').innerHTML='<span>Couldn’t load the product list right now. Reload the page to try again.</span>'});
+}
+</script>
+</body>
+</html>
