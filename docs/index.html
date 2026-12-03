@@ -156,7 +156,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
       <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
         <input id="q" type="search" placeholder="Search motors, O4, ELRS…" aria-label="Search products" autocomplete="off"></label>
       <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
-      <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="90">3 months</option><option value="7">7 days</option><option value="1">24 hours</option></select>
+      <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="90">3 months</option><option value="7">7 days</option><option value="1">24 hours</option><option value="100000">All time</option></select>
       <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price ↑</option><option value="hi">Price ↓</option><option value="pwh" data-spec="pw">Power ↓</option><option value="pwl" data-spec="pw">Power ↑</option><option value="fqh" data-spec="fq">Frequency ↓</option><option value="fql" data-spec="fq">Frequency ↑</option></select>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Category"></div>
@@ -167,7 +167,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 <section class="wrap" id="about" hidden>
   <h2>About NEW FPV STUFF</h2>
   <p>One page with the newest FPV gear from FPV shops and manufacturers. Every morning (around 05–06 Oslo time) a robot visits every source below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate, and rebuilds this page.</p>
-  <p>Products are sorted newest first by their launch date on the source: the date the store published the product when the store tells us, otherwise the time the store uploaded the product picture. Only when neither is available is the day this site first spotted the product used ("Spotted" instead of "Launched" on the card). The default view shows the last 30 days; you can widen it to 3 months or narrow it to 7 days or 24 hours. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
+  <p>Products are sorted newest first by their launch date on the source: the date the store published the product when the store tells us, otherwise the time the store uploaded the product picture. Only when neither is available is the day this site first spotted the product used ("Spotted" instead of "Launched" on the card). The default view shows the last 30 days; you can widen it to 3 months or all time, or narrow it to 7 days or 24 hours. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
   <table><thead><tr><th>Source</th><th>Status</th><th>Products</th></tr></thead><tbody id="about-src"></tbody></table>
