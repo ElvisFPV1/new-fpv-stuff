@@ -57,6 +57,8 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
 .pic{display:block;aspect-ratio:4/3;background:#fff;position:relative;border-bottom:1px solid var(--line)}
+.multi{position:absolute;left:8px;top:8px;z-index:2;display:inline-flex;align-items:center;gap:4px;background:var(--ink);color:var(--bg);font:600 12px Barlow,sans-serif;border-radius:6px;padding:3px 7px}
+.multi svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2}
 .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px}
 .pic .tile{position:absolute;inset:0;width:auto;height:auto;border-radius:0}
 .body{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
@@ -79,7 +81,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 .go{display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 12px;border-radius:9px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
 .go:hover{filter:brightness(1.08)}
 .also{font-size:13px;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px;margin-top:10px}
-.also a{color:var(--ink);font-weight:500;margin-right:10px;white-space:nowrap}
+.also a{color:var(--ink);font-weight:500;margin-right:6px;white-space:nowrap;display:inline-block}
 .empty{padding:60px 0;text-align:center;color:var(--mute)}
 .more{display:block;margin:20px auto 0;height:44px;padding:0 22px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
 .ledger{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--mute);font-size:14px}
@@ -109,7 +111,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
       <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
         <input id="q" type="search" placeholder="Search motors, O4, ELRS…" aria-label="Search products" autocomplete="off"></label>
       <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
-      <select id="sort" aria-label="Sort"><option value="">Elefun first</option><option value="new">Newest</option><option value="lo">Price ↑</option><option value="hi">Price ↓</option><option value="pwh" data-spec>Power ↓</option><option value="pwl" data-spec>Power ↑</option><option value="fqh" data-spec>Frequency ↓</option><option value="fql" data-spec>Frequency ↑</option></select>
+      <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price ↑</option><option value="hi">Price ↓</option><option value="pwh" data-spec>Power ↓</option><option value="pwl" data-spec>Power ↑</option><option value="fqh" data-spec>Frequency ↓</option><option value="fql" data-spec>Frequency ↑</option></select>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Category"></div>
     <div class="chips spec" id="bands" role="group" aria-label="Frequency band" hidden></div>
@@ -119,7 +121,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 <section class="wrap" id="about" hidden>
   <h2>About NEW FPV STUFF</h2>
   <p>One page with the newest FPV gear from FPV shops and manufacturers. Every morning (around 05–06 Oslo time) a robot visits every source below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate, and rebuilds this page.</p>
-  <p>Elefun comes first. When several stores sell the same product it is shown once — from Elefun when Elefun has it — and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
+  <p>Products are sorted newest first: by the day this site first saw them, and within a day in each store's own newest-first order. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
   <table><thead><tr><th>Source</th><th>Status</th><th>Products</th></tr></thead><tbody id="about-src"></tbody></table>
@@ -128,13 +130,14 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 <main class="wrap" id="feed">
   <p class="count" id="count"></p>
   <div class="grid" id="grid"></div>
+  <div id="sentinel" aria-hidden="true" style="height:1px"></div>
   <button class="more" id="more" hidden>Show more</button>
 </main>
 
 <footer class="wrap ledger" id="ledger">
   <h3>Sources</h3>
   <ul class="src" id="src"></ul>
-  <p>Refreshed once a day. A product listed by several stores is shown once - from Elefun when Elefun has it - with the other stores under "Also at". Prices are converted to NOK with today's exchange rate (<span id="rates"></span>) and exclude shipping, VAT and customs. Grey dots are stores that couldn't be read on the latest run.</p>
+  <p>Refreshed once a day. Newest first. A product listed by several stores is shown once, marked with the number of stores, with the others under "Also at". Prices are converted to NOK with today's exchange rate (<span id="rates"></span>) and exclude shipping, VAT and customs. Grey dots are stores that couldn't be read on the latest run.</p>
 </footer>
 
 <script>
@@ -192,13 +195,15 @@ let ALL=[],SRC={},view=[],shown=0,cat='',band='',PAGE=60,newest='';
 function build(d){
   d.sources.forEach(s=>SRC[s.k]=s);
   const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
-  const order=[...(by.elefun||[])],rest=d.sources.map(s=>s.k).filter(k=>k!=='elefun'&&by[k]);
-  for(let i=0;rest.some(k=>by[k][i]);i++)rest.forEach(k=>by[k][i]&&order.push(by[k][i]));
+  const order=[],keys=d.sources.map(s=>s.k).filter(k=>by[k]);
+  for(let i=0;keys.some(k=>by[k][i]);i++)keys.forEach(k=>by[k][i]&&order.push(by[k][i]));
   const out=[];
   order.forEach(it=>{
     const x={...it,t:toks(it.n),also:[]};
     const hit=out.find(o=>o.s!==x.s&&!o.also.some(a=>a.s===x.s)&&same(o,x));
-    if(hit){hit.also.push(x);if(x.f<hit.f)hit.f=x.f}
+    if(hit){
+      if(x.s==='elefun'){const keep={...hit};Object.assign(hit,{...x,also:[...hit.also,keep].map(a=>({...a,also:[]}))})}else hit.also.push(x);
+      const f=[hit.f,x.f].sort()[0];hit.f=f}
     else out.push(x);
   });
   out.forEach((o,i)=>{o.c2=catOf(o.n);o.i=i;o.k=(o.n+' '+(SRC[o.s]?.name||'')+' '+o.also.map(a=>SRC[a.s]?.name).join(' ')).toLowerCase()});
@@ -210,10 +215,11 @@ const orig=o=>o.pr==null||o.c==='NOK'?'':(o.c==='USD'?'$':o.c==='GBP'?'£':o.c==
 function card(o){
   const s=SRC[o.s]||{name:o.s},ele=o.s==='elefun',u=esc(okUrl(o.u));
   const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]}</svg></div>`;
-  const img=o.img?`<img src="${esc(okUrl(o.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove();this.parentNode&&(this.parentNode.querySelector('.tile').hidden=false)">`:'';
+  const img=o.img?`<img src="${esc(okUrl(o.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const p=this.parentNode;this.remove();p&&(p.querySelector('.tile').hidden=false)">`:'';
   const price=o.nok!=null?`<span class="price">${kr(o.nok)}</span>${o.c!=='NOK'?` <span class="orig">${esc(orig(o))}</span>`:''}`:`<span class="price none">See price</span>`;
-  const also=o.also.length?`<div class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}${a.nok!=null?' · '+kr(a.nok):''}</a>`).join('')}</div>`:'';
-  return `<article class="card"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}${glyph}</a><div class="body">
+  const also=o.also.length?`<div class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}${a.nok!=null?' · '+kr(a.nok):''}</a>`).join(' ')}</div>`:'';
+  const multi=o.also.length?`<span class="multi" title="Sold by ${o.also.length+1} stores"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6l1-3h10l1 3M2 6h12v7H2zM6 13V9h4v4"/></svg>${o.also.length+1} stores</span>`:'';
+  return `<article class="card"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${multi}${img}${glyph}</a><div class="body">
   <div class="top"><span class="store${ele?' ele':''}">${esc(s.name)}</span>${newest&&o.f===newest?'<span class="new">New today</span>':''}</div>
   <h2><a href="${u}" target="_blank" rel="noopener">${esc(o.n)}</a></h2>${SPEC.has(o.c2)&&(o.fb||o.pw)?`<div class="specs">${(o.fb||[]).map(b=>`<b>${esc(BAND[b]?.[0]||b)}</b>`).join('')}${o.pw&&o.c2!=='vrx'?`<b>${esc(fmtPw(o.pw))}</b>`:''}</div>`:''}
   <div class="foot"><div>${price}</div><a class="go" href="${u}" target="_blank" rel="noopener" aria-label="View ${esc(o.n)} at ${esc(s.name)}">View ↗</a></div>${also}</div></article>`;
@@ -222,7 +228,7 @@ function apply(reset=true){
   const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),st=$('store').value;
   view=ALL.filter(o=>(!cat||o.c2===cat)&&(!band||!SPEC.has(cat)||(o.fb||[]).includes(band))&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
   const so=$('sort').value;
-  if(so==='new')view.sort((a,b)=>b.f.localeCompare(a.f)||a.i-b.i);
+  if(!so)view.sort((a,b)=>b.f.localeCompare(a.f)||a.i-b.i);
   else if(SPEC.has(cat)&&(so==='pwh'||so==='pwl')){const d=so==='pwl'?1:-1;view.sort((a,b)=>(a.pw==null)-(b.pw==null)||d*((a.pw||0)-(b.pw||0)))}
   else if(SPEC.has(cat)&&(so==='fqh'||so==='fql')){const d=so==='fql'?1:-1,f=o=>o.fb&&o.fb.length?Math[d>0?'min':'max'](...o.fb.map(b=>BAND[b]?.[1]||0)):null;view.sort((a,b)=>(f(a)==null)-(f(b)==null)||d*((f(a)||0)-(f(b)||0)))}
   else if(so==='lo'||so==='hi'){const d=so==='lo'?1:-1;view.sort((a,b)=>(a.nok==null)-(b.nok==null)||d*((a.nok||0)-(b.nok||0)))}
@@ -231,7 +237,7 @@ function apply(reset=true){
   $('grid').insertAdjacentHTML('beforeend',next.map(card).join(''));
   if(!view.length)$('grid').innerHTML='<p class="empty">Nothing matches that. Try a shorter search or another category.</p>';
   $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
-  $('more').hidden=shown>=view.length;
+  $('more').hidden=shown>=view.length||'IntersectionObserver' in window;
   try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,band}))}catch(e){}
 }
 function bandChips(){
@@ -252,6 +258,9 @@ $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
 $('store').addEventListener('change',()=>apply());$('sort').addEventListener('change',()=>apply());
 $('more').addEventListener('click',()=>apply(false));
+function fill(){let n=0;while(n++<20&&shown<view.length&&!$('feed').hidden&&$('sentinel').getBoundingClientRect().top<innerHeight+1500)apply(false)}
+if('IntersectionObserver' in window){new IntersectionObserver(()=>fill(),{rootMargin:'1500px 0px'}).observe($('sentinel'))}
+let ft=0;addEventListener('scroll',()=>{if(!ft)ft=setTimeout(()=>{ft=0;fill()},150)},{passive:true});
 function route(){const ab=location.hash==='#about';$('about').hidden=!ab;$('feed').hidden=ab;$('barwrap').hidden=ab;$('ledger').hidden=ab;$('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-feed').setAttribute('aria-current',ab?'false':'page');if(ab)window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
 fetch('products.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
@@ -259,7 +268,7 @@ fetch('products.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.st
   const ok=d.sources.filter(s=>s.ok);
   const dt=new Date(d.updated.replace(' ','T'));
   const when=isNaN(dt)?d.updated:dt.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', '+dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
-  $('meta').innerHTML=`<span>Updated <i>${esc(when)}</i></span><span><i>${ALL.length}</i> products</span><span><i>${ok.length}</i> stores read</span><span>Elefun first</span>`;
+  $('meta').innerHTML=`<span>Updated <i>${esc(when)}</i></span><span><i>${ALL.length}</i> products</span><span><i>${ok.length}</i> stores read</span><span>Newest first</span>`;
   $('store').insertAdjacentHTML('beforeend',ok.map(s=>`<option value="${esc(s.k)}">${esc(s.name)}</option>`).join(''));
   $('src').innerHTML=d.sources.map(s=>`<li><span class="dot${s.ok?'':' off'}"></span><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok?` <small>${esc(s.count)}</small>`:''}</li>`).join('');
   if(d.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>d.rates[c]).map(c=>`1 ${c} = ${(+d.rates[c]).toFixed(2)} NOK`).join(', ')+(d.rateSource?' from '+d.rateSource:'');
