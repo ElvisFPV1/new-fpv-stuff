@@ -507,7 +507,7 @@ def run(src):
 
 BUCKETS = [("433", 0.3, 0.5), ("900", 0.8, 1.0), ("1.3", 1.0, 1.4), ("1.6", 1.4, 1.9), ("2.1", 1.9, 2.3),
            ("2.4", 2.3, 2.6), ("3.3", 3.0, 3.5), ("3.8", 3.5, 4.2), ("4.4", 4.2, 4.7), ("4.9", 4.7, 5.3),
-           ("5.8", 5.3, 6.0), ("6.2", 6.0, 7.2)]
+           ("5.8", 5.3, 6.0), ("6.2", 6.0, 7.2), ("7.5", 7.2, 8.0), ("8.5", 8.0, 9.6)]
 
 
 def _bucket(ghz):
@@ -523,9 +523,9 @@ def bands(text):
     t = re.sub(r"\b2g4\b", "2.4g", t)
     found = []
     # ranges like 1.7g-2.2g, 4.9g~6g
-    for a, b2 in re.findall(r"\b(\d(?:\.\d+)?)\s*g(?:hz)?\s*[-~–]\s*(\d(?:\.\d+)?)\s*g(?:hz)?\b", t):
+    for a, b2 in re.findall(r"\b(\d(?:\.\d+)?)\s*(?:g(?:hz)?)?\s*[-~–]\s*(\d(?:\.\d+)?)\s*g(?:hz)?\b", t):
         lo, hi = float(a), float(b2)
-        if 0.3 <= lo < hi <= 7.2:
+        if 0.3 <= lo < hi <= 9.6:
             for k, blo, bhi in BUCKETS:
                 if blo < hi and bhi > lo:
                     found.append(k)
@@ -665,7 +665,7 @@ def junk(r, skey, names):
         return True
     if r.get("pr") is None and len(n.split()) <= 2 and not re.search(r"\d", n):  # category tiles
         return True
-    if skey == "flasharmy" and not FLASHARMY_KEEP.search(n):
+    if skey == "flasharmy" and (not FLASHARMY_KEEP.search(n) or (len(n.split()) <= 3 and not re.search(r"\d", n) and n.lower().endswith("s"))):
         return True
     return False
 
