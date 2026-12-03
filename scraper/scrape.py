@@ -215,7 +215,7 @@ def shopify(src):
             img += ("&" if "?" in img else "?") + "width=500"
         v = (p.get("variants") or [{}])[0]
         it = item(p["title"], f"{base}/products/{p['handle']}", parse_amount(v.get("price"), cur),
-                  cur, img, (p.get("published_at") or "")[:10] or None)
+                  cur, img, p.get("created_at") or p.get("published_at") or None)
         it["desc"] = BeautifulSoup(p.get("body_html") or "", "lxml").get_text(" ")[:1500] + " " + " ".join(p.get("tags") or [])
         out.append(it)
     if not out:
@@ -568,16 +568,95 @@ def specs(r):
         r["pw"] = pw
 
 
+def iso_utc(dt):
+    return dt.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def norm_date(v):
+    """Shopify '2026-12-01T20:42:04-08:00' -> UTC ISO; None if unusable."""
+    try:
+        dt = datetime.datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return iso_utc(dt)
+    except Exception:
+        return None
+
+
+def image_date(url):
+    """Upload time of the product picture (HTTP Last-Modified), used as launch date when the store gives none."""
+    if not url:
+        return None
+    m = re.search(r"[?&]v=(1[6-9]\d{8})\b", url)  # Shopify CDN version = upload unix time
+    if m:
+        return iso_utc(datetime.datetime.fromtimestamp(int(m.group(1)), datetime.timezone.utc))
+    try:
+        if creq is not None:
+            r = creq.head(url, headers=HEADERS, impersonate="chrome", timeout=15, allow_redirects=True)
+        else:
+            r = requests.head(url, headers=HEADERS, timeout=15, allow_redirects=True)
+        lm = r.headers.get("Last-Modified") or r.headers.get("last-modified")
+        if lm:
+            from email.utils import parsedate_to_datetime
+            return iso_utc(parsedate_to_datetime(lm))
+    except Exception:
+        pass
+    return None
+
+
+def add_launch_dates(items, prev):
+    """d = launch date on the source: store date, else picture upload time; dq says which (store/image)."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    todo = []
+    for r in items:
+        d = norm_date(r.get("d")) if r.get("d") else None
+        if d:
+            r["d"], r["dq"] = d, "store"
+            continue
+        r.pop("d", None)
+        old = prev.get(r["u"]) or {}
+        if old.get("d") and old.get("dq") in ("store", "image"):
+            r["d"], r["dq"] = old["d"], old["dq"]
+        else:
+            todo.append(r)
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        dates = list(ex.map(lambda r: image_date(r.get("img")), todo))
+    by_src = {}
+    for r, d in zip(todo, dates):
+        by_src.setdefault(r["s"], []).append((r, d))
+    for src, pairs in by_src.items():
+        got = [(r, d) for r, d in pairs if d]
+        # servers that stamp every file with "now" tell us nothing
+        fresh = [d for _, d in got if now - datetime.datetime.fromisoformat(d.replace("Z", "+00:00")) < datetime.timedelta(hours=3)]
+        if len(got) >= 3 and len(fresh) > 0.6 * len(got):
+            print(f"  {src}: image dates look generated, ignoring")
+            continue
+        for r, d in got:
+            dt = datetime.datetime.fromisoformat(d.replace("Z", "+00:00"))
+            if datetime.datetime(2015, 1, 1, tzinfo=datetime.timezone.utc) < dt <= now + datetime.timedelta(days=1):
+                r["d"], r["dq"] = d, "image"
+    n = {}
+    for r in items:
+        n[r.get("dq", "seen")] = n.get(r.get("dq", "seen"), 0) + 1
+    print("launch dates:", n)
+
+
 def main():
     only = set(sys.argv[1:])
     rates, rate_src = rates_nok()
-    prev = {}
+    prev, since = {}, None
+    today = datetime.datetime.now(OSLO).date().isoformat()
     try:
-        for it in json.load(open(OUT, encoding="utf-8")).get("items", []):
-            prev[it["u"]] = it.get("f")
+        old = json.load(open(OUT, encoding="utf-8"))
+        since = old.get("since")
+        for it in old.get("items", []):
+            prev[it["u"]] = it
+            since = since or it.get("f")
+            if it.get("f") and it["f"] < since:
+                since = it["f"]
     except Exception:
         pass
-    today = datetime.datetime.now(OSLO).date().isoformat()
+    since = since or today
     srcs = [s for s in SOURCES if not only or s[0] in only]
     with ThreadPoolExecutor(max_workers=12) as ex:
         results = list(ex.map(run, srcs))
@@ -595,7 +674,7 @@ def main():
             r["nok"] = round(r["pr"] * rates[c]) if r["pr"] and c in rates else None
             r["s"] = skey
             specs(r)
-            r["f"] = prev.get(r["u"]) or today
+            r["f"] = (prev.get(r["u"]) or {}).get("f") or today
             items.append(r)
     # drop exact duplicate URLs (hobbyrc appears twice)
     seen, uniq = set(), []
@@ -603,7 +682,9 @@ def main():
         if r["u"] in seen:
             continue
         seen.add(r["u"]); uniq.append(r)
+    add_launch_dates(uniq, prev)
     data = {
+        "since": since,
         "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
         "rates": {k: round(v, 4) for k, v in rates.items()}, "rateSource": rate_src,
         "sources": [r for r in report if r["k"] not in ALIAS],
