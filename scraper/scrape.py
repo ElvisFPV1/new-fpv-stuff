@@ -1,0 +1,398 @@
+#!/usr/bin/env python3
+"""NEW FPV STUFF - daily scraper.
+
+Fetches the newest FPV products from every source, converts prices to NOK
+(Norges Bank daily rates) and writes docs/products.json for the site.
+Runs in GitHub Actions once a day; can also be run locally:
+    pip install requests beautifulsoup4 lxml curl_cffi
+    python scraper/scrape.py
+"""
+import csv, io, json, os, re, sys, time, datetime, traceback
+from urllib.parse import urljoin, urlparse, quote_plus
+from concurrent.futures import ThreadPoolExecutor
+from zoneinfo import ZoneInfo
+
+from bs4 import BeautifulSoup
+
+try:
+    from curl_cffi import requests as creq  # browser-like TLS, gets past more bot walls
+except Exception:  # pragma: no cover
+    creq = None
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "docs", "products.json")
+OSLO = ZoneInfo("Europe/Oslo")
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+HEADERS = {"User-Agent": UA, "Accept-Language": "en-GB,en;q=0.9,nb;q=0.8",
+           "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7"}
+
+# key, name, page url, currency, max items, strategy
+SOURCES = [
+    ("elefun", "Elefun", "https://www.elefun.no/nyheter?type=Fpv", "NOK", 120, "elefun"),
+    ("getfpv", "GetFPV", "https://www.getfpv.com/new-arrivals-1.html", "USD", 40, "html"),
+    ("pyrodrone", "Pyrodrone", "https://pyrodrone.com/collections/new-products", "USD", 40, "shopify"),
+    ("racedayquads", "RaceDayQuads", "https://www.racedayquads.com/collections/new-products", "USD", 40, "shopify"),
+    ("newbeedrone", "NewBeeDrone", "https://newbeedrone.com/collections/all-new-arrivals", "USD", 40, "shopify"),
+    ("rotorriot", "Rotor Riot", "https://rotorriot.com/collections/new-arrivals", "USD", 40, "shopify"),
+    ("rotorvillage", "RotorVillage", "https://rotorvillage.ca/new-arrivals/", "CAD", 40, "html"),
+    ("dfr", "Drone-FPV-Racer", "https://www.drone-fpv-racer.com/en/new-products", "EUR", 40, "html"),
+    ("fpv24", "FPV24", "https://www.fpv24.com/en/", "EUR", 30, "html"),
+    ("hobbyrc", "HobbyRC", "https://www.hobbyrc.co.uk/newproducts", "GBP", 40, "html"),
+    ("hobbyrc_fpv", "HobbyRC", "https://www.hobbyrc.co.uk/fpv", "GBP", 20, "html"),
+    ("unmanned", "Unmanned Tech", "https://www.unmannedtechshop.co.uk/product-category/fpv-racing/", "GBP", 40, "woo"),
+    ("banggood", "Banggood", "https://www.banggood.com/Wholesale-FPV-System-c-2734.html", "USD", 30, "html"),
+    ("aliexpress", "AliExpress", "https://www.aliexpress.com/w/wholesale-fpv.html?sortType=create_desc", "USD", 20, "html"),
+    ("betafpv", "BETAFPV", "https://betafpv.com/collections/new-arrivals", "USD", 40, "shopify"),
+    ("iflight", "iFlight", "https://shop.iflight.com/new-arrivals", "USD", 40, "html"),
+    ("geprc", "GEPRC", "https://geprc.com/", "USD", 30, "woo"),
+    ("phaser", "Phaser FPV", "https://www.phaserfpv.com.au/collections/new-arrivals", "AUD", 40, "shopify"),
+    ("diyfpv", "DIYFPV", "https://www.diyfpv.com", "USD", 30, "html"),
+]
+
+FALLBACK_RATES = {"NOK": 1.0, "USD": 11.0, "EUR": 11.7, "GBP": 14.0, "CAD": 7.9, "AUD": 7.2}
+
+
+# ---------------------------------------------------------------- http
+def get(url, want_json=False, tries=2):
+    last = None
+    for attempt in range(tries):
+        try:
+            if creq is not None:
+                r = creq.get(url, headers=HEADERS, impersonate="chrome", timeout=40)
+            else:
+                r = requests.get(url, headers=HEADERS, timeout=40)
+            if r.status_code == 200:
+                return r.json() if want_json else r.text
+            last = f"HTTP {r.status_code}"
+        except Exception as e:  # network, json
+            last = f"{type(e).__name__}: {e}"[:200]
+        time.sleep(2 + attempt * 3)
+    raise RuntimeError(last or "failed")
+
+
+# ---------------------------------------------------------------- money
+def rates_nok():
+    """NOK per 1 unit of currency, from Norges Bank (fallback: open.er-api.com)."""
+    rates = dict(FALLBACK_RATES)
+    src = "fallback"
+    try:
+        txt = get("https://data.norges-bank.no/api/data/EXR/B.USD+EUR+GBP+CAD+AUD.NOK.SP"
+                  "?format=csv&lastNObservations=1&locale=en")
+        delim = ";" if txt.count(";") > txt.count(",") else ","
+        rows = list(csv.DictReader(io.StringIO(txt), delimiter=delim))
+        got = {}
+        for row in rows:
+            cur = row.get("BASE_CUR")
+            val = (row.get("OBS_VALUE") or "").replace(",", ".")
+            mult = int(row.get("UNIT_MULT") or 0)
+            if cur and val:
+                got[cur] = float(val) / (10 ** mult)
+        if len(got) >= 3:
+            rates.update(got); src = "Norges Bank"
+    except Exception as e:
+        print("Norges Bank rates failed:", e)
+        try:
+            j = get("https://open.er-api.com/v6/latest/NOK", want_json=True)
+            for c in ("USD", "EUR", "GBP", "CAD", "AUD"):
+                if j["rates"].get(c):
+                    rates[c] = 1 / j["rates"][c]
+            src = "open.er-api.com"
+        except Exception as e2:
+            print("backup rates failed:", e2)
+    return rates, src
+
+
+NUM = re.compile(r"\d[\d.,\s  ']*")
+PRICE_RE = re.compile(
+    r"((?:kr|NOK|US\s?\$|C\$|CA\$|A\$|AU\$|\$|£|€|EUR|GBP|USD|CAD|AUD)\s?\d[\d.,\s ]*(?:,-)?"
+    r"|\d[\d.,\s ]*\s?(?:kr|NOK|€|EUR|£|,-))", re.I)
+
+
+def parse_amount(s, cur):
+    """'kr 19.459,-' -> 19459.0, '$1,039.99' -> 1039.99, '499,90 €' -> 499.9"""
+    if s is None:
+        return None
+    if isinstance(s, (int, float)):
+        return float(s)
+    m = NUM.search(str(s).replace(",-", ""))
+    if not m:
+        return None
+    t = re.sub(r"[\s  ']", "", m.group(0)).strip(".,")
+    if "," in t and "." in t:
+        dec = "," if t.rfind(",") > t.rfind(".") else "."
+        t = t.replace("." if dec == "," else ",", "").replace(",", ".")
+    elif "," in t:
+        parts = t.split(",")
+        t = t.replace(",", ".") if len(parts) == 2 and len(parts[1]) in (1, 2) else t.replace(",", "")
+    elif "." in t:
+        parts = t.split(".")
+        if len(parts) > 2 or (len(parts[1]) == 3 and cur in ("NOK", "EUR")):
+            t = t.replace(".", "")
+    try:
+        v = float(t)
+    except ValueError:
+        return None
+    return v if 0 < v < 500000 else None
+
+
+# ---------------------------------------------------------------- helpers
+def clean(s):
+    return re.sub(r"\s+", " ", (s or "")).strip()
+
+
+def img_of(tag, base):
+    if tag is None:
+        return ""
+    for attr in ("data-src", "data-original", "data-lazy-src", "data-srcset", "srcset", "data-image", "src"):
+        v = tag.get(attr)
+        if not v or v.startswith("data:"):
+            continue
+        v = v.split(",")[0].strip().split(" ")[0]
+        if v and not v.endswith(".svg"):
+            return urljoin(base, v)
+    return ""
+
+
+def item(name, url, price, cur, image, date=None):
+    return {"n": clean(name)[:200], "u": url, "pr": price, "c": cur, "img": image or "", "d": date}
+
+
+# ---------------------------------------------------------------- strategies
+def shopify(src):
+    key, name, url, cur, lim, _ = src
+    base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    j = get(url.rstrip("/") + f"/products.json?limit={min(lim, 250)}", want_json=True)
+    out = []
+    for p in j.get("products", [])[:lim]:
+        imgs = p.get("images") or []
+        img = imgs[0]["src"] if imgs else ""
+        if img:
+            img += ("&" if "?" in img else "?") + "width=500"
+        v = (p.get("variants") or [{}])[0]
+        out.append(item(p["title"], f"{base}/products/{p['handle']}", parse_amount(v.get("price"), cur),
+                        cur, img, (p.get("published_at") or "")[:10] or None))
+    if not out:
+        raise RuntimeError("no products in products.json")
+    return out
+
+
+def woo(src):
+    key, name, url, cur, lim, _ = src
+    base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    api = base + "/wp-json/wc/store/v1/products"
+    params = f"?orderby=date&order=desc&per_page={min(lim, 100)}"
+    m = re.search(r"/product-category/([^/]+)", url)
+    if m:
+        cats = get(base + "/wp-json/wc/store/v1/products/categories?per_page=100", want_json=True)
+        cid = next((c["id"] for c in cats if c.get("slug") == m.group(1)), None)
+        if cid:
+            params += f"&category={cid}"
+    try:
+        j = get(api + params, want_json=True)
+    except Exception:
+        return html(src)
+    out = []
+    for p in j[:lim]:
+        pr = p.get("prices") or {}
+        mu = int(pr.get("currency_minor_unit") or 2)
+        val = pr.get("price")
+        price = float(val) / (10 ** mu) if val not in (None, "") else None
+        c = pr.get("currency_code") or cur
+        imgs = p.get("images") or []
+        img = imgs[0].get("thumbnail") or imgs[0].get("src") if imgs else ""
+        out.append(item(BeautifulSoup(p.get("name", ""), "lxml").get_text(), p.get("permalink"), price, c, img))
+    if not out:
+        return html(src)
+    return out
+
+
+def jsonld_products(soup, base, cur):
+    out = []
+    for s in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(s.string or s.get_text() or "")
+        except Exception:
+            continue
+        stack = data if isinstance(data, list) else [data]
+        while stack:
+            d = stack.pop(0)
+            if isinstance(d, list):
+                stack.extend(d); continue
+            if not isinstance(d, dict):
+                continue
+            if "@graph" in d:
+                stack.extend(d["@graph"])
+            if d.get("@type") == "ItemList":
+                for el in d.get("itemListElement", []):
+                    stack.append(el.get("item", el) if isinstance(el, dict) else el)
+            if d.get("@type") == "Product" and d.get("name") and d.get("url"):
+                offers = d.get("offers") or {}
+                if isinstance(offers, list):
+                    offers = offers[0] if offers else {}
+                price = offers.get("price") or offers.get("lowPrice")
+                im = d.get("image")
+                if isinstance(im, list):
+                    im = im[0] if im else ""
+                if isinstance(im, dict):
+                    im = im.get("url", "")
+                out.append(item(d["name"], urljoin(base, d["url"]), parse_amount(price, cur),
+                                offers.get("priceCurrency") or cur, urljoin(base, im or "")))
+    return out
+
+
+BAD_HREF = re.compile(r"(cart|login|account|wishlist|compare|javascript:|mailto:|#|/blogs?/|/pages?/|/search|facebook|instagram|youtube)", re.I)
+
+
+def html_cards(soup, base, cur, lim):
+    """Heuristic: every price on the page sits in a product card with an image and a link."""
+    host = urlparse(base).netloc.replace("www.", "")
+    seen, out = set(), []
+    for node in soup.find_all(string=PRICE_RE):
+        if node.parent and node.parent.name in ("script", "style", "option", "title"):
+            continue
+        card = node.parent
+        for _ in range(8):
+            if card is None:
+                break
+            if card.find("img") and card.find("a", href=True):
+                break
+            card = card.parent
+        if card is None or not card.find("img"):
+            continue
+        links = [a for a in card.find_all("a", href=True)
+                 if not BAD_HREF.search(a["href"]) and host in urlparse(urljoin(base, a["href"])).netloc]
+        if not links:
+            continue
+        hrefs = {urljoin(base, a["href"]).split("?")[0] for a in links}
+        if len(hrefs) > 3:  # climbed too far: a whole grid, not a card
+            continue
+        href = urljoin(base, links[0]["href"])
+        key = href.split("?")[0]
+        if key in seen:
+            continue
+        name = ""
+        for a in links:
+            t = clean(a.get("title") or a.get_text(" "))
+            if len(t) > len(name) and not PRICE_RE.fullmatch(t):
+                name = t
+        im = card.find("img")
+        if len(name) < 4:
+            name = clean((im.get("alt") if im else "") or "")
+        name = PRICE_RE.sub("", name).strip(" -|")
+        if len(name) < 4 or re.fullmatch(r"(add to cart|buy now|view|details|sold out|new|sale)", name, re.I):
+            continue
+        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(card.get_text(" "))) if p]
+        seen.add(key)
+        out.append(item(name, href, min(prices) if prices else None, cur, img_of(im, base)))
+        if len(out) >= lim:
+            break
+    return out
+
+
+def html(src):
+    key, name, url, cur, lim, _ = src
+    page = get(url)
+    soup = BeautifulSoup(page, "lxml")
+    res = jsonld_products(soup, url, cur)
+    if len(res) < 4:
+        res = html_cards(soup, url, cur, lim)
+    if not res:
+        raise RuntimeError("no product cards found")
+    return res[:lim]
+
+
+def elefun(src):
+    key, name, url, cur, lim, _ = src
+    res = html(src)
+    # Elefun lists ~25 per page; follow page=2..5 until we have enough
+    p = 2
+    while len(res) < lim and p <= 6:
+        try:
+            more = html((key, name, f"{url}&page={p}", cur, lim, "html"))
+        except Exception:
+            break
+        new = [m for m in more if m["u"] not in {r["u"] for r in res}]
+        if not new:
+            break
+        res += new
+        p += 1
+    return res[:lim]
+
+
+STRATS = {"shopify": shopify, "woo": woo, "html": html, "elefun": elefun}
+
+
+def run(src):
+    key = src[0]
+    t0 = time.time()
+    try:
+        try:
+            res = STRATS[src[5]](src)
+        except Exception:
+            if src[5] == "shopify":  # some Shopify stores lock products.json
+                res = html(src)
+            else:
+                raise
+        return key, res, None, time.time() - t0
+    except Exception as e:
+        return key, [], f"{type(e).__name__}: {e}"[:300], time.time() - t0
+
+
+def main():
+    only = set(sys.argv[1:])
+    rates, rate_src = rates_nok()
+    prev = {}
+    try:
+        for it in json.load(open(OUT, encoding="utf-8")).get("items", []):
+            prev[it["u"]] = it.get("f")
+    except Exception:
+        pass
+    today = datetime.datetime.now(OSLO).date().isoformat()
+    srcs = [s for s in SOURCES if not only or s[0] in only]
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        results = list(ex.map(run, srcs))
+    items, report = [], []
+    names = {s[0]: s[1] for s in SOURCES}
+    for (key, res, err, dt) in results:
+        skey = "hobbyrc" if key == "hobbyrc_fpv" else key
+        print(f"{key:14s} {len(res):4d} items  {dt:5.1f}s  {err or ''}")
+        report.append({"k": key, "name": names[key], "url": dict((s[0], s[2]) for s in SOURCES)[key],
+                       "ok": bool(res), "count": len(res), "error": err})
+        for r in res:
+            if not r["u"] or not r["n"]:
+                continue
+            c = (r["c"] or "USD").upper()
+            r["nok"] = round(r["pr"] * rates[c]) if r["pr"] and c in rates else None
+            r["s"] = skey
+            r["f"] = prev.get(r["u"]) or today
+            items.append(r)
+    # drop exact duplicate URLs (hobbyrc appears twice)
+    seen, uniq = set(), []
+    for r in items:
+        if r["u"] in seen:
+            continue
+        seen.add(r["u"]); uniq.append(r)
+    data = {
+        "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
+        "rates": {k: round(v, 4) for k, v in rates.items()}, "rateSource": rate_src,
+        "sources": [r for r in report if r["k"] != "hobbyrc_fpv"],
+        "items": uniq,
+    }
+    hb = [r for r in report if r["k"].startswith("hobbyrc")]
+    for r in data["sources"]:
+        if r["k"] == "hobbyrc":
+            r["ok"] = any(x["ok"] for x in hb); r["count"] = sum(x["count"] for x in hb)
+    ok = [r for r in data["sources"] if r["ok"]]
+    print(f"TOTAL {len(uniq)} items, {len(ok)}/{len(data['sources'])} sources, rates from {rate_src}")
+    if len(uniq) < 40 and not only:
+        print("Too few items - keeping yesterday's file.")
+        sys.exit(1)
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
+
+
+if __name__ == "__main__":
+    main()
