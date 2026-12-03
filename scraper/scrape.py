@@ -53,7 +53,7 @@ SOURCES = [
     # manufacturers and more shops: platform auto-detected, newest products first
     ("tbs", "Team BlackSheep", "https://www.team-blacksheep.com/", "USD", 20, "auto"),
     ("rushfpv", "RUSHFPV", "https://rushfpv.net/", "USD", 20, "auto"),
-    ("foxeer", "Foxeer", "https://www.foxeer.com/", "USD", 20, "auto"),
+    ("foxeer", "Foxeer", "https://www.foxeer.com/new-arrival-t-57", "USD", 20, "html"),
     ("akktek", "AKK", "https://www.akktek.com/", "USD", 20, "auto"),
     ("immersionrc", "ImmersionRC", "https://www.immersionrc.com/", "USD", 20, "auto"),
     ("hglrc", "HGLRC", "https://www.hglrc.com/", "USD", 20, "auto"),
@@ -63,12 +63,13 @@ SOURCES = [
     ("eachine", "Eachine", "https://www.eachine.com/", "USD", 20, "auto"),
     ("dji", "DJI", "https://www.dji.com/", "USD", 20, "auto"),
     ("caddx", "CaddxFPV", "https://caddxfpv.com/", "USD", 20, "auto"),
-    ("hdzero", "HDZero", "https://www.hd-zero.com/", "USD", 20, "auto"),
+    ("hdzero", "HDZero", "https://www.hd-zero.com/shop", "USD", 20, "html"),
+    ("hdzero_us", "HDZero", "https://www.hdzero.us/", "USD", 20, "auto"),
     ("openipc", "OpenIPC", "https://openipc.org/", "USD", 20, "auto"),
     ("runcam", "RunCam", "https://www.runcam.com/", "USD", 20, "auto"),
-    ("emax", "EMAX USA", "https://emax-usa.com/", "USD", 20, "auto"),
+    ("emax", "EMAX USA", "https://shop.emax-usa.com/collections/new-products", "USD", 20, "shopify"),
     ("betafpv_all", "BETAFPV", "https://betafpv.com/", "USD", 20, "auto"),
-    ("fatshark", "Fat Shark", "https://www.fatshark.com/", "USD", 20, "auto"),
+    ("fatshark", "Fat Shark", "https://www.fatshark.com/shop", "USD", 20, "html"),
     ("siyi", "SIYI", "https://www.si-yi.com/", "USD", 20, "auto"),
     ("herelink", "Herelink", "https://www.herelink.com/", "USD", 20, "auto"),
     ("flymod", "Flymod", "https://flymod.net/", "UAH", 20, "auto"),
@@ -82,7 +83,7 @@ SOURCES = [
     ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 20, "auto"),
 ]
 # sources that feed another source's listing (shown as one store)
-ALIAS = {"hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv"}
+ALIAS = {"hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
 
 FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4}
 
@@ -381,8 +382,11 @@ def html(src):
     res = jsonld_products(soup, url, cur)
     if len(res) < 4:
         res = html_cards(soup, url, cur, lim)
-    if len(res) < 4 and key in LINK_PATTERNS:
-        res = link_cards(soup, url, cur, lim, LINK_PATTERNS[key])
+    if len(res) < 4:
+        pat = LINK_PATTERNS.get(key, r"/product-page/[^/?#]+$|-g-\d+$|/products?/[^/?#]+/?$|-p-\d+\.html")
+        more = link_cards(soup, url, cur, lim, pat)
+        if len(more) > len(res):
+            res = more
     if key in ("aliexpress", "banggood"):
         res = [r for r in res if FPV_BRANDS.search(r["n"])]
     if not res:
