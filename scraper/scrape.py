@@ -504,18 +504,46 @@ def run(src):
         return key, [], f"{type(e).__name__}: {e}"[:300], time.time() - t0
 
 
-BAND_RES = [("5.8", r"5[.,]8\s*g|\b5g8\b|\b5[678]\d\d\s*mhz"), ("4.9", r"4[.,]9\s*g"), ("3.3", r"3[.,]3\s*g"),
-             ("2.4", r"2[.,]4\s*g|\b2g4\b|\b24\d\d\s*mhz"), ("1.3", r"\b1[.,][23]\s*g|\b1[23]\d\d\s*mhz"),
-             ("900", r"\b(?:868|900|915)\s*m|\b(?:868|915)\b"), ("433", r"\b433\s*m")]
+BUCKETS = [("433", 0.3, 0.5), ("900", 0.8, 1.0), ("1.3", 1.0, 1.4), ("1.6", 1.4, 1.9), ("2.1", 1.9, 2.3),
+           ("2.4", 2.3, 2.6), ("3.3", 3.0, 3.5), ("3.8", 3.5, 4.2), ("4.4", 4.2, 4.7), ("4.9", 4.7, 5.3),
+           ("5.8", 5.3, 6.0), ("6.2", 6.0, 7.2)]
+
+
+def _bucket(ghz):
+    for k, lo, hi in BUCKETS:
+        if lo <= ghz < hi:
+            return k
+    return None
 
 
 def bands(text):
-    t = (text or "").lower()
-    out = [b for b, rx in BAND_RES if re.search(rx, t)]
+    t = (text or "").lower().replace(",", ".")
+    t = re.sub(r"\b5g8\b", "5.8g", t)
+    t = re.sub(r"\b2g4\b", "2.4g", t)
+    found = []
+    # ranges like 1.7g-2.2g, 4.9g~6g
+    for a, b2 in re.findall(r"\b(\d(?:\.\d+)?)\s*g(?:hz)?\s*[-~–]\s*(\d(?:\.\d+)?)\s*g(?:hz)?\b", t):
+        lo, hi = float(a), float(b2)
+        if 0.3 <= lo < hi <= 7.2:
+            for k, blo, bhi in BUCKETS:
+                if blo < hi and bhi > lo:
+                    found.append(k)
+    for v in re.findall(r"\b(\d(?:\.\d+)?)\s*g(?:hz)?\b", t):
+        k = _bucket(float(v))
+        if k:
+            found.append(k)
+    for v in re.findall(r"\b(\d{3,4})\s*mhz\b", t):
+        k = _bucket(int(v) / 1000)
+        if k:
+            found.append(k)
+    if re.search(r"\b(868|915)\b", t):
+        found.append("900")
     if re.search(r"dual[- ]?band|gemini|xrossband", t) and re.search(r"elrs|expresslrs|receiver|crsf|tx module", t):
-        for b in ("2.4", "900"):
-            if b not in out:
-                out.append(b)
+        found += ["2.4", "900"]
+    out = []
+    for k in found:
+        if k not in out:
+            out.append(k)
     return out
 
 
