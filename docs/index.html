@@ -71,6 +71,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 .top{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-bottom:2px}
 .store{font-weight:600;color:var(--ink)}
 .store.ele{color:var(--accink)}
+.when{margin-left:auto;font-size:12px;white-space:nowrap}
 .new{background:var(--acc);color:#fff;font-weight:600;border-radius:5px;padding:0 6px;font-size:12px}
 .card h2{font:600 16px/1.3 Barlow,sans-serif;margin:0 0 8px;overflow-wrap:anywhere}
 .card h2 a{text-decoration:none;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
@@ -111,6 +112,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
       <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
         <input id="q" type="search" placeholder="Search motors, O4, ELRS…" aria-label="Search products" autocomplete="off"></label>
       <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
+      <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="7">7 days</option><option value="1">24 hours</option></select>
       <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price ↑</option><option value="hi">Price ↓</option><option value="pwh" data-spec>Power ↓</option><option value="pwl" data-spec>Power ↑</option><option value="fqh" data-spec>Frequency ↓</option><option value="fql" data-spec>Frequency ↑</option></select>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Category"></div>
@@ -121,7 +123,7 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 <section class="wrap" id="about" hidden>
   <h2>About NEW FPV STUFF</h2>
   <p>One page with the newest FPV gear from FPV shops and manufacturers. Every morning (around 05–06 Oslo time) a robot visits every source below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate, and rebuilds this page.</p>
-  <p>Products are sorted newest first: by the day this site first saw them, and within a day in each store's own newest-first order. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
+  <p>Products are sorted newest first by their launch date on the source: the date the store published the product when the store tells us, otherwise the time the store uploaded the product picture. Only when neither is available is the day this site first spotted the product used ("Spotted" instead of "Launched" on the card). The default view shows the last 30 days; you can narrow it to 7 days or 24 hours. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
   <table><thead><tr><th>Source</th><th>Status</th><th>Products</th></tr></thead><tbody id="about-src"></tbody></table>
@@ -191,7 +193,7 @@ function same(a,b){
   return i/(A.size+B.size-i)>=.6||(i===Math.min(A.size,B.size)&&i>=4);
 }
 const catOf=n=>{const s=n.toLowerCase(),h=s.split(/\s(?:for|w\/|with|til|compatible|kompatibel)\s/)[0];const a=CATS.find(c=>c[2].test(h))[0];return a!=='gear'?a:CATS.find(c=>c[2].test(s))[0]};
-let ALL=[],SRC={},view=[],shown=0,cat='',band='',PAGE=60,newest='';
+let ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',band='',PAGE=60,SINCE='';const NOW=Date.now(),DAY=864e5;
 function build(d){
   d.sources.forEach(s=>SRC[s.k]=s);
   const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
@@ -207,7 +209,9 @@ function build(d){
     else out.push(x);
   });
   out.forEach((o,i)=>{o.c2=catOf(o.n);o.i=i;o.k=(o.n+' '+(SRC[o.s]?.name||'')+' '+o.also.map(a=>SRC[a.s]?.name).join(' ')).toLowerCase()});
-  const firsts=out.map(o=>o.f).sort();newest=firsts[0]!==firsts[firsts.length-1]?firsts[firsts.length-1]:'';
+  SINCE=d.since||out.map(o=>o.f).sort()[0]||'';
+  const when=o=>o.d?{t:Date.parse(o.d),q:o.dq||'store'}:(o.f&&o.f>SINCE?{t:Date.parse(o.f+'T06:00:00'),q:'seen'}:null);
+  out.forEach(o=>{const ks=[o,...o.also].map(when).filter(w=>w&&!isNaN(w.t));const w=ks.sort((a,b)=>a.t-b.t)[0];o.t0=w?w.t:null;o.tq=w?w.q:'unknown'});
   return out;
 }
 const kr=v=>v==null?'':'kr\u00a0'+Math.round(v).toLocaleString('nb-NO').replace(/\u00a0/g,'\u202f');
@@ -220,43 +224,46 @@ function card(o){
   const also=o.also.length?`<div class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}${a.nok!=null?' · '+kr(a.nok):''}</a>`).join(' ')}</div>`:'';
   const multi=o.also.length?`<span class="multi" title="Sold by ${o.also.length+1} stores"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6l1-3h10l1 3M2 6h12v7H2zM6 13V9h4v4"/></svg>${o.also.length+1} stores</span>`:'';
   return `<article class="card"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${multi}${img}${glyph}</a><div class="body">
-  <div class="top"><span class="store${ele?' ele':''}">${esc(s.name)}</span>${newest&&o.f===newest?'<span class="new">New today</span>':''}</div>
+  <div class="top"><span class="store${ele?' ele':''}">${esc(s.name)}</span>${o.t0!=null&&NOW-o.t0<DAY?'<span class="new">New</span>':''}${o.t0!=null?`<span class="when" title="${o.tq==='seen'?'First seen by this site':o.tq==='image'?'Picture uploaded by the store':'Published by the store'}">${o.tq==='seen'?'Spotted':'Launched'} ${rel(o.t0)}</span>`:''}</div>
   <h2><a href="${u}" target="_blank" rel="noopener">${esc(o.n)}</a></h2>${SPEC.has(o.c2)&&(o.fb||o.pw)?`<div class="specs">${(o.fb||[]).map(b=>`<b>${esc(BAND[b]?.[0]||b)}</b>`).join('')}${o.pw&&o.c2!=='vrx'?`<b>${esc(fmtPw(o.pw))}</b>`:''}</div>`:''}
   <div class="foot"><div>${price}</div><a class="go" href="${u}" target="_blank" rel="noopener" aria-label="View ${esc(o.n)} at ${esc(s.name)}">View ↗</a></div>${also}</div></article>`;
 }
+function inTime(o){const w=+$('when').value||30,cut=NOW-w*DAY;return o.t0!=null?o.t0>=cut:(w>=30&&Date.parse(SINCE+'T00:00:00')>=cut)}
+function rel(t){const d=Math.floor((NOW-t)/DAY);return d<=0?'today':d===1?'yesterday':d<30?d+' days ago':new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}
 function apply(reset=true){
+  if(reset)BASE=ALL.filter(inTime);
   const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),st=$('store').value;
-  view=ALL.filter(o=>(!cat||o.c2===cat)&&(!band||!SPEC.has(cat)||(o.fb||[]).includes(band))&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
+  view=BASE.filter(o=>(!cat||o.c2===cat)&&(!band||!SPEC.has(cat)||(o.fb||[]).includes(band))&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
   const so=$('sort').value;
-  if(!so)view.sort((a,b)=>b.f.localeCompare(a.f)||a.i-b.i);
+  if(!so)view.sort((a,b)=>(b.t0??-1)-(a.t0??-1)||a.i-b.i);
   else if(SPEC.has(cat)&&(so==='pwh'||so==='pwl')){const d=so==='pwl'?1:-1;view.sort((a,b)=>(a.pw==null)-(b.pw==null)||d*((a.pw||0)-(b.pw||0)))}
   else if(SPEC.has(cat)&&(so==='fqh'||so==='fql')){const d=so==='fql'?1:-1,f=o=>o.fb&&o.fb.length?Math[d>0?'min':'max'](...o.fb.map(b=>BAND[b]?.[1]||0)):null;view.sort((a,b)=>(f(a)==null)-(f(b)==null)||d*((f(a)||0)-(f(b)||0)))}
   else if(so==='lo'||so==='hi'){const d=so==='lo'?1:-1;view.sort((a,b)=>(a.nok==null)-(b.nok==null)||d*((a.nok||0)-(b.nok||0)))}
   if(reset){shown=0;$('grid').innerHTML=''}
   const next=view.slice(shown,shown+PAGE);shown+=next.length;
   $('grid').insertAdjacentHTML('beforeend',next.map(card).join(''));
-  if(!view.length)$('grid').innerHTML='<p class="empty">Nothing matches that. Try a shorter search or another category.</p>';
+  if(!view.length)$('grid').innerHTML='<p class="empty">Nothing matches that. Try a longer time window, a shorter search or another category.</p>';
   $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
   $('more').hidden=shown>=view.length||'IntersectionObserver' in window;
-  try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,band}))}catch(e){}
+  try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,band,wh:$('when').value}))}catch(e){}
 }
 function bandChips(){
   const el=$('bands'),on=SPEC.has(cat);el.hidden=!on;
   document.querySelectorAll('#sort [data-spec]').forEach(o=>{o.hidden=!on;o.disabled=!on});
   if(!on){band='';if($('sort').selectedOptions[0]?.dataset.spec!==undefined)$('sort').value='';return}
-  const n={};ALL.forEach(o=>{if(o.c2===cat)(o.fb||[]).forEach(b=>n[b]=(n[b]||0)+1)});
+  const n={};BASE.forEach(o=>{if(o.c2===cat)(o.fb||[]).forEach(b=>n[b]=(n[b]||0)+1)});
   const keys=Object.keys(BAND).filter(b=>n[b]);if(band&&!n[band])band='';
-  el.innerHTML='<span>Band</span>'+[['','Any',ALL.filter(o=>o.c2===cat).length],...keys.map(k=>[k,BAND[k][0],n[k]])].map(([k,l,c])=>`<button type="button" data-b="${k}" aria-pressed="${k===band}">${esc(l)}<small>${c}</small></button>`).join('');
+  el.innerHTML='<span>Band</span>'+[['','Any',BASE.filter(o=>o.c2===cat).length],...keys.map(k=>[k,BAND[k][0],n[k]])].map(([k,l,c])=>`<button type="button" data-b="${k}" aria-pressed="${k===band}">${esc(l)}<small>${c}</small></button>`).join('');
 }
-function chips(){
-  const n={};ALL.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);
-  const list=[['','All',ALL.length],...CATS.filter(c=>n[c[0]]).map(c=>[c[0],c[1],n[c[0]]])];
+function chips(){if(cat&&!ALL.some(o=>o.c2===cat&&inTime(o)))cat='';
+  BASE=ALL.filter(inTime);const n={};BASE.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);
+  const list=[['','All',BASE.length],...CATS.filter(c=>n[c[0]]).map(c=>[c[0],c[1],n[c[0]]])];
   bandChips();$('chips').innerHTML=list.map(([k,l,c])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}<small>${c}</small></button>`).join('');
 }
 $('bands').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;band=b.dataset.b;bandChips();apply()});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;band='';chips();apply();b.scrollIntoView({block:'nearest',inline:'center'})});
 let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
-$('store').addEventListener('change',()=>apply());$('sort').addEventListener('change',()=>apply());
+$('store').addEventListener('change',()=>apply());$('sort').addEventListener('change',()=>apply());$('when').addEventListener('change',()=>{chips();apply()});
 $('more').addEventListener('click',()=>apply(false));
 function fill(){let n=0;while(n++<20&&shown<view.length&&!$('feed').hidden&&$('sentinel').getBoundingClientRect().top<innerHeight+1500)apply(false)}
 if('IntersectionObserver' in window){new IntersectionObserver(()=>fill(),{rootMargin:'1500px 0px'}).observe($('sentinel'))}
@@ -272,7 +279,7 @@ fetch('products.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.st
   $('store').insertAdjacentHTML('beforeend',ok.map(s=>`<option value="${esc(s.k)}">${esc(s.name)}</option>`).join(''));
   $('src').innerHTML=d.sources.map(s=>`<li><span class="dot${s.ok?'':' off'}"></span><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok?` <small>${esc(s.count)}</small>`:''}</li>`).join('');
   if(d.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>d.rates[c]).map(c=>`1 ${c} = ${(+d.rates[c]).toFixed(2)} NOK`).join(', ')+(d.rateSource?' from '+d.rateSource:'');
-  try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.band)band=m.band;if(m.st&&ok.some(s=>s.k===m.st))$('store').value=m.st}catch(e){}
+  try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.band)band=m.band;if(m.st&&ok.some(s=>s.k===m.st))$('store').value=m.st}catch(e){}
   $('about-meta').textContent=`Last update: ${when}. ${ALL.length} products from ${ok.length} of ${d.sources.length} sources.`+(d.rates?` Exchange rates (${d.rateSource||''}): `+Object.entries(d.rates).filter(([c])=>c!=='NOK').map(([c,v])=>`1 ${c} = ${(+v).toFixed(2)} NOK`).join(', ')+'.':'');
   $('about-src').innerHTML=d.sources.map(s=>`<tr><td><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td class="${s.ok?'st-ok':'st-off'}">${s.ok?'Read':'Not readable'}</td><td>${s.ok?esc(s.count):'–'}</td></tr>`).join('');
   chips();apply();
