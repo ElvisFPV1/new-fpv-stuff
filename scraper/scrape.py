@@ -720,6 +720,7 @@ def main():
     data = {
         "since": since,
         "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
+        "updatedUtc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rates": {k: round(v, 4) for k, v in rates.items()}, "rateSource": rate_src,
         "sources": [r for r in report if r["k"] not in ALIAS],
         "items": uniq,
@@ -733,8 +734,8 @@ def main():
     ok = [r for r in data["sources"] if r["ok"]]
     print(f"TOTAL {len(uniq)} items, {len(ok)}/{len(data['sources'])} sources, rates from {rate_src}")
     if len(uniq) < 40 and not only:
-        print("Too few items - keeping yesterday's file.")
-        sys.exit(1)
+        print("Too few items - keeping the previous file.")
+        return
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
