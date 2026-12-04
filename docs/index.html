@@ -2,123 +2,168 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
 <title>NEW FPV STUFF</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a pilot's drop feed - quick, punchy, scannable on a phone at the field.
-   IDEA: the goggle view - banked horizon, OSD telemetry, a hovering quad, crosshair brackets on every photo.
-   PICTURE: the feed itself; every card carries a drawn glyph for its part type.
-   COLOUR and TYPE: prop orange on asphalt/paper; Chakra Petch (OSD lettering) + Barlow.
-   LAYOUT: compact masthead, sticky search + chips, card grid, sources ledger at the end. */
-:root{color-scheme:light dark;
---bg:light-dark(#f3f2ee,#0e1013);--card:light-dark(#ffffff,#171a1f);--ink:light-dark(#141414,#eef0f2);
---mute:light-dark(#5d5f63,#9aa0a8);--line:light-dark(#e2e0da,#262a31);--acc:#ff4d00;--accink:light-dark(#c23a00,#ff7a3d);
---chip:light-dark(#e8e6e0,#1f232a);--tile:light-dark(#fbeee6,#241a15);--grid:light-dark(rgba(0,0,0,.035),rgba(255,255,255,.03))}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* IDEA: you are looking through the goggles. The hero is a live analog feed:
+   the horizon banks as you scroll, the OSD corners show real numbers from the site
+   (stores read, last update, product count, flight timer). Everything below is the
+   pilot's parts bin: dark, calm, scannable, with prop orange for actions and OSD
+   cyan for radio specs (band, protocol, power).
+   COLOUR: night sky #0b1220, panel #131c2e, OSD white #eef2f7, prop orange #ff5a1f,
+   OSD cyan #8be3ff, link green #3be38b (status only).
+   TYPE: Chakra Petch (OSD lettering) for wordmark, prices, readouts; Barlow for reading. */
+:root{color-scheme:dark;
+--bg:#0b1220;--panel:#131c2e;--panel2:#18233a;--line:#24324d;--ink:#eef2f7;--mute:#9aa8bf;
+--acc:#ff5a1f;--acc2:#ff7a45;--cy:#8be3ff;--ok:#3be38b;--on-acc:#0b1220;
+--r:12px;--osd:"Chakra Petch",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,-apple-system,sans-serif;overflow-x:clip}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-.hero{position:relative;overflow:hidden;color:#fff;background:#0b1622;min-height:230px;display:flex;align-items:flex-end}
-.sky{position:absolute;inset:-40%;background:linear-gradient(180deg,#0a1a2c 0%,#174563 48%,#3b2f22 48.2%,#1a1510 100%);transform:rotate(-6deg)}
-.ground{position:absolute;left:0;right:0;top:48.2%;bottom:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.05) 46px 48px)}
-.osd-art{position:absolute;inset:0;width:100%;height:100%}
-.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px)}
-.osd{position:absolute;z-index:2;font:700 15px "Chakra Petch",sans-serif;color:#fff;text-shadow:0 0 3px #000,0 0 1px #000;letter-spacing:.04em}
-.osd.tl{left:max(4vw,16px);top:14px}.osd.tr{right:max(4vw,16px);top:14px}.osd.bl{left:max(4vw,16px);top:40px;opacity:.85}.osd.br{right:max(4vw,16px);top:40px;opacity:.85}
-.batt{display:inline-flex;gap:2px;border:2px solid #fff;padding:2px;border-radius:3px;vertical-align:-2px;margin-right:4px}.batt i{width:4px;height:8px;background:#2fe07a}
-.hero .head{position:relative;z-index:2;width:100%;padding-top:70px;padding-bottom:18px}
-.hero h1{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.35)}
-.hero .meta{color:#d7dde4}.hero .meta i{color:#fff}
-.hero .nav a{color:#d7dde4}.hero .nav a[aria-current=page]{color:#0b0d10;background:#fff}
-.spin{animation:spin .14s linear infinite;transform-box:fill-box;transform-origin:center}.spin.r{animation-direction:reverse}
-.rot{animation:spin 2.4s linear infinite}.rot.r{animation-direction:reverse}.loader.rot{animation-duration:.6s}
-.logo-prop{width:.82em;height:.82em;fill:var(--acc);vertical-align:-.06em;margin-left:.12em}
-.loader{display:inline-block;width:18px;height:18px;fill:#ff4d00;vertical-align:-4px;margin-right:8px}
-.props-rule{display:flex;justify-content:center;gap:22px;margin:0 0 18px}.props-rule svg{width:28px;height:28px;fill:var(--acc);opacity:.75}
-@keyframes spin{to{transform:rotate(360deg)}}
-.quad{animation:hover 3.2s ease-in-out infinite}@keyframes hover{50%{transform:translate(905px,122px) scale(.78)}}
-@media(max-width:700px){.osd-art{display:none}.osd{font-size:13px}.hero{min-height:200px}}
-@media(prefers-reduced-motion:reduce){.spin,.rot,.quad{animation:none}}
-body{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px}
-.pic::before,.pic::after{content:"";position:absolute;z-index:1;width:14px;height:14px;border:2px solid var(--acc);pointer-events:none;opacity:.8}
-.pic::before{right:8px;top:8px;border-left:0;border-bottom:0}.pic::after{left:8px;bottom:8px;border-right:0;border-top:0}
-.mark{display:flex;align-items:center;gap:14px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(4vw,16px,env(safe-area-inset-left))}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
 
-h1{font:700 clamp(34px,6vw,52px)/1.05 "Chakra Petch",system-ui,sans-serif;margin:0;letter-spacing:.01em}
-h1 b{color:var(--acc);font-weight:700}
-.meta{margin:10px 0 0;color:var(--mute);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 16px}
-.meta span{white-space:nowrap}
-.meta i{font-style:normal;color:var(--ink);font-weight:600}
-.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0}
+/* ---------- Hero: the goggle feed ---------- */
+.hero{position:relative;overflow:hidden;isolation:isolate;min-height:clamp(320px,52vh,480px);display:grid;place-items:center;background:#0b1220;color:#fff}
+.horizon{position:absolute;inset:-60% -40%;z-index:-3;transform:translateY(var(--pitch,0px)) rotate(var(--bank,-4deg));transition:transform .5s cubic-bezier(.2,.7,.2,1);will-change:transform}
+.horizon .sky{position:absolute;inset:0 0 50% 0;background:linear-gradient(180deg,#081022 0%,#10284a 55%,#2a6496 92%,#7fb6d9 100%)}
+.horizon .ground{position:absolute;inset:50% 0 0 0;background:
+  repeating-linear-gradient(90deg,transparent 0 58px,rgba(255,255,255,.06) 58px 60px),
+  linear-gradient(180deg,#3a2e22 0%,#1d1711 45%,#0e0b08 100%)}
+.horizon .line{position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:rgba(255,255,255,.85);box-shadow:0 0 12px rgba(127,182,217,.8)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 1px,transparent 1px 3px)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 95% at 50% 50%,transparent 55%,rgba(0,0,0,.55) 100%)}
+.osd-art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.osd{position:absolute;z-index:2;font:600 15px/1.2 var(--osd);letter-spacing:.06em;color:#fff;text-shadow:0 0 2px #000,0 0 1px #000,1px 1px 0 #000;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.osd.tl{left:max(18px,env(safe-area-inset-left));top:max(16px,env(safe-area-inset-top))}
+.osd.tr{right:max(18px,env(safe-area-inset-right));top:max(16px,env(safe-area-inset-top))}
+.osd.bl{left:max(18px,env(safe-area-inset-left));bottom:16px}
+.osd.br{right:max(18px,env(safe-area-inset-right));bottom:16px}
+.batt{display:inline-flex;gap:2px;border:2px solid #fff;padding:2px;border-radius:3px;position:relative;box-shadow:0 0 0 1px #000}
+.batt::after{content:"";position:absolute;right:-5px;top:4px;width:3px;height:6px;background:#fff;border-radius:0 1px 1px 0}
+.batt i{width:5px;height:10px;background:rgba(255,255,255,.15)}.batt i.on{background:var(--ok)}
+.rec{width:9px;height:9px;border-radius:50%;background:var(--acc);box-shadow:0 0 6px var(--acc);animation:blink 1.6s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.head{position:relative;z-index:2;text-align:center;padding:64px 16px 70px}
+h1{margin:0;font:700 clamp(46px,11vw,128px)/.92 var(--osd);letter-spacing:.015em;text-transform:none;color:#fff;
+  text-shadow:0 0 2px #000,2px 2px 0 rgba(0,0,0,.6),0 0 28px rgba(127,182,217,.35)}
+h1 .w{display:block}
+h1 .w2{display:inline-flex;align-items:center;gap:.08em}
+.logo-prop{width:.72em;height:.72em;fill:var(--acc);filter:drop-shadow(0 0 2px #000)}
+.nav{display:inline-flex;gap:4px;margin-top:22px;padding:4px;border-radius:12px;background:rgba(8,14,28,.55);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.nav a{font:600 15px var(--osd);letter-spacing:.04em;text-decoration:none;padding:9px 18px;border-radius:9px;color:#dbe4f0;min-height:40px;display:inline-flex;align-items:center}
+.nav a[aria-current=page]{background:#fff;color:#0b1220}
+.status{margin:14px 0 0;font-size:15px;color:#dbe4f0;text-shadow:0 1px 2px #000;min-height:1.5em}
+.status:empty{display:none}
+.loader{display:inline-block;width:18px;height:18px;fill:var(--acc);vertical-align:-4px;margin-right:8px}
+.rot{animation:spin 2.4s linear infinite}.rot.r{animation-direction:reverse}.loader.rot{animation-duration:.6s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.quad{animation:hover 3.6s ease-in-out infinite}@keyframes hover{50%{transform:translate(1010px,150px) scale(.62) rotate(3deg)}}
+@media(max-width:760px){.osd-art .quad,.osd-art .ladder-side{display:none}.osd{font-size:13px;gap:6px}.head{padding:56px 12px 56px}.hero{min-height:clamp(290px,40vh,360px)}}
+
+/* ---------- Toolbar ---------- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.86);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--line);padding:10px 0 8px}
 .row{display:flex;gap:8px;align-items:center}
 .search{flex:1;position:relative}
-.search input{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:16px Barlow,sans-serif;padding:0 14px 0 40px}
-.search svg{position:absolute;left:13px;top:13px;width:18px;height:18px;stroke:var(--mute)}
-select{height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:15px Barlow,sans-serif;padding:0 10px;max-width:42vw}
-input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.search input{width:100%;height:46px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:16px Barlow,sans-serif;padding:0 14px 0 42px;transition:border-color .2s}
+.search input::placeholder{color:#7e8ca5}
+.search input:hover{border-color:#34486b}
+.search svg{position:absolute;left:14px;top:14px;width:18px;height:18px;stroke:var(--mute);pointer-events:none}
+select{height:46px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:500 15px Barlow,sans-serif;padding:0 10px;max-width:42vw;cursor:pointer}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none;scroll-padding:0 16px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
 .chips::-webkit-scrollbar{display:none}
-.chips button{flex:none;height:36px;border:0;border-radius:18px;background:var(--chip);color:var(--ink);font:500 14px Barlow,sans-serif;padding:0 14px;cursor:pointer;white-space:nowrap}
-.chips button small{color:var(--mute);margin-left:5px;font-size:13px}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.chips button[aria-pressed=true] small{color:inherit;opacity:.7}
-.chips.spec{padding-top:6px}.chips.spec button{height:32px;font-size:13px;background:transparent;border:1px solid var(--line)}
-.chips.spec button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
-.chips.spec span{flex:none;align-self:center;font-size:13px;color:var(--mute);padding-right:4px}
-.specs{display:flex;flex-wrap:wrap;gap:4px;margin:-2px 0 8px}.specs b{font:600 12px Barlow,sans-serif;background:var(--chip);border-radius:5px;padding:1px 6px;white-space:nowrap}
-.nav{display:flex;gap:6px;margin-left:auto}.nav a{font:600 15px Barlow,sans-serif;text-decoration:none;padding:8px 12px;border-radius:9px;color:var(--mute)}.nav a[aria-current=page]{color:var(--ink);background:var(--chip)}
-.mark{flex-wrap:wrap;display:flex;align-items:center;gap:14px}
-#about{max-width:760px;padding:8px 0 48px}#about h2{font:700 26px/1.2 "Chakra Petch",sans-serif;margin:16px 0 8px}#about p{margin:0 0 12px}
-#about table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}#about td,#about th{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}#about td:last-child,#about th:last-child{text-align:right;white-space:nowrap}
-.st-ok{color:#2fb36d;font-weight:600}.st-off{color:var(--mute)}
-main.wrap{padding-top:18px;padding-bottom:40px}
-.count{font-size:14px;color:var(--mute);margin:0 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
-.pic{display:block;aspect-ratio:4/3;background:#fff;position:relative;border-bottom:1px solid var(--line)}
-.multi{position:absolute;left:8px;top:8px;z-index:2;display:inline-flex;align-items:center;gap:4px;background:var(--ink);color:var(--bg);font:600 12px Barlow,sans-serif;border-radius:6px;padding:3px 7px}
-.multi svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2}
-.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px}
-.pic .tile{position:absolute;inset:0;width:auto;height:auto;border-radius:0}
-.body{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
-.body h2{flex:1}
-.orig{font-size:13px;color:var(--mute);white-space:nowrap}
-.card:hover{border-color:color-mix(in srgb,var(--acc) 55%,var(--line));transform:translateY(-2px)}
-.tile{background:var(--tile);display:grid;place-items:center}
+.chips button{flex:none;height:38px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font:500 15px Barlow,sans-serif;padding:0 13px;cursor:pointer;white-space:nowrap;transition:background-color .18s,border-color .18s,color .18s}
+.chips button:hover{border-color:#3a5078}
+.chips button small{color:var(--mute);margin-left:6px;font:500 13px var(--osd)}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on-acc);font-weight:600}
+.chips button[aria-pressed=true] small{color:var(--on-acc);opacity:.75}
+.facets{padding-top:4px}
+.facet{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:6px 0 0}
+.facet::-webkit-scrollbar{display:none}
+.facet>span{flex:none;width:72px;font:600 13px var(--osd);letter-spacing:.04em;color:var(--cy)}
+.facet button{flex:none;height:34px;border:1px solid #2b4a63;border-radius:8px;background:transparent;color:var(--ink);font:500 14px Barlow,sans-serif;padding:0 11px;cursor:pointer;white-space:nowrap;transition:background-color .18s,border-color .18s}
+.facet button:hover{border-color:var(--cy)}
+.facet button small{color:var(--mute);margin-left:5px;font:500 12px var(--osd)}
+.facet button[aria-pressed=true]{background:var(--cy);border-color:var(--cy);color:#06202c;font-weight:600}
+.facet button[aria-pressed=true] small{color:#06202c;opacity:.7}
+
+/* ---------- Feed ---------- */
+main.wrap{padding-top:18px;padding-bottom:44px}
+.count{font:500 14px var(--osd);letter-spacing:.04em;color:var(--mute);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,248px),1fr));gap:14px}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,background-color .2s}
+.card:hover{border-color:#3d5583;background:var(--panel2)}
+.pic{display:block;margin:8px 8px 0;aspect-ratio:4/3;background:#fff;position:relative;border-radius:8px;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pic img{transform:scale(1.04)}
+.pic::before,.pic::after{content:"";position:absolute;z-index:1;width:14px;height:14px;border:2px solid var(--acc);pointer-events:none;opacity:0;transition:opacity .2s}
+.pic::before{right:7px;top:7px;border-left:0;border-bottom:0}.pic::after{left:7px;bottom:7px;border-right:0;border-top:0}
+.card:hover .pic::before,.card:hover .pic::after,.pic:focus-visible::before,.pic:focus-visible::after{opacity:1}
+.tile{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#1d2b47,#121a2b);display:grid;place-items:center}
 .tile[hidden]{display:none}
-.tile svg{width:40px;height:40px;stroke:var(--accink);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.top{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-bottom:2px}
+.tile svg{width:44px;height:44px;stroke:var(--acc2);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.multi{position:absolute;left:7px;top:7px;z-index:2;display:inline-flex;align-items:center;gap:4px;background:#0b1220;color:#fff;font:600 12px var(--osd);letter-spacing:.03em;border-radius:6px;padding:3px 7px}
+.multi svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2}
+.body{padding:11px 13px 13px;display:flex;flex-direction:column;flex:1}
+.top{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-bottom:4px}
 .store{font-weight:600;color:var(--ink)}
-.store.ele{color:var(--accink)}
+.store.ele{color:var(--acc2)}
 .when{margin-left:auto;font-size:12px;white-space:nowrap}
-.new{background:var(--acc);color:#fff;font-weight:600;border-radius:5px;padding:0 6px;font-size:12px}
-.card h2{font:600 16px/1.3 Barlow,sans-serif;margin:0 0 8px;overflow-wrap:anywhere}
-.card h2 a{text-decoration:none;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.card h2 a:hover{text-decoration:underline}
+.new{background:var(--ok);color:#062114;font:600 11px var(--osd);letter-spacing:.05em;border-radius:5px;padding:1px 6px}
+.card h2{flex:1;font:600 16px/1.3 Barlow,sans-serif;margin:0 0 9px;overflow-wrap:anywhere}
+.card h2 a{text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card h2 a:hover{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
+.specs{display:flex;flex-wrap:wrap;gap:4px;margin:-3px 0 10px}
+.specs b{font:600 12px var(--osd);letter-spacing:.03em;color:var(--cy);border:1px solid #2b4a63;border-radius:5px;padding:1px 6px;white-space:nowrap}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-.price{font:700 17px "Chakra Petch",sans-serif;white-space:nowrap}
+.price{font:700 19px var(--osd);letter-spacing:.01em;white-space:nowrap}
 .price.none{font:500 14px Barlow,sans-serif;color:var(--mute)}
-.go{display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 12px;border-radius:9px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
-.go:hover{filter:brightness(1.08)}
-.also{font-size:13px;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px;margin-top:10px}
+.orig{display:block;font-size:12px;color:var(--mute);white-space:nowrap}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:38px;padding:0 13px;border-radius:9px;background:var(--acc);color:var(--on-acc);text-decoration:none;font:600 14px Barlow,sans-serif;white-space:nowrap;transition:background-color .18s}
+.go:hover{background:var(--acc2)}
+.go svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.also{font-size:13px;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px;margin-top:11px}
 .also a{color:var(--ink);font-weight:500;margin-right:6px;white-space:nowrap;display:inline-block}
-.empty{padding:60px 0;text-align:center;color:var(--mute)}
-.more{display:block;margin:20px auto 0;height:44px;padding:0 22px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
-.ledger{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--mute);font-size:14px}
-.ledger h3{font:700 18px "Chakra Petch",sans-serif;color:var(--ink);margin:0 0 10px}
-.src{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:6px 18px;margin:0 0 14px;padding:0;list-style:none}
+.empty{grid-column:1/-1;padding:64px 0;text-align:center;color:var(--mute)}
+.more{display:block;margin:22px auto 0;height:46px;padding:0 22px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
+.more:hover{border-color:var(--acc)}
+
+/* ---------- About + sources ---------- */
+#about{max-width:760px;padding-top:28px;padding-bottom:56px}
+#about h2{font:700 28px/1.2 var(--osd);margin:20px 0 10px}
+#about p{margin:0 0 14px;color:#cdd6e4}
+#about table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+#about td,#about th{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+#about th{font:600 13px var(--osd);letter-spacing:.04em;color:var(--mute)}
+#about td:last-child,#about th:last-child{text-align:right;white-space:nowrap}
+.st-ok{color:var(--ok);font-weight:600}.st-off{color:var(--mute)}
+.ledger{border-top:1px solid var(--line);padding-top:28px;padding-bottom:calc(48px + env(safe-area-inset-bottom));color:var(--mute);font-size:14px}
+.ledger h3{font:700 19px var(--osd);color:var(--ink);margin:0 0 12px}
+.src{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:6px 18px;margin:0 0 16px;padding:0;list-style:none}
 .src li{display:flex;gap:8px;align-items:center}
-.dot{width:8px;height:8px;border-radius:50%;background:#2fb36d;flex:none}
-.dot.off{background:var(--mute);opacity:.5}
+.src small{font-family:var(--osd);color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none;box-shadow:0 0 6px rgba(59,227,139,.6)}
+.dot.off{background:var(--mute);opacity:.45;box-shadow:none}
 .src a{color:var(--ink)}
-@media(max-width:600px){.row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none}.mark svg{width:42px;height:42px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.body{padding:10px}.card h2{font-size:14px}.price{font-size:15px}.go{height:34px;padding:0 10px}.foot{flex-direction:column;align-items:stretch}.go{justify-content:center}}
-@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
-.fresh{position:fixed;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:50;border:0;border-radius:999px;padding:10px 18px;font:600 15px/1.2 inherit;font-family:inherit;background:var(--ink);color:var(--bg,#fff);box-shadow:0 6px 24px rgba(0,0,0,.25);cursor:pointer;white-space:nowrap}
-.fresh[hidden]{display:none}
+.fresh{position:fixed;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:50;border:0;border-radius:999px;padding:11px 18px;font:600 15px/1.2 Barlow,sans-serif;background:var(--cy);color:#06202c;box-shadow:0 8px 28px rgba(0,0,0,.45);cursor:pointer;white-space:nowrap}
+
+@media(max-width:600px){
+  .row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none;font-size:14px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pic{margin:6px 6px 0}.body{padding:9px 10px 11px}.card h2{font-size:14px}.price{font-size:16px}
+  .foot{flex-direction:column;align-items:stretch}.go{height:38px}
+  .facet>span{width:auto;padding-right:4px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .card:hover .pic img{transform:none}
+}
 </style>
 </head>
 <body>
@@ -126,33 +171,32 @@ main.wrap{padding-top:18px;padding-bottom:40px}
   <defs>
     <symbol id="prop3" viewBox="-70 -70 140 140">
       <g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/></g>
-      <circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/>
+      <circle r="9" fill="#0b1220"/><circle r="3.5" fill="#c9ced6"/>
     </symbol>
-    <radialGradient id="pd"><stop offset="0" stop-color="#ff4d00" stop-opacity=".05"/><stop offset=".75" stop-color="#ff4d00" stop-opacity=".22"/><stop offset="1" stop-color="#ff4d00" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pd"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".05"/><stop offset=".75" stop-color="#ff5a1f" stop-opacity=".22"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
     <pattern id="cf" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#16191e"/><rect width="3" height="6" fill="#1f232a"/></pattern>
   </defs>
 </svg>
-<header class="hero">
-  <div class="sky" aria-hidden="true"><div class="ground"></div></div>
-  <svg class="osd-art" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g class="ladder" stroke="#fff" stroke-width="2" opacity=".55" fill="none">
-      <path d="M520 70h50M630 70h50M540 190h30M630 190h30M560 40h20M620 40h20"/>
-      <path d="M470 130h110M620 130h110" stroke-width="3" opacity=".9"/>
+<header class="hero" id="hero">
+  <div class="horizon" id="horizon" aria-hidden="true"><div class="sky"></div><div class="ground"></div><div class="line"></div></div>
+  <svg class="osd-art" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="ladder-side" stroke="#fff" stroke-width="2" fill="none" opacity=".6">
+      <path d="M150 170h44M150 220h64M150 270h44M1006 170h44M986 220h64M1006 270h44"/>
+      <path d="M194 170v8M1006 170v8M194 270v-8M1006 270v-8"/>
     </g>
-    <g stroke="#fff" stroke-width="3" fill="none"><path d="M585 130h-20M615 130h20M600 115v-12M600 145v12"/><circle cx="600" cy="130" r="4" fill="#ff4d00" stroke="none"/></g>
-    <g class="quad" transform="translate(905 130) scale(.78)">
+    <g class="quad" transform="translate(1010 120) scale(.62)">
       <g stroke-linecap="round"><path d="M-88-78L88 78M88-78L-88 78" stroke="#0b0d10" stroke-width="26"/><path d="M-88-78L88 78M88-78L-88 78" stroke="url(#cf)" stroke-width="20"/></g>
       <rect x="-36" y="-56" width="72" height="112" rx="12" fill="url(#cf)" stroke="#0b0d10" stroke-width="3"/>
-      <rect x="-15" y="-80" width="30" height="20" rx="5" fill="#ff4d00"/><rect x="-10" y="-86" width="20" height="16" rx="3" fill="#0b0d10"/><circle cy="-86" r="5.5" fill="#1d3550" stroke="#8fb4d9" stroke-width="2"/>
-      <path d="M0 56v24" stroke="#0b0d10" stroke-width="5"/><circle cy="86" r="8" fill="#ff4d00" stroke="#0b0d10" stroke-width="2"/>
+      <rect x="-15" y="-80" width="30" height="20" rx="5" fill="#ff5a1f"/><rect x="-10" y="-86" width="20" height="16" rx="3" fill="#0b0d10"/><circle cy="-86" r="5.5" fill="#1d3550" stroke="#8fb4d9" stroke-width="2"/>
+      <path d="M0 56v24" stroke="#0b0d10" stroke-width="5"/><circle cy="86" r="8" fill="#ff5a1f" stroke="#0b0d10" stroke-width="2"/>
       <rect x="-27" y="-48" width="54" height="96" rx="7" fill="#262a31" stroke="#0b0d10" stroke-width="2"/>
-      <rect x="-27" y="-12" width="54" height="22" fill="#ff4d00"/><text y="5" text-anchor="middle" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15" fill="#0b0d10">6S</text>
+      <rect x="-27" y="-12" width="54" height="22" fill="#ff5a1f"/><text y="5" text-anchor="middle" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15" fill="#0b0d10">6S</text>
       <rect x="-36" y="22" width="72" height="9" rx="2" fill="#0b0d10"/><rect x="-36" y="-34" width="72" height="9" rx="2" fill="#0b0d10"/>
       <g fill="#2a2f37" stroke="#0b0d10" stroke-width="3">
         <circle cx="-88" cy="-78" r="20"/><circle cx="88" cy="-78" r="20"/><circle cx="-88" cy="78" r="20"/><circle cx="88" cy="78" r="20"/>
       </g>
       <g fill="url(#pd)"><circle cx="-88" cy="-78" r="66"/><circle cx="88" cy="-78" r="66"/><circle cx="-88" cy="78" r="66"/><circle cx="88" cy="78" r="66"/></g>
-      <g fill="#ff4d00" fill-opacity=".9">
+      <g fill="#ff5a1f" fill-opacity=".9">
         <g transform="translate(-88 -78)"><g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.12s" repeatCount="indefinite"/></g><circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/></g>
         <g transform="translate(88 -78)"><g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="0.12s" repeatCount="indefinite"/></g><circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/></g>
         <g transform="translate(-88 78)"><g><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="0.12s" repeatCount="indefinite"/></g><circle r="9" fill="#0b0d10"/><circle r="3.5" fill="#c9ced6"/></g>
@@ -160,16 +204,14 @@ main.wrap{padding-top:18px;padding-bottom:40px}
       </g>
     </g>
   </svg>
-  <div class="osd tl" aria-hidden="true"><span class="batt"><i></i><i></i><i></i><i></i></span> 16.4V</div>
-  <div class="osd tr" aria-hidden="true">LQ 100 · 250mW</div>
-  <div class="osd bl" aria-hidden="true">R1 5658</div>
-  <div class="osd br" aria-hidden="true"><span id="timer">00:00</span></div>
-  <div class="wrap head">
-    <div class="mark">
-      <h1>NEW <b>FPV</b> STUFF<svg class="logo-prop rot" viewBox="-70 -70 140 140" aria-hidden="true"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg></h1>
-      <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">Feed</a><a href="#about" id="nav-about">About</a></nav>
-    </div>
-    <p class="meta" id="meta"><span><svg class="loader rot" viewBox="-70 -70 140 140" aria-hidden="true"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg>Arming… loading the latest drops</span></p>
+  <div class="osd tl" aria-hidden="true"><span class="batt" id="osd-batt"><i></i><i></i><i></i><i></i><i></i></span><span id="osd-st">--/-- stores</span></div>
+  <div class="osd tr" aria-hidden="true">Upd <span id="ago">--</span></div>
+  <div class="osd bl" aria-hidden="true"><span id="osd-n">--- items</span></div>
+  <div class="osd br" aria-hidden="true"><span class="rec"></span><span id="timer">00:00</span></div>
+  <div class="head">
+    <h1><span class="w">NEW FPV</span><span class="w w2">STUFF<svg class="logo-prop rot" viewBox="-70 -70 140 140" aria-hidden="true"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg></span></h1>
+    <p class="status" id="meta"><svg class="loader rot" viewBox="-70 -70 140 140" aria-hidden="true"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg>Arming… loading the latest drops</p>
+    <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">Feed</a><a href="#about" id="nav-about">About</a></nav>
   </div>
 </header>
 
@@ -183,32 +225,30 @@ main.wrap{padding-top:18px;padding-bottom:40px}
       <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price ↑</option><option value="hi">Price ↓</option><option value="pwh" data-spec="pw">Power ↓</option><option value="pwl" data-spec="pw">Power ↑</option><option value="fqh" data-spec="fq">Frequency ↓</option><option value="fql" data-spec="fq">Frequency ↑</option></select>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Category"></div>
-    <div class="chips spec" id="bands" role="group" aria-label="Filter" hidden></div>
+    <div class="facets" id="bands" hidden></div>
   </div>
 </div>
 
 <section class="wrap" id="about" hidden>
-  <div class="props-rule" style="justify-content:flex-start;margin-top:20px" aria-hidden="true"><svg viewBox="-70 -70 140 140" class="rot"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140" class="rot r"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg></div>
   <h2>About NEW FPV STUFF</h2>
-  <p>One page with the newest FPV gear from FPV shops and manufacturers. Every morning (around 05–06 Oslo time) a robot visits every source below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate, and rebuilds this page.</p>
-  <p>Products are sorted newest first by their launch date on the source: the date the store published the product when the store tells us, otherwise the time the store uploaded the product picture. Only when neither is available is the day this site first spotted the product used ("Spotted" instead of "Launched" on the card). The default view shows the last 30 days; you can widen it to 3 months or all time, or narrow it to 7 days or 24 hours. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
+  <p>One page with the newest FPV gear from FPV shops and manufacturers. A robot visits every source below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate, and rebuilds this page.</p>
+  <p>Products are sorted newest first by their launch date on the source: the date the store published the product when the store tells us, otherwise the time the store uploaded the product picture. Only when neither is available is the day this site first spotted the product used ("Spotted" instead of "Launched" on the card). The default view shows the last 30 days; you can widen it to 3 months or all time, or narrow it to 7 days or 24 hours. When several stores sell the same product it is shown once (from Elefun when Elefun has it), marked with the number of stores, and the other stores are listed under "Also at". Frequency band, protocol and output power for VTX, VRX and radio gear are read from the product name and description, so treat them as a guide. NOK prices exclude shipping, VAT and customs.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
   <table><thead><tr><th>Source</th><th>Status</th><th>Products</th></tr></thead><tbody id="about-src"></tbody></table>
 </section>
 
 <main class="wrap" id="feed">
-  <p class="count" id="count"></p>
+  <p class="count" id="count" aria-live="polite"></p>
   <div class="grid" id="grid"></div>
   <div id="sentinel" aria-hidden="true" style="height:1px"></div>
   <button class="more" id="more" hidden>Show more</button>
 </main>
 
 <footer class="wrap ledger" id="ledger">
-  <div class="props-rule" aria-hidden="true"><svg viewBox="-70 -70 140 140"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140" style="transform:rotate(40deg)"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140" style="transform:rotate(80deg)"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg></div>
   <h3>Sources</h3>
   <ul class="src" id="src"></ul>
-  <p>The stores are checked every 10 minutes, and the page fetches the newest list every time you open it (and picks up new products while it stays open). Newest first. A product listed by several stores is shown once, marked with the number of stores, with the others under "Also at". Prices are converted to NOK with today's exchange rate (<span id="rates"></span>) and exclude shipping, VAT and customs. Grey dots are stores that couldn't be read on the latest run.</p>
+  <p>The page fetches the newest list every time you open it (and picks up new products while it stays open). Newest first. A product listed by several stores is shown once, marked with the number of stores, with the others under "Also at". Prices are converted to NOK with today's exchange rate (<span id="rates"></span>) and exclude shipping, VAT and customs. Grey dots are stores that couldn't be read on the latest run.</p>
 </footer>
 
 <button type="button" id="fresh" class="fresh" hidden></button>
@@ -246,12 +286,20 @@ function propInch(n){const t=n.toLowerCase();let v=null,m;
 const KVB=[[0,999,'<1000'],[1000,1499,'1000–1499'],[1500,1999,'1500–1999'],[2000,2999,'2000–2999'],[3000,4999,'3000–4999'],[5000,9999,'5000–9999'],[10000,99999,'10000+']];
 function kvOf(n){const out=new Set(),t=n.replace(/(\d{3,5})\s*\/\s*(?=\d{3,5}\s*kv)/gi,'$1kv/');for(const m of t.matchAll(/(\d{3,5})\s?kv/gi)){const k=+m[1];const b=KVB.find(x=>k>=x[0]&&k<=x[1]);if(b)out.add(b[2])}return [...out]}
 const ordIn=l=>l.startsWith('<')?0:parseFloat(l)||99;
-const bandF={label:'Band',get:o=>o.fb||[],name:k=>BAND[k]?.[0]||k,ord:k=>BAND[k]?.[1]||0};
-const FACETS={vtx:bandF,vrx:bandF,radio:bandF,rx:bandF,antenna:bandF,
- battery:{label:'Cells',get:o=>cellsOf(o.n).map(c=>c+'S'),name:k=>k,ord:k=>parseInt(k)},
- frame:{label:'Size',get:o=>frameInch(o.n),name:k=>k,ord:ordIn},
- prop:{label:'Size',get:o=>propInch(o.n),name:k=>k,ord:ordIn},
- motor:{label:'KV',get:o=>kvOf(o.n),name:k=>k,ord:k=>k.startsWith('<')?0:parseInt(k)}};
+const bandF={id:'band',label:'Band',get:o=>o.fb||[],name:k=>BAND[k]?.[0]||k,ord:k=>BAND[k]?.[1]||0};
+const PROTO=[['elrs',/\belrs\b|expresslrs|express ?lrs/],['crossfire',/crossfire|\bcrsf nano\b/],['frsky',/frsky|\baccst\b|\baccess\b|\barcher\b|\br9 ?(mm|mx|slim|mini)?\b|r-xsr|\bxm\+/]];
+const protoOf=o=>{const s=o.n.toLowerCase(),p=PROTO.find(x=>x[1].test(s));return p?p[0]:'other'};
+function rxBandOf(o){const f=o.fb||[],out=[];if(f.includes('2.4'))out.push('2.4');if(f.includes('900'))out.push('900');if(out.length)return out;
+  const s=o.n.toLowerCase();if(/2[.,]4 ?g/.test(s))return ['2.4'];if(/868|915|\b900 ?m/.test(s))return ['900'];
+  const p=protoOf(o);if(p==='crossfire')return ['900'];if(p==='frsky')return [/\br9/.test(s)?'900':'2.4'];if(/ghost|tracer/.test(s))return ['2.4'];return ['other']}
+const protoF={id:'proto',label:'Protocol',get:o=>[protoOf(o)],name:k=>({elrs:'ELRS',crossfire:'Crossfire',frsky:'FrSky',other:'Other'})[k]||k,ord:k=>({elrs:1,crossfire:2,frsky:3,other:9})[k]||8};
+const rxBandF={id:'band',label:'Band',get:rxBandOf,name:k=>({'2.4':'2.4 GHz','900':'868/915 MHz',other:'Other'})[k]||k,ord:k=>({'2.4':1,'900':2,other:9})[k]||8};
+const FACETS={vtx:[bandF],vrx:[bandF],radio:[bandF],rx:[protoF,rxBandF],antenna:[bandF],
+ battery:[{id:'cells',label:'Cells',get:o=>cellsOf(o.n).map(c=>c+'S'),name:k=>k,ord:k=>parseInt(k)}],
+ frame:[{id:'size',label:'Size',get:o=>frameInch(o.n),name:k=>k,ord:ordIn}],
+ prop:[{id:'size',label:'Size',get:o=>propInch(o.n),name:k=>k,ord:ordIn}],
+ motor:[{id:'kv',label:'KV',get:o=>kvOf(o.n),name:k=>k,ord:k=>k.startsWith('<')?0:parseInt(k)}]};
+const facetOk=(o,skip)=>(FACETS[cat]||[]).every(f=>f.id===skip||!sel[f.id]||f.get(o).includes(sel[f.id]));
 const BAND={'433':['433 MHz',433],'900':['868–915 MHz',900],'1.3':['1.0–1.4 GHz',1200],'1.6':['1.4–1.9 GHz',1650],'2.1':['1.9–2.3 GHz',2100],'2.4':['2.4 GHz',2450],'3.3':['3.0–3.5 GHz',3300],'3.8':['3.5–4.2 GHz',3850],'4.4':['4.2–4.7 GHz',4450],'4.9':['4.7–5.3 GHz',5000],'5.8':['5.8 GHz',5800],'6.2':['6.0–7.2 GHz',6400],'7.5':['7.2–8.0 GHz',7600],'8.5':['8.0–9.6 GHz',8800]};
 const fmtPw=mw=>mw>=1000?(+(mw/1000).toFixed(2))+' W':mw+' mW';
 const ICON={
@@ -284,7 +332,7 @@ function same(a,b){
   return i/(A.size+B.size-i)>=.6||(i===Math.min(A.size,B.size)&&i>=4);
 }
 const catOf=n=>{const s=n.toLowerCase(),h=s.split(/\s(?:for|w\/|with|til|compatible|kompatibel)\s/)[0];const a=CATS.find(c=>c[2].test(h))[0];return a!=='gear'?a:CATS.find(c=>c[2].test(s))[0]};
-let PEND_ST='',SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',band='',PAGE=60,SINCE='';let NOW=Date.now();const DAY=864e5;
+let PEND_ST='',SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',sel={},PAGE=60,SINCE='';let NOW=Date.now();const DAY=864e5;
 function build(d){
   d.sources.forEach(s=>SRC[s.k]=s);
   const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
@@ -311,20 +359,20 @@ function card(o){
   const s=SRC[o.s]||{name:o.s},ele=o.s==='elefun',u=esc(okUrl(o.u));
   const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]}</svg></div>`;
   const img=o.img?`<img src="${esc(okUrl(o.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const p=this.parentNode;this.remove();p&&(p.querySelector('.tile').hidden=false)">`:'';
-  const price=o.nok!=null?`<span class="price">${kr(o.nok)}</span>${o.c!=='NOK'?` <span class="orig">${esc(orig(o))}</span>`:''}`:`<span class="price none">See price</span>`;
+  const price=o.nok!=null?`<span class="price">${kr(o.nok)}</span>${o.c!=='NOK'?`<span class="orig">${esc(orig(o))}</span>`:''}`:`<span class="price none">See price</span>`;
   const also=o.also.length?`<div class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}${a.nok!=null?' · '+kr(a.nok):''}</a>`).join(' ')}</div>`:'';
   const multi=o.also.length?`<span class="multi" title="Sold by ${o.also.length+1} stores"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6l1-3h10l1 3M2 6h12v7H2zM6 13V9h4v4"/></svg>${o.also.length+1} stores</span>`:'';
   return `<article class="card"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${multi}${img}${glyph}</a><div class="body">
   <div class="top"><span class="store${ele?' ele':''}">${esc(s.name)}</span>${o.t0!=null&&NOW-o.t0<DAY?'<span class="new">New</span>':''}${o.t0!=null?`<span class="when" title="${o.tq==='seen'?'First seen by this site':o.tq==='image'?'Picture uploaded by the store':'Published by the store'}">${o.tq==='seen'?'Spotted':'Launched'} ${rel(o.t0)}</span>`:''}</div>
-  <h2><a href="${u}" target="_blank" rel="noopener">${esc(o.n)}</a></h2>${SPEC.has(o.c2)&&(o.fb||o.pw)?`<div class="specs">${(o.fb||[]).map(b=>`<b>${esc(BAND[b]?.[0]||b)}</b>`).join('')}${o.pw&&o.c2!=='vrx'?`<b>${esc(fmtPw(o.pw))}</b>`:''}</div>`:''}
-  <div class="foot"><div>${price}</div><a class="go" href="${u}" target="_blank" rel="noopener" aria-label="View ${esc(o.n)} at ${esc(s.name)}">View ↗</a></div>${also}</div></article>`;
+  <h2><a href="${u}" target="_blank" rel="noopener">${esc(o.n)}</a></h2>${SPEC.has(o.c2)&&(o.fb||o.pw||o.c2==='rx')?`<div class="specs">${o.c2==='rx'&&protoOf(o)!=='other'?`<b>${esc(protoF.name(protoOf(o)))}</b>`:''}${(o.fb||[]).map(b=>`<b>${esc(BAND[b]?.[0]||b)}</b>`).join('')}${o.pw&&o.c2!=='vrx'?`<b>${esc(fmtPw(o.pw))}</b>`:''}</div>`:''}
+  <div class="foot"><div>${price}</div><a class="go" href="${u}" target="_blank" rel="noopener" aria-label="View ${esc(o.n)} at ${esc(s.name)}">View<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a></div>${also}</div></article>`;
 }
 function inTime(o){const w=+$('when').value||30,cut=NOW-w*DAY;return o.t0!=null?o.t0>=cut:(w>=30&&Date.parse(SINCE+'T00:00:00')>=cut)}
 function rel(t){const d=Math.floor((NOW-t)/DAY);return d<=0?'today':d===1?'yesterday':d<30?d+' days ago':new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}
 function apply(reset=true){
   if(reset)BASE=ALL.filter(inTime);
   const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),st=$('store').value;
-  view=BASE.filter(o=>(!cat||o.c2===cat)&&(!band||!FACETS[cat]||FACETS[cat].get(o).includes(band))&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
+  view=BASE.filter(o=>(!cat||o.c2===cat)&&facetOk(o)&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
   const so=$('sort').value;
   if(!so)view.sort((a,b)=>(b.t0??-1)-(a.t0??-1)||a.i-b.i);
   else if(PWC.has(cat)&&(so==='pwh'||so==='pwl')){const d=so==='pwl'?1:-1;view.sort((a,b)=>(a.pw==null)-(b.pw==null)||d*((a.pw||0)-(b.pw||0)))}
@@ -335,23 +383,28 @@ function apply(reset=true){
   $('grid').insertAdjacentHTML('beforeend',next.map(card).join(''));
   if(!view.length){
     const older=st?ALL.filter(o=>(o.s===st||o.also.some(a=>a.s===st))&&(!cat||o.c2===cat)).length:0,nm=st?(SRC[st]?.name||st):'';
-    const act=[cat&&CATS.find(c=>c[0]===cat)?.[1],band&&('“'+band+'”'),q.length&&('search “'+q.join(' ')+'”')].filter(Boolean);
+    const act=[cat&&CATS.find(c=>c[0]===cat)?.[1],...(FACETS[cat]||[]).filter(f=>sel[f.id]).map(f=>'“'+f.name(sel[f.id])+'”'),q.length&&('search “'+q.join(' ')+'”')].filter(Boolean);
     $('grid').innerHTML=`<p class="empty">${older&&$('when').value!=='100000'?`${esc(nm)} has ${older} product${older===1?'':'s'} here, but none launched in this time window.<br><button type="button" class="more" id="widen">Show all ${older} from ${esc(nm)}</button>`:`Nothing matches${act.length?' with '+esc(act.join(' + ')):''}.`+(act.length?`<br><button type="button" class="more" id="clearf">Clear filters</button>`:'<br>Try a longer time window.')}</p>`;
-    $('clearf')?.addEventListener('click',()=>{cat='';band='';$('q').value='';chips();apply()});
+    $('clearf')?.addEventListener('click',()=>{cat='';sel={};$('q').value='';chips();apply()});
     $('widen')?.addEventListener('click',()=>{$('when').value='100000';chips();apply()});
   }
   $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
   $('more').hidden=shown>=view.length||'IntersectionObserver' in window;
-  try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,band,wh:$('when').value}))}catch(e){}
+  try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,sel,wh:$('when').value}))}catch(e){}
 }
 function bandChips(){
-  const el=$('bands'),F=FACETS[cat];el.hidden=!F;
+  const el=$('bands'),FS=FACETS[cat];el.hidden=!FS;
   document.querySelectorAll('#sort [data-spec]').forEach(o=>{const on=o.dataset.spec==='pw'?PWC.has(cat):FQC.has(cat);o.hidden=!on;o.disabled=!on});
-  const sel=$('sort').selectedOptions[0];if(sel&&sel.disabled)$('sort').value='';
-  if(!F){band='';return}
-  const n={},inCat=BASE.filter(o=>o.c2===cat);inCat.forEach(o=>F.get(o).forEach(b=>n[b]=(n[b]||0)+1));
-  const keys=Object.keys(n).sort((a,b)=>F.ord(a)-F.ord(b));if(band&&!n[band])band='';
-  el.innerHTML=`<span>${esc(F.label)}</span>`+[['','Any',inCat.length],...keys.map(k=>[k,F.name(k),n[k]])].map(([k,l,c])=>`<button type="button" data-b="${esc(k)}" aria-pressed="${k===band}">${esc(l)}<small>${c}</small></button>`).join('');
+  const sel0=$('sort').selectedOptions[0];if(sel0&&sel0.disabled)$('sort').value='';
+  if(!FS){sel={};el.innerHTML='';return}
+  Object.keys(sel).forEach(k=>{if(!FS.some(f=>f.id===k))delete sel[k]});
+  const inCat=BASE.filter(o=>o.c2===cat);
+  el.innerHTML=FS.map(F=>{
+    const pool=inCat.filter(o=>facetOk(o,F.id)),n={};pool.forEach(o=>F.get(o).forEach(b=>n[b]=(n[b]||0)+1));
+    if(sel[F.id]&&!n[sel[F.id]])delete sel[F.id];
+    const keys=Object.keys(n).sort((a,b)=>F.ord(a)-F.ord(b)),cur=sel[F.id]||'';
+    return `<div class="facet" role="group" aria-label="${esc(F.label)}"><span>${esc(F.label)}</span>`+[['','Any',pool.length],...keys.map(k=>[k,F.name(k),n[k]])].map(([k,l,c])=>`<button type="button" data-f="${esc(F.id)}" data-b="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}<small>${c}</small></button>`).join('')+'</div>';
+  }).join('');
 }
 function storeOpts(){
   const el=$('store'),cur=el.value||PEND_ST,n={};PEND_ST='';BASE.forEach(o=>{n[o.s]=(n[o.s]||0)+1;o.also.forEach(a=>n[a.s]=(n[a.s]||0)+1)});
@@ -360,13 +413,13 @@ function storeOpts(){
 }
 function chips(){if(cat&&!ALL.some(o=>o.c2===cat&&inTime(o)))cat='';
   BASE=ALL.filter(inTime);storeOpts();const st=$('store').value,pool=st?BASE.filter(o=>o.s===st||o.also.some(a=>a.s===st)):BASE;
-  const n={};pool.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);if(cat&&!n[cat]){cat='';band=''}
-  const list=[['','All',pool.length],...CATS.filter(c=>n[c[0]]).map(c=>[c[0],c[1],n[c[0]]])];
+  const n={};pool.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);if(cat&&!n[cat]){cat='';sel={}}
+  const list=[['','All',pool.length],...CATS.filter(c=>n[c[0]]).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'})).map(c=>[c[0],c[1],n[c[0]]])];
   bandChips();$('chips').innerHTML=list.map(([k,l,c])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}<small>${c}</small></button>`).join('');
   const on=$('chips').querySelector('[aria-pressed=true]');if(on&&cat)$('chips').scrollLeft=on.offsetLeft-$('chips').offsetLeft-16;
 }
-$('bands').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;band=b.dataset.b;bandChips();apply()});
-$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;band='';chips();apply();b.scrollIntoView({block:'nearest',inline:'center'})});
+$('bands').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;if(b.dataset.b)sel[f]=b.dataset.b;else delete sel[f];bandChips();apply()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;sel={};chips();apply();b.scrollIntoView({block:'nearest',inline:'center'})});
 let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
 $('store').addEventListener('change',()=>{chips();apply()});$('sort').addEventListener('change',()=>apply());$('when').addEventListener('change',()=>{chips();apply()});
 $('more').addEventListener('click',()=>apply(false));
@@ -377,6 +430,9 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector
 {const t0=Date.now(),el=$('timer');const tick=()=>{const s=Math.floor((Date.now()-t0)/1000);el.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};tick();setInterval(tick,1000)}
 function route(){const ab=location.hash==='#about';$('about').hidden=!ab;$('feed').hidden=ab;$('barwrap').hidden=ab;$('ledger').hidden=ab;$('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-feed').setAttribute('aria-current',ab?'false':'page');if(ab)window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const hz=$('horizon'),hero=$('hero');let raf=0;
+  const bank=()=>{raf=0;const h=hero.offsetHeight||1,p=Math.min(1,Math.max(0,scrollY/h));hz.style.setProperty('--bank',(-4+p*16).toFixed(2)+'deg');hz.style.setProperty('--pitch',(p*-90).toFixed(1)+'px')};
+  addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(bank)},{passive:true});bank()}
 let UPD=0,UPDS='',busy=false;
 function setUpd(d){
   const t=Date.parse(d.updatedUtc||'');UPD=!isNaN(t)?t:Date.parse(d.updated.replace(' ','T'));UPDS=d.updatedUtc||d.updated;
@@ -392,16 +448,18 @@ function show(d,first){
   ALL=build(d);
   const ok=d.sources.filter(s=>s.ok);
   const when=setUpd(d);
-  $('meta').innerHTML=`<span title="${esc(when)}">Updated <i id="ago">${esc(ago())}</i></span><span><i>${ALL.length}</i> products</span><span><i>${ok.length}</i> stores read</span><span>Checks stores every 10 min</span>`;
+  $('meta').textContent='';$('ago').textContent=ago();$('ago').parentNode.title='Updated '+when;
+  $('osd-st').textContent=`${ok.length}/${d.sources.length} stores`;$('osd-n').textContent=`${ALL.length} items`;
+  {const lit=Math.round(ok.length/Math.max(1,d.sources.length)*5);[...$('osd-batt').children].forEach((b,i)=>b.classList.toggle('on',i<lit))}
 
   $('src').innerHTML=d.sources.map(s=>`<li><span class="dot${s.ok?'':' off'}"></span><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok?` <small>${esc(s.count)}</small>`:''}</li>`).join('');
   if(d.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>d.rates[c]).map(c=>`1 ${c} = ${(+d.rates[c]).toFixed(2)} NOK`).join(', ')+(d.rateSource?' from '+d.rateSource:'');
-  if(first)try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.band)band=m.band;if(m.st&&ok.some(s=>s.k===m.st))PEND_ST=m.st}catch(e){}
+  if(first)try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.sel&&typeof m.sel==='object'&&!Array.isArray(m.sel))sel=m.sel;if(m.st&&ok.some(s=>s.k===m.st))PEND_ST=m.st}catch(e){}
   $('about-meta').textContent=`Last update: ${when}. ${ALL.length} products from ${ok.length} of ${d.sources.length} sources.`+(d.rates?` Exchange rates (${d.rateSource||''}): `+Object.entries(d.rates).filter(([c])=>c!=='NOK').map(([c,v])=>`1 ${c} = ${(+v).toFixed(2)} NOK`).join(', ')+'.':'');
   $('about-src').innerHTML=d.sources.map(s=>`<tr><td><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td class="${s.ok?'st-ok':'st-off'}">${s.ok?'Read':'Not readable'}</td><td>${s.ok?esc(s.count):'–'}</td></tr>`).join('');
   chips();apply();
 }
-getList().then(d=>show(d,true)).catch(err=>{$('meta').innerHTML='<span>Couldn’t load the product list right now. Reload the page to try again.</span>'});
+getList().then(d=>show(d,true)).catch(err=>{$('meta').textContent='Couldn’t load the product list right now. Reload the page to try again.'});
 // Look for a newer list while the page is open, and whenever it comes back to the screen.
 let PENDING=null,lastCheck=Date.now();
 function check(){
@@ -413,7 +471,7 @@ function check(){
     const top=scrollY<300&&!$('feed').hidden&&!$('q').value;
     if(!fresh&&!top){setUpd(d);$('ago').textContent=ago();return}
     if(top){PENDING=null;$('fresh').hidden=true;show(d,false);return}
-    PENDING=d;$('fresh').textContent=`↑ ${fresh} new product${fresh===1?'':'s'} – tap to show`;$('fresh').hidden=false;
+    PENDING=d;$('fresh').textContent=`${fresh} new product${fresh===1?'':'s'} – tap to show`;$('fresh').hidden=false;
   }).catch(()=>{}).finally(()=>{busy=false});
 }
 setInterval(check,2*6e4);
