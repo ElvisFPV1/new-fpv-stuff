@@ -117,6 +117,8 @@ main.wrap{padding-top:18px;padding-bottom:40px}
 .src a{color:var(--ink)}
 @media(max-width:600px){.row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none}.mark svg{width:42px;height:42px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.body{padding:10px}.card h2{font-size:14px}.price{font-size:15px}.go{height:34px;padding:0 10px}.foot{flex-direction:column;align-items:stretch}.go{justify-content:center}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.fresh{position:fixed;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:50;border:0;border-radius:999px;padding:10px 18px;font:600 15px/1.2 inherit;font-family:inherit;background:var(--ink);color:var(--bg,#fff);box-shadow:0 6px 24px rgba(0,0,0,.25);cursor:pointer;white-space:nowrap}
+.fresh[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -206,9 +208,10 @@ main.wrap{padding-top:18px;padding-bottom:40px}
   <div class="props-rule" aria-hidden="true"><svg viewBox="-70 -70 140 140"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140" style="transform:rotate(40deg)"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg><svg viewBox="-70 -70 140 140" style="transform:rotate(80deg)"><use href="#prop3" x="-70" y="-70" width="140" height="140"/></svg></div>
   <h3>Sources</h3>
   <ul class="src" id="src"></ul>
-  <p>Refreshed once a day. Newest first. A product listed by several stores is shown once, marked with the number of stores, with the others under "Also at". Prices are converted to NOK with today's exchange rate (<span id="rates"></span>) and exclude shipping, VAT and customs. Grey dots are stores that couldn't be read on the latest run.</p>
+  <p>The stores are checked every 10 minutes, and the page fetches the newest list every time you open it (and picks up new products while it stays open). Newest first. A product listed by several stores is shown once, marked with the number of stores, with the others under "Also at". Prices are converted to NOK with today's exchange rate (<span id="rates"></span>) and exclude shipping, VAT and customs. Grey dots are stores that couldn't be read on the latest run.</p>
 </footer>
 
+<button type="button" id="fresh" class="fresh" hidden></button>
 <script>
 {
 const CATS=[
@@ -281,7 +284,7 @@ function same(a,b){
   return i/(A.size+B.size-i)>=.6||(i===Math.min(A.size,B.size)&&i>=4);
 }
 const catOf=n=>{const s=n.toLowerCase(),h=s.split(/\s(?:for|w\/|with|til|compatible|kompatibel)\s/)[0];const a=CATS.find(c=>c[2].test(h))[0];return a!=='gear'?a:CATS.find(c=>c[2].test(s))[0]};
-let PEND_ST='',SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',band='',PAGE=60,SINCE='';const NOW=Date.now(),DAY=864e5;
+let PEND_ST='',SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',band='',PAGE=60,SINCE='';let NOW=Date.now();const DAY=864e5;
 function build(d){
   d.sources.forEach(s=>SRC[s.k]=s);
   const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
@@ -374,22 +377,49 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector
 {const t0=Date.now(),el=$('timer');const tick=()=>{const s=Math.floor((Date.now()-t0)/1000);el.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};tick();setInterval(tick,1000)}
 function route(){const ab=location.hash==='#about';$('about').hidden=!ab;$('feed').hidden=ab;$('barwrap').hidden=ab;$('ledger').hidden=ab;$('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-feed').setAttribute('aria-current',ab?'false':'page');if(ab)window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
-fetch('products.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+let UPD=0,UPDS='',busy=false;
+function setUpd(d){
+  const t=Date.parse(d.updatedUtc||'');UPD=!isNaN(t)?t:Date.parse(d.updated.replace(' ','T'));UPDS=d.updatedUtc||d.updated;
+  const dt=new Date(UPD);return isNaN(dt)?d.updated:dt.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', '+dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
+}
+function ago(){if(!UPD||isNaN(UPD))return '';const m=Math.max(0,Math.round((Date.now()-UPD)/6e4));return m<1?'just now':m<60?m+' min ago':m<1440?Math.floor(m/60)+' h '+(m%60)+' min ago':Math.floor(m/1440)+' days ago'}
+setInterval(()=>{const a=$('ago');if(a)a.textContent=ago()},30e3);
+function getList(){return fetch('products.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})}
+function show(d,first){
+  NOW=Date.now();
   d.sources.sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
   SOURCES=d.sources;
   ALL=build(d);
   const ok=d.sources.filter(s=>s.ok);
-  const dt=new Date(d.updated.replace(' ','T'));
-  const when=isNaN(dt)?d.updated:dt.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', '+dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
-  $('meta').innerHTML=`<span>Updated <i>${esc(when)}</i></span><span><i>${ALL.length}</i> products</span><span><i>${ok.length}</i> stores read</span><span>Newest first</span>`;
+  const when=setUpd(d);
+  $('meta').innerHTML=`<span title="${esc(when)}">Updated <i id="ago">${esc(ago())}</i></span><span><i>${ALL.length}</i> products</span><span><i>${ok.length}</i> stores read</span><span>Checks stores every 10 min</span>`;
 
   $('src').innerHTML=d.sources.map(s=>`<li><span class="dot${s.ok?'':' off'}"></span><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok?` <small>${esc(s.count)}</small>`:''}</li>`).join('');
   if(d.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>d.rates[c]).map(c=>`1 ${c} = ${(+d.rates[c]).toFixed(2)} NOK`).join(', ')+(d.rateSource?' from '+d.rateSource:'');
-  try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.band)band=m.band;if(m.st&&ok.some(s=>s.k===m.st))PEND_ST=m.st}catch(e){}
+  if(first)try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.band)band=m.band;if(m.st&&ok.some(s=>s.k===m.st))PEND_ST=m.st}catch(e){}
   $('about-meta').textContent=`Last update: ${when}. ${ALL.length} products from ${ok.length} of ${d.sources.length} sources.`+(d.rates?` Exchange rates (${d.rateSource||''}): `+Object.entries(d.rates).filter(([c])=>c!=='NOK').map(([c,v])=>`1 ${c} = ${(+v).toFixed(2)} NOK`).join(', ')+'.':'');
   $('about-src').innerHTML=d.sources.map(s=>`<tr><td><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td class="${s.ok?'st-ok':'st-off'}">${s.ok?'Read':'Not readable'}</td><td>${s.ok?esc(s.count):'–'}</td></tr>`).join('');
   chips();apply();
-}).catch(err=>{$('meta').innerHTML='<span>Couldn’t load the product list right now. Reload the page to try again.</span>'});
+}
+getList().then(d=>show(d,true)).catch(err=>{$('meta').innerHTML='<span>Couldn’t load the product list right now. Reload the page to try again.</span>'});
+// Look for a newer list while the page is open, and whenever it comes back to the screen.
+let PENDING=null,lastCheck=Date.now();
+function check(){
+  if(busy||document.hidden||!UPDS)return;busy=true;lastCheck=Date.now();
+  getList().then(d=>{
+    if((d.updatedUtc||d.updated)===UPDS)return;
+    const known=new Set(ALL.flatMap(o=>[o.u,...o.also.map(a=>a.u)]));
+    const fresh=d.items.filter(it=>!known.has(it.u)).length;
+    const top=scrollY<300&&!$('feed').hidden&&!$('q').value;
+    if(!fresh&&!top){setUpd(d);$('ago').textContent=ago();return}
+    if(top){PENDING=null;$('fresh').hidden=true;show(d,false);return}
+    PENDING=d;$('fresh').textContent=`↑ ${fresh} new product${fresh===1?'':'s'} – tap to show`;$('fresh').hidden=false;
+  }).catch(()=>{}).finally(()=>{busy=false});
+}
+setInterval(check,2*6e4);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastCheck>3e4)check()});
+addEventListener('pageshow',e=>{if(e.persisted)check()});
+$('fresh').addEventListener('click',()=>{if(!PENDING)return;const d=PENDING;PENDING=null;$('fresh').hidden=true;show(d,false);scrollTo({top:0,behavior:'smooth'})});
 }
 </script>
 </body>
