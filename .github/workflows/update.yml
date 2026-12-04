@@ -32,6 +32,12 @@ jobs:
       - run: pip install requests beautifulsoup4 lxml curl_cffi
       - name: Scrape all stores
         run: python scraper/scrape.py
+      - name: Put the new list on top of the latest main (avoids clashes with other runs)
+        run: |
+          cp docs/products.json "$RUNNER_TEMP/products.json"
+          git fetch --quiet origin main
+          git reset --quiet --hard origin/main
+          cp "$RUNNER_TEMP/products.json" docs/products.json
       - name: Keep the old file if nothing changed (hourly heartbeat)
         run: |
           python - <<'EOF'
@@ -58,5 +64,12 @@ jobs:
           git add docs/products.json
           git diff --cached --quiet && exit 0
           git commit -m "Product update $(date -u '+%F %H:%M') UTC"
-          git pull --rebase
-          git push
+          for i in 1 2 3; do
+            git push && exit 0
+            # Someone pushed meanwhile: keep our fresh list on top of theirs and try again.
+            git fetch --quiet origin main
+            git reset --quiet --soft origin/main
+            git checkout origin/main -- . ':!docs/products.json'
+            git commit -m "Product update $(date -u '+%F %H:%M') UTC" || exit 0
+          done
+          exit 1
