@@ -74,6 +74,7 @@ SOURCES = [
     ("inkas", "INKAS", "https://shop.inkas.ua/", "UAH", 20, "auto"),
     ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 60, "woo"),
     ("truerc", "TrueRC", "https://truerc.com/shop-c2", "USD", 40, "prestashop"),
+    ("s603700", "603700", "https://www.603700fpv.com.ua/catalog", "UAH", 40, "wix603700"),
 ]
 # sources that feed another source's listing (shown as one store)
 ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
@@ -584,8 +585,37 @@ def dji(src):
     return _uniq(out, lim)
 
 
+def wix603700(src):
+    """603700 (Wix site, Ukrainian maker): product repeater on /catalog and on each category page.
+    Only the first items of a page are in the server HTML, so every category page is read too."""
+    key, name, url, cur, lim, _ = src
+    base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    first = get(url)
+    pages, out = [first], []
+    cats = re.findall(r'href="(%s/catalog/[a-z0-9\-]+)"' % re.escape(base), first)
+    for c in dict.fromkeys(cats):
+        if "discontinued" in c:
+            continue
+        try:
+            pages.append(get(c, tries=2))
+        except Exception:
+            pass
+    for raw in pages:
+        soup = BeautifulSoup(raw, "lxml")
+        for li in soup.select(".wixui-repeater [role=listitem]"):
+            a = li.select_one("h2 a[href]")
+            if not a:
+                continue
+            txt = li.get_text(" ")
+            m = re.search(r"(?<![\d.,])(\d{1,3}(?:[\s  ]\d{3})*)\s*грн", txt)
+            out.append(item(a.get_text().replace("\u2060", ""), urljoin(base, a["href"]),
+                            parse_amount(m.group(1), cur) if m else None, cur, img_of(li.select_one("img"), base)))
+    return _uniq(out, lim)
+
+
 STRATS = {"auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
-          "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji}
+          "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji,
+          "wix603700": wix603700}
 
 
 def run(src):
