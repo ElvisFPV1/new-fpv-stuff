@@ -525,8 +525,12 @@ def prestashop(src):
     page = url + ("&" if "?" in url else "?") + "order=product.date_add.desc"
     raw = get(page)
     soup = BeautifulSoup(raw, "lxml")
+    cards = soup.select(".js-product-miniature")
+    if not cards:  # lxml can give up on very deep markup; the stdlib parser is more forgiving
+        soup = BeautifulSoup(raw, "html.parser")
+        cards = soup.select(".js-product-miniature")
     out = []
-    for c in soup.select(".js-product-miniature"):
+    for c in cards:
         a = c.select_one(".product-name a") or c.select_one(".product-title a") or c.select_one("a[href]")
         if not a:
             continue
@@ -538,7 +542,9 @@ def prestashop(src):
             return html(src)
         except Exception:
             t = clean(soup.title.get_text()) if soup.title else ""
-            raise RuntimeError(f"no product cards (page {len(raw)} bytes, title '{t[:60]}')")
+            head = clean(re.sub(r"<[^>]+>", " ", raw[:3000]))[:80]
+            raise RuntimeError(f"no product cards (page {len(raw)} bytes, miniature x{raw.count('js-product-miniature')}, "
+                               f"title '{t[:40]}', start '{head}')")
     return _uniq(out, lim)
 
 
