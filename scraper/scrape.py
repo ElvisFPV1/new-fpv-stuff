@@ -8,7 +8,7 @@ Runs in GitHub Actions once a day; can also be run locally:
     python scraper/scrape.py
 """
 import csv, io, json, os, re, sys, time, datetime, traceback
-from urllib.parse import urljoin, urlparse, quote_plus
+from urllib.parse import urljoin, urlparse, quote_plus, unquote
 from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
@@ -76,65 +76,53 @@ SOURCES = [
     ("truerc", "TrueRC", "https://truerc.com/shop-c2", "USD", 40, "prestashop"),
     ("s603700", "603700", "https://www.603700fpv.com.ua/catalog", "UAH", 40, "wix603700"),
     # Ukrainian makers and shops (added 6 Dec 2026): platform auto-detected, one quick try each
-    ("artefactoria", "АРТЕФАКТОРІЯ", "https://artefactoria.notion.site", "UAH", 30, "ua_auto"),
     ("aspiryn", "Аспірин", "https://aspiryn.com.ua", "UAH", 30, "ua_auto"),
     ("babai", "БАБАЙ", "https://babai.com.ua", "UAH", 30, "ua_auto"),
-    ("electron", "Електрон", "https://epp.electron.ua", "UAH", 30, "ua_auto"),
-    ("itlspectrum", "ІТЛ Спектрум", "https://itl-spectrum.com", "UAH", 30, "ua_auto"),
-    ("koyash", "Кояш", "https://koyash.com.ua", "UAH", 30, "ua_auto"),
-    ("magura", "МАГУРА", "https://magura.in.ua", "UAH", 30, "ua_auto"),
-    ("riy", "РІЙ", "https://tmriy.tilda.ws", "UAH", 30, "ua_auto"),
-    ("ovatech", "ТОВ ОВА ТЕХ", "https://ova-tech.com", "UAH", 30, "ua_auto"),
-    ("dronebud", "ЧДБ", "https://dronebud.pro", "UAH", 30, "ua_auto"),
-    ("aeronetix", "Aeronetix", "https://aeronetix.net/ua", "UAH", 30, "ua_auto"),
+    ("itlspectrum", "ІТЛ Спектрум", "https://itl-spectrum.com/", "UAH", 30, "html"),
+    ("ovatech", "ТОВ ОВА ТЕХ", "https://ova-tech.com/", "UAH", 30, "html"),
+    ("dronebud", "ЧДБ", "https://dronebud.pro/shop/cat/virobi-cherkasidronbud", "UAH", 30, "weblium"),
+    ("aeronetix", "Aeronetix", "https://aeronetix.net/ua/product_list?sort=-date_created", "UAH", 30, "html"),
     ("air3f", "AIR3F", "https://air3f.com.ua", "UAH", 30, "ua_auto"),
     ("ariadna", "Ariadna", "https://bavovna.team", "UAH", 30, "ua_auto"),
     ("bloomtech", "Bloomtech", "https://bloomtech.com.ua", "UAH", 30, "ua_auto"),
-    ("bluebird", "BlueBird", "https://blue-bird.tech", "UAH", 30, "ua_auto"),
+    ("bluebird", "BlueBird", "https://www.blue-bird.tech/category/produkcziya/", "UAH", 30, "html"),
     ("boxsystem", "Box System", "https://box-system.com.ua", "UAH", 30, "ua_auto"),
     ("bravetech", "Brave technics", "https://bravetechnics.market/ua", "UAH", 30, "ua_auto"),
-    ("carrier", "Carrier Electronics", "https://carrier.in.ua", "UAH", 30, "ua_auto"),
-    ("coalas", "COALAS systems", "https://coalas.tech", "UAH", 30, "ua_auto"),
+    ("carrier", "Carrier Electronics", "https://carrier.in.ua/shop", "UAH", 30, "weblium"),
+    ("coalas", "COALAS systems", "https://coalas.tech/shop/", "UAH", 30, "woo"),
     ("contradrone", "Contra-drone", "https://contra-drone.com.ua", "UAH", 30, "ua_auto"),
-    ("dvision", "D·Vision", "https://dvision.com.ua", "UAH", 30, "ua_auto"),
-    ("dec1", "DEC1", "https://vtx.dec1rnd.com", "UAH", 30, "ua_auto"),
+    ("dec1", "DEC1", "https://spot.dec1rnd.com/", "UAH", 30, "html"),
     ("difly", "DiFly", "https://difly.net/ua", "UAH", 30, "ua_auto"),
     ("droneframes", "DRONE FRAMES", "https://drone-frames.com.ua", "UAH", 30, "ua_auto"),
-    ("duliia", "Duliia", "https://duliia.com.ua", "UAH", 30, "ua_auto"),
-    ("fiberform", "FiberForm", "https://fiberform.com.ua", "UAH", 30, "ua_auto"),
+    ("fiberform", "FiberForm", "https://www.fiberform.com.ua/products-and-services/", "UAH", 30, "html"),
     ("flytex", "Flytex", "https://flytex.pro", "UAH", 30, "ua_auto"),
     ("ftsystems", "FT", "https://ft.systems", "UAH", 30, "ua_auto"),
     ("inlab", "Intelligent Lab", "https://inlab.kyiv.ua", "UAH", 30, "ua_auto"),
     ("ismcomp", "ISM Components", "https://ismcomponents.com", "UAH", 30, "ua_auto"),
     ("karadag", "KARA DAG", "https://karadagtech.com", "UAH", 30, "ua_auto"),
-    ("karma", "Karma Flights", "https://karma.flights/ua", "UAH", 30, "ua_auto"),
     ("kiwi", "Kiwi", "https://kiwidrone.com.ua", "UAH", 30, "ua_auto"),
-    ("kseonics", "Kseonics Technology", "https://kseonics-smart.com.ua/ua", "UAH", 30, "ua_auto"),
-    ("leadertech", "LEADER Tech", "https://leadertech.pro", "UAH", 30, "ua_auto"),
-    ("metalwings", "Metal Wings", "https://metal-wings.com", "UAH", 30, "ua_auto"),
+    ("kseonics", "Kseonics Technology", "https://kseonics-smart.com.ua/ua/product_list?sort=-date_created", "UAH", 30, "html"),
+    ("metalwings", "Metal Wings", "https://metal-wings.com/ua/product_list?sort=-date_created", "UAH", 30, "html"),
     ("motorg", "motor-g", "https://motor-g.com", "UAH", 30, "ua_auto"),
-    ("oddsystems", "Odd Systems", "https://oddsystems.io", "UAH", 30, "ua_auto"),
     ("odv", "ODV", "https://odv.com.ua", "UAH", 30, "ua_auto"),
     ("propua", "PROP UA", "https://prom.ua/ua/c3954652-prop.html", "UAH", 30, "ua_auto"),
     ("radion", "Radion", "https://radion.com.ua", "UAH", 30, "ua_auto"),
-    ("realgold", "Realgold", "https://realgold.tech", "UAH", 30, "ua_auto"),
     ("scream", "Scream Industries", "https://scream-industries.com", "UAH", 30, "ua_auto"),
     ("seekuav", "Seek UAV", "https://seekuav.com", "UAH", 30, "ua_auto"),
     ("sezam", "Sezam video", "https://sezam.video", "UAH", 30, "ua_auto"),
     ("skypulse", "SkyPulse", "https://skypulse.ua", "UAH", 30, "ua_auto"),
-    ("stingbee", "Stingbee", "https://stingbee.com.ua", "UAH", 30, "ua_auto"),
+    ("stingbee", "Stingbee", "https://stingbee.com.ua/stingbee-products?sort=p.date_added&order=DESC&limit=100", "UAH", 30, "html"),
     ("udc", "UDC", "https://udc.net.ua", "UAH", 30, "ua_auto"),
-    ("victory", "Victory solutions", "https://victory-solutions.com.ua", "UAH", 30, "ua_auto"),
+    ("victory", "Victory solutions", "https://victory-solutions.com.ua/products", "UAH", 30, "html"),
     ("vidik", "VIDIK", "https://micro-wave.com.ua/products/vidik", "UAH", 30, "ua_auto"),
     ("vyriy", "VYRIY", "https://vyriy.com", "UAH", 30, "ua_auto"),
-    ("wonderdev", "WonderDevTech", "https://wonderdevtech.vn.ua", "UAH", 30, "ua_auto"),
     ("xrush4", "XRush4", "https://xrush4.tech", "UAH", 30, "ua_auto"),
 ]
 # sources that feed another source's listing (shown as one store)
 ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
 
 # Ukrainian sources: the site has a button to show or hide them
-UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "artefactoria", "aspiryn", "babai", "electron", "itlspectrum", "koyash", "magura", "riy", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "boxsystem", "bravetech", "carrier", "coalas", "contradrone", "dvision", "dec1", "difly", "droneframes", "duliia", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "karma", "kiwi", "kseonics", "leadertech", "metalwings", "motorg", "oddsystems", "odv", "propua", "radion", "realgold", "scream", "seekuav", "sezam", "skypulse", "stingbee", "udc", "victory", "vidik", "vyriy", "wonderdev", "xrush4"}
+UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "aspiryn", "babai", "itlspectrum", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "boxsystem", "bravetech", "carrier", "coalas", "contradrone", "dec1", "difly", "droneframes", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "kiwi", "kseonics", "metalwings", "motorg", "odv", "propua", "radion", "scream", "seekuav", "sezam", "skypulse", "stingbee", "udc", "victory", "vidik", "vyriy", "xrush4"}
 
 FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4}
 
@@ -293,7 +281,8 @@ def woo(src):
     out = []
     for p in j[:lim]:
         pr = p.get("prices") or {}
-        mu = int(pr.get("currency_minor_unit") or 2)
+        mu = pr.get("currency_minor_unit")
+        mu = 2 if mu in (None, "") else int(mu)  # UAH shops often use 0 decimals
         val = pr.get("price")
         price = float(val) / (10 ** mu) if val not in (None, "") else None
         c = pr.get("currency_code") or cur
@@ -341,7 +330,7 @@ def jsonld_products(soup, base, cur):
     return out
 
 
-BAD_HREF = re.compile(r"(cart|login|account|wishlist|compare|javascript:|mailto:|#|/blogs?/|/pages?/|/search|facebook|instagram|youtube)", re.I)
+BAD_HREF = re.compile(r"(cdn-cgi|cart|login|account|wishlist|compare|javascript:|mailto:|#|/blogs?/|/pages?/|/search|facebook|instagram|youtube)", re.I)
 
 
 def html_cards(soup, base, cur, lim):
@@ -397,7 +386,12 @@ def html_cards(soup, base, cur, lim):
 
 
 FPV_BRANDS = re.compile(r"\b(betafpv|iflight|geprc|happymodel|radiomaster|emax|foxeer|caddx|runcam|speedybee|flywoo|t-?motor|tbs|walksnail|hdzero|jumper|skyzone|fat ?shark|gemfan|hqprop|axisflying|diatone|rcinpower|sequre|holybro|matek|darwinfpv|hglrc|flycolor|brotherhobby|xing|tattu|cnhl|gnb|dji o[34]|avata|orqa|rushfpv|truerc|lumenier|eachine|xf c-|rate o4|ratel|zeus)\b", re.I)
-LINK_PATTERNS = {"banggood": r"-p-\d+\.html", "aliexpress": r"/item/\d+\.html"}
+LINK_PATTERNS = {"banggood": r"-p-\d+\.html", "aliexpress": r"/item/\d+\.html",
+                 # Ukrainian makers without a regular shop: their product page links
+                 "ovatech": r"/(?:fpv_|grab|remote_)[a-z0-9_]+/?$", "bluebird": r"blue-bird\.tech/produkcziya/[^/]+/?$",
+                 "itlspectrum": r"/project/[^/?#]+$", "victory": r"/products/\d+$", "dec1": r"/(?:vtx|vrx)d1[^/]*/?$",
+                 "fiberform": r"fiberform\.com\.ua/(?:plate|carbon|square|[^/]*(?:frame|tube|stand|%D1%80%D0%B0%D0%BC|рама|трубк|стійк))[^/]*/?$",
+                 "metalwings": r"/p\d+-[^/]+\.html", "aeronetix": r"/p\d+-[^/]+\.html", "kseonics": r"/p\d+-[^/]+\.html"}
 
 
 def link_cards(soup, base, cur, lim, pattern):
@@ -695,9 +689,43 @@ def ua_auto(src):
     raise RuntimeError("; ".join(errs)[:280])
 
 
+def weblium(src):
+    """Weblium sites (ЧДБ, Carrier): the shop page carries every product as JSON in the HTML."""
+    key, name, url, cur, lim, _ = src
+    base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    t = get(url)
+    found, dec = {}, json.JSONDecoder()
+    for mv in re.finditer(r'"variant"\s*:\s*\{', t):
+        depth, i = 0, mv.start()
+        while i >= 0:  # walk back to the "{" that opens this product object
+            ch = t[i]
+            if ch == "}":
+                depth += 1
+            elif ch == "{":
+                if depth == 0:
+                    break
+                depth -= 1
+            i -= 1
+        try:
+            o, _end = dec.raw_decode(t, i)
+        except Exception:
+            continue
+        if not (isinstance(o, dict) and o.get("slug") and o.get("name") and isinstance(o.get("variant"), dict)):
+            continue
+        pv = o.get("preview") or {}
+        img = pv.get("image_url") or pv.get("url") or ""
+        if img.startswith("//"):
+            img = "https:" + img
+        amt = o["variant"].get("amount")
+        it = item(o["name"], f"{base}/shop/{o['slug']}", amt / 100 if amt else None, cur, img, o.get("created_at"))
+        found.setdefault(o["slug"], it)
+    out = sorted(found.values(), key=lambda r: r["d"] or "", reverse=True)
+    return _uniq(out, lim)
+
+
 STRATS = {"auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
           "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji,
-          "wix603700": wix603700, "ua_auto": ua_auto}
+          "wix603700": wix603700, "ua_auto": ua_auto, "weblium": weblium}
 
 
 def run(src):
@@ -865,6 +893,18 @@ def tidy_name(r, skey, names):
                 slug = slug.replace(a, b)
             n = re.sub(r"\s+", " ", slug).strip()
     n = re.sub(r"^(?:\d\s+){2,}", "", n)  # rating/badge digits glued in front (FPVUA)
+    # button / label text glued to names on Ukrainian sites
+    n = re.sub(r"^\s*(?:\+\s+|(?:Детальніше|Докладніше|Подробнее|Детальнее|Купити|More|Details)\s*:?\s*)", "", n, flags=re.I)
+    n = re.sub(r"\s*(?:Артикул|Код товару|SKU)\s*:.*$", "", n, flags=re.I)
+    n = re.sub(r"\s+\d[\d\s]*[.,]\d{2}\s*(?:грн\.?|₴)?$", "", n)  # price glued to the end
+    if not n.strip() or re.fullmatch(r"(?:Детальніше|Докладніше|Подробнее|Купити|More|Details)\W*", n.strip(), re.I):
+        slug = re.sub(r"\.html?$", "", r["u"].rstrip("/").rsplit("/", 1)[-1])
+        if slug and not slug.isdigit():
+            n = re.sub(r"[-_]+", " ", unquote(slug)).strip().title()
+    words = n.split()
+    half = len(words) // 2
+    if half >= 2 and " ".join(words[:half]).lower() in " ".join(words[half:]).lower():  # name printed twice
+        n = " ".join(words[half:]) if len(" ".join(words[half:])) >= len(" ".join(words[:half])) else " ".join(words[:half])
     return n.strip()
 
 
@@ -875,6 +915,8 @@ FLASHARMY_KEEP = re.compile(r"drone|дрон|fpv|detector|детектор|chuik
 def junk(r, skey, names):
     n = r["n"]
     if JUNK.search(n) or n.strip().lower() == names.get(skey, "").lower():
+        return True
+    if len(n.strip()) < 3 or re.match(r"(технічні|технические|характеристики|детальніше|докладніше|подробнее)\b", n.strip(), re.I):
         return True
     if r.get("pr") is None and len(n.split()) <= 2 and not re.search(r"\d", n):  # category tiles
         return True
