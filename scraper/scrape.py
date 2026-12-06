@@ -47,13 +47,11 @@ SOURCES = [
     ("betafpv", "BETAFPV", "https://betafpv.com/collections/new-arrivals", "USD", 40, "shopify"),
     ("iflight", "iFlight", "https://shop.iflight.com/index.php?route=product/category&path=33&limit=100", "USD", 40, "html"),
     ("iflight_home", "iFlight", "https://shop.iflight.com/", "USD", 30, "iflight_home"),
-    ("geprc", "GEPRC", "https://geprc.com/shop/?orderby=date", "USD", 30, "woo"),
     ("phaser", "Phaser FPV", "https://phaserfpv.com.au/collections/new-fpv-products", "AUD", 40, "shopify"),
     # manufacturers and more shops: platform auto-detected, newest products first
     ("tbs", "Team BlackSheep", "https://www.team-blacksheep.com/", "USD", 20, "auto"),
     ("rushfpv", "RUSHFPV", "https://rushfpv.net/", "USD", 20, "auto"),
     ("foxeer", "Foxeer", "https://www.foxeer.com/new-arrival-t-57", "USD", 20, "html"),
-    ("akktek", "AKK", "https://www.akktek.com/products.html", "USD", 20, "magento"),
     ("hglrc", "HGLRC", "https://www.hglrc.com/", "USD", 20, "auto"),
     ("speedybee", "SpeedyBee", "https://www.speedybee.com/", "USD", 20, "auto"),
     ("darwinfpv", "DarwinFPV", "https://www.darwinfpv.com/", "USD", 20, "auto"),
@@ -88,7 +86,6 @@ SOURCES = [
     ("bluebird", "BlueBird", "https://www.blue-bird.tech/category/produkcziya/", "UAH", 30, "html"),
     ("bravetech", "Brave technics", "https://bravetechnics.market/ua", "UAH", 30, "ua_auto"),
     ("carrier", "Carrier Electronics", "https://carrier.in.ua/shop", "UAH", 30, "weblium"),
-    ("coalas", "COALAS systems", "https://coalas.tech/shop/", "UAH", 30, "woo"),
     ("contradrone", "Contra-drone", "https://contra-drone.com.ua", "UAH", 30, "ua_auto"),
     ("dec1", "DEC1", "https://spot.dec1rnd.com/", "UAH", 30, "html"),
     ("difly", "DiFly", "https://difly.net/ua", "UAH", 30, "ua_auto"),
@@ -120,7 +117,7 @@ SOURCES = [
 ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
 
 # Ukrainian sources: the site has a button to show or hide them
-UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "aspiryn", "babai", "itlspectrum", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "bravetech", "carrier", "coalas", "contradrone", "dec1", "difly", "droneframes", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "kiwi", "kseonics", "metalwings", "motorg", "odv", "propua", "radion", "scream", "seekuav", "sezam", "stingbee", "udc", "victory", "vidik", "vyriy", "xrush4"}
+UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "aspiryn", "babai", "itlspectrum", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "bravetech", "carrier", "contradrone", "dec1", "difly", "droneframes", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "kiwi", "kseonics", "metalwings", "motorg", "odv", "propua", "radion", "scream", "seekuav", "sezam", "stingbee", "udc", "victory", "vidik", "vyriy", "xrush4"}
 
 FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4}
 
@@ -924,6 +921,82 @@ def junk(r, skey, names):
     return False
 
 
+# ---------------------------------------------------------------- English names
+CYR = re.compile(r"[А-Яа-яЇїІіЄєҐґЁё]")
+TR_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "translations.json")
+NO_WORDS = {"mottaker": "receiver", "sender": "transmitter", "kabel": "cable", "ladekabel": "charging cable",
+            "lader": "charger", "batteri": "battery", "kanaler": "channels", "kanal": "channel", "stk": "pcs",
+            "sett": "set", "med": "with", "uten": "without", "svart": "black", "hvit": "white", "rød": "red",
+            "grå": "grey", "blå": "blue", "grønn": "green", "gul": "yellow", "veske": "bag", "koffert": "case",
+            "antenne": "antenna", "briller": "goggles", "skjerm": "screen", "ramme": "frame", "reservedeler": "spare parts",
+            "propeller": "propellers", "deksel": "cover", "holder": "holder", "fjernkontroll": "remote controller"}
+
+
+def norwegian_to_english(n):
+    def sub(m):
+        w = m.group(0); e = NO_WORDS.get(w.lower())
+        if not e:
+            return w
+        return e[0].upper() + e[1:] if w[0].isupper() else e
+    n = re.sub(r"(?<=\d)stk\b", " pcs", n)
+    return re.sub(r"[A-Za-zÆØÅæøå]+", sub, n)
+
+
+def machine_translate(text):
+    """MyMemory free API (no key, no account). Returns None when it can't give a clean answer."""
+    src = "ru" if re.search(r"[ыэъЫЭЪёЁ]", text) else "uk"
+    try:
+        j = get("https://api.mymemory.translated.net/get?langpair=%s|en&q=%s" % (src, quote_plus(text[:450])),
+                want_json=True, tries=1, timeout=12)
+    except Exception:
+        return None
+    t = clean(((j or {}).get("responseData") or {}).get("translatedText") or "")
+    if str(j.get("responseStatus")) != "200" or not t or "MYMEMORY" in t.upper() or "QUERY LENGTH" in t.upper():
+        return None
+    if len(CYR.findall(t)) > len(CYR.findall(text)) / 3:  # mostly untranslated
+        return None
+    return t.replace("&quot;", '"').replace("&#39;", "'").replace("&amp;", "&")
+
+
+def english_names(items, prev, limit=150):
+    """Product names on the page are English: our own list first, then earlier runs, then MyMemory for new names.
+    The original name is kept in "n0" (search uses both); the link still goes to the store's own page."""
+    try:
+        manual = json.load(open(TR_FILE, encoding="utf-8"))
+    except Exception:
+        manual = {}
+    cache = {}
+    for it in prev.values():
+        if it.get("n0") and it.get("n") and not CYR.search(it["n"]):
+            cache[it["n0"]] = it["n"]
+    todo = []
+    for r in items:
+        orig = r["n"]
+        if r["s"] == "elefun":
+            en = norwegian_to_english(orig)
+            if en != orig:
+                r["n0"], r["n"] = orig, en
+            continue
+        if not CYR.search(orig):
+            continue
+        en = manual.get(orig) or cache.get(orig)
+        if en:
+            r["n0"], r["n"] = orig, en
+        else:
+            todo.append(r)
+    names = list(dict.fromkeys(r["n"] for r in todo))[:limit]
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        got = dict(zip(names, ex.map(machine_translate, names)))
+    done = 0
+    for r in todo:
+        en = got.get(r["n"])
+        if en:
+            r["n0"], r["n"] = r["n"], en
+            done += 1
+    left = sum(1 for r in items if CYR.search(r["n"]))
+    print(f"English names: {done} machine-translated this run, {left} still in the original language")
+
+
 def main():
     only = set(sys.argv[1:])
     rates, rate_src = rates_nok()
@@ -949,7 +1022,8 @@ def main():
         skey = ALIAS.get(key, key)
         print(f"{key:14s} {len(res):4d} items  {dt:5.1f}s  {err or ''}")
         report.append({"k": key, "name": names[key], "url": dict((s[0], s[2]) for s in SOURCES)[key],
-                       "ok": bool(res), "count": len(res), "error": err, **({"ua": True} if key in UA_KEYS else {})})
+                       "ok": bool(res), "count": len(res), "error": err, "region": "ua" if key in UA_KEYS else "no" if key == "elefun" else "other",
+                       **({"ua": True} if key in UA_KEYS else {})})
         for r in res:
             if not r["u"] or not r["n"]:
                 continue
@@ -969,6 +1043,7 @@ def main():
             continue
         seen.add(r["u"]); uniq.append(r)
     add_launch_dates(uniq, prev)
+    english_names(uniq, prev)
     data = {
         "since": since,
         "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
