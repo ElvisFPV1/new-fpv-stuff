@@ -524,6 +524,11 @@ def prestashop(src):
     key, name, url, cur, lim, _ = src
     page = url + ("&" if "?" in url else "?") + "order=product.date_add.desc"
     raw = get(page)
+    if raw.lstrip().startswith("{"):  # PrestaShop answers JSON when the Accept header allows it
+        try:
+            raw = json.loads(raw).get("rendered_products") or raw
+        except Exception:
+            pass
     soup = BeautifulSoup(raw, "lxml")
     cards = soup.select(".js-product-miniature")
     if not cards:  # lxml can give up on very deep markup; the stdlib parser is more forgiving
