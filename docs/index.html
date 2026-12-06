@@ -47,11 +47,18 @@ h1{margin:0;font:400 clamp(38px,8.4vw,92px)/.95 var(--pix);letter-spacing:-.01em
 .search input{width:100%;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:16px Archivo,sans-serif;padding:0 12px 0 38px}
 .search svg{position:absolute;left:12px;top:13px;width:18px;height:18px;stroke:var(--mute);pointer-events:none}
 select{height:44px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:15px Archivo,sans-serif;padding:0 8px;max-width:42vw;cursor:pointer}
-.uabtn{height:44px;flex:none;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--mute);font:15px Archivo,sans-serif;padding:0 10px;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
-.uabtn i{width:14px;height:10px;flex:none;background:linear-gradient(#2b6fd6 50%,#f2c230 50%);border-radius:1px;opacity:.35}
-.uabtn[aria-pressed=true]{color:var(--ink)}.uabtn[aria-pressed=true] i{opacity:1}
-.uabtn[aria-pressed=false] span{text-decoration:line-through}
-.uabtn .s{display:none}
+.region{position:relative;flex:none}
+.region summary{list-style:none;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:15px Archivo,sans-serif;padding:0 28px 0 10px;cursor:pointer;white-space:nowrap;display:flex;align-items:center;position:relative;user-select:none}
+.region summary::-webkit-details-marker{display:none}
+.region summary::after{content:"";position:absolute;right:11px;top:18px;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+.region[open] summary::after{top:21px;transform:rotate(-135deg)}
+.regmenu{position:absolute;right:0;top:48px;z-index:30;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 0;min-width:190px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.regmenu label{display:flex;align-items:center;gap:10px;padding:0 14px;min-height:42px;font:15px Archivo,sans-serif;color:var(--ink);cursor:pointer}
+.regmenu label:hover{background:var(--field)}
+.regmenu input{width:18px;height:18px;margin:0;accent-color:var(--acc)}
+.regmenu small{margin-left:auto;color:var(--mute);font-size:12px;font-variant-numeric:tabular-nums}
+.regmenu hr{border:0;border-top:1px solid var(--line);margin:4px 0}
+.region summary .s{display:none}
 .chips,.facet{display:flex;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar,.facet::-webkit-scrollbar{display:none}
 .chips{margin-top:6px;gap:0}
@@ -118,7 +125,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 
 @media(max-width:600px){
   .mast{grid-template-columns:1fr}.nav{order:-1;justify-self:end;margin:-14px -10px -8px 0;padding-top:0}
-  .row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none;font-size:14px}.uabtn{font-size:14px;padding:0 8px;gap:5px}.uabtn .l{display:none}.uabtn .s{display:inline}
+  .row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none;font-size:14px}.region summary{font-size:14px;padding:0 24px 0 8px}.region summary::after{right:9px}.region summary .l{display:none}.region summary .s{display:inline}.region{flex:none}.regmenu{left:auto}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
   .card h2{font-size:14px}.lede{font-size:16px}
   .facet>span{width:auto;padding-right:8px}
@@ -141,7 +148,13 @@ main.wrap{padding-top:16px;padding-bottom:48px}
         <input id="q" type="search" placeholder="Search motors, O4, ELRS…" aria-label="Search products" autocomplete="off"></label>
       <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
       <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="90">3 months</option><option value="7">7 days</option><option value="1">24 hours</option><option value="100000">All time</option></select>
-      <button type="button" id="ua" class="uabtn" aria-pressed="true" title="Show or hide products from Ukrainian makers and shops"><i aria-hidden="true"></i><span class="l">Ukrainian</span><span class="s">UA</span></button>
+      <details class="region" id="region"><summary id="regsum" aria-label="Choose which countries' stores to show">All regions</summary>
+        <div class="regmenu" role="group" aria-label="Store regions">
+          <label><input type="checkbox" value="all" checked>All<small id="rc-all"></small></label><hr>
+          <label><input type="checkbox" value="ua" checked>Ukrainian<small id="rc-ua"></small></label>
+          <label><input type="checkbox" value="no" checked>Norway<small id="rc-no"></small></label>
+          <label><input type="checkbox" value="other" checked>Other<small id="rc-other"></small></label>
+        </div></details>
       <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option><option value="pwh" data-spec="pw">Power, high to low</option><option value="pwl" data-spec="pw">Power, low to high</option><option value="fqh" data-spec="fq">Frequency, high to low</option><option value="fql" data-spec="fq">Frequency, low to high</option></select>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Category"></div>
@@ -154,7 +167,8 @@ main.wrap{padding-top:16px;padding-bottom:48px}
   <p>A script visits every source listed below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate from Norges Bank, and rebuilds this page. The page loads the newest list each time you open it.</p>
   <p>Products are sorted by launch date: the date the store published the product when the store tells us, otherwise the date the store uploaded the product picture. When neither exists, the card says "Spotted" with the day this site first saw it. The default view is the last 30 days.</p>
   <p>When several stores sell the same product it is shown once (from Elefun when Elefun has it), and the others are listed under "Also at". Band, protocol and output power for VTX, VRX and radio gear are read from the product name, so check the store page before you buy. Some stores block scripts and can't be read on some days; they show in grey below.</p>
-  <p>The “Ukrainian” button in the toolbar shows or hides products from Ukrainian makers and shops (marked UA in the list below). A product that a non-Ukrainian store also sells stays visible. Your choice is remembered on this device.</p>
+  <p>The region menu in the toolbar picks which stores to show: All, Ukrainian (makers and shops in Ukraine, marked UA below), Norway (Elefun) and Other (everyone else). Tick any combination; a product shows when at least one of its stores is in a ticked region. Your choice is remembered on this device.</p>
+  <p>Product names are shown in English. Names from Ukrainian sites are translated (by hand for the first list, then automatically for new products); the store page you open is in the store's own language. Search finds both the English and the original name.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
   <table><thead><tr><th>Source</th><th>Status</th><th>Products</th></tr></thead><tbody id="about-src"></tbody></table>
@@ -254,7 +268,7 @@ function same(a,b){
   return i/(A.size+B.size-i)>=.6||(i===Math.min(A.size,B.size)&&i>=4);
 }
 const catOf=n=>{const s=n.toLowerCase(),h=s.split(/\s(?:for|w\/|with|til|compatible|kompatibel)\s/)[0];const a=CATS.find(c=>c[2].test(h))[0];return a!=='gear'?a:CATS.find(c=>c[2].test(s))[0]};
-let UA=true,PEND_ST='',SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',sel={},PAGE=60,SINCE='';let NOW=Date.now();const DAY=864e5;
+let REG=new Set(['ua','no','other']),PEND_ST='',SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',sel={},PAGE=60,SINCE='';let NOW=Date.now();const DAY=864e5;
 function build(d){
   d.sources.forEach(s=>SRC[s.k]=s);
   const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
@@ -269,7 +283,7 @@ function build(d){
       const f=[hit.f,x.f].sort()[0];hit.f=f}
     else out.push(x);
   });
-  out.forEach((o,i)=>{o.c2=catOf(o.n);o.i=i;o.k=(o.n+' '+(SRC[o.s]?.name||'')+' '+o.also.map(a=>SRC[a.s]?.name).join(' ')).toLowerCase()});
+  out.forEach((o,i)=>{o.c2=catOf(o.n);o.i=i;o.k=(o.n+' '+(o.n0||'')+' '+(SRC[o.s]?.name||'')+' '+o.also.map(a=>(a.n0||a.n)+' '+SRC[a.s]?.name).join(' ')).toLowerCase()});
   SINCE=d.since||out.map(o=>o.f).sort()[0]||'';
   const when=o=>o.d?{t:Date.parse(o.d),q:o.dq||'store'}:(o.f&&o.f>SINCE?{t:Date.parse(o.f+'T06:00:00'),q:'seen'}:null);
   out.forEach(o=>{const ks=[o,...o.also].map(when).filter(w=>w&&!isNaN(w.t));const w=ks.sort((a,b)=>a.t-b.t)[0];o.t0=w?w.t:null;o.tq=w?w.q:'unknown'});
@@ -289,11 +303,20 @@ function card(o){
   const also=o.also.length?`<p class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}</a>${a.nok!=null?' '+kr(a.nok):''}`).join(', ')}</p>`:'';
   return `<article class="card"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}${glyph}</a><div class="body">
   <p class="top">${when}${n>1?`<span>${n} stores</span>`:''}</p>
-  <h2><a href="${u}" target="_blank" rel="noopener">${esc(o.n)}</a></h2>${specs.length?`<p class="specs">${specs.map(esc).join(' / ')}</p>`:''}
+  <h2><a href="${u}" target="_blank" rel="noopener"${o.n0?` title="${esc(o.n0)}" lang="en"`:''}>${esc(o.n)}</a></h2>${specs.length?`<p class="specs">${specs.map(esc).join(' / ')}</p>`:''}
   <p class="foot">${price}<a class="go" href="${u}" target="_blank" rel="noopener" aria-label="Open ${esc(o.n)} at ${esc(s.name)} (new tab)">${esc(s.name)} ↗</a></p>${also}</div></article>`;
 }
-const uaOk=o=>UA||[o,...o.also].some(x=>!SRC[x.s]?.ua);
-const inBase=o=>inTime(o)&&uaOk(o);
+const regOf=k=>{const s=SRC[k]||{};return s.region||(s.ua?'ua':k==='elefun'?'no':'other')};
+const regOk=o=>REG.size===3||[o,...o.also].some(x=>REG.has(regOf(x.s)));
+const inBase=o=>inTime(o)&&regOk(o);
+function regUI(){
+  const box=$('region');box.querySelectorAll('input').forEach(i=>{i.checked=i.value==='all'?REG.size===3:REG.has(i.value)});
+  const nm={ua:'Ukrainian',no:'Norway',other:'Other'};
+  const on=['ua','no','other'].filter(r=>REG.has(r)),sh={ua:'UA',no:'NO',other:'Other'};
+  $('regsum').innerHTML=REG.size===3?'<span class="l">All regions</span><span class="s">All</span>':`<span class="l">${on.map(r=>nm[r]).join(' + ')}</span><span class="s">${on.map(r=>sh[r]).join('+')}</span>`;
+  const n={ua:0,no:0,other:0};ALL.filter(inTime).forEach(o=>{const rs=new Set([o,...o.also].map(x=>regOf(x.s)));rs.forEach(r=>n[r]++)});
+  const all=ALL.filter(inTime).length;$('rc-all').textContent=all;['ua','no','other'].forEach(r=>$('rc-'+r).textContent=n[r]);
+}
 function inTime(o){const w=+$('when').value||30,cut=NOW-w*DAY;return o.t0!=null?o.t0>=cut:(w>=30&&Date.parse(SINCE+'T00:00:00')>=cut)}
 function rel(t){const d=Math.floor((NOW-t)/DAY);return d<=0?'today':d===1?'yesterday':d<30?d+' days ago':new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}
 function apply(reset=true){
@@ -318,7 +341,7 @@ function apply(reset=true){
   }
   $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
   $('more').hidden=shown>=view.length||'IntersectionObserver' in window;
-  try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,sel,wh:$('when').value,ua:UA}))}catch(e){}
+  try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,sel,wh:$('when').value,rg:[...REG]}))}catch(e){}
 }
 function bandChips(){
   const el=$('bands'),FS=FACETS[cat];el.hidden=!FS;
@@ -336,11 +359,11 @@ function bandChips(){
 }
 function storeOpts(){
   const el=$('store'),cur=el.value||PEND_ST,n={};PEND_ST='';BASE.forEach(o=>{n[o.s]=(n[o.s]||0)+1;o.also.forEach(a=>n[a.s]=(n[a.s]||0)+1)});
-  el.innerHTML=`<option value="">All stores</option>`+SOURCES.filter(s=>s.ok&&(UA||!s.ua)).map(s=>`<option value="${esc(s.k)}">${esc(s.name)} (${n[s.k]||0})</option>`).join('');
+  el.innerHTML=`<option value="">All stores</option>`+SOURCES.filter(s=>s.ok&&REG.has(regOf(s.k))).map(s=>`<option value="${esc(s.k)}">${esc(s.name)} (${n[s.k]||0})</option>`).join('');
   el.value=cur;if(el.value!==cur)el.value='';
 }
 function chips(){if(cat&&!ALL.some(o=>o.c2===cat&&inBase(o)))cat='';
-  BASE=ALL.filter(inBase);storeOpts();const st=$('store').value,pool=st?BASE.filter(o=>o.s===st||o.also.some(a=>a.s===st)):BASE;
+  BASE=ALL.filter(inBase);storeOpts();regUI();const st=$('store').value,pool=st?BASE.filter(o=>o.s===st||o.also.some(a=>a.s===st)):BASE;
   const n={};pool.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);if(cat&&!n[cat]){cat='';sel={}}
   const list=[['','All',pool.length],...CATS.filter(c=>n[c[0]]).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'})).map(c=>[c[0],c[1],n[c[0]]])];
   bandChips();$('chips').innerHTML=list.map(([k,l,c])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}<small>${c}</small></button>`).join('');
@@ -351,7 +374,13 @@ $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
 $('store').addEventListener('change',()=>{chips();apply()});$('sort').addEventListener('change',()=>apply());$('when').addEventListener('change',()=>{chips();apply()});
 $('more').addEventListener('click',()=>apply(false));
-$('ua').addEventListener('click',()=>{UA=!UA;$('ua').setAttribute('aria-pressed',UA);chips();apply()});
+$('region').addEventListener('change',e=>{const i=e.target;if(i.tagName!=='INPUT')return;
+  if(i.value==='all')REG=new Set(['ua','no','other']);
+  else if(i.checked)REG.add(i.value);
+  else if(REG.size>1)REG.delete(i.value);
+  chips();apply()});
+document.addEventListener('click',e=>{const b=$('region');if(b.open&&!b.contains(e.target))b.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('region').open=false});
 function fill(){let n=0;while(n++<20&&shown<view.length&&!$('feed').hidden&&$('sentinel').getBoundingClientRect().top<innerHeight+1500)apply(false)}
 if('IntersectionObserver' in window){new IntersectionObserver(()=>fill(),{rootMargin:'1500px 0px'}).observe($('sentinel'))}
 let ft=0;addEventListener('scroll',()=>{if(!ft)ft=setTimeout(()=>{ft=0;fill()},150)},{passive:true});
@@ -378,9 +407,9 @@ function show(d,first){
 
   $('src').innerHTML=d.sources.map(s=>`<li${s.ok?'':' class="off"'}><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok?`<small>${esc(s.count)}</small>`:''}</li>`).join('');
   if(d.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>d.rates[c]).map(c=>`1 ${c} = ${(+d.rates[c]).toFixed(2)} NOK`).join(', ')+(d.rateSource?' ('+d.rateSource+')':'');
-  if(first)try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.sel&&typeof m.sel==='object'&&!Array.isArray(m.sel))sel=m.sel;if(m.ua===false)UA=false;$('ua').setAttribute('aria-pressed',UA);if(m.st&&ok.some(s=>s.k===m.st&&(UA||!s.ua)))PEND_ST=m.st}catch(e){}
+  if(first)try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.sel&&typeof m.sel==='object'&&!Array.isArray(m.sel))sel=m.sel;if(Array.isArray(m.rg)){const r=m.rg.filter(x=>['ua','no','other'].includes(x));if(r.length)REG=new Set(r)}else if(m.ua===false)REG=new Set(['no','other']);if(m.st&&ok.some(s=>s.k===m.st&&REG.has(regOf(s.k))))PEND_ST=m.st}catch(e){}
   $('about-meta').textContent=`Last update: ${when}. ${ALL.length} products from ${ok.length} of ${d.sources.length} sources.`+(d.rates?` Exchange rates (${d.rateSource||''}): `+Object.entries(d.rates).filter(([c])=>c!=='NOK').map(([c,v])=>`1 ${c} = ${(+v).toFixed(2)} NOK`).join(', ')+'.':'');
-  $('about-src').innerHTML=d.sources.map(s=>`<tr><td><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ua?' <small>UA</small>':''}</td><td class="${s.ok?'st-ok':'st-off'}">${s.ok?'Read':'Not readable'}</td><td>${s.ok?esc(s.count):'–'}</td></tr>`).join('');
+  $('about-src').innerHTML=d.sources.map(s=>`<tr><td><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${regOf(s.k)==='ua'?' <small>UA</small>':regOf(s.k)==='no'?' <small>NO</small>':''}</td><td class="${s.ok?'st-ok':'st-off'}">${s.ok?'Read':'Not readable'}</td><td>${s.ok?esc(s.count):'–'}</td></tr>`).join('');
   chips();apply();
 }
 getList().then(d=>show(d,true)).catch(err=>{$('meta').textContent='Couldn’t load the product list right now. Reload the page to try again.'});
