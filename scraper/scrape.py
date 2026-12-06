@@ -522,8 +522,9 @@ def magento(src):
 def prestashop(src):
     """PrestaShop category sorted by date added (TrueRC): .js-product-miniature"""
     key, name, url, cur, lim, _ = src
-    page = url + ("&" if "?" in url else "?") + "order=product.date_add.desc&resultsPerPage=60"
-    soup = BeautifulSoup(get(page), "lxml")
+    page = url + ("&" if "?" in url else "?") + "order=product.date_add.desc"
+    raw = get(page)
+    soup = BeautifulSoup(raw, "lxml")
     out = []
     for c in soup.select(".js-product-miniature"):
         a = c.select_one(".product-name a") or c.select_one(".product-title a") or c.select_one("a[href]")
@@ -532,6 +533,12 @@ def prestashop(src):
         pr = c.select_one(".price")
         out.append(item(a.get("title") or a.get_text(), a.get("href", "").split("#")[0],
                         parse_amount(pr.get_text() if pr else None, cur), cur, img_of(c.select_one("img"), url)))
+    if not out:
+        try:
+            return html(src)
+        except Exception:
+            t = clean(soup.title.get_text()) if soup.title else ""
+            raise RuntimeError(f"no product cards (page {len(raw)} bytes, title '{t[:60]}')")
     return _uniq(out, lim)
 
 
