@@ -37,8 +37,7 @@ SOURCES = [
     ("racedayquads", "RaceDayQuads", "https://www.racedayquads.com/collections/new-products", "USD", 40, "shopify"),
     ("newbeedrone", "NewBeeDrone", "https://newbeedrone.com/collections/all-new-arrivals", "USD", 40, "shopify"),
     ("rotorriot", "Rotor Riot", "https://rotorriot.com/products", "USD", 40, "shopify"),
-    ("rotorvillage", "RotorVillage", "https://rotorvillage.ca/shop-all/?sort=newest", "CAD", 40, "html"),
-    ("dfr", "Drone-FPV-Racer", "https://www.drone-fpv-racer.com/en/501-new-products", "EUR", 40, "html"),
+    ("rotorvillage", "RotorVillage", "https://rotorvillage.ca/categories?sort=newest", "CAD", 40, "bigcommerce"),
     ("fpv24", "FPV24", "https://www.fpv24.com/en/", "EUR", 30, "html"),
     ("hobbyrc", "HobbyRC", "https://www.hobbyrc.co.uk/newproducts", "GBP", 40, "html"),
     ("hobbyrc_fpv", "HobbyRC", "https://www.hobbyrc.co.uk/fpv", "GBP", 20, "html"),
@@ -48,40 +47,33 @@ SOURCES = [
     ("betafpv", "BETAFPV", "https://betafpv.com/collections/new-arrivals", "USD", 40, "shopify"),
     ("iflight", "iFlight", "https://shop.iflight.com/index.php?route=product/category&path=33&limit=100", "USD", 40, "html"),
     ("iflight_home", "iFlight", "https://shop.iflight.com/", "USD", 30, "iflight_home"),
-    ("geprc", "GEPRC", "https://geprc.com/", "USD", 30, "woo"),
+    ("geprc", "GEPRC", "https://geprc.com/shop/?orderby=date", "USD", 30, "woo"),
     ("phaser", "Phaser FPV", "https://phaserfpv.com.au/collections/new-fpv-products", "AUD", 40, "shopify"),
-    ("diyfpv", "DIYFPV", "https://www.diyfpv.com", "USD", 30, "html"),
     # manufacturers and more shops: platform auto-detected, newest products first
     ("tbs", "Team BlackSheep", "https://www.team-blacksheep.com/", "USD", 20, "auto"),
     ("rushfpv", "RUSHFPV", "https://rushfpv.net/", "USD", 20, "auto"),
     ("foxeer", "Foxeer", "https://www.foxeer.com/new-arrival-t-57", "USD", 20, "html"),
-    ("akktek", "AKK", "https://www.akktek.com/", "USD", 20, "auto"),
-    ("immersionrc", "ImmersionRC", "https://www.immersionrc.com/", "USD", 20, "auto"),
+    ("akktek", "AKK", "https://www.akktek.com/products.html", "USD", 20, "magento"),
     ("hglrc", "HGLRC", "https://www.hglrc.com/", "USD", 20, "auto"),
     ("speedybee", "SpeedyBee", "https://www.speedybee.com/", "USD", 20, "auto"),
-    ("matek", "Matek Systems", "https://www.mateksys.com/", "USD", 20, "auto"),
     ("darwinfpv", "DarwinFPV", "https://www.darwinfpv.com/", "USD", 20, "auto"),
-    ("eachine", "Eachine", "https://www.eachine.com/", "USD", 20, "auto"),
-    ("dji", "DJI", "https://www.dji.com/", "USD", 20, "auto"),
+    ("dji", "DJI", "https://store.dji.com/no", "EUR", 30, "dji"),
     ("caddx", "CaddxFPV", "https://caddxfpv.com/", "USD", 20, "auto"),
     ("hdzero", "HDZero", "https://www.hd-zero.com/shop", "USD", 20, "html"),
     ("hdzero_us", "HDZero", "https://www.hdzero.us/", "USD", 20, "auto"),
-    ("openipc", "OpenIPC", "https://openipc.org/", "USD", 20, "auto"),
     ("runcam", "RunCam", "https://www.runcam.com/", "USD", 20, "auto"),
     ("emax", "EMAX USA", "https://shop.emax-usa.com/collections/new-products", "USD", 20, "shopify"),
     ("betafpv_all", "BETAFPV", "https://betafpv.com/", "USD", 20, "auto"),
     ("fatshark", "Fat Shark", "https://www.fatshark.com/shop", "USD", 20, "html"),
-    ("siyi", "SIYI", "https://www.si-yi.com/", "USD", 20, "auto"),
-    ("herelink", "Herelink", "https://www.herelink.com/", "USD", 20, "auto"),
     ("flymod", "Flymod", "https://flymod.net/", "UAH", 20, "auto"),
     ("fpvua", "FPVUA", "https://fpvua.com/", "UAH", 20, "auto"),
-    ("drono", "Drono", "https://drono.store/", "UAH", 20, "auto"),
     ("fpvkit", "FPVkit", "https://fpvkit.com.ua/", "UAH", 20, "auto"),
     ("rcstore", "RC-Store", "https://rc-store.com.ua/", "UAH", 20, "auto"),
     ("hobbyt", "Hobbyt", "https://hobbyt.com.ua/", "UAH", 20, "auto"),
     ("flasharmy", "FlashArmy", "https://flasharmy.com.ua/", "UAH", 20, "auto"),
     ("inkas", "INKAS", "https://shop.inkas.ua/", "UAH", 20, "auto"),
     ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 60, "woo"),
+    ("truerc", "TrueRC", "https://truerc.com/shop-c2", "USD", 40, "prestashop"),
 ]
 # sources that feed another source's listing (shown as one store)
 ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
@@ -486,7 +478,96 @@ def auto(src):
     raise RuntimeError("; ".join(errs)[:280])
 
 
-STRATS = {"auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home}
+def _uniq(out, lim):
+    seen, res = set(), []
+    for it in out:
+        if it["u"] and it["u"] not in seen and it["n"]:
+            seen.add(it["u"]); res.append(it)
+    if not res:
+        raise RuntimeError("no product cards found")
+    return res[:lim]
+
+
+def bigcommerce(src):
+    """BigCommerce Stencil listing (RotorVillage): article.card"""
+    key, name, url, cur, lim, _ = src
+    soup = BeautifulSoup(get(url), "lxml")
+    out = []
+    for c in soup.select("article.card"):
+        a = c.select_one(".card-title a") or c.select_one("a[href]")
+        if not a:
+            continue
+        pr = c.select_one("[data-product-price-without-tax]") or c.select_one(".price--withoutTax")
+        out.append(item(a.get_text(), urljoin(url, a.get("href")), parse_amount(pr.get_text() if pr else None, cur),
+                        cur, img_of(c.select_one("img"), url)))
+    return _uniq(out, lim)
+
+
+def magento(src):
+    """Magento 1 category grid (AKK): li.item with .product-name / .price-box"""
+    key, name, url, cur, lim, _ = src
+    soup = BeautifulSoup(get(url), "lxml")
+    out = []
+    for li in soup.select(".products-grid li.item, .products-list li.item"):
+        a = li.select_one(".product-name a")
+        if not a:
+            continue
+        pr = (li.select_one(".special-price .price") or li.select_one(".regular-price .price")
+              or li.select_one(".price-box .price"))
+        out.append(item(a.get("title") or a.get_text(), urljoin(url, a.get("href")),
+                        parse_amount(pr.get_text() if pr else None, cur), cur, img_of(li.select_one("img"), url)))
+    return _uniq(out, lim)
+
+
+def prestashop(src):
+    """PrestaShop category sorted by date added (TrueRC): .js-product-miniature"""
+    key, name, url, cur, lim, _ = src
+    page = url + ("&" if "?" in url else "?") + "order=product.date_add.desc&resultsPerPage=60"
+    soup = BeautifulSoup(get(page), "lxml")
+    out = []
+    for c in soup.select(".js-product-miniature"):
+        a = c.select_one(".product-name a") or c.select_one(".product-title a") or c.select_one("a[href]")
+        if not a:
+            continue
+        pr = c.select_one(".price")
+        out.append(item(a.get("title") or a.get_text(), a.get("href", "").split("#")[0],
+                        parse_amount(pr.get_text() if pr else None, cur), cur, img_of(c.select_one("img"), url)))
+    return _uniq(out, lim)
+
+
+# DJI Store series that are FPV gear: Avata 360/2/1, O4/O3 air units, DJI FPV, Digital FPV System
+DJI_CODES = ["101.204.308", "101.204.304", "101.204.301", "101.204.305", "101.204.306", "101.205.301", "101.205.302"]
+DJI_SKIP = re.compile(r"micro ?sd|lexar|sandisk|kingston|samsung|care refresh|charging hub|car charger", re.I)
+
+
+def dji(src):
+    """DJI Store (Norway) JSON list API, one call per FPV series, newest first. Prices in EUR."""
+    key, name, url, cur, lim, _ = src
+    api = "https://store.dji.com/api/ec-cms/pages/list/camera-drones/products"
+    out, errs = [], []
+    for code in DJI_CODES:
+        try:
+            j = get(f"{api}?tab=101&country=no&language=en&currency={cur}&sort=newest&category={quote_plus('101=' + code)}",
+                    want_json=True, tries=2)
+        except Exception as e:
+            errs.append(str(e)); continue
+        for p in (j.get("data") or {}).get("items") or []:
+            if DJI_SKIP.search(p.get("title") or ""):
+                continue
+            imgs = p.get("coverImages") or {}
+            img = imgs.get("medium") or imgs.get("small") or imgs.get("origin") or ""
+            if img.startswith("//"):
+                img = "https:" + img
+            pc = p.get("priceCents")
+            out.append(item(p.get("title"), f"https://store.dji.com/no/product/{p.get('slug')}",
+                            pc / 100 if pc else None, cur, img))
+    if not out and errs:
+        raise RuntimeError(errs[0])
+    return _uniq(out, lim)
+
+
+STRATS = {"auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
+          "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji}
 
 
 def run(src):
