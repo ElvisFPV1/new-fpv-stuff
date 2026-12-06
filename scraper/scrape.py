@@ -75,29 +75,87 @@ SOURCES = [
     ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 60, "woo"),
     ("truerc", "TrueRC", "https://truerc.com/shop-c2", "USD", 40, "prestashop"),
     ("s603700", "603700", "https://www.603700fpv.com.ua/catalog", "UAH", 40, "wix603700"),
+    # Ukrainian makers and shops (added 6 Dec 2026): platform auto-detected, one quick try each
+    ("artefactoria", "АРТЕФАКТОРІЯ", "https://artefactoria.notion.site", "UAH", 30, "ua_auto"),
+    ("aspiryn", "Аспірин", "https://aspiryn.com.ua", "UAH", 30, "ua_auto"),
+    ("babai", "БАБАЙ", "https://babai.com.ua", "UAH", 30, "ua_auto"),
+    ("electron", "Електрон", "https://epp.electron.ua", "UAH", 30, "ua_auto"),
+    ("itlspectrum", "ІТЛ Спектрум", "https://itl-spectrum.com", "UAH", 30, "ua_auto"),
+    ("koyash", "Кояш", "https://koyash.com.ua", "UAH", 30, "ua_auto"),
+    ("magura", "МАГУРА", "https://magura.in.ua", "UAH", 30, "ua_auto"),
+    ("riy", "РІЙ", "https://tmriy.tilda.ws", "UAH", 30, "ua_auto"),
+    ("ovatech", "ТОВ ОВА ТЕХ", "https://ova-tech.com", "UAH", 30, "ua_auto"),
+    ("dronebud", "ЧДБ", "https://dronebud.pro", "UAH", 30, "ua_auto"),
+    ("aeronetix", "Aeronetix", "https://aeronetix.net/ua", "UAH", 30, "ua_auto"),
+    ("air3f", "AIR3F", "https://air3f.com.ua", "UAH", 30, "ua_auto"),
+    ("ariadna", "Ariadna", "https://bavovna.team", "UAH", 30, "ua_auto"),
+    ("bloomtech", "Bloomtech", "https://bloomtech.com.ua", "UAH", 30, "ua_auto"),
+    ("bluebird", "BlueBird", "https://blue-bird.tech", "UAH", 30, "ua_auto"),
+    ("boxsystem", "Box System", "https://box-system.com.ua", "UAH", 30, "ua_auto"),
+    ("bravetech", "Brave technics", "https://bravetechnics.market/ua", "UAH", 30, "ua_auto"),
+    ("carrier", "Carrier Electronics", "https://carrier.in.ua", "UAH", 30, "ua_auto"),
+    ("coalas", "COALAS systems", "https://coalas.tech", "UAH", 30, "ua_auto"),
+    ("contradrone", "Contra-drone", "https://contra-drone.com.ua", "UAH", 30, "ua_auto"),
+    ("dvision", "D·Vision", "https://dvision.com.ua", "UAH", 30, "ua_auto"),
+    ("dec1", "DEC1", "https://vtx.dec1rnd.com", "UAH", 30, "ua_auto"),
+    ("difly", "DiFly", "https://difly.net/ua", "UAH", 30, "ua_auto"),
+    ("droneframes", "DRONE FRAMES", "https://drone-frames.com.ua", "UAH", 30, "ua_auto"),
+    ("duliia", "Duliia", "https://duliia.com.ua", "UAH", 30, "ua_auto"),
+    ("fiberform", "FiberForm", "https://fiberform.com.ua", "UAH", 30, "ua_auto"),
+    ("flytex", "Flytex", "https://flytex.pro", "UAH", 30, "ua_auto"),
+    ("ftsystems", "FT", "https://ft.systems", "UAH", 30, "ua_auto"),
+    ("inlab", "Intelligent Lab", "https://inlab.kyiv.ua", "UAH", 30, "ua_auto"),
+    ("ismcomp", "ISM Components", "https://ismcomponents.com", "UAH", 30, "ua_auto"),
+    ("karadag", "KARA DAG", "https://karadagtech.com", "UAH", 30, "ua_auto"),
+    ("karma", "Karma Flights", "https://karma.flights/ua", "UAH", 30, "ua_auto"),
+    ("kiwi", "Kiwi", "https://kiwidrone.com.ua", "UAH", 30, "ua_auto"),
+    ("kseonics", "Kseonics Technology", "https://kseonics-smart.com.ua/ua", "UAH", 30, "ua_auto"),
+    ("leadertech", "LEADER Tech", "https://leadertech.pro", "UAH", 30, "ua_auto"),
+    ("metalwings", "Metal Wings", "https://metal-wings.com", "UAH", 30, "ua_auto"),
+    ("motorg", "motor-g", "https://motor-g.com", "UAH", 30, "ua_auto"),
+    ("oddsystems", "Odd Systems", "https://oddsystems.io", "UAH", 30, "ua_auto"),
+    ("odv", "ODV", "https://odv.com.ua", "UAH", 30, "ua_auto"),
+    ("propua", "PROP UA", "https://prom.ua/ua/c3954652-prop.html", "UAH", 30, "ua_auto"),
+    ("radion", "Radion", "https://radion.com.ua", "UAH", 30, "ua_auto"),
+    ("realgold", "Realgold", "https://realgold.tech", "UAH", 30, "ua_auto"),
+    ("scream", "Scream Industries", "https://scream-industries.com", "UAH", 30, "ua_auto"),
+    ("seekuav", "Seek UAV", "https://seekuav.com", "UAH", 30, "ua_auto"),
+    ("sezam", "Sezam video", "https://sezam.video", "UAH", 30, "ua_auto"),
+    ("skypulse", "SkyPulse", "https://skypulse.ua", "UAH", 30, "ua_auto"),
+    ("stingbee", "Stingbee", "https://stingbee.com.ua", "UAH", 30, "ua_auto"),
+    ("udc", "UDC", "https://udc.net.ua", "UAH", 30, "ua_auto"),
+    ("victory", "Victory solutions", "https://victory-solutions.com.ua", "UAH", 30, "ua_auto"),
+    ("vidik", "VIDIK", "https://micro-wave.com.ua/products/vidik", "UAH", 30, "ua_auto"),
+    ("vyriy", "VYRIY", "https://vyriy.com", "UAH", 30, "ua_auto"),
+    ("wonderdev", "WonderDevTech", "https://wonderdevtech.vn.ua", "UAH", 30, "ua_auto"),
+    ("xrush4", "XRush4", "https://xrush4.tech", "UAH", 30, "ua_auto"),
 ]
 # sources that feed another source's listing (shown as one store)
 ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
+
+# Ukrainian sources: the site has a button to show or hide them
+UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "artefactoria", "aspiryn", "babai", "electron", "itlspectrum", "koyash", "magura", "riy", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "boxsystem", "bravetech", "carrier", "coalas", "contradrone", "dvision", "dec1", "difly", "droneframes", "duliia", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "karma", "kiwi", "kseonics", "leadertech", "metalwings", "motorg", "oddsystems", "odv", "propua", "radion", "realgold", "scream", "seekuav", "sezam", "skypulse", "stingbee", "udc", "victory", "vidik", "vyriy", "wonderdev", "xrush4"}
 
 FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4}
 
 
 # ---------------------------------------------------------------- http
-def get(url, want_json=False, tries=3):
+def get(url, want_json=False, tries=3, timeout=40):
     last = None
     for attempt in range(tries):
         try:
             if creq is not None:
                 prof = ["chrome", "safari", "firefox"][attempt % 3]
-                r = creq.get(url, headers=HEADERS, impersonate=prof, timeout=40)
+                r = creq.get(url, headers=HEADERS, impersonate=prof, timeout=timeout)
             else:
-                r = requests.get(url, headers=HEADERS, timeout=40)
+                r = requests.get(url, headers=HEADERS, timeout=timeout)
             if r.status_code == 200:
                 return r.json() if want_json else r.text
             last = f"HTTP {r.status_code}"
         except Exception as e:  # network, json
             last = f"{type(e).__name__}: {e}"[:200]
-        time.sleep(2 + attempt * 3)
+        if attempt + 1 < tries:
+            time.sleep(2 + attempt * 3)
     raise RuntimeError(last or "failed")
 
 
@@ -371,9 +429,9 @@ def link_cards(soup, base, cur, lim, pattern):
     return out
 
 
-def html(src):
+def html(src, page=None):
     key, name, url, cur, lim, _ = src
-    page = get(url)
+    page = page if page is not None else get(url)
     soup = BeautifulSoup(page, "lxml")
     res = jsonld_products(soup, url, cur)
     if len(res) < 4:
@@ -613,9 +671,33 @@ def wix603700(src):
     return _uniq(out, lim)
 
 
+def ua_auto(src):
+    """Like auto(), but one short try per step so 50+ small sites don't slow the whole run."""
+    key, name, url, cur, lim, _ = src
+    base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    errs = []
+    try:
+        j = get(base + "/products.json?limit=250", want_json=True, tries=1, timeout=20)
+        if isinstance(j, dict) and j.get("products"):
+            return shopify((key, name, base + "/collections/all-products-none", cur, lim, "shopify"))
+    except Exception as e:
+        errs.append(f"shopify:{e}"[:80])
+    try:
+        j = get(base + f"/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page={lim}", want_json=True, tries=1, timeout=20)
+        if isinstance(j, list) and j:
+            return woo((key, name, base + "/", cur, lim, "woo"))
+    except Exception as e:
+        errs.append(f"woo:{e}"[:80])
+    try:
+        return html(src, get(url, tries=1, timeout=25))
+    except Exception as e:
+        errs.append(f"html:{e}"[:120])
+    raise RuntimeError("; ".join(errs)[:280])
+
+
 STRATS = {"auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
           "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji,
-          "wix603700": wix603700}
+          "wix603700": wix603700, "ua_auto": ua_auto}
 
 
 def run(src):
@@ -818,7 +900,7 @@ def main():
         pass
     since = since or today
     srcs = [s for s in SOURCES if not only or s[0] in only]
-    with ThreadPoolExecutor(max_workers=12) as ex:
+    with ThreadPoolExecutor(max_workers=24) as ex:
         results = list(ex.map(run, srcs))
     items, report = [], []
     names = {s[0]: s[1] for s in SOURCES}
@@ -826,7 +908,7 @@ def main():
         skey = ALIAS.get(key, key)
         print(f"{key:14s} {len(res):4d} items  {dt:5.1f}s  {err or ''}")
         report.append({"k": key, "name": names[key], "url": dict((s[0], s[2]) for s in SOURCES)[key],
-                       "ok": bool(res), "count": len(res), "error": err})
+                       "ok": bool(res), "count": len(res), "error": err, **({"ua": True} if key in UA_KEYS else {})})
         for r in res:
             if not r["u"] or not r["n"]:
                 continue
