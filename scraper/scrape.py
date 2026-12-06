@@ -86,7 +86,6 @@ SOURCES = [
     ("ariadna", "Ariadna", "https://bavovna.team", "UAH", 30, "ua_auto"),
     ("bloomtech", "Bloomtech", "https://bloomtech.com.ua", "UAH", 30, "ua_auto"),
     ("bluebird", "BlueBird", "https://www.blue-bird.tech/category/produkcziya/", "UAH", 30, "html"),
-    ("boxsystem", "Box System", "https://box-system.com.ua", "UAH", 30, "ua_auto"),
     ("bravetech", "Brave technics", "https://bravetechnics.market/ua", "UAH", 30, "ua_auto"),
     ("carrier", "Carrier Electronics", "https://carrier.in.ua/shop", "UAH", 30, "weblium"),
     ("coalas", "COALAS systems", "https://coalas.tech/shop/", "UAH", 30, "woo"),
@@ -110,19 +109,18 @@ SOURCES = [
     ("scream", "Scream Industries", "https://scream-industries.com", "UAH", 30, "ua_auto"),
     ("seekuav", "Seek UAV", "https://seekuav.com", "UAH", 30, "ua_auto"),
     ("sezam", "Sezam video", "https://sezam.video", "UAH", 30, "ua_auto"),
-    ("skypulse", "SkyPulse", "https://skypulse.ua", "UAH", 30, "ua_auto"),
     ("stingbee", "Stingbee", "https://stingbee.com.ua/stingbee-products?sort=p.date_added&order=DESC&limit=100", "UAH", 30, "html"),
     ("udc", "UDC", "https://udc.net.ua", "UAH", 30, "ua_auto"),
     ("victory", "Victory solutions", "https://victory-solutions.com.ua/products", "UAH", 30, "html"),
     ("vidik", "VIDIK", "https://micro-wave.com.ua/products/vidik", "UAH", 30, "ua_auto"),
-    ("vyriy", "VYRIY", "https://vyriy.com", "UAH", 30, "ua_auto"),
+    ("vyriy", "VYRIY", "https://vyriy.com/", "UAH", 30, "html"),
     ("xrush4", "XRush4", "https://xrush4.tech", "UAH", 30, "ua_auto"),
 ]
 # sources that feed another source's listing (shown as one store)
 ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero"}
 
 # Ukrainian sources: the site has a button to show or hide them
-UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "aspiryn", "babai", "itlspectrum", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "boxsystem", "bravetech", "carrier", "coalas", "contradrone", "dec1", "difly", "droneframes", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "kiwi", "kseonics", "metalwings", "motorg", "odv", "propua", "radion", "scream", "seekuav", "sezam", "skypulse", "stingbee", "udc", "victory", "vidik", "vyriy", "xrush4"}
+UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "aspiryn", "babai", "itlspectrum", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "bravetech", "carrier", "coalas", "contradrone", "dec1", "difly", "droneframes", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "kiwi", "kseonics", "metalwings", "motorg", "odv", "propua", "radion", "scream", "seekuav", "sezam", "stingbee", "udc", "victory", "vidik", "vyriy", "xrush4"}
 
 FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4}
 
@@ -389,7 +387,7 @@ FPV_BRANDS = re.compile(r"\b(betafpv|iflight|geprc|happymodel|radiomaster|emax|f
 LINK_PATTERNS = {"banggood": r"-p-\d+\.html", "aliexpress": r"/item/\d+\.html",
                  # Ukrainian makers without a regular shop: their product page links
                  "ovatech": r"/(?:fpv_|grab|remote_)[a-z0-9_]+/?$", "bluebird": r"blue-bird\.tech/produkcziya/[^/]+/?$",
-                 "itlspectrum": r"/project/[^/?#]+$", "victory": r"/products/\d+$", "dec1": r"/(?:vtx|vrx)d1[^/]*/?$",
+                 "itlspectrum": r"/project/[^/?#]+$", "victory": r"/products/\d+$", "dec1": r"/(?:vtx|vrx)d1[^/]*/?$", "vyriy": r"vyriy\.com/(?:drone|products)/[^/]+/?$|^/(?:drone|products)/[^/]+/?$",
                  "fiberform": r"fiberform\.com\.ua/(?:plate|carbon|square|[^/]*(?:frame|tube|stand|%D1%80%D0%B0%D0%BC|рама|трубк|стійк))[^/]*/?$",
                  "metalwings": r"/p\d+-[^/]+\.html", "aeronetix": r"/p\d+-[^/]+\.html", "kseonics": r"/p\d+-[^/]+\.html"}
 
@@ -918,7 +916,8 @@ def junk(r, skey, names):
         return True
     if len(n.strip()) < 3 or re.match(r"(технічні|технические|характеристики|детальніше|докладніше|подробнее)\b", n.strip(), re.I):
         return True
-    if r.get("pr") is None and len(n.split()) <= 2 and not re.search(r"\d", n):  # category tiles
+    known = skey in LINK_PATTERNS and re.search(LINK_PATTERNS[skey], r["u"])  # a product page we were told to read
+    if r.get("pr") is None and len(n.split()) <= 2 and not re.search(r"\d", n) and not known:  # category tiles
         return True
     if skey == "flasharmy" and (not FLASHARMY_KEEP.search(n) or (len(n.split()) <= 3 and not re.search(r"\d", n) and n.lower().endswith("s"))):
         return True
