@@ -520,13 +520,13 @@ function check(){
     const top=scrollY<300&&!$('feed').hidden&&!$('q').value;
     if(!fresh&&!top){setUpd(d);$('ago').textContent=ago();return}
     if(top){PENDING=null;$('fresh').hidden=true;show(d,false);return}
-    PENDING=d;$('fresh').textContent=`Show ${fresh} new product${fresh===1?'':'s'}`;$('fresh').hidden=false;
+    PENDING=d;// no pop-up: the new list is shown quietly the next time the reader is back at the top
   }).catch(()=>{}).finally(()=>{busy=false});
 }
 setInterval(check,2*6e4);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastCheck>3e4)check()});
 addEventListener('pageshow',e=>{if(e.persisted)check()});
-$('fresh').addEventListener('click',()=>{if(!PENDING)return;const d=PENDING;PENDING=null;$('fresh').hidden=true;show(d,false);scrollTo({top:0,behavior:'smooth'})});
+addEventListener('scroll',()=>{if(PENDING&&scrollY<300&&!$('feed').hidden&&!$('q').value){const d=PENDING;PENDING=null;show(d,false)}},{passive:true});
 }
 </script>
 </body>
