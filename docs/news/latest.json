@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T17:41:48Z",
+"updated": "2026-12-07T17:52:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Unidentified Drone Flew Toward British Aircraft Carrier HMS Prince of Wales: It Was Intercepted in the Sky",
+"u": "https://militarnyi.com/en/news/unidentified-drone-british-aircraft-carrier-hms-prince-of-wales/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1796665583
+},
+{
+"t": "As Drone Companies Expand into the U.S., Who Will They Hire? DRONELIFE Exclusive Guest Post.",
+"u": "https://dronelife.com/2026/12/07/drone-industry-hiring-us-expansion/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796664816
+},
 {
 "t": "W.A. Island Declared Mouse Free With Help From Drones",
 "u": "https://dronelife.com/2026/12/07/w-a-island-declared-mouse-free-with-help-from-drones/",
