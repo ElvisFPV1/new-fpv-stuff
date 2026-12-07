@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-07",
+  "title": "Radionor vil at staten tar mer risiko – og Ukraina stopper nå fire av fem jetdroner",
+  "intro": "God morgen, og velkommen til en ny uke! Dette er mandagsutgaven, så her får du med deg alt som har skjedd i dronenes verden siden fredag. Vi starter hjemme i Norge, reiser videre ut i Europa og resten av verden, tar en tur innom hobbypilotene og avslutter med dronekrigen i Ukraina.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Radionor: – Staten må dele mer av risikoen med teknologibedriftene",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/11/04103240/0hot1246.jpg",
+          "imageCredit": "Hans O. Torgersen / Dronemagasinet",
+          "imageAlt": "Radionors driftsdirektør Jon Nypan",
+          "paras": [
+            "Under Forsvarskonferansen i Trondheim kom det norske radioselskapet Radionor Communications med en tydelig beskjed til myndighetene. Ifølge Dronemagasinet ba driftsdirektør Jon Nypan staten om å ta en større del av risikoen når norske teknologibedrifter skal skalere opp, og om å ta i bruk norske løsninger raskere.",
+            "Radionor lager digitale radioer med såkalt phased array-teknologi. I stedet for å sende signalet i alle retninger samles energien i en smal stråle. Det gir lang rekkevidde, bedre motstand mot jamming og gjør senderen vanskeligere å oppdage. For droner betyr det styring, HD-video med lav forsinkelse og navigasjon uten GPS – slik at operatører og bakkestasjoner kan holde seg lenger unna fronten.",
+            "Selskapet vokser kraftig. Radionor oppgir at det gjennom industripartnere har økt produksjonskapasiteten med over 5000 prosent på tre år. Det har en rammeavtale med Forsvarsmateriell om taktiske mobile bredbåndslinker verdt minst 110 millioner kroner over tre år, med opsjoner på forlengelse. I oktober fikk selskapet også Forskningsrådets innovasjonspris for 2026, på 500 000 kroner.",
+            "Men Nypan hadde også kritikk. Han mener norske anskaffelser går for sakte: i en tradisjonell modell kan det ta seks til atten måneder fra kontrakt til levering, mens dronekrigen endrer seg på uker. Han advarte også om at norske teknologibedrifter kan få det tøft hvis etterspørselen faller når krigen i Ukraina tar slutt, og spurte hvorfor Norge er tregere enn Tyskland, Storbritannia og Nederland til å skalere opp nye selskaper."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/radionor-ber-staten-dele-mer-risiko-med-teknologibedrifter/"
+            }
+          ]
+        },
+        {
+          "title": "Bærum vil ha flyforbud over drikkevannet – kan bli 19 kvadratkilometer",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/01164115/skjermbilde-2026-12-01-kl.-16.32.25.png",
+          "imageCredit": "Fra Bærum kommunes søknad, via Dronemagasinet",
+          "imageAlt": "Kart over foreslått restriksjonsområde ved Heggelivann",
+          "paras": [
+            "Verdt å få med seg fra forrige uke: Bærum kommune har, sammen med Asker og Bærum Vannverk, søkt om to permanente restriksjonsområder over drikkevannskildene Trehørningsvassdraget og øvre del av Heggelivassdraget. Kildene forsyner rundt 70 prosent av innbyggerne i Bærum. Til sammen kan forbudssonene dekke om lag 19 kvadratkilometer, og grensene går også inn over land, skriver Dronemagasinet.",
+            "Reglene skal gjelde fly, helikoptre, droner og modellfly likt, og man må ha særskilt tillatelse for å fly der. Kommunen begrunner det med fare for drivstofflekkasje ved havari, uønsket kartlegging av kritisk infrastruktur og flere hendelser med lavtflygende fly og uidentifiserte droner. Nødetater og Forsvaret unntas. Luftfartstilsynet støtter forslaget, så lenge høringen ikke avdekker tunge innvendinger.",
+            "Kommunen valgte bort den private U-space-løsningen som er testet i Lommedalen, blant annet fordi den la for mye ansvar på operatørene og fordi mobildekningen er dårlig i deler av området. Ifølge FHI fantes det i 2024 hele 575 drikkevannsinntak i norske innsjøer – om flere vil følge etter, er ikke kartlagt."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/baerum-vil-beskytte-drikkevannet-kan-bli-19-kvadratkilometer-med-flyforbud/"
+            }
+          ]
+        },
+        {
+          "title": "EU-program kan gi små norske dronebedrifter opptil 50 millioner kroner",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/11/30105129/260521-hesy-6483.jpg",
+          "imageCredit": "Helene Synes / Forsvaret, via Dronemagasinet",
+          "imageAlt": "Testarenaen Viking Fåvne",
+          "paras": [
+            "Små og mellomstore norske bedrifter kan få opptil rundt 50 millioner kroner fra EU til forsvarsteknologi, også droner. Programmet heter AGILE, skal etter planen være i drift fra 1. januar 2027 og har droner, kunstig intelligens og kvanteteknologi som prioriterte områder, melder Dronemagasinet.",
+            "Budsjettet er 115 millioner euro, og Kommisjonen har sagt at 20–30 prosjekter kan få mellom én og fem millioner euro hver, med opptil 100 prosent finansiering. Målet er bare fire måneder fra søknad til tildeling. Bedrifter i EU, Norge og Ukraina kan søke. Hvilke utlysninger som kommer først, og hvilke krav som gjelder for norske søkere, er foreløpig ikke kjent."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/eu-kan-gi-sma-norske-bedrifter-millioner-til-utvikling-av-droner/"
+            }
+          ]
+        },
+        {
+          "title": "Nederland kjøper polske Piorun-raketter mot droner – Norge er med i samme avtale",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/piorun-manpads-soldier-aiming-netherlands.webp",
+          "imageCredit": "Ministerie van Defensie, via DroneXL",
+          "imageAlt": "Soldat sikter med en Piorun-utskytingsrampe",
+          "paras": [
+            "Nederland kjøper det polske skulderavfyrte luftvernsystemet Piorun. Det nederlandske forsvarsdepartementet peker på den økende dronetrusselen og på mangel på amerikanske Stinger-raketter som grunner, skriver DroneXL. Kontraktene for Nederland og Litauen ble signert i Warszawa på fredag.",
+            "Den norske vinklingen: Norge, Latvia og Polen kjøper det samme systemet gjennom den samme polskledede avtalen, som til sammen omfatter fem land.",
+            "Piorun har et nærhetstennrør, som gjør at raketten detonerer like ved målet i stedet for å trenge et direkte treff. Det øker sjansen for å ta ut små og raske mål som droner. Produsenten Mesko skal øke produksjonen fra 1700 til rundt 2500 utskytingssett i året. Hvor mange Nederland kjøper, holdes hemmelig av sikkerhetshensyn."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/06/netherlands-piorun-manpads-stinger-shortage-drone-threat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Jakten på den stille dronen: nye propeller fra laben",
+          "image": "https://s3.divcom.com/www.commercialuavnews.com/images/88bb99fbd63eebc3897d35f1767322cc.jpg",
+          "imageCredit": "Shutterstock, via Commercial UAV News",
+          "imageAlt": "Drone i lufta",
+          "paras": [
+            "Helgens store tema i Europa er tydelig: flere land kjøper nye måter å stoppe små, billige droner på, og Piorun-avtalen er bare ett eksempel. Samtidig jobbes det med å gjøre dronene selv mer akseptable – og støy er et av de største problemene hvis det skal fly flere droner over byene våre.",
+            "Commercial UAV News har sett på flere nye propelldesign. Forskere ved Samara-universitetet brukte kunstig intelligens til å utforme en tobladet propell for små droner, der de justerte 28 ulike variabler for bladformen. I labtester gikk den både stillere og mer effektivt enn tilsvarende masseproduserte propeller.",
+            "Ved MIT Lincoln Laboratory har ingeniører laget en toroidal propell, der to blader går i en løkke inn i hverandre. Ifølge laben gir det mindre virvler ved bladtuppene og et stivere blad – med omtrent samme skyvekraft som en vanlig propell og uten ekstra vekt. Og det amerikanske selskapet REV Labs utvikler propeller med forskjøvne blader; første produkt er for båter, droner kommer senere.",
+            "Et viktig forbehold fra artikkelen: de fleste resultatene kommer fra laber og produsenter selv, og det trengs ordentlige flytester. Men en stillere drone er en mer velkommen drone."
+          ],
+          "links": [
+            {
+              "name": "Commercial UAV News",
+              "url": "https://www.commercialuavnews.com/rethinking-drone-propellers-for-a-busier-sky"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "F-16-pilot reddet av en dronebåt i Hormuzstredet",
+          "image": "https://www.twz.com/wp-content/uploads/2026/12/F-16CrashSoH.jpg",
+          "imageCredit": "U.S. Air Force / Senior Airman Thomas Hansford, via TWZ",
+          "imageAlt": "F-16 jagerfly",
+          "paras": [
+            "På fredag styrtet et amerikansk F-16 jagerfly i Hormuzstredet – og piloten ble plukket opp av en ubemannet båt. Ifølge TWZ, som viser til Wall Street Journal, var det en Saronic Corsair som gjennomførte redningen. Båten er rundt sju meter lang, har en oppgitt rekkevidde på 1000 nautiske mil og en toppfart på 35 knop. Den opereres av den amerikanske marinens Task Force 59.",
+            "Dette er andre gang en Corsair er kjent for å ha reddet amerikanske flygere, etter at den hentet mannskapet fra et Apache-helikopter i juni. Årsaken til styrten er fortsatt uklar; rapportene peker enten mot iranske raketter eller egen ild. Presset fra droner i området er stort: ifølge en amerikansk tjenestemann skyter USA ned rundt et dusin iranske droner om dagen over stredet."
+          ],
+          "links": [
+            {
+              "name": "TWZ",
+              "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz"
+            },
+            {
+              "name": "Air & Space Forces Magazine",
+              "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+            }
+          ]
+        },
+        {
+          "title": "Iran viser frem tre nye minidroner – blant dem en 600 km/t-jeger",
+          "image": "https://www.uasvision.com/wp-content/uploads/2026/12/Iran-3-drones.jpeg",
+          "imageCredit": "UAS Vision",
+          "imageAlt": "Tre iranske droner på utstilling",
+          "paras": [
+            "Iranske revolusjonsgarden har vist frem tre nye droner på en utstilling i Mashhad, melder UAS Vision og DroneXL med henvisning til det iranske nyhetsbyrået Tasnim.",
+            "Den første heter Sayeh, «Skygge». Det er en avskjæringsquad mot andre droner som skal veie bare to kilo, fly i rundt fem minutter og ha en oppgitt toppfart på 450 til 600 km/t. Den andre, Qasedak eller «Løvetann», er en autonom angrepsdrone laget for områder med kraftig jamming. Den navigerer med kamera i stedet for GPS og skal ha 40–50 kilometer rekkevidde. Den tredje er en liten angrepsdrone som minner mye om amerikanske Switchblade 300.",
+            "Alt dette er iranske påstander. Det finnes ingen flyvideo eller testdata som bekrefter tallene, og det er ikke kjent om noen av dronene er i serieproduksjon."
+          ],
+          "links": [
+            {
+              "name": "UAS Vision",
+              "url": "https://www.uasvision.com/2026/12/04/three-new-iranian-military-drones/"
+            },
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/11/28/irgc-sayeh-qasedak-mini-drones-mashhad-interceptor-600-kmh-claim/"
+            }
+          ]
+        },
+        {
+          "title": "Ironisk: US Air Force vil kjøpe DJI-droner – blant dem en modell DJI aldri har solgt i USA",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mavic-3-air-force-counter-drone-training.webp",
+          "imageCredit": "U.S. Air Force / 2nd Lt. Maria Grace, via DroneXL",
+          "imageAlt": "DJI Mavic 3 under antidronetrening",
+          "paras": [
+            "Det amerikanske luftforsvaret vil kjøpe sju DJI-droner til antidronetrening ved F. E. Warren-basen i Wyoming, der det står interkontinentale ballistiske missiler. Listen omfatter to Air 3S, to Mini 5 Pro, to Avata 2 med briller og én Mavic 4 Pro – en modell DJI aldri har solgt i sin amerikanske nettbutikk, påpeker DroneXL.",
+            "Dronene skal spille skurken og fly som trusler mot basens sikkerhetsskvadron. Begrunnelsen er at DJI-radiosignaler skiller seg fra amerikanske droner, så uten ekte DJI-droner å øve mot vil sensorene i praksis være blinde. Før bruk skal alle sju få spesialprogramvare som ifølge luftforsvaret hindrer at data sendes ut av landet. Fristen for tilbud er 18. desember."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/06/air-force-dji-mavic-4-pro-fe-warren-icbm-base-counter-drone/"
+            }
+          ]
+        },
+        {
+          "title": "Politidroner i New Orleans: 240 oppdrag – og i 41 av dem trengtes ingen politibil",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-x10-drone-front-view-camera-gimbal-dark.webp",
+          "imageCredit": "Skydio, via DroneXL",
+          "imageAlt": "Skydio X10-drone",
+          "paras": [
+            "Innen offentlig sikkerhet fortsetter dronene å bevise sin verdi. Politiet i New Orleans har siden 1. november sendt droner ut på 240 oppdrag, og i 41 av dem – omtrent 17 prosent – var det ikke nødvendig å sende en betjent i det hele tatt. Gjennomsnittlig responstid for dronen var 44 sekunder.",
+            "Programmet bruker fire droner og tolv sertifiserte piloter i byens 8. distrikt. Politiet understreker at dronene ikke har ansiktsgjenkjenning. Neste steg er New Orleans East i 2027, dersom bystyret bevilger pengene. (Bildet viser en Skydio X10, typen som brukes av politiet i Baltimore County, som omtales i samme sak.)"
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/05/nopd-drones-240-calls-irvine-menorah-baltimore-county-dundalk/"
+            }
+          ]
+        },
+        {
+          "title": "Termisk drone fant tre personer – og en skjeggagam – i røyken",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pueblo-police-drone-thermal-lake-minnequa-rescue.webp",
+          "imageCredit": "Pueblo Police Department, via DroneXL",
+          "imageAlt": "Termisk dronebilde av personer som går gjennom siv",
+          "paras": [
+            "En stor brann ved Lake Minnequa i Pueblo i Colorado gjorde at tre personer ble fanget og desorienterte i sivet, i tykk røyk. Brannmannskapene kunne høre dem rope, men ikke se dem, og ba politiet om en drone.",
+            "Varmekameraet fant dem raskt, og dronepilotene loset brannmannskapene helt frem. Alle tre ble behandlet for røykskader – og de hadde med seg en skjeggagam. Politiet sier at felles trening med brannvesenet bare dager tidligere ga resultater."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/06/pueblo-police-drone-thermal-lake-minnequa-fire-rescue/"
+            }
+          ]
+        },
+        {
+          "title": "Kvantesensor på drone fant et skipsvrak uten å se det",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/quantx-labs-sentio-quantum-magnetometer.webp",
+          "imageCredit": "QuantX Labs, via DroneXL",
+          "imageAlt": "SENTIO kvantemagnetometer",
+          "paras": [
+            "I Australia har selskapet QuantX Labs fra Adelaide fløyet kvantemagnetometeret SENTIO på en drone langs kysten av South Australia. Sensoren fanget opp den magnetiske signaturen fra et kjent vrak under vann.",
+            "Sensoren bruker rubidiumatomer til å måle bittesmå endringer i magnetfeltet. Forsøket ble finansiert gjennom et australsk forsvarsakseleratorprogram, og DroneXL beskriver det som en fungerende prototype. Kvantesensorer på droner – her er framtiden i ferd med å komme."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/06/quantx-labs-sentio-quantum-magnetometer-drone-shipwreck/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Tello-drone som lukter – med antenner fra silkesommerfugler",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/silkmoth-antenna-odor-sensing-drone-university-of-tokyo.webp",
+          "imageCredit": "Yuji Sukekawa, Jeongmin Lee m.fl., University of Tokyo (CC BY 4.0), via DroneXL",
+          "imageAlt": "Tello-drone med antenner fra silkesommerfugl",
+          "paras": [
+            "Forskere ved University of Tokyo har gitt en drone luktesans – ved hjelp av ekte antenner fra silkesommerfugler. De monterte to levende antenner på en liten Ryze Tello EDU, dronen mange av oss lærte å fly med. Sammen med en bitteliten mikrokontroller veier sensoroppsettet bare rundt tolv gram.",
+            "I en innendørstest blåste en vifte sommerfuglferomon mot dronen. Den svevende Tello-en snudde seg da 90 grader mot den antennen som kjente lukten først. Det er klare begrensninger: testen var innendørs, dosen var høy, og antennene holder bare i noen timer. Studien er publisert i IEEE Sensors Letters."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/06/tokyo-tello-drone-silk-moth-antennae-odor-sensing/"
+            }
+          ]
+        },
+        {
+          "title": "VM i droneracing starter onsdag i Guangzhou",
+          "image": "https://www.uasvision.com/wp-content/uploads/2026/12/WDRC_View1.jpg",
+          "imageCredit": "UAS Vision / FAI",
+          "imageAlt": "Arena for VM i droneracing",
+          "paras": [
+            "FAI World Drone Racing Championships går av stabelen fra onsdag 9. desember til lørdag i Guangzhou i Kina. Vi følger med og kommer tilbake med resultatene.",
+            "Og til deg som nettopp har kjøpt en RadioMaster GX10 eller den nye analog-pluginen til DJI Goggles 3: Oscar Liangs guider er verdt å lese før neste økt. Gjør leksa – og så er det bare å brenne av noen batterier."
+          ],
+          "links": [
+            {
+              "name": "UAS Vision",
+              "url": "https://www.uasvision.com/2026/12/04/2026-fai-world-drone-racing-championships-start-december-9-in-guangzhou-china/"
+            },
+            {
+              "name": "Oscar Liang",
+              "url": "https://oscarliang.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Ukraina skyter nå ned minst 80 prosent av Russlands jetdrevne Shahed-droner",
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/occhicone_KI_dec-2-2026-13_20261202-184620.jpg",
+          "imageCredit": "Chris Occhicone / The Kyiv Independent",
+          "imageAlt": "Jetmotor fra en russisk Geran-5-drone etter angrep på Kyiv",
+          "paras": [
+            "Helgens største overskrift fra Ukraina: forsvaret blir mye bedre til å stoppe Russlands jetdrevne droner. Ifølge Kyiv Independent sier øverstkommanderende Mykhailo Drapatyj at Ukraina nå kan nøytralisere minst 80 prosent av de jetdrevne Shahed-dronene. For de vanlige propelldrevne Shahed-ene ligger andelen på rundt 95 til 100 prosent, avhengig av været.",
+            "Til sammenligning sa president Zelenskyj tidligere at bare rundt 55 prosent av jetdronene ble stoppet i september. Drapatyj peker likevel på mangel på luft-til-luft-raketter til Ukrainas F-16 og MiG-fly, noe som gjør jetdronene vanskeligere å stoppe."
+          ],
+          "links": [
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/"
+            }
+          ]
+        },
+        {
+          "title": "127 droner natt til søndag – angrep mot folk ved juletre i Zaporizjzja",
+          "paras": [
+            "Russland fortsetter de store droneangrepene. Natt til søndag sendte Russland 127 droner mot Ukraina, deriblant 54 jetdrevne. Ifølge det ukrainske luftforsvaret ble 117 skutt ned eller jammet.",
+            "I Zaporizjzja traff en russisk drone folk som var samlet rundt et juletre på Kunstnerplassen på lørdag. Fem personer ble skadet, blant dem to barn, ifølge president Zelenskyj. Ved angrepet som ble rapportert på fredag ble 92 Shahed-droner, hvorav 73 jetdrevne, og 25 kryssermissiler skutt ned. I Krementsjuk traff en drone en vei; to mennesker ble drept og seksten skadet."
+          ],
+          "links": [
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/"
+            }
+          ]
+        },
+        {
+          "title": "Vampire-bomber skal ha tatt ut fire russiske FPV-droner med propellene",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukraine-vampire-bomber-drone-soldiers.webp",
+          "imageCredit": "ArmyInform (CC BY 4.0), via DroneXL",
+          "imageAlt": "Ukrainske soldater med en Vampire-bomberdrone",
+          "paras": [
+            "Fra fronten kommer en påstand om drone mot drone. SkyFall, som lager Ukrainas tunge Vampire-bomberdrone, sier at en av bomberne ble angrepet av fire russiske FPV-droner – og ødela alle fire med propellene sine. Selskapet har lagt ut et klipp på 47 sekunder.",
+            "DroneXL påpeker at den redigerte videoen ikke tydelig viser propelltreffene, og at ingen andre kilder har bekreftet hendelsen. Foreløpig bør det altså regnes som en påstand fra produsenten. Vampire kan bære opptil 15 kilo og har en rekkevidde på opptil 45 kilometer."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/06/skyfall-vampire-bomber-four-russian-fpv-drones-propellers/"
+            }
+          ]
+        },
+        {
+          "title": "Vyriy-sjefen om vinteren som kommer – og kampen mot jetdronene",
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/Babenko--3_3-_20261206-114058.jpg",
+          "imageCredit": "The Kyiv Independent",
+          "imageAlt": "Oleksii Babenko, administrerende direktør i Vyriy Industries",
+          "paras": [
+            "Kyiv Independent har intervjuet Oleksij Babenko, administrerende direktør i Vyriy Industries, en av Ukrainas største droneprodusenter. Samtalen handler om å forberede seg på enda en vinter med russiske angrep, om å bygge droner som kan jakte på de jetdrevne Shahed-ene, og om å kutte avhengigheten av kinesiske komponenter.",
+            "Kappløpet mellom angrepsdroner og avskjæringsdroner ser ut til å bli vinterens store historie."
+          ],
+          "links": [
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/why-this-ukrainian-drone-maker-wont-go-underground/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var mandagens oppsummering. Takk for at du startet uka med oss – fly trygt, vær nysgjerrig, og hold propellene i gang. Neste utgave kommer i morgen tidlig."
+}
