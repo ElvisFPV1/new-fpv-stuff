@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T14:31:34Z",
+"updated": "2026-12-07T14:43:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "Looking Back at Commercial UAV News’ 2026 Reports",
+"u": "https://www.commercialuavnews.com/commercial-uav-news-2026-drone-industry-reports",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796653482
+},
+{
 "t": "Ukrainian taught AI Claude to fly a $100 drone without sensors and a room map",
 "u": "https://dev.ua/en/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652190",
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796653080
+},
+{
+"t": "Neiry Now Sells Pigeon Aerial Photography as a Way Around Drone Rules",
+"u": "https://dronexl.co/2026/12/07/neiry-pigeon-biodrone-aerial-photography-service/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796652960
 },
 {
 "t": "Houthi Drone Hits Riyadh's Faisaliah Tower a Day After Naming It",
@@ -228,6 +242,13 @@
 "ts": 1796649180
 },
 {
+"t": "Anno.ai Plans Lake Superior Drone Range; UMD Ties Draw Pushback",
+"u": "https://dronexl.co/2026/12/07/anno-ai-lake-superior-drone-test-range-umd/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796648160
+},
+{
 "t": "$30 shells instead of expensive missiles. Ukrainian pilots in old F-16s shoot down Russian drones at the limit of the aircraft's capabilities",
 "u": "https://dev.ua/en/news/ukrainski-piloty-vytyskaiut-maksymum-z-f-16-dlia-zbyttia-droniv-1796647474",
 "s": "dev.ua",
@@ -240,6 +261,20 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796647793
+},
+{
+"t": "Camera Drone Crashes Onto Beaver Creek World Cup Course Behind Racer",
+"u": "https://dronexl.co/2026/12/07/beaver-creek-world-cup-camera-drone-crash-borgnaes/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796647380
+},
+{
+"t": "Claude Flies a $100 Tello Without the Map That Sank Anthropic's Test",
+"u": "https://dronexl.co/2026/12/07/claude-ryze-tello-drone-finds-hidden-picture-no-map/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796646420
 },
 {
 "t": "Base Operations receives funding increase to take C-sUAS analytics from prototype to operation",
