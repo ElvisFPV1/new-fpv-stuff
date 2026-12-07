@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T21:22:11Z",
+"updated": "2026-12-07T21:51:01Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "X-BAT VTOL “Fighter” Drone Nears First Flight",
+"u": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796678952
+},
 {
 "t": "X-BAT VTOL ‘Fighter’ Drone Achieves Engine Light-Off",
 "u": "https://www.twz.com/air/x-bat-vtol-fighter-drone-achieves-engine-light-off",
@@ -1157,13 +1164,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796111863
-},
-{
-"t": "Ukraine Develops Silver Bullet Armored Vehicle Designed to Survive Drone Strikes",
-"u": "https://united24media.com/defense-tech/ukraine-develops-silver-bullet-armored-vehicle-designed-to-survive-drone-strikes-24843",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1796075429
 }
 ],
 "nodate": [
