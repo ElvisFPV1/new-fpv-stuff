@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T13:51:21Z",
+"updated": "2026-12-07T14:21:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian taught AI Claude to fly a $100 drone without sensors and a room map",
+"u": "https://dev.ua/en/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652190",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796653080
+},
 {
 "t": "ICAO’s advanced air mobility Bangkok summit lays the ground for a global UTM template",
 "u": "https://www.unmannedairspace.info/news-first/icaos-advanced-air-mobility-bangkok-summit-lays-the-ground-for-a-global-utm-template/",
