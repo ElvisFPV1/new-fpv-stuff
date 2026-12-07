@@ -215,8 +215,6 @@ def category(name, default, title):
         return "Krigen i Ukraina"
     if FPV_RE.search(title):
         return "Hobby og FPV"
-    if default == "Krigen i Ukraina":
-        return default
     if EUROPE_RE.search(title):
         return "Europa"
     return default
@@ -279,6 +277,8 @@ def main():
                 continue
             if SKIP_RE.search(t):
                 continue
+            if name == "DIY Drones" and "/profiles/blogs/" not in it["u"]:
+                continue  # the site's feed also lists profile updates and comments
             prev = seen.get(it["u"])
             if name in HTML_LISTS and not it["ts"] and not prev:
                 nodate.add(it["u"])  # no publish date found: probably not an article
