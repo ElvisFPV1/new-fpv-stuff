@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T12:26:18Z",
+"updated": "2026-12-07T12:42:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -173,8 +173,8 @@
 },
 {
 "name": "Digital State UA",
-"ok": true,
-"n": 26
+"ok": false,
+"n": 0
 }
 ],
 "items": [
@@ -189,7 +189,7 @@
 "t": "Quantum Systems Secures NATO Contract for Twister Drone Procurement",
 "u": "https://militarnyi.com/en/news/quantum-systems-nato-twister-drone-purchase/",
 "s": "Militarnyi",
-"c": "Krigen i Ukraina",
+"c": "Europa",
 "ts": 1796644486
 },
 {
@@ -347,6 +347,13 @@
 "ts": 1796557680
 },
 {
+"t": "DJI Mimo update makes editing camera footage a one-tap affair",
+"u": "https://dronedj.com/2026/12/05/new-dji-mimo-app-update/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796541610
+},
+{
 "t": "New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific",
 "u": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
 "s": "The War Zone",
@@ -366,13 +373,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796489995
-},
-{
-"t": "DJI Mimo update makes editing camera footage a one-tap affair",
-"u": "https://dronedj.com/2026/12/05/new-dji-mimo-app-update/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796487610
 },
 {
 "t": "NOPD Drones Took 240 Calls in a Month, and 41 Needed No Officer",
@@ -756,7 +756,7 @@
 "t": "Germany’s New €6.7B Space Weapons Plan Includes Lasers, Jamming and Robotic Satellites",
 "u": "https://united24media.com/defense-tech/germanys-new-eur67b-space-weapons-plan-includes-lasers-jamming-and-robotic-satellites-24934",
 "s": "United24 Media",
-"c": "Krigen i Ukraina",
+"c": "Europa",
 "ts": 1796316550
 },
 {
