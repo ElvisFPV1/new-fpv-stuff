@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T17:52:46Z",
+"updated": "2026-12-07T18:21:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -1159,6 +1159,7 @@
 "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
 "https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
 "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
+"https://en.defence-ua.com/news/ukraine_strikes_russian_buk_m3_air_defense_system_and_drone_control_infrastructure-20675.html",
 "https://en.defence-ua.com/news/ukraines_3rd_assault_brigade_uses_ground_robot_to_tow_american_m119_howitzer_video-20651.html",
 "https://en.defence-ua.com/news/ukraines_forces_strike_russian_rubicon_drone_center_in_occupied_berdiansk_for_third_time-20655.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_destroy_rare_russian_r_330zh_zhitel_electronic_warfare_system_video-20674.html",
