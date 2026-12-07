@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T20:41:14Z",
+"updated": "2026-12-07T21:22:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 36
+"n": 38
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "X-BAT VTOL ‘Fighter’ Drone Achieves Engine Light-Off",
+"u": "https://www.twz.com/air/x-bat-vtol-fighter-drone-achieves-engine-light-off",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796678365
+},
 {
 "t": "Wing, DoorDash to start drone deliveries to 50 new communities in ten US cities",
 "u": "https://www.unmannedairspace.info/uncategorized/wing-doordash-to-start-drone-deliveries-to-50-new-communities-in-ten-us-cities/",
