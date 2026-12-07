@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T15:41:15Z",
+"updated": "2026-12-07T16:01:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "FlytBase supports Shell to self-authorise BVLOS drone flights",
+"u": "https://www.unmannedairspace.info/uncategorized/flytbase-supports-shell-to-self-authorise-bvlos-drone-flights/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796659027
+},
 {
 "t": "US clarifies lawful use of drone detection technologies",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-clarifies-lawful-use-of-drone-detection-technologies/",
