@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T14:21:22Z",
+"updated": "2026-12-07T14:31:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -186,6 +186,20 @@
 "ts": 1796653080
 },
 {
+"t": "Houthi Drone Hits Riyadh's Faisaliah Tower a Day After Naming It",
+"u": "https://dronexl.co/2026/12/07/houthi-drone-riyadh-faisaliah-tower/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796652060
+},
+{
+"t": "DJI Stores Say Dec. 19 Price Hike Reaches Drones This Time",
+"u": "https://dronexl.co/2026/12/07/dji-second-price-increase-december-19-drones-avata-neo-osmo-action/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796651100
+},
+{
 "t": "ICAO’s advanced air mobility Bangkok summit lays the ground for a global UTM template",
 "u": "https://www.unmannedairspace.info/news-first/icaos-advanced-air-mobility-bangkok-summit-lays-the-ground-for-a-global-utm-template/",
 "s": "Unmanned Airspace",
@@ -205,6 +219,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796649451
+},
+{
+"t": "RAF Jet Downed Drone Flying at HMS Prince of Wales, MoD Says No Attack",
+"u": "https://dronexl.co/2026/12/07/raf-typhoon-drone-hms-prince-of-wales-red-sea/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796649180
 },
 {
 "t": "$30 shells instead of expensive missiles. Ukrainian pilots in old F-16s shoot down Russian drones at the limit of the aircraft's capabilities",
