@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T17:21:29Z",
+"updated": "2026-12-07T17:41:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 37
+"n": 38
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "W.A. Island Declared Mouse Free With Help From Drones",
+"u": "https://dronelife.com/2026/12/07/w-a-island-declared-mouse-free-with-help-from-drones/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796664570
+},
 {
 "t": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
 "u": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
