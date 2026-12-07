@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T12:22:39Z",
+"updated": "2026-12-07T12:24:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Commercial UAV News",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 20
 },
 {
 "name": "Unmanned Systems Technology",
@@ -143,13 +143,13 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "The Defender",
@@ -168,22 +168,246 @@
 },
 {
 "name": "United24 Media",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 23
 },
 {
 "name": "Digital State UA",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 26
 }
 ],
 "items": [
+{
+"t": "U.N. Releases Guidance to Address Terrorist Use of UAS",
+"u": "https://cuashub.com/en/content/u-n-releases-guidance-to-address-terrorist-use-of-uas/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796646251
+},
+{
+"t": "Improvised Explosive Device Lexicon",
+"u": "https://cuashub.com/en/content/improvised-explosive-device-lexicon/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796646251
+},
+{
+"t": "New Counter-Drone Magazine Launches: Read C-UAS Issue 1",
+"u": "https://cuashub.com/en/content/counter-drone-magazine-c-uas-launch/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796646251
+},
+{
+"t": "Infrastructure & Transport",
+"u": "https://www.commercialuavnews.com/infrastructure-transport",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796646251
+},
+{
+"t": "Public Safety & Emergency Services",
+"u": "https://www.commercialuavnews.com/public-safety-emergency-services",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796646251
+},
+{
+"t": "Speedbird Receives First SAIL III Authorization Under SORA 2.5 for Urban Hospital Drone Logistics",
+"u": "https://www.commercialuavnews.com/speedbird-sail-iii-sora-2-5-hospital-drone-logistics-portugal",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796646251
+},
+{
+"t": "Privacy by Flight Plan: A Practical Guide for Commercial Drone Operators",
+"u": "https://www.commercialuavnews.com/drone-privacy-flight-plan-commercial-operators",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796646251
+},
+{
+"t": "Commercial UAV Newsletter",
+"u": "https://www.commercialuavnews.com/subscribe",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796646251
+},
+{
+"t": "Infrastructure & Transportation",
+"u": "https://www.commercialuavnews.com/news/infrastructure-transport",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796646251
+},
+{
+"t": "Türkiye's Baykar K2 Kamikaze Drone Drops an AZAK E6 Bomb and Returns to Base, Turning One-Way Weapon Into Reusable Bomber",
+"u": "https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "America's 1980s Abrams TTB Tested an Unmanned Turret, Paved the Way for a 140mm Block III, but Ended Up in Museum",
+"u": "https://en.defence-ua.com/weapon_and_tech/americas_1980s_abrams_ttb_tested_an_unmanned_turret_paved_the_way_for_a_140mm_block_iii_but_ended_up_in_museum-20671.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Since 1990s, russians Have Wanted to Launch Jet-Powered Drones From Their BM-30 Smerch MLRS, How Is Project Progressing?",
+"u": "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Ukraine's Forces Strike russian Rubicon Drone Center in Occupied Berdiansk for Third Time",
+"u": "https://en.defence-ua.com/news/ukraines_forces_strike_russian_rubicon_drone_center_in_occupied_berdiansk_for_third_time-20655.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "​Ukraine's 3rd Assault Brigade Uses Ground Robot to Tow American M119 Howitzer (Video)",
+"u": "https://en.defence-ua.com/news/ukraines_3rd_assault_brigade_uses_ground_robot_to_tow_american_m119_howitzer_video-20651.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "​russia Attacks Ukraine with Zircon, Iskander-M, S-400, Kh-101 Missiles and 123 Drones",
+"u": "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Сhina Unveils a Loitering Munition Fired Straight From a Tank's 125mm Gun, Offered for Export With the VT-4B",
+"u": "https://en.defence-ua.com/weapon_and_tech/china_unveils_a_loitering_munition_fired_straight_from_a_tanks_125mm_gun_offered_for_export_with_the_vt_4b-20641.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Rheinmetall Unveils RV-008, an FPV Drone That Doubles as Smart Mine, With Warhead That Swivels to Pierce 600mm of Armor From the Ground",
+"u": "https://en.defence-ua.com/weapon_and_tech/rheinmetall_unveils_rv_008_an_fpv_drone_that_doubles_as_smart_mine_with_warhead_that_swivels_to_pierce_600mm_of_armor_from_the_ground-20617.html",
+"s": "Defense Express",
+"c": "Hobby og FPV",
+"ts": 1796646251
+},
+{
+"t": "What Could Be New Version of AIM-9X Missile Used in Ukraine to Shoot Down russian Missiles, Drones, What Makes It Special?",
+"u": "https://en.defence-ua.com/weapon_and_tech/what_could_be_new_version_of_aim_9x_missile_used_in_ukraine_to_shoot_down_russian_missiles_drones_what_makes_it_special-20596.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Germany's ACS Develops CUON, Modular UGV Whose Wheels Can Be Swapped for Tracks in the Field",
+"u": "https://en.defence-ua.com/weapon_and_tech/germanys_acs_develops_cuon_modular_ugv_whose_wheels_can_be_swapped_for_tracks_in_the_field-20586.html",
+"s": "Defense Express",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "\"Matryoshka\" Drone Carries Robot Dog and FPV Drones, But Why? Concept Unveiled in U.S. (Video)",
+"u": "https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
+"s": "Defense Express",
+"c": "Hobby og FPV",
+"ts": 1796646251
+},
+{
+"t": "Russia’s Mysterious New Jet-Powered Drone, Izdeliye K5, Spotted on Ukraine’s Frontline",
+"u": "https://united24media.com/defense-tech/russias-mysterious-new-jet-powered-drone-izdeliye-k5-spotted-on-ukraines-frontline-24768",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Ukraine’s Heavy VATAG Ground Drone Proves It Can Tow 12 Tons in Latest Trials",
+"u": "https://united24media.com/defense-tech/ukraines-heavy-vatag-ground-drone-proves-it-can-tow-12-tons-in-latest-trials-24695",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Ukraine’s Drone Technology Goes Transatlantic as TAF Industries Signs Deal With Canada’s Draganfly",
+"u": "https://united24media.com/defense-tech/ukraines-drone-technology-goes-transatlantic-as-taf-industries-signs-deal-with-canadas-draganfly-24664",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Ukraine’s Farsight Vision Brings Battle-Tested AI Drone Navigation to the Netherlands",
+"u": "https://united24media.com/defense-tech/ukraines-farsight-vision-brings-battle-tested-ai-drone-navigation-to-the-netherlands-24644",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Ukraine Unveils Black Betty, a Cheaper AI-Guided Strike Drone That Has Already Targeted Russia’s Buk-M3",
+"u": "https://united24media.com/defense-tech/ukraine-unveils-black-betty-a-cheaper-ai-guided-strike-drone-that-has-already-targeted-russias-buk-m3-24626",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "US-Made Puma Drones Were Grounded by Electronic Warfare—Ukraine Has Now Upgraded Them to Fight Back",
+"u": "https://united24media.com/defense-tech/us-made-puma-drones-were-grounded-by-electronic-warfare-ukraine-has-now-upgraded-them-to-fight-back-24528",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Polish SKYctrl Radars Get Upgrades Based on Ukraine’s Experience Tracking Russian Drones",
+"u": "https://united24media.com/defense-tech/polish-skyctrl-radars-get-upgrades-based-on-ukraines-experience-tracking-russian-drones-24509",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Russia Is Developing a New Geran-6 Missile—and Its Speed Could Be a Problem for Ukraine",
+"u": "https://united24media.com/war-in-ukraine/russia-is-developing-a-new-geran-6-missile-and-its-speed-could-be-a-problem-for-ukraine-24493",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Ukrainian Aeromotors Scales In-House Drone Motor Production",
+"u": "https://digitalstate.gov.ua/news/tech/aeromotors-masshtabuye-vlasne-vyrobnytstvo-dvyhuniv-dlia-droniv",
+"s": "Digital State UA",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Brave1 to Present Ukrainian Drones and Defense Tech to U.S. Investors",
+"u": "https://digitalstate.gov.ua/news/tech/brave1-to-present-ukrainian-drones-and-defense-tech-to-us-investors",
+"s": "Digital State UA",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
+{
+"t": "Ukraine Launches Mission Control — a Unified Digital System for Drone Warfare Management",
+"u": "https://digitalstate.gov.ua/news/tech/v-ukrayini-zapuskaiut-mission-control-yedynu-tsyfrovu-systemu-upravlinnia-dronamy",
+"s": "Digital State UA",
+"c": "Krigen i Ukraina",
+"ts": 1796646251
+},
 {
 "t": "Base Operations receives funding increase to take C-sUAS analytics from prototype to operation",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/base-operations-receives-funding-increase-to-take-c-suas-analytics-from-prototype-to-operation/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796645826
+},
+{
+"t": "Quantum Systems Secures NATO Contract for Twister Drone Procurement",
+"u": "https://militarnyi.com/en/news/quantum-systems-nato-twister-drone-purchase/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796644486
 },
 {
 "t": "Ukraine to award combat points for destroying Russian jet-powered drones",
@@ -219,6 +443,13 @@
 "s": "sUAS News",
 "c": "Krigen i Ukraina",
 "ts": 1796637985
+},
+{
+"t": "Russia’s Molniya Drone Family Expands—But Its Production Still Relies on Foreign Technology, HUR Reveals",
+"u": "https://united24media.com/defense-tech/russias-molniya-drone-family-expands-but-its-production-still-relies-on-foreign-technology-hur-reveals-25000",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796637152
 },
 {
 "t": "Korea launches new challenge to realise UAM services",
@@ -277,6 +508,20 @@
 "ts": 1796593380
 },
 {
+"t": "82nd Air Assault Brigade Shoots Down Two Russian Ayaks V300 Reconnaissance UAVs Despite EW Resistance",
+"u": "https://militarnyi.com/en/news/82nd-air-assault-brigade-shoots-down-two-russian-ayaks-v300-reconnaissance-uavs-despite-ew-resistance/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796589819
+},
+{
+"t": "From FPV Drones to Ballistic Missiles: Ukraine’s Commander-in-Chief Outlines Four Areas for Developing Air Defense",
+"u": "https://militarnyi.com/en/news/from-fpv-drones-to-ballistic-missiles-ukraine-s-commander-in-chief-outlines-four-areas-for-developing-air-defense/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796582214
+},
+{
 "t": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)",
 "u": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
 "s": "The War Zone",
@@ -310,6 +555,13 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1796566250
+},
+{
+"t": "Vampire Bomber Drone Fends Off Attack by Four Russian Interceptor Drones",
+"u": "https://militarnyi.com/en/news/vampire-bomber-drone-fends-off-attack-by-four-russian-interceptor-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796563721
 },
 {
 "t": "Netherlands Buys Polish Piorun Missiles as US Stingers Run Short",
@@ -354,6 +606,13 @@
 "ts": 1796491204
 },
 {
+"t": "Russian Rubicon Bases Struck in Berdiansk: Command Post and Drone Depot Destroyed",
+"u": "https://militarnyi.com/en/news/russian-rubicon-bases-struck-berdiansk-command-post-drone-depot/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796489995
+},
+{
 "t": "DJI Mimo update makes editing camera footage a one-tap affair",
 "u": "https://dronedj.com/2026/12/05/new-dji-mimo-app-update/",
 "s": "DroneDJ",
@@ -380,6 +639,13 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796472300
+},
+{
+"t": "Ukrainian Marines Destroyed a Tobol Electronic Warfare Station in Crimea Using Drones",
+"u": "https://militarnyi.com/en/news/ukrainian-marines-destroy-tobol-electronic-warfare-station-crimea/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796463283
 },
 {
 "t": "Assembly Dronenthusiast posted a blog post",
@@ -429,6 +695,13 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796413380
+},
+{
+"t": "Around the Commercial Drone Industry: AED Delivery, Drone Racing, Delivery Crash",
+"u": "https://www.commercialuavnews.com/aed-delivery-drone-racing-delivery-crash",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796408627
 },
 {
 "t": "Ucommune Drops China Offices to Become Ohio Drone Firm Aero Velocity",
@@ -487,6 +760,13 @@
 "ts": 1796401151
 },
 {
+"t": "Rebel FPV Drone Struck Russian-Made Mi-17 Belonging to Myanmar’s Military Junta",
+"u": "https://militarnyi.com/en/news/rebel-fpv-struck-russian-made-mi-17-myanmar-junta/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796398472
+},
+{
 "t": "Dronavia launches discounted replacement programme for Kronos drone parachutes",
 "u": "https://www.suasnews.com/2026/12/dronavia-launches-discounted-replacement-programme-for-kronos-drone-parachutes/",
 "s": "sUAS News",
@@ -499,6 +779,20 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796396400
+},
+{
+"t": "Can We Integrate Thousands of Drones into the NAS Without AI?",
+"u": "https://www.commercialuavnews.com/integrate-thousands-of-drones-into-nas-without-ai",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796395714
+},
+{
+"t": "US redirects $30 million savings from Ukraine program to send APKWS to Middle East",
+"u": "https://cuashub.com/en/content/us-redirects-30-million-savings-from-ukraine-program-to-send-apkws-to-middle-east/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1796390908
 },
 {
 "t": "Italy updates AAM plan, focuses on nationwide scaling of drone and mobility operations",
@@ -520,6 +814,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796385527
+},
+{
+"t": "Criminal drone tactics in the homeland: thermal reconnaissance, coordination of hits and counter surveillance",
+"u": "https://cuashub.com/en/content/criminal-drone-tactics-in-the-homeland-thermal-reconnaissance-coordination-of-hits-and-counter-surveillance/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796384004
 },
 {
 "t": "Alessandro Toscano replied to Alessandro Toscano's discussion TALOS Hub: Autonomous flight supervision and pilot assistance",
@@ -562,6 +863,20 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796377443
+},
+{
+"t": "Drones Attack Temryuk Port, From Which Russia Ships Cargo to Occupied Crimea",
+"u": "https://militarnyi.com/en/news/drones-attack-temryuk-port-from-which-russia-ships-cargo-to-occupied-crimea/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796376117
+},
+{
+"t": "Ukrainian Drones Strike Sverdlov Plant, One of Russia’s Largest Explosives Manufacturers",
+"u": "https://militarnyi.com/en/news/ukrainian-drones-strike-sverdlov-plant-one-of-russia-s-largest-explosives-manufacturers/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796375754
 },
 {
 "t": "Lockheed Martin and Drone Round : C-UAS Training for the Drone Age",
@@ -695,6 +1010,34 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796317453
+},
+{
+"t": "Germany’s New €6.7B Space Weapons Plan Includes Lasers, Jamming and Robotic Satellites",
+"u": "https://united24media.com/defense-tech/germanys-new-eur67b-space-weapons-plan-includes-lasers-jamming-and-robotic-satellites-24934",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796316550
+},
+{
+"t": "Romania seeks additional NATO counter-drone capabilities after Russian airspace violations",
+"u": "https://cuashub.com/en/content/romania-seeks-additional-nato-counter-drone-capabilities-after-russian-airspace-violations/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1796312071
+},
+{
+"t": "Rethinking Drone Propellers for a Busier Sky",
+"u": "https://www.commercialuavnews.com/rethinking-drone-propellers-for-a-busier-sky",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796307780
+},
+{
+"t": "Italy studies M-346 light fighter for counter-drone missions",
+"u": "https://cuashub.com/en/content/italy-studies-m-346-light-fighter-for-counter-drone-missions/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796307726
 },
 {
 "t": "Baines Simmons Launches Uncrewed Aviation Safety Training and Consultancy as Drone Operations Grow",
