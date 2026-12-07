@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T15:11:33Z",
+"updated": "2026-12-07T15:41:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -207,13 +207,6 @@
 "ts": 1796653080
 },
 {
-"t": "Neiry Now Sells Pigeon Aerial Photography as a Way Around Drone Rules",
-"u": "https://dronexl.co/2026/12/07/neiry-pigeon-biodrone-aerial-photography-service/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796652960
-},
-{
 "t": "US Marine Corps seeks new radar for MADIS counter-drone vehicles",
 "u": "https://cuashub.com/en/content/us-marine-corps-seeks-new-radar-for-madis-counter-drone-vehicles/",
 "s": "CUAS Hub",
@@ -221,18 +214,18 @@
 "ts": 1796652927
 },
 {
+"t": "Neiry Now Sells Pigeon Aerial Photography as a Way Around Drone Rules",
+"u": "https://dronexl.co/2026/12/07/neiry-pigeon-biodrone-aerial-photography-service/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796652120
+},
+{
 "t": "Houthi Drone Hits Riyadh's Faisaliah Tower a Day After Naming It",
 "u": "https://dronexl.co/2026/12/07/houthi-drone-riyadh-faisaliah-tower/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796652060
-},
-{
-"t": "DJI Stores Say Dec. 19 Price Hike Reaches Drones This Time",
-"u": "https://dronexl.co/2026/12/07/dji-second-price-increase-december-19-drones-avata-neo-osmo-action/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796651100
+"ts": 1796650920
 },
 {
 "t": "ICAO’s advanced air mobility Bangkok summit lays the ground for a global UTM template",
@@ -256,18 +249,11 @@
 "ts": 1796649451
 },
 {
-"t": "RAF Jet Downed Drone Flying at HMS Prince of Wales, MoD Says No Attack",
-"u": "https://dronexl.co/2026/12/07/raf-typhoon-drone-hms-prince-of-wales-red-sea/",
+"t": "DJI Stores Say Dec. 19 Price Hike Reaches Drones This Time",
+"u": "https://dronexl.co/2026/12/07/dji-second-price-increase-december-19-drones-avata-neo-osmo-action/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796649180
-},
-{
-"t": "Anno.ai Plans Lake Superior Drone Range; UMD Ties Draw Pushback",
-"u": "https://dronexl.co/2026/12/07/anno-ai-lake-superior-drone-test-range-umd/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796648160
+"ts": 1796648940
 },
 {
 "t": "$30 shells instead of expensive missiles. Ukrainian pilots in old F-16s shoot down Russian drones at the limit of the aircraft's capabilities",
@@ -284,15 +270,8 @@
 "ts": 1796647793
 },
 {
-"t": "Camera Drone Crashes Onto Beaver Creek World Cup Course Behind Racer",
-"u": "https://dronexl.co/2026/12/07/beaver-creek-world-cup-camera-drone-crash-borgnaes/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796647380
-},
-{
-"t": "Claude Flies a $100 Tello Without the Map That Sank Anthropic's Test",
-"u": "https://dronexl.co/2026/12/07/claude-ryze-tello-drone-finds-hidden-picture-no-map/",
+"t": "RAF Jet Downed Drone Flying at HMS Prince of Wales, MoD Says No Attack",
+"u": "https://dronexl.co/2026/12/07/raf-typhoon-drone-hms-prince-of-wales-red-sea/",
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796646420
@@ -303,6 +282,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796645826
+},
+{
+"t": "Anno.ai Plans Lake Superior Drone Range; UMD Ties Draw Pushback",
+"u": "https://dronexl.co/2026/12/07/anno-ai-lake-superior-drone-test-range-umd/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796644980
 },
 {
 "t": "Quantum Systems Secures NATO Contract for Twister Drone Procurement",
@@ -319,11 +305,25 @@
 "ts": 1796643969
 },
 {
+"t": "Camera Drone Crashes Onto Beaver Creek World Cup Course Behind Racer",
+"u": "https://dronexl.co/2026/12/07/beaver-creek-world-cup-camera-drone-crash-borgnaes/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796643060
+},
+{
 "t": "SAHA Istanbul and the Korean Anti-Drone Industry Association join forces",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saha-istanbul-and-the-korean-anti-drone-industry-association-join-forces/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796642911
+},
+{
+"t": "Claude Flies a $100 Tello Without the Map That Sank Anthropic's Test",
+"u": "https://dronexl.co/2026/12/07/claude-ryze-tello-drone-finds-hidden-picture-no-map/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796642100
 },
 {
 "t": "US Army advances Multi-Mode Proximity Airburst development programme to help meet C-UAS needs",
