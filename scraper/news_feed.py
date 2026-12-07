@@ -68,6 +68,16 @@ SOURCES = [
     ("United24 Media", "https://united24media.com/defense-tech", "Krigen i Ukraina", ["https://united24media.com/rss", "https://united24media.com/rss.xml"]),
     ("Digital State UA", "https://digitalstate.gov.ua/tags/defensetech", "Krigen i Ukraina", []),
 ]
+# Sites without a working feed: read the list page and pick article links by URL pattern.
+HTML_LISTS = {
+    "Militarnyi": ("https://militarnyi.com/en/tag/uav/", r"^https://militarnyi\.com/en/(news|articles|special-projects)/[^/?#]+/?$"),
+    "Defense Express": ("https://en.defence-ua.com/", r"^https://en\.defence-ua\.com/(news|weapon_and_tech|industries|analysis|events)/[^/?#]+-\d+\.html$"),
+    "United24 Media": ("https://united24media.com/defense-tech", r"^https://united24media\.com/(defense-tech|war-in-ukraine)/[a-z0-9-]+-\d+$"),
+    "AIN Defense Tech": ("https://special.ain.ua/en/defense-tech/", r"^https://special\.ain\.ua/en/[^?#]+/[^/?#]+/?$"),
+    "Digital State UA": ("https://digitalstate.gov.ua/tags/defensetech", r"^https://digitalstate\.gov\.ua/(en/)?news/[^?#]+$"),
+    "CUAS Hub": ("https://cuashub.com/en/", r"^https://cuashub\.com/en/(content|news|article)[^?#]*/[^/?#]+/?$"),
+    "Commercial UAV News": ("https://www.commercialuavnews.com/", r"^https://www\.commercialuavnews\.com/[a-z0-9-]+(/[a-z0-9-]+)?$"),
+}
 # Broad sources: keep only drone-related headlines.
 DRONE_ONLY = {"The War Zone", "Breaking Defense", "Defense News", "dev.ua", "United24 Media", "Militarnyi",
               "Defense Express", "The Defender", "AIN Defense Tech", "Digital State UA", "Unmanned Systems Technology"}
@@ -158,6 +168,42 @@ def discover(home):
     return out
 
 
+def published(url):
+    """Publication time from an article page (meta tags / JSON-LD), or None."""
+    try:
+        raw = get(url, timeout=15).decode("utf-8", "ignore")
+    except Exception:
+        return None
+    for pat in (r'article:published_time"\s+content="([^"]+)', r'content="([^"]+)"\s+property="article:published_time',
+                r'"datePublished"\s*:\s*"([^"]+)', r'<time[^>]+datetime="([^"]+)'):
+        m = re.search(pat, raw)
+        if m:
+            ts = parse_date(m.group(1))
+            if ts:
+                return ts
+    return None
+
+
+def html_list(name, known):
+    page, pat = HTML_LISTS[name]
+    raw = get(page).decode("utf-8", "ignore")
+    rx = re.compile(pat)
+    items, seen = [], set()
+    for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', raw, re.I | re.S):
+        u = urljoin(page, html.unescape(m.group(1))).split("#")[0]
+        t = html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))
+        t = re.sub(r"\s+", " ", t).strip()
+        if not rx.match(u) or len(t) < 25 or u in seen:
+            continue
+        seen.add(u)
+        items.append({"t": t, "u": u, "ts": None})
+    items = items[:30]
+    new = [it for it in items if it["u"] not in known][:15]
+    for it in new:
+        it["ts"] = published(it["u"])
+    return items
+
+
 def category(name, default, title):
     if NORWAY_RE.search(title):
         return "Norge"
@@ -176,7 +222,7 @@ def category(name, default, title):
     return default
 
 
-def fetch_source(src):
+def fetch_source(src, known=frozenset()):
     name, home, default, feeds = src
     errors = []
     tried = set()
@@ -198,6 +244,14 @@ def fetch_source(src):
                 continue
             if items:
                 return name, default, f, items, None
+    if name in HTML_LISTS:
+        try:
+            items = html_list(name, known)
+            if items:
+                return name, default, HTML_LISTS[name][0] + " (page)", items, None
+            errors.append("page: no article links matched")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"page: {e}")
     return name, default, None, [], "; ".join(errors)[-300:] or "no feed found"
 
 
@@ -210,7 +264,7 @@ def main():
     seen = {it["u"]: it for it in old.get("items", [])}
     status = []
     with ThreadPoolExecutor(10) as ex:
-        results = list(ex.map(fetch_source, SOURCES))
+        results = list(ex.map(lambda src: fetch_source(src, frozenset(seen)), SOURCES))
     fresh = []
     for name, default, feed, items, err in results:
         status.append({"name": name, "ok": bool(feed), "n": len(items)})
