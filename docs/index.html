@@ -123,6 +123,37 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 .ledger p{max-width:46em}
 .fresh{position:fixed;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:50;border:0;border-radius:6px;padding:11px 16px;font:600 15px Archivo,sans-serif;background:var(--ink);color:var(--bg);cursor:pointer;white-space:nowrap}
 
+/* news: a daily written drone-news digest in Norwegian. Same quiet type as About,
+   one photo per story from the source, orange rule above each section. */
+#news{max-width:720px;padding-top:20px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+.nw-kick{margin:0;font:400 13px/1.6 var(--pix);color:var(--mute);display:flex;flex-wrap:wrap;gap:2px 18px}
+.nw-kick b{font-weight:400;color:var(--ink)}
+#news h2{font:700 clamp(26px,4.6vw,38px)/1.12 Archivo,sans-serif;margin:8px 0 14px;text-wrap:balance}
+.nw-intro{font-size:18px;line-height:1.55;margin:0}
+.nw-toc{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
+.nw-toc a{color:var(--mute);text-underline-offset:3px}
+#news .nw-sec{margin:44px 0 0;padding-top:10px;border-top:3px solid var(--acc);font:400 15px/1.4 var(--pix);letter-spacing:.03em;scroll-margin-top:12px}
+.nw-story{margin:26px 0 0}
+.nw-story+.nw-story{padding-top:26px;border-top:1px solid var(--line)}
+.nw-story h3{font:650 22px/1.25 Archivo,sans-serif;margin:0 0 12px;text-wrap:balance}
+.nw-fig{margin:0 0 14px}
+.nw-fig a{display:block}
+.nw-fig img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--tile)}
+.nw-fig figcaption{font-size:12px;color:var(--mute);margin-top:6px}
+.nw-story p{margin:0 0 12px;font-size:17px;line-height:1.62}
+.nw-src{font-size:14px;color:var(--mute)}
+.nw-src a{color:var(--ink);font-weight:600;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;white-space:nowrap}
+.nw-outro{margin:40px 0 0;font-size:17px}
+.nw-note{margin:10px 0 0;font-size:13px;color:var(--mute)}
+.nw-arch{margin-top:48px;border-top:1px solid var(--line);padding-top:22px}
+.nw-arch h3{font:600 17px Archivo,sans-serif;margin:0 0 6px}
+.nw-arch ul{list-style:none;padding:0;margin:0}
+.nw-arch li{border-bottom:1px solid var(--line)}
+.nw-arch a{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:46px;padding:8px 0;text-decoration:none}
+.nw-arch a:hover span{text-decoration:underline;text-underline-offset:3px}
+.nw-arch a[aria-current=page]{font-weight:650}
+.nw-arch small{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+
 @media(max-width:600px){
   .mast{grid-template-columns:1fr}.nav{order:-1;justify-self:end;margin:-14px -10px -8px 0;padding-top:0}
   .row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none;font-size:14px}.region summary{font-size:14px;padding:0 24px 0 8px}.region summary::after{right:9px}.region summary .l{display:none}.region summary .s{display:inline}.region{flex:none}.regmenu{left:auto}
@@ -135,9 +166,9 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 <body>
 <header class="wrap mast">
   <h1>NEW FPV STUFF</h1>
-  <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">Feed</a><a href="#about" id="nav-about">About</a></nav>
-  <p class="lede">New FPV gear from shops and manufacturers, newest first, on one page. Prices are in NOK before shipping, VAT and customs. Tap a product to buy it at the store.</p>
-  <p class="osd" aria-label="Status"><span><b id="osd-st">--/--</b> stores read</span><span><b id="osd-n">---</b> items</span><span>updated <b id="ago">--</b></span></p>
+  <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">Feed</a><a href="#news" id="nav-news">News</a><a href="#about" id="nav-about">About</a></nav>
+  <p class="lede" id="lede">New FPV gear from shops and manufacturers, newest first, on one page. Prices are in NOK before shipping, VAT and customs. Tap a product to buy it at the store.</p>
+  <p class="osd" id="osd" aria-label="Status"><span><b id="osd-st">--/--</b> stores read</span><span><b id="osd-n">---</b> items</span><span>updated <b id="ago">--</b></span></p>
   <p class="status" id="meta">Loading the product list…</p>
 </header>
 
@@ -161,6 +192,11 @@ main.wrap{padding-top:16px;padding-bottom:48px}
     <div class="facets" id="bands" hidden></div>
   </div>
 </div>
+
+<section class="wrap" id="news" lang="nb" hidden>
+  <div id="nw-body" aria-live="polite"><p class="status">Laster dagens dronenyheter…</p></div>
+  <nav class="nw-arch" id="nw-arch" aria-label="Tidligere utgaver" hidden></nav>
+</section>
 
 <section class="wrap" id="about" hidden>
   <h2>How this page works</h2>
@@ -385,7 +421,42 @@ function fill(){let n=0;while(n++<20&&shown<view.length&&!$('feed').hidden&&$('s
 if('IntersectionObserver' in window){new IntersectionObserver(()=>fill(),{rootMargin:'1500px 0px'}).observe($('sentinel'))}
 let ft=0;addEventListener('scroll',()=>{if(!ft)ft=setTimeout(()=>{ft=0;fill()},150)},{passive:true});
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('svg').forEach(v=>v.pauseAnimations&&v.pauseAnimations());
-function route(){const ab=location.hash==='#about';$('about').hidden=!ab;$('feed').hidden=ab;$('barwrap').hidden=ab;$('ledger').hidden=ab;$('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-feed').setAttribute('aria-current',ab?'false':'page');if(ab)window.scrollTo(0,0)}
+// News: one written digest per weekday, stored as news/<date>.json, listed in news/index.json.
+const NO_DAY=['søndag','mandag','tirsdag','onsdag','torsdag','fredag','lørdag'];
+const NO_MON=['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
+function noDate(s){const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');if(!m)return s||'';const d=new Date(+m[1],+m[2]-1,+m[3]);return `${NO_DAY[d.getDay()]} ${d.getDate()}. ${NO_MON[d.getMonth()]} ${d.getFullYear()}`}
+let NWIDX=null,NWSHOWN='';
+function newsIndex(){return NWIDX?Promise.resolve(NWIDX):fetch('news/index.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>NWIDX=d)}
+function nwFig(st){if(!st.image)return '';const u=esc(okUrl(st.links&&st.links[0]?st.links[0].url:''));return `<figure class="nw-fig"><a href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(okUrl(st.image))}" alt="${esc(st.imageAlt||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>${st.imageCredit?`<figcaption>Foto: ${esc(st.imageCredit)}</figcaption>`:''}</figure>`}
+function nwStory(st){const links=(st.links||[]).map(l=>`<a href="${esc(okUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} ↗</a>`).join(' · ');
+  return `<article class="nw-story"><h3>${esc(st.title)}</h3>${nwFig(st)}${(st.paras||[]).map(t=>`<p>${esc(t)}</p>`).join('')}${links?`<p class="nw-src">Les mer: ${links}</p>`:''}</article>`}
+function nwRender(p){
+  const secs=p.sections||[];
+  const words=[p.intro,p.outro,...secs.flatMap(x=>(x.stories||[]).flatMap(st=>[st.title,...(st.paras||[])]))].join(' ').split(/\s+/).filter(Boolean).length;
+  const mins=Math.max(1,Math.round(words/160));
+  $('nw-body').innerHTML=`<p class="nw-kick"><span>Dronenyheter</span><span><b>${esc(noDate(p.date))}</b></span><span>ca. <b>${mins}</b> min lesetid</span></p>
+  <h2>${esc(p.title)}</h2>${p.intro?`<p class="nw-intro">${esc(p.intro)}</p>`:''}
+  <ul class="nw-toc">${secs.map((s,i)=>`<li><a href="#news/${esc(p.date)}" data-sec="nw-s${i}">${esc(s.name)}</a></li>`).join('')}</ul>
+  ${secs.map((s,i)=>`<h2 class="nw-sec" id="nw-s${i}">${esc(s.name)}</h2>${(s.stories||[]).map(nwStory).join('')}`).join('')}
+  ${p.outro?`<p class="nw-outro">${esc(p.outro)}</p>`:''}
+  <p class="nw-note">Oppsummert og oversatt fra kildene som er lenket under hver sak. Bildene tilhører kildene og fotografene som er oppgitt.</p>`;
+}
+$('nw-body').addEventListener('click',e=>{const a=e.target.closest('a[data-sec]');if(!a)return;e.preventDefault();const t=$(a.dataset.sec);if(t)t.scrollIntoView({behavior:'smooth'})});
+function nwArch(posts,cur){const a=$('nw-arch');if(posts.length<2){a.hidden=true;return}a.hidden=false;
+  a.innerHTML=`<h3>Tidligere utgaver</h3><ul>${posts.slice(0,60).map(x=>`<li><a href="#news/${esc(x.date)}"${x.date===cur?' aria-current="page"':''}><span>${esc(x.title)}</span><small>${esc(noDate(x.date))}</small></a></li>`).join('')}</ul>`}
+function showNews(want){
+  newsIndex().then(idx=>{const posts=(idx.posts||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
+    if(!posts.length)throw new Error('empty');
+    const d=posts.some(x=>x.date===want)?want:posts[0].date;
+    if(d===NWSHOWN){nwArch(posts,d);return}
+    return fetch('news/'+d+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(p=>{NWSHOWN=d;nwRender(p);nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – NEW FPV STUFF'})})
+  .catch(()=>{$('nw-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
+function route(){const h=location.hash,ab=h==='#about',nw=h==='#news'||h.startsWith('#news/');
+  $('about').hidden=!ab;$('news').hidden=!nw;$('feed').hidden=ab||nw;$('barwrap').hidden=ab||nw;$('ledger').hidden=ab||nw;
+  $('lede').hidden=nw;$('osd').hidden=nw;$('meta').hidden=nw;
+  $('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-news').setAttribute('aria-current',nw?'page':'false');$('nav-feed').setAttribute('aria-current',ab||nw?'false':'page');
+  if(!nw)document.title='NEW FPV STUFF';
+  if(nw){showNews(h.slice(6));window.scrollTo(0,0)}else if(ab)window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
 let UPD=0,UPDS='',busy=false;
 function setUpd(d){
