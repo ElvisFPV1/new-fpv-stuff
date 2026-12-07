@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T18:41:13Z",
+"updated": "2026-12-07T20:41:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 38
+"n": 36
 },
 {
 "name": "Breaking Defense",
@@ -1157,13 +1157,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1796075429
-},
-{
-"t": "EU kan gi små norske bedrifter millioner til utvikling av droner",
-"u": "https://www.dronemag.no/eu-kan-gi-sma-norske-bedrifter-millioner-til-utvikling-av-droner/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1796071086
 }
 ],
 "nodate": [
