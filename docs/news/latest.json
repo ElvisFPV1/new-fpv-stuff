@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T12:52:20Z",
+"updated": "2026-12-07T13:01:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "$30 shells instead of expensive missiles. Ukrainian pilots in old F-16s shoot down Russian drones at the limit of the aircraft's capabilities",
+"u": "https://dev.ua/en/news/ukrainski-piloty-vytyskaiut-maksymum-z-f-16-dlia-zbyttia-droniv-1796647474",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796648100
+},
 {
 "t": "XTEND’s new AI device aims to simplify robotic operations",
 "u": "https://dronedj.com/2026/12/07/xtend-xos-command-ai-remote/",
