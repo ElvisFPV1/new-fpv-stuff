@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T12:42:22Z",
+"updated": "2026-12-07T12:52:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -173,11 +173,18 @@
 },
 {
 "name": "Digital State UA",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 26
 }
 ],
 "items": [
+{
+"t": "XTEND’s new AI device aims to simplify robotic operations",
+"u": "https://dronedj.com/2026/12/07/xtend-xos-command-ai-remote/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796647793
+},
 {
 "t": "Base Operations receives funding increase to take C-sUAS analytics from prototype to operation",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/base-operations-receives-funding-increase-to-take-c-suas-analytics-from-prototype-to-operation/",
