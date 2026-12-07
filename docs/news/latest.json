@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T13:21:05Z",
+"updated": "2026-12-07T13:41:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "ICAO’s advanced air mobility Bangkok summit lays the ground for a global UTM template",
+"u": "https://www.unmannedairspace.info/news-first/icaos-advanced-air-mobility-bangkok-summit-lays-the-ground-for-a-global-utm-template/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796650829
+},
+{
+"t": "Ukrainian manufacturer Stellarion has shown off a new Dominor drone. It is capable of hitting targets at a distance of up to 500 km.",
+"u": "https://dev.ua/en/news/dominor-1796649983",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796650500
+},
 {
 "t": "Russia Already Has Six Versions of the Molniya Drones, Including the Molniya-DVS Version with a Gasoline Engine—Details from the DIU",
 "u": "https://militarnyi.com/en/news/russia-6-versions-molniya-drones-molniya-dvs-details-diu/",
