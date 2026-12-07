@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T18:31:54Z",
+"updated": "2026-12-07T18:41:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "Wing, DoorDash to start drone deliveries to 50 new communities in ten US cities",
+"u": "https://www.unmannedairspace.info/uncategorized/wing-doordash-to-start-drone-deliveries-to-50-new-communities-in-ten-us-cities/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796668424
+},
+{
 "t": "Stellarion Unveils Dominor Strike Drone with a Range of Up to 500 km",
 "u": "https://militarnyi.com/en/news/stellarion-dominor-strike-drone-range-500km/",
 "s": "Militarnyi",
@@ -277,7 +284,7 @@
 "ts": 1796650920
 },
 {
-"t": "ICAO’s advanced air mobility Bangkok summit lays the ground for a global UTM template",
+"t": "ICAO’s advanced air mobility Bangkok summit lays the pathway to a global UTM template",
 "u": "https://www.unmannedairspace.info/news-first/icaos-advanced-air-mobility-bangkok-summit-lays-the-ground-for-a-global-utm-template/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
