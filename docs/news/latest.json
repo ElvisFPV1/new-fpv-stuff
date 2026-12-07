@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T14:43:20Z",
+"updated": "2026-12-07T14:51:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -179,6 +179,20 @@
 ],
 "items": [
 {
+"t": "US clarifies lawful use of drone detection technologies",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-clarifies-lawful-use-of-drone-detection-technologies/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796654991
+},
+{
+"t": "TAF Industries introduced the Quasar D electronic warfare system to counter drones on the approaches to military positions",
+"u": "https://dev.ua/en/news/taf-industries-reb-1796653556",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796654820
+},
+{
 "t": "Looking Back at Commercial UAV News’ 2026 Reports",
 "u": "https://www.commercialuavnews.com/commercial-uav-news-2026-drone-industry-reports",
 "s": "Commercial UAV News",
@@ -198,6 +212,13 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796652960
+},
+{
+"t": "US Marine Corps seeks new radar for MADIS counter-drone vehicles",
+"u": "https://cuashub.com/en/content/us-marine-corps-seeks-new-radar-for-madis-counter-drone-vehicles/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796652927
 },
 {
 "t": "Houthi Drone Hits Riyadh's Faisaliah Tower a Day After Naming It",
@@ -1017,6 +1038,13 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1796163488
+},
+{
+"t": "Counter UAS Technology USA turns to testing, integration and homeland defense",
+"u": "https://cuashub.com/en/content/counter-uas-technology-usa-turns-to-testing-integration-and-homeland-defense/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796163445
 },
 {
 "t": "Ukraine’s VATAG Ground Robot Can Now Travel for Up to 12 Hours Without Stopping",
