@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T12:24:28Z",
+"updated": "2026-12-07T12:26:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -828,6 +828,243 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796300944
+},
+{
+"t": "Palladyne AI tests 300-drone swarm against jamming and aircraft losses",
+"u": "https://dronedj.com/2026/12/02/palladyne-ai-swarmos-autonomous-drones/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796282122
+},
+{
+"t": "Boeing’s MQ-28 Ghost Bat Successfully Executes First Air-to-Ground Strike",
+"u": "https://www.uasvision.com/2026/12/03/boeings-mq-28-ghost-bat-successfully-executes-first-air-to-ground-strike/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796280359
+},
+{
+"t": "Counter UAS Technology USA conference wraps up in Washington",
+"u": "https://cuashub.com/en/content/counter-uas-technology-usa-conference-wraps-up-in-washington/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796250785
+},
+{
+"t": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
+"u": "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796246253
+},
+{
+"t": "JIATF-401 shifts C-UAS evaluation from one-off demos to continuous testing",
+"u": "https://cuashub.com/en/content/jiatf-401-shifts-c-uas-evaluation-from-one-off-demos-to-continuous-testing/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796238978
+},
+{
+"t": "Building the Infrastructure for BVLOS: Tulsa Offers a Model for Other U.S. Cities",
+"u": "https://dronelife.com/2026/12/02/tulsa-bvlos-infrastructure-faa-acceptance/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796238370
+},
+{
+"t": "Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General",
+"u": "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796238056
+},
+{
+"t": "ANRA Technologies Raises $10.3 Million to Expand Global Airspace Management Solutions",
+"u": "https://dronelife.com/2026/12/02/anra-technologies-funding-airspace-management/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796236602
+},
+{
+"t": "Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested",
+"u": "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796233981
+},
+{
+"t": "Scaling U.S. Drone Manufacturing: The Quality Control Challenge",
+"u": "https://dronelife.com/2026/12/02/weflo-drone-diagnostics-us-manufacturing/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796229427
+},
+{
+"t": "C-UAS still ‘lagging behind’ drone threat, NLR expert warns",
+"u": "https://cuashub.com/en/content/c-uas-still-lagging-behind-drone-threat-nlr-expert-warns/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796225825
+},
+{
+"t": "Speedbird Receives First SAIL III Authorization Under SORA 2.5 for Urban Hospital Drone Logistics",
+"u": "https://www.commercialuavnews.com/speedbird-sail-iii-sora-2-5-hospital-drone-logistics-portugal",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796225625
+},
+{
+"t": "Privacy by Flight Plan: A Practical Guide for Commercial Drone Operators",
+"u": "https://www.commercialuavnews.com/drone-privacy-flight-plan-commercial-operators",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796223120
+},
+{
+"t": "Why electronic countermeasures now have a shorter shelf life",
+"u": "https://cuashub.com/en/content/why-electronic-countermeasures-now-have-a-shorter-shelf-life/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796217799
+},
+{
+"t": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
+"u": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796198298
+},
+{
+"t": "Fiskeren som nå rydder Oslofjorden med undervannsdrone",
+"u": "https://droneavisa.no/fisker-rydder-oslofjorden-undervannsdrone/",
+"s": "Droneavisa",
+"c": "Norge",
+"ts": 1796193000
+},
+{
+"t": "Jinlai posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/f-22-raptor-twin-40mm-edf-jet",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1796182938
+},
+{
+"t": "DJI Goggles 3 Hacked to Support Analog FPV – No Extra Hardware Needed!",
+"u": "https://oscarliang.com/dji-goggles-3-visor-analog-hack/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796165957
+},
+{
+"t": "New Counter-Drone Magazine Launches: Read C-UAS Issue 1",
+"u": "https://cuashub.com/en/content/counter-drone-magazine-c-uas-launch/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796163488
+},
+{
+"t": "Ukraine’s VATAG Ground Robot Can Now Travel for Up to 12 Hours Without Stopping",
+"u": "https://united24media.com/defense-tech/ukraines-vatag-ground-robot-can-now-travel-for-up-to-12-hours-without-stopping-24877",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796154335
+},
+{
+"t": "Two Ukrainian Defense Tech Giants Join Forces to Build a Global Leader in Drone Autonomy and Onboard Cameras",
+"u": "https://united24media.com/defense-tech/two-ukrainian-defense-tech-giants-join-forces-to-build-a-global-leader-in-drone-autonomy-and-onboard-cameras-24871",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796147088
+},
+{
+"t": "Ukraine Takes Robotic Military Logistics to the Water With Its First Amphibious Ground Robot Triton",
+"u": "https://united24media.com/defense-tech/ukraine-takes-robotic-military-logistics-to-the-water-with-its-first-amphibious-ground-robot-triton-24865",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796142169
+},
+{
+"t": "Bærum vil beskytte drikkevannet. Kan bli 19 kvadratkilometer med flyforbud",
+"u": "https://www.dronemag.no/baerum-vil-beskytte-drikkevannet-kan-bli-19-kvadratkilometer-med-flyforbud/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1796140568
+},
+{
+"t": "Ukraine Unveils New FPV Drone Using Starlink for Satellite-Controlled Operations",
+"u": "https://united24media.com/defense-tech/ukraine-unveils-new-fpv-drone-using-starlink-for-satellite-controlled-operations-24864",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796139044
+},
+{
+"t": "Describe a Mixed Fleet to Buyers by Deliverable, Not by Airframe",
+"u": "https://www.commercialuavnews.com/describe-mixed-drone-fleet-by-deliverable-not-airframe",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796134260
+},
+{
+"t": "DJI opens Pilot 2 to custom plugins for enterprise drone operations",
+"u": "https://dronedj.com/2026/11/30/dji-pilot-2-drine-plugin/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796111863
+},
+{
+"t": "Ukraine Develops Silver Bullet Armored Vehicle Designed to Survive Drone Strikes",
+"u": "https://united24media.com/defense-tech/ukraine-develops-silver-bullet-armored-vehicle-designed-to-survive-drone-strikes-24843",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796075429
+},
+{
+"t": "EU kan gi små norske bedrifter millioner til utvikling av droner",
+"u": "https://www.dronemag.no/eu-kan-gi-sma-norske-bedrifter-millioner-til-utvikling-av-droner/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1796071086
+},
+{
+"t": "Ukraine’s Battery Breakthrough Could Revive Dead Batteries and Keep Drones Flying in Freezing Cold",
+"u": "https://united24media.com/defense-tech/ukraines-battery-breakthrough-could-revive-dead-batteries-and-keep-drones-flying-in-freezing-cold-24830",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796051218
+},
+{
+"t": "How Vertipuertos Plans to Earn Revenue From Vertiports Before eVTOLs Fly.",
+"u": "https://www.commercialuavnews.com/vertipuertos-earn-revenue-vertiports-before-evtols-fly",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796046540
 }
+],
+"nodate": [
+"https://digitalstate.gov.ua/news/tech/aeromotors-masshtabuye-vlasne-vyrobnytstvo-dvyhuniv-dlia-droniv",
+"https://digitalstate.gov.ua/news/tech/brave1-to-present-ukrainian-drones-and-defense-tech-to-us-investors",
+"https://digitalstate.gov.ua/news/tech/v-ukrayini-zapuskaiut-mission-control-yedynu-tsyfrovu-systemu-upravlinnia-dronamy",
+"https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
+"https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
+"https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
+"https://en.defence-ua.com/news/ukraines_3rd_assault_brigade_uses_ground_robot_to_tow_american_m119_howitzer_video-20651.html",
+"https://en.defence-ua.com/news/ukraines_forces_strike_russian_rubicon_drone_center_in_occupied_berdiansk_for_third_time-20655.html",
+"https://en.defence-ua.com/weapon_and_tech/americas_1980s_abrams_ttb_tested_an_unmanned_turret_paved_the_way_for_a_140mm_block_iii_but_ended_up_in_museum-20671.html",
+"https://en.defence-ua.com/weapon_and_tech/china_unveils_a_loitering_munition_fired_straight_from_a_tanks_125mm_gun_offered_for_export_with_the_vt_4b-20641.html",
+"https://en.defence-ua.com/weapon_and_tech/germanys_acs_develops_cuon_modular_ugv_whose_wheels_can_be_swapped_for_tracks_in_the_field-20586.html",
+"https://en.defence-ua.com/weapon_and_tech/rheinmetall_unveils_rv_008_an_fpv_drone_that_doubles_as_smart_mine_with_warhead_that_swivels_to_pierce_600mm_of_armor_from_the_ground-20617.html",
+"https://en.defence-ua.com/weapon_and_tech/what_could_be_new_version_of_aim_9x_missile_used_in_ukraine_to_shoot_down_russian_missiles_drones_what_makes_it_special-20596.html",
+"https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
+"https://united24media.com/defense-tech/polish-skyctrl-radars-get-upgrades-based-on-ukraines-experience-tracking-russian-drones-24509",
+"https://united24media.com/defense-tech/ukraine-unveils-black-betty-a-cheaper-ai-guided-strike-drone-that-has-already-targeted-russias-buk-m3-24626",
+"https://united24media.com/defense-tech/ukraines-drone-technology-goes-transatlantic-as-taf-industries-signs-deal-with-canadas-draganfly-24664",
+"https://united24media.com/defense-tech/ukraines-farsight-vision-brings-battle-tested-ai-drone-navigation-to-the-netherlands-24644",
+"https://united24media.com/defense-tech/us-made-puma-drones-were-grounded-by-electronic-warfare-ukraine-has-now-upgraded-them-to-fight-back-24528",
+"https://united24media.com/war-in-ukraine/russia-is-developing-a-new-geran-6-missile-and-its-speed-could-be-a-problem-for-ukraine-24493",
+"https://www.commercialuavnews.com/infrastructure-transport",
+"https://www.commercialuavnews.com/news/infrastructure-transport",
+"https://www.commercialuavnews.com/news/public-safety-emergency-services",
+"https://www.commercialuavnews.com/public-safety-emergency-services",
+"https://www.commercialuavnews.com/subscribe"
 ]
 }
