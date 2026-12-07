@@ -145,6 +145,9 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 .nw-src a{color:var(--ink);font-weight:600;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;white-space:nowrap}
 .nw-outro{margin:40px 0 0;font-size:17px}
 .nw-note{margin:10px 0 0;font-size:13px;color:var(--mute)}
+.nw-older{margin-top:64px;padding-top:28px;border-top:6px double var(--line)}
+.nw-prev{margin:0 0 10px;font:600 13px Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acctext)}
+#nw-more{margin-top:40px}
 .nw-arch{margin-top:48px;border-top:1px solid var(--line);padding-top:22px}
 .nw-arch h3{font:600 17px Archivo,sans-serif;margin:0 0 6px}
 .nw-arch ul{list-style:none;padding:0;margin:0}
@@ -430,27 +433,39 @@ function newsIndex(){return NWIDX?Promise.resolve(NWIDX):fetch('news/index.json?
 function nwFig(st){if(!st.image)return '';const u=esc(okUrl(st.links&&st.links[0]?st.links[0].url:''));return `<figure class="nw-fig"><a href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(okUrl(st.image))}" alt="${esc(st.imageAlt||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>${st.imageCredit?`<figcaption>Foto: ${esc(st.imageCredit)}</figcaption>`:''}</figure>`}
 function nwStory(st){const links=(st.links||[]).map(l=>`<a href="${esc(okUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} ↗</a>`).join(' · ');
   return `<article class="nw-story"><h3>${esc(st.title)}</h3>${nwFig(st)}${(st.paras||[]).map(t=>`<p>${esc(t)}</p>`).join('')}${links?`<p class="nw-src">Les mer: ${links}</p>`:''}</article>`}
-function nwRender(p){
-  const secs=p.sections||[];
+function nwEdition(p,first){
+  const secs=p.sections||[],d=esc(p.date);
   const words=[p.intro,p.outro,...secs.flatMap(x=>(x.stories||[]).flatMap(st=>[st.title,...(st.paras||[])]))].join(' ').split(/\s+/).filter(Boolean).length;
   const mins=Math.max(1,Math.round(words/160));
-  $('nw-body').innerHTML=`<p class="nw-kick"><span>Dronenyheter</span><span><b>${esc(noDate(p.date))}</b></span><span>ca. <b>${mins}</b> min lesetid</span></p>
+  return `<article class="nw-ed${first?'':' nw-older'}" id="nw-${d}" aria-label="Dronenyheter ${esc(noDate(p.date))}">
+  ${first?'':'<p class="nw-prev">Forrige utgave</p>'}
+  <p class="nw-kick"><span>Dronenyheter</span><span><b>${esc(noDate(p.date))}</b></span><span>ca. <b>${mins}</b> min lesetid</span></p>
   <h2>${esc(p.title)}</h2>${p.intro?`<p class="nw-intro">${esc(p.intro)}</p>`:''}
-  <ul class="nw-toc">${secs.map((s,i)=>`<li><a href="#news/${esc(p.date)}" data-sec="nw-s${i}">${esc(s.name)}</a></li>`).join('')}</ul>
-  ${secs.map((s,i)=>`<h2 class="nw-sec" id="nw-s${i}">${esc(s.name)}</h2>${(s.stories||[]).map(nwStory).join('')}`).join('')}
-  ${p.outro?`<p class="nw-outro">${esc(p.outro)}</p>`:''}
-  <p class="nw-note">Oppsummert og oversatt fra kildene som er lenket under hver sak. Bildene tilhører kildene og fotografene som er oppgitt.</p>`;
-}
+  <ul class="nw-toc">${secs.map((s,i)=>`<li><a href="#news/${d}" data-sec="nw-${d}-s${i}">${esc(s.name)}</a></li>`).join('')}</ul>
+  ${secs.map((s,i)=>`<h2 class="nw-sec" id="nw-${d}-s${i}">${esc(s.name)}</h2>${(s.stories||[]).map(nwStory).join('')}`).join('')}
+  ${p.outro?`<p class="nw-outro">${esc(p.outro)}</p>`:''}</article>`}
 $('nw-body').addEventListener('click',e=>{const a=e.target.closest('a[data-sec]');if(!a)return;e.preventDefault();const t=$(a.dataset.sec);if(t)t.scrollIntoView({behavior:'smooth'})});
 function nwArch(posts,cur){const a=$('nw-arch');if(posts.length<2){a.hidden=true;return}a.hidden=false;
-  a.innerHTML=`<h3>Tidligere utgaver</h3><ul>${posts.slice(0,60).map(x=>`<li><a href="#news/${esc(x.date)}"${x.date===cur?' aria-current="page"':''}><span>${esc(x.title)}</span><small>${esc(noDate(x.date))}</small></a></li>`).join('')}</ul>`}
+  a.innerHTML=`<h3>Alle utgaver</h3><ul>${posts.map(x=>`<li><a href="#news/${esc(x.date)}"${x.date===cur?' aria-current="page"':''}><span>${esc(x.title)}</span><small>${esc(noDate(x.date))}</small></a></li>`).join('')}</ul>`}
+// Older editions load one at a time below the current one as the reader scrolls down.
+let NWQ=[],NWBUSY=false,NWRUN=0;
+function nwGet(d){return fetch('news/'+d+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})}
+function nwMore(){if(NWBUSY||!NWQ.length||$('news').hidden)return;NWBUSY=true;const run=NWRUN,d=NWQ.shift();
+  nwGet(d).then(p=>{if(run!==NWRUN)return;$('nw-list').insertAdjacentHTML('beforeend',nwEdition(p,false))}).catch(()=>{})
+  .finally(()=>{if(run!==NWRUN)return;NWBUSY=false;$('nw-more').hidden=!NWQ.length;nwFill()})}
+function nwFill(){const m=$('nw-more');if(m&&!m.hidden&&m.getBoundingClientRect().top<innerHeight+1200)nwMore()}
 function showNews(want){
   newsIndex().then(idx=>{const posts=(idx.posts||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
     if(!posts.length)throw new Error('empty');
-    const d=posts.some(x=>x.date===want)?want:posts[0].date;
+    const i=Math.max(0,posts.findIndex(x=>x.date===want)),d=posts[i].date;
     if(d===NWSHOWN){nwArch(posts,d);return}
-    return fetch('news/'+d+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(p=>{NWSHOWN=d;nwRender(p);nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – NEW FPV STUFF'})})
+    const run=++NWRUN;
+    return nwGet(d).then(p=>{if(run!==NWRUN)return;NWSHOWN=d;NWBUSY=false;NWQ=posts.slice(i+1).map(x=>x.date);
+      $('nw-body').innerHTML=`<div id="nw-list">${nwEdition(p,true)}</div><button type="button" class="more" id="nw-more"${NWQ.length?'':' hidden'}>Vis forrige utgave</button>
+      <p class="nw-note">Oppsummert og oversatt fra kildene som er lenket under hver sak. Bildene tilhører kildene og fotografene som er oppgitt. Gamle utgaver blir liggende, så du kan scrolle bakover og ta igjen det du har gått glipp av.</p>`;
+      $('nw-more').onclick=nwMore;nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – NEW FPV STUFF';nwFill()})})
   .catch(()=>{$('nw-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
+let nwT=0;addEventListener('scroll',()=>{if(!nwT)nwT=setTimeout(()=>{nwT=0;nwFill()},150)},{passive:true});
 function route(){const h=location.hash,ab=h==='#about',nw=h==='#news'||h.startsWith('#news/');
   $('about').hidden=!ab;$('news').hidden=!nw;$('feed').hidden=ab||nw;$('barwrap').hidden=ab||nw;$('ledger').hidden=ab||nw;
   $('lede').hidden=nw;$('osd').hidden=nw;$('meta').hidden=nw;
