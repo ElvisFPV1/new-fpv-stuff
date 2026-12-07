@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "title": "Radionor vil at staten tar mer risiko – og Ukraina stopper nå fire av fem jetdroner",
-  "intro": "God morgen, og velkommen til en ny uke! Dette er mandagsutgaven, så her får du med deg alt som har skjedd i dronenes verden siden fredag. Vi starter hjemme i Norge, reiser videre ut i Europa og resten av verden, tar en tur innom hobbypilotene og avslutter med dronekrigen i Ukraina.",
+  "intro": "God morgen, og velkommen til en ny uke! Dette er mandagsutgaven, så her får du med deg alt som har skjedd i dronenes verden siden fredag. Vi starter hjemme i Norge, reiser videre ut i Europa og resten av verden, tar en tur innom hobbypilotene og avslutter med dronekrigen i Ukraina. Utover de største sakene har vi i dag også tatt med flere detaljerte saker om FPV-komponenter, utstyr og ukrainsk droneteknologi for deg som vil lese mer.",
   "sections": [
     {
       "name": "Norge",
@@ -73,6 +73,41 @@
               "url": "https://dronexl.co/2026/12/06/netherlands-piorun-manpads-stinger-shortage-drone-threat/"
             }
           ]
+        },
+        {
+          "title": "Tidligere fisker rydder Oslofjorden for spøkelsesredskap med undervannsdrone",
+          "image": "https://droneavisa.no/wp-content/uploads/2026/11/arild-karlsen-blueye-undervannsdrone-oslofjorden.jpg",
+          "imageCredit": "Blueye Robotics, via Droneavisa",
+          "imageAlt": "Arild Karlsen i båten med undervannsdronen og en teine hentet fra fjordbunnen",
+          "paras": [
+            "Da staten innførte tre fiskeforbudssoner i Oslofjorden fra 1. januar i år – indre Oslofjord, Færder og Ytre Hvaler – mistet Arild Karlsen sitt gamle fiskefelt nord for Horten og Moss. Nå bruker han i stedet tiden på å hente opp tapte garn, teiner, ruser og løst tauverk fra bunnen, skriver Droneavisa.",
+            "Verktøyet er en Blueye X3 Ultra, en kabelstyrt undervannsdrone (ROV) med griperklo fra Trondheim-selskapet Blueye Robotics. Den kombineres med akustisk USBL-posisjonering, kartsystemet Sailorsmate og båtens egen sonar. Karlsen samarbeider også med Green Bay, som kartlegger bunnen med autonome undervannsfarkoster, og dykker på koordinatene de bekrefter. Siden august har han gjort 70–80 dykk og hentet opp flere hundre gjenstander, blant annet en liten påhengsmotor. Vanlig dybde er 10–40 meter, men han har vært nede på 80–90.",
+            "Det mest interessante for teknologinerder: Karlsen bygger sitt eget treningsdatasett. Dronen kan kjøre objektgjenkjenning under dykket, men eksisterende modeller er trent på data fra andre farvann. Han trener derfor en ny modell over natten på dagens funn, med mål om å oppdage spøkelsesredskap på lengre avstand enn kameraet ser i det grumsete vannet.",
+            "I nasjonalparkene kreves tillatelse, og hvert dykk må dokumenteres med video og rapport – også når ingenting blir funnet. Ifølge Blueye er Karlsen én av rundt fem operatører med treårig tillatelse. Støtten fra Miljødirektoratet varer bare ut 2026, og det er uklart om det blir penger for 2027."
+          ],
+          "links": [
+            {
+              "name": "Droneavisa",
+              "url": "https://droneavisa.no/fisker-rydder-oslofjorden-undervannsdrone/"
+            }
+          ]
+        },
+        {
+          "title": "Nytt felles format for dronesoner fra nyttår – Norge er allerede klar",
+          "image": "https://droneavisa.no/wp-content/uploads/2026/11/ed-318-felles-format-land-2026-11-28.jpg",
+          "imageCredit": "Droneavisa",
+          "imageAlt": "Grafikk over hvilke europeiske land som publiserer dronesoner i ED-318-format",
+          "paras": [
+            "Fra 1. januar 2027 peker EASA på ED-318 som felles europeisk dataformat for geografiske dronesoner, i stedet for det eldre ED-269. Beslutningen ble publisert 20. november. Formelt er det veiledningsmateriale og ikke bindende, men EASA forventer at nasjonale myndigheter publiserer sonene i det nye formatet.",
+            "Droneavisa sjekket 37 land og fant at bare 23 har en nedlastbar sonefil i det hele tatt. Kun seks av dem – Norge, Sverige, Spania, Tyskland, Portugal og Tsjekkia – tilbyr allerede ED-318. Frankrike sier formatet ikke er planlagt før 2028, mens Finland, Italia, Sveits og flere andre fortsatt ligger på ED-269.",
+            "For norske piloter er endringen liten: Luftfartstilsynet publiserer allerede ED-318, ED-269 og KML på dronesoner.no. Det er produsenter og tjenesteleverandører som får jobben, fordi geobevisste droner og apper må kunne lese de nye filene. ED-318 bruker lagdelt GeoJSON, så vanlige kartverktøy kan trenge konvertering. Samme beslutning fjerner SORA 2.0 fra nyttår og oppdaterer de forhåndsdefinerte risikovurderingene (PDRA) til SORA 2.5, der S02 og G03 slås inn i en revidert PDRA-G02."
+          ],
+          "links": [
+            {
+              "name": "Droneavisa",
+              "url": "https://droneavisa.no/ed-318-felles-format-dronesoner-2027/"
+            }
+          ]
         }
       ]
     },
@@ -94,6 +129,70 @@
             {
               "name": "Commercial UAV News",
               "url": "https://www.commercialuavnews.com/rethinking-drone-propellers-for-a-busier-sky"
+            }
+          ]
+        },
+        {
+          "title": "Rheinmetall viser FPV-drone som også kan ligge i bakhold som smart mine",
+          "paras": [
+            "Tyske Rheinmetall har for første gang vist frem RV-008, en drone som kan brukes på to måter: som vanlig kamikazedrone som flyr inn i målet, eller som «bakholdsdrone» som ligger på bakken og venter til et kjøretøy kommer inn i drepesonen. Ideen er hentet rett fra Ukraina, der begge sider har begynt å parkere FPV-droner langs veier.",
+            "Det spesielle er stridshodet. Det kombinerer splint- og hulladningsvirkning, skal kunne trenge gjennom inntil 600 mm homogen panserstål, og kan svinge seg mot et kjøretøy som nærmer seg og treffe det svakeste punktet – uten at dronen trenger å lette. Maksimal avgangsvekt er 15 kg, flytiden rundt 20 minutter og rekkevidden 20 km. Målgjenkjenning og terminalstyring i siste fase tilbys som tillegg.",
+            "Rheinmetalls FV-014 bruker samme stridshode uten terminalstyring og er allerede i serieproduksjon. Defense Express påpeker at prisen trolig ligger langt over vanlige FPV-droner, og at effekten foreløpig er ukjent."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/weapon_and_tech/rheinmetall_unveils_rv_008_an_fpv_drone_that_doubles_as_smart_mine_with_warhead_that_swivels_to_pierce_600mm_of_armor_from_the_ground-20617.html"
+            }
+          ]
+        },
+        {
+          "title": "Kroatiske Orqa skal hjelpe India med å lage 100 000 FPV-droner i året",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/orka-fpv-scaled-1-1024x512.avif",
+          "imageCredit": "Orqa, via Militarnyi",
+          "imageAlt": "Amerikansk soldat med en Orqa FPV-drone",
+          "paras": [
+            "Orqa fra Osijek i Kroatia – kjent blant hobbypiloter for FPV-briller og komponenter – inngår partnerskap med indiske DroneVerse under navnet Orqa India. Målet er 100 000 FPV-droner i året innen 2030, med den indiske hæren som kunde. Produksjonen skal skje på DroneVerse sin lisensierte fabrikk i Jaipur, og Orqa skal gradvis overføre teknologi og produksjonskunnskap.",
+            "Bakgrunnen er at indiske produsenter har slitt: Hæren avlyste i fjor et FPV-anbud etter at alle tilbyderne, blant dem Adani og Bharat Forge, strøk i den tekniske evalueringen. Orqa sier selskapet lager nesten alle hovedkomponenter selv uten kinesiske deler, og hevder at komponentene deres allerede sitter i 80 prosent av dronene i India.",
+            "Orqa er medgrunnlegger av EU–Ukraina-dronealliansen og planlegger å øke kapasiteten fra 290 000 til 500 000 enheter i året innen utgangen av 2026."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/croatia-s-orqa-to-help-india-manufacture-fpv-drones-after-domestic-tenders-fail/"
+            }
+          ]
+        },
+        {
+          "title": "Nytt angrepsforsøk mot estisk droneprodusent som leverer til Ukraina",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/06/Threod-Systems-1.jpg",
+          "imageCredit": "Threod Systems, via Militarnyi",
+          "imageAlt": "Drone fra estiske Threod Systems",
+          "paras": [
+            "Estiske myndigheter har avverget et nytt forsøk på å angripe anlegget til Threod Systems i Viimsi nord for Tallinn, natt til 30. november. Vakthold og sikringstiltak stoppet angrepet, og ingen ble skadet. Det er andre gang på kort tid: 14. november ble et sabotasjeforsøk mot samme selskap avverget, og sikkerhetstjenesten KAPO sa det var organisert på vegne av russisk militær etterretning. Åtte latviske borgere ble pågrepet.",
+            "Påtalemyndigheten undersøker motivet og om det er en sammenheng mellom de to hendelsene, og en mistenkt er ennå ikke identifisert. Threod lager droner, elektrooptiske systemer og utskytningsutstyr, og har levert til Ukraina siden minst 2022. KAPO har tidligere advart om at rundt ti estiske forsvarsbedrifter kan være mål for russisk sabotasje, og i august ble Milrem Robotics-bygget i Tallinn utsatt for en brannstiftelse som ble knyttet til russisk etterretning."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/threod-systems-targeted-in-second-attack-attempt-in-estonia/"
+            }
+          ]
+        },
+        {
+          "title": "Kritikk av Telekoms «drone-blender»: Lampe, ikke mirakel",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/vanea-cuas.webp?fit=600%2C338&ssl=1",
+          "imageCredit": "sUAS News",
+          "imageAlt": "VANEAs ATOMZA-system for å blende droner",
+          "paras": [
+            "Deutsche Telekom og VANEA Defence annonserte 3. desember en rammeavtale om å bekjempe droner med ATOMZA, en rundt 200 kilo tung LED-blender på en roterbar sokkel som overbelaster dronekameraet med lys. I en kommentar på sUAS News går skribent Carl Cagliarini hardt ut mot lanseringen.",
+            "Han mener selve deteksjonsarbeidet til Telekom er reelt – selskapet har jobbet med dronesikring siden 2016 og bisto politiet under fotball-EM 2024 – men at blenderen bare løser en liten del av problemet. En drone som flyr på forhåndsprogrammert satellitt- eller treghetsnavigasjon, eller som allerede er i et sluttdykk, stoppes ikke, og en blendet drone med sprengladning er fortsatt en drone med sprengladning.",
+            "Cagliarini etterlyser rekkevidde, effekt, bølgelengde og uavhengige tester, og påpeker at LED-lys ikke kan fokuseres som en laser. Han trekker også frem at aksjen i VANEA steg rundt 19 prosent på kunngjøringsdagen, og mener pressemeldingen først og fremst er skrevet for småinvestorer."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/blinding-the-drone-dazzling-the-market-with-bullshit/"
             }
           ]
         }
@@ -247,6 +346,79 @@
               "url": "https://oscarliang.com/"
             }
           ]
+        },
+        {
+          "title": "DJI Goggles 3 kan nå vise analog video – uten ekstra maskinvare",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/DJI-Goggles-3-Visor-analog-plugin-fpv-goggles.jpg",
+          "imageCredit": "Oscar Liang",
+          "imageAlt": "DJI Goggles 3 med Visor Analog-tillegget",
+          "paras": [
+            "Et uoffisielt programtillegg kalt Visor Analog får DJI Goggles 3 til å ta imot analog FPV-video med brillenes egne antenner og mottakere. Oscar Liang har testet betaversjonen, og konklusjonen er overraskende positiv.",
+            "Bildet var skarpere, klarere og hadde mer kontrast enn hans Skyzone SKY04X Pro, og han så tynne greiner han vanligvis sliter med. Med VTX på 25 mW brøt signalet opp ved 700–800 meter for begge brillene. Gjennomsnittlig forsinkelse var rundt 20 ms, omtrent som SKY04X Pro med RapidFire, men den varierte mer – særlig når signalet ble svakt – og føltes derfor mindre forutsigbar. Utviklerne oppgir ned mot 12 og noen ganger 8 ms.",
+            "Lisensen koster 80 dollar. Brillene må ha fastvare V01.00.16 eller nyere, og bytte mellom DJI- og analogmodus tar 10–20 sekunder. Har du tidligere modifisert brillene eller slått på ADB, må du fabrikktilbakestille og installere offisiell fastvare to ganger først. DJIs egen DVR gir hakkete opptak i analogmodus, mens Visors DVR er jevnere. Brillene slår seg heller ikke av automatisk i analogmodus.",
+            "Liang kaller det imponerende og fullt flybart for freestyle og hverdagsflyging, men ville fortsatt brukt dedikerte analogbriller til konkurranse. Han minner om risikoen ved uoffisiell programvare på dyr maskinvare, inkludert usikker garanti."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang (test)",
+              "url": "https://oscarliang.com/dji-goggles-3-visor-analog-review/"
+            },
+            {
+              "name": "Oscar Liang (første omtale)",
+              "url": "https://oscarliang.com/dji-goggles-3-visor-analog-hack/"
+            }
+          ]
+        },
+        {
+          "title": "Ny gyro på flightkontrollere: LSM6DSK320X mot ICM-42688-P",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/11/icm-42688-p-vs-ST-LSM6DSK320X-gyro-flight-controller-fpv.jpg",
+          "imageCredit": "WalleFPV, via Oscar Liang",
+          "imageAlt": "Flightkontrollere med ICM-42688-P og LSM6DSK320X side om side",
+          "paras": [
+            "Mangel på den populære ICM-42688-P fra TDK InvenSense gjør at produsenter som BetaFPV har begynt å bruke alternativer – blant dem STMicroelectronics' LSM6DSK320X. Oscar Liang har sammenlignet de to.",
+            "På papiret har ICM-brikken rundt 26 prosent lavere støytetthet (0,0028 mot 0,0038 °/s/√Hz). ST-brikken har dobbelt så stort måleområde (±4000 °/s) og et ekstra akselerometer for høye G-krefter (±320 g), men Liang mener ingen av delene gir merkbar fordel i vanlig FPV-flyging. Betaflight kjører uansett begge rundt 8 kHz. I Betaflights retningslinjer står ICM-42688-P som «foretrukket», mens LSM6DSK320X er et «støttet alternativ».",
+            "WalleFPV, som har testet JHEMCU F405 AIO-kort med ST-gyroen, så mer støy på rull-aksen og sporadiske rykk i aggressive manøvrer. Lavere PID- og D-term-verdier hjalp, men flyet gikk fortsatt ikke like rent som med ICM-gyro. Rådet: Start med standardinnstillingene i Betaflight, ta en kort testtur, sjekk for oscillering og varme motorer og bruk Blackbox før du endrer noe. Liang ville ikke unngått et kort bare på grunn av gyroen – kretskortdesign og strømfiltrering betyr mer."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang",
+              "url": "https://oscarliang.com/new-gyro-lsm6dsk320x/"
+            }
+          ]
+        },
+        {
+          "title": "RadioMaster GX10: anbefalte innstillinger for den nye radioen",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/11/Radiomaster-GX10-radio-zorro-v2-transmitter-unbox-accessories.jpg",
+          "imageCredit": "Oscar Liang",
+          "imageAlt": "RadioMaster GX10-radioen med tilbehør",
+          "paras": [
+            "Oscar Liang har laget en nybegynnerguide til RadioMaster GX10, en EdgeTX-radio med fargeskjerm med berøring, innebygd 2,4 GHz ExpressLRS og grep på baksiden. Den finnes i Standard med hall-gimbaler og MAX med AG01 Mini V2-gimbaler. Den går på to 18650-celler i serie (ikke inkludert) med balanselading over USB-C, og har 512 MB innebygd lagring – et microSD-kort erstatter denne i stedet for å utvide den.",
+            "Et poeng å merke seg: En dobbeltbåndsantenne for 2,4 GHz og 868/915 MHz selges som ekstrautstyr, men radioen kan ikke sende på begge bånd samtidig og oppdager ikke hvilken antenne som sitter på. Den må monteres før du bruker 900 MHz.",
+            "Blant Liangs anbefalinger: lavspenningsalarm på 6,2 V (høyere for langtur), batterimåler 6,0–8,2 V, ADC-filter av for Betaflight-droner, intern RF som CRSF med fabrikkens baudrate på 1,87M, 250 Hz pakkerate til vanlig flyging, 10–25 mW innendørs og 100–250 mW utendørs der det er lov, dynamisk effekt på med en øvre grense, og arming på CH5. Kalibrer gimbalene før første tur og etter at du har justert fjærspenningen."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang",
+              "url": "https://oscarliang.com/setup-radiomaster-gx10/"
+            }
+          ]
+        },
+        {
+          "title": "Hva kan du egentlig 3D-printe på en drone?",
+          "image": "https://i0.wp.com/www.thedronegirl.com/wp-content/uploads/2026/11/GettyImages-1803633305-1.jpg?fit=2121%2C1414&ssl=1",
+          "imageCredit": "The Drone Girl",
+          "imageAlt": "3D-printer som skriver ut en del",
+          "paras": [
+            "The Drone Girl har gått gjennom hvor langt 3D-printing har kommet i droneproduksjon. Rammer, armer, krasjbeskyttelse, antennefester, TPU-meier, gimbalfester, sensorhus, batteriskuffer og kabelføringer printes allerede rutinemessig, ofte i PA11/PA12, karbonforsterket nylon eller TPU. Små propeller printes også, mest til lette FPV-bygg.",
+            "Men listen over det som ikke kan printes, er lang: battericeller, motorviklinger, permanente magneter, presisjonslagre, flightkontrollere, ESC-er, GPS, ledningsnett, servoer og kameralinser. Det er nettopp disse delene som utgjør mesteparten av kostnaden og forsyningsrisikoen. Når volumet når tusenvis, vinner dessuten sprøytestøping og vakuumforming – tyske Stahlkontor former hele skallet til sin EXTALON-engangsdrone på under tre minutter.",
+            "Ukraina er nevnt som et eksempel: forsvarsdepartementet har tatt kvalifiserte printede deler inn i sitt offisielle komponentbibliotek, og Sparrow Avia itererer rammer ved å printe dem. I EU kan sertifiserte droner måtte oppfylle EASAs standard for additiv produksjon, og det er et åpent spørsmål om en printet reservedel i felt regnes som en ikke-godkjent designendring."
+          ],
+          "links": [
+            {
+              "name": "The Drone Girl",
+              "url": "https://www.thedronegirl.com/2026/12/03/3d-printed-drone-parts-what-can-be-printed-today/"
+            }
+          ]
         }
       ]
     },
@@ -311,6 +483,192 @@
             {
               "name": "Kyiv Independent",
               "url": "https://kyivindependent.com/why-this-ukrainian-drone-maker-wont-go-underground/"
+            }
+          ]
+        },
+        {
+          "title": "Ptashka-17: 17-tommers FPV-drone styrt via Starlink – kan vente i veikanten",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Ptashka-17-Starlink-3-1-1.jpeg",
+          "imageCredit": "Ptashka Drones, via Militarnyi",
+          "imageAlt": "Ptashka-17 FPV-drone med Starlink-terminal",
+          "paras": [
+            "Ukrainske Ptashka Drones har lansert Ptashka-17, en 17-tommers FPV-drone med karbonramme der styring, telemetri og video går over Starlink-nettverket. Produsenten oppgir 1,5 kg nyttelast, 70 km taktisk rekkevidde, minst 50 minutters flytid, 85 km/t marsjfart og 140 km/t toppfart. Ytelsen forutsetter militær Starshield-fastvare.",
+            "Den mest uvanlige funksjonen heter «Zjdun» (venting): Med egne landingsben kan operatøren sette dronen ned nær en vei, la den stå i dvale og lette når fiendtlige kjøretøy dukker opp. Satellittlinken skal gjøre at skog, dype raviner og tett bebyggelse ikke bryter videoen i siste fase.",
+            "Dronen kan bære et Full HD-dagkamera (1920×1080, 60 fps), en termisk modul (640×512) eller begge, med bytte under flyging. Den har innebygd mikrofon som sender lyd til operatøren og et ferdig integrert tennkort. Den er tilgjengelig på den statlige forsvarsmarkedsplassen Brave1 Market; pris er ikke oppgitt."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ptashka-drones-ptashka-17-starlink-fpv-uav/"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraine-unveils-new-fpv-drone-using-starlink-for-satellite-controlled-operations-24864"
+            }
+          ]
+        },
+        {
+          "title": "Drapatyj: Starlink-grense på 161 km/t gjør at det trengs to–tre ganger så mange droner",
+          "image": "https://dev.ua/storage/images/20/07/18/56/derived/84283f8c9553bc6d26d3a6dfbf703772.webp",
+          "imageCredit": "Ukrinform, via dev.ua",
+          "imageAlt": "Mykhajlo Drapatyj i samtale med journalister",
+          "paras": [
+            "Ukrainas øverstkommanderende Mykhajlo Drapatyj sier Ukraina samarbeider med tre europeiske land som har satellitteknologi som kan bli et alternativ til Starlink. Landene er ikke navngitt.",
+            "Ifølge Drapatyj har Starshield-terminaler en fartsgrense på 161 km/t over okkuperte områder i Donetsk, Luhansk, Zaporizjzja, Kherson og på Krym. Det rammer særlig «Middle Strike»-droner mot mål dypt bak linjene: Han sier det nå går med to, noen ganger tre ganger så mange droner per mål. Han har tatt det opp med NATOs militære ledelse flere ganger uten at begrensningene er fjernet, men kaller konsekvensene ikke kritiske. Inntil videre brukes radiosamband som alternativ, og Ukraina utvikler også sin egen Starlink-erstatning, som president Zelenskyj kunngjorde i oktober."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/alternatyva-starlink-1796637515"
+            }
+          ]
+        },
+        {
+          "title": "The Fourth Law og Odd Systems slår seg sammen – vil lage egne termiske sensorer",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/NtJQw9wFgMdYSq6PiOdN6m9GKw-1.avif",
+          "imageCredit": "The Fourth Law og Odd Systems, via Militarnyi",
+          "imageAlt": "Termisk kamera for droner",
+          "paras": [
+            "To av de mest brukte komponentleverandørene i ukrainske FPV-droner blir ett selskap. Autonomiselskapet The Fourth Law og kameraprodusenten Odd Systems, begge grunnlagt i Kyiv i 2023, fusjonerer under navnet The Fourth Law. Odd Systems' termiske Kurbas-kameraer og Svitlytsj-dagkameraer beholder navnene sine, og kamera og autonomi blir separate forretningsenheter.",
+            "Ifølge selskapet sitter kameraene og autonomimodulene allerede på hundretusener av kampdroner fra over 200 produsenter, og autonomisystemene brukes av mer enn 70 ukrainske avdelinger. Modulen TFL-1 skal øke andelen vellykkede oppdrag to til fire ganger, mot rundt 10 prosent høyere dronekostnad. Selskapet tester høyere autonominivåer, lager løsninger spesielt for avskjæringsdroner og utvikler en KI-styrt avskjæringsdrone med danske Terma.",
+            "Det mest strategiske er Project Foundation, som skal gjøre Ukraina mindre avhengig av kinesiske termiske sensorer. Det har en europeisk del med hovedkontor i Eindhoven og en amerikansk del. Målet er å firedoble sensorproduksjonen i Europa og doble den i USA i løpet av tre år, med millioner av sensorer i året på lang sikt. De første produktene kommer i 2027."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/the-fourth-law-odd-systems-join-forces-first-thermal-imaging-uav-2027/"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/two-ukrainian-defense-tech-giants-join-forces-to-build-a-global-leader-in-drone-autonomy-and-onboard-cameras-24871"
+            }
+          ]
+        },
+        {
+          "title": "Halvfaste batterier skal holde dronene i lufta i kulda",
+          "image": "https://storage.united24media.com/og/3/d9/cd0a2a8c0092bd6dce12aae5943a1d93.jpg",
+          "imageCredit": "United24 Media",
+          "imageAlt": "Drone som settes sammen i felt",
+          "paras": [
+            "Vinteren er en kjent fiende for dronebatterier: Ved minus 25 grader kan en rekognoseringsdrone som flyr en time om sommeren, komme tilbake etter rundt 30 minutter. Soldater beskriver vinterflyging som et lotteri.",
+            "Lviv-selskapet PAWELL Battery har sammen med Vernadskyj-instituttet for generell og uorganisk kjemi tilpasset japansk halvfast batteriteknologi til militær bruk. Der deler av den flytende elektrolytten erstattes med gel eller fast materiale. Ifølge utviklernes egne tester beholder cellene rundt 90 prosent av kapasiteten ved minus 20 grader, mot 50–60 prosent for vanlige LiPo-batterier, og de kan lades i felt ved minus 20 til minus 30 grader uten forvarming. De hevder også høyere energitetthet og 30 prosent færre batteribranner.",
+            "Parallelt prøver forskerne å gjenvinne grafitt og katodemateriale fra utbrukte LiFePO4-celler fra strømstasjoner, Starlink-strømforsyninger og bakkeroboter. Alt er fortsatt på laboratoriestadiet, og det finnes ikke uavhengige testresultater eller en tidsplan for serieproduksjon."
+          ],
+          "links": [
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraines-battery-breakthrough-could-revive-dead-batteries-and-keep-drones-flying-in-freezing-cold-24830"
+            }
+          ]
+        },
+        {
+          "title": "Optisk navigasjon: Hvorfor Shahed-droner med kamera ikke lar seg jamme",
+          "image": "https://dev.ua/storage/images/20/46/93/07/derived/e46c7aa9f4a58ff88512de9d8525c430.webp",
+          "imageCredit": "dev.ua",
+          "imageAlt": "Illustrasjon av optisk navigasjon",
+          "paras": [
+            "dev.ua forklarer hvordan Russland i økende grad bruker optisk navigasjon. Et kamera fotograferer bakken, og en datamaskin om bord sammenligner bildet med lagrede bilder og ser etter faste landemerker som veilinjer, elvebredder, høydeforskjeller og omrisset av store bygninger. Dronen tar en GPS-posisjon før den kommer inn i jammet område, og et treghetssystem anslår posisjonen ut fra fart og kurs frem til kameraet finner en match.",
+            "Optiske moduler ble funnet i vrakrester etter Kh-101-kryssermissiler allerede i 2024, og ifølge artikkelen brukes slike systemer på Molnija, V2U og Lancet. Et system basert på flightkontrolleren «Susanin» skal være funnet på Geran-4 og Geran-5. Høy fart krever høyoppløselige kameraer, høy bildefrekvens og kraftig prosessering, noe som gjør modulene dyre.",
+            "Siden systemet ikke tar imot signaler utenfra, virker ikke elektronisk krigføring. Det enkleste mottiltaket er streng lysblending om natten. En ekspert fra BlueBird Tech er skeptisk til røykskjermer, fordi vinden sprer dem og angrep kan vare i titalls timer. Presidentens rådgiver Serhij «Flash» Beskrestnov advarer om at byer kan få konstante angrep fra optisk styrte missiler allerede neste år."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/a-new-threat-to-cities-how-the-optical-navigation-of-shaheds-and-missiles-works-and-why-electronic-warfare-does-not-work-against-it"
+            }
+          ]
+        },
+        {
+          "title": "Seks ukrainske navigasjonsapper som fungerer når GPS er jammet",
+          "image": "https://dev.ua/storage/images/37/34/48/44/derived/70db7d51755292de3f51fd7c5df1eb1c.webp",
+          "imageCredit": "dev.ua",
+          "imageAlt": "Navigasjonsapp på mobiltelefon",
+          "paras": [
+            "Jamming rammer ikke bare droner – også bilister i Ukraina mister posisjonen. dev.ua har samlet seks hjemmelagde navigasjonsapper som løser problemet på ulike måter.",
+            "AlterWay kombinerer satellittdata med telefonens sensorer, låser bilen til veinettet og viser en feilsirkel som vokser uten signal. Den har også et filter mot GPS-spoofing. Orientyr fungerer uten både GPS og mobilnett med nedlastede kart, og lar føreren korrigere posisjonen med et dobbelttrykk. BlindDriver vurderer signalkvalitet, forsterkning og koordinathopp, og faller tilbake på sensorer, mobilmaster og Wi-Fi. Dovedu fusjonerer alle disse kildene og oppgir 10–30 meters typisk feil i Kyiv uten GPS. LOST beregner posisjonen bare ut fra valgt rute, fart og tid, og styres med talekommandoene «STOP» og «GO».",
+            "Den sjette, Azimut GPS, kjører i bakgrunnen, skiller jamming fra spoofing ved å sammenligne satellitt- og nettverksposisjon, og sender den riktige posisjonen videre til Waze eller Google Maps via Android – også i Android Auto."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/yak-ne-zablukaty-v-limi-koly-pratsiuiut-reby-ukraintsi-stvoryly-shchonaimenshe-5-navihatoriv-iaki-pratsiuiut-bez-gps-chym-vony-vidrizniaiutsia-i-iakyi-ikh-funktsional-1796554322"
+            }
+          ]
+        },
+        {
+          "title": "KI-styrte bakkeroboter kjørte 17 timer lang rute i kamp",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/07/Bojovyj-robot-na-osnovi-platformy-Termit.JPG-scaled-1.jpeg",
+          "imageCredit": "Militarnyi",
+          "imageAlt": "Bakkerobot med våpenmodul basert på TerMIT-plattformen",
+          "paras": [
+            "TENCORE og 429. ubemannede systemer-brigade «Achilles» har fortalt Militarnyi om det de kaller verdens første militære operasjon med KI-styrte bakkeplattformer. I slutten av august kjørte TerMIT-bakkeroboter med AI KIT-modulen en rute som tok 17 timer.",
+            "Systemet finner en rute eller følger spor etter andre kjøretøy, vurderer om terrenget er farbart og bestemmer ut fra en forhåndsdefinert algoritme om det skal fortsette. Hindringer som et veltet tre eller et ødelagt kjøretøy klassifiseres bare etter størrelse og type, ikke identifiseres, og et termisk kamera hjelper om natten og i dårlig vær. Modulen får strøm fra roboten. Neste steg er å la robotene kjøre videre uten operatør, samband eller GPS, noe TENCORE sier de fleste oppdragene krever."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/achilles-fighters-test-ai-kit-in-combat-world-s-first-ai-controlled-ugv-mission/"
+            }
+          ]
+        },
+        {
+          "title": "Dronebåter med polsk radar skal se luftangrep tidligere over Svartehavet",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/11/SKYctrl-1-scaled-1.jpg",
+          "imageCredit": "Global Saling, via Militarnyi",
+          "imageAlt": "SKYctrl-radar for dronedeteksjon hos ukrainske grensevakter",
+          "paras": [
+            "Ukraina har testet ubemannede overflatefartøy utstyrt med polske SKYctrl-radarer fra Advanced Protection Systems, for å oppdage luftmål over Svartehavet før de når kysten. Teknisk direktør Oleh Pryimenko i importøren Global Saling sier testene ble gjort under reelle forhold og at partene stort sett var fornøyde, men at systemet trenger flere forbedringer før det er klart til operativ bruk.",
+            "Selskapet tilpasser radarene til maritim bruk og vurderer på sikt en egen maritim SKYctrl-versjon. Hvilke dronebåter som har fått radarene, er ikke oppgitt. Over 200 operatører i ukrainske avdelinger og private selskaper bruker allerede de polske radarene på land."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukraine-tests-naval-drones-equipped-with-polish-skyctrl-radars-to-strengthen-black-sea-air-defence/"
+            }
+          ]
+        },
+        {
+          "title": "Angrepsdrone ødela russisk Tobol-system for elektronisk krigføring på Krym",
+          "image": "https://en.defence-ua.com/media/illustration/articles/7406b143a4a53bd7.jpg",
+          "imageCredit": "Defense Express",
+          "imageAlt": "Russisk R-378A Tobol-system",
+          "paras": [
+            "Soldater fra 426. ubemannede systemer-regiment i marinens 30. korps har ødelagt et russisk R-378A Tobol på det okkuperte Krym med en angrepsdrone, ifølge den ukrainske marinen. Tobol driver signaletterretning, peiler signalkilder og lager radiostøy på avstander over 40 km. Defense Express kaller det et sjeldent mål. Hver slik ødelagt enhet svekker forsvaret og åpner for mer bruk av Ukrainas langtrekkende våpen, heter det i marinens melding."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/ukrainian_military_destroys_russian_automated_electronic_warfare_system_video-20653.html"
+            }
+          ]
+        },
+        {
+          "title": "Tredje angrep mot russisk dronesenter Rubikon i Berdjansk",
+          "paras": [
+            "Ukrainske styrker har for tredje gang angrepet et oppstillingssted for Rubikon, Russlands senter for avanserte ubemannede teknologier, i okkuperte Berdjansk. Ifølge Sørgruppen ble operasjonen koordinert av senteret for angrepsdroner, med blant annet Harpy-gruppen, SBUs spesialstyrke Alfa, 411. ubemannede systemer-brigade og 422. og 426. ubemannede systemer-regiment.",
+            "Ukrainsk etterretning skal ha bekreftet at kommandoplass, mannskapsforlegning og dronelagre ble ødelagt, og øyenvitner meldte om sekundæreksplosjoner. Påstandene er ikke uavhengig bekreftet. Generalstaben beskriver Rubikon som et av Russlands mest kampdyktige dronesentre. Stedet ble også angrepet 7. og 28. november."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/ukraines_forces_strike_russian_rubicon_drone_center_in_occupied_berdiansk_for_third_time-20655.html"
+            }
+          ]
+        },
+        {
+          "title": "Russlands 30 år gamle drøm: jetdroner skutt ut fra Smertsj-rakettkastere",
+          "image": "https://en.defence-ua.com/media/illustration/articles/7046b15bef000fb1.jpg",
+          "imageCredit": "Åpen kilde, via Defense Express",
+          "imageAlt": "BM-30 Smertsj-rakettkaster i russisk tjeneste",
+          "paras": [
+            "Defense Express ser på et russisk prosjekt som har pågått i tre tiår: en 300 mm rakett fra BM-30 Smertsj som slipper ut en rekognoseringsdrone over målområdet. Det startet på 1990-tallet med Tiptsjak-RN, og i 2004 begynte NPO Splav på 9M534 med den mindre T-90-dronen.",
+            "Ideen er at raketten skytes mot målområdet, dronen foldes ut i lufta og kobler seg til en bakkestasjon, slik at operatøren kan finne mål, korrigere artilleriild og vurdere skader. Opprinnelige data: inntil 20 minutters utholdenhet, 70 km sambandsrekkevidde, 100–150 km/t, 40 kg totalvekt – og pulsjetmotor, samme type som drev den tyske V-1.",
+            "Prosjektet har vekket lite interesse hos både det russiske forsvarsdepartementet og utenlandske kjøpere, men utviklingen fortsetter på eget initiativ, trolig også i en variant for Tornado-S. Defense Express mener en engangsdrone pluss rakett blir mye dyrere enn gjenbrukbare droner som kan sirkle lenger, og at systemet uansett vil brukes sjelden."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html"
             }
           ]
         }
