@@ -19,7 +19,7 @@ import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "news", "latest.json")
-KEEP_DAYS = 4          # headlines older than this drop off the list
+KEEP_DAYS = 7          # headlines older than this drop off the list
 MAX_ITEMS = 250
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
@@ -262,9 +262,10 @@ def main():
     except Exception:
         old = {"items": []}
     seen = {it["u"]: it for it in old.get("items", [])}
+    nodate = set(old.get("nodate", []))  # list-page links without a date: checked once, then ignored
     status = []
     with ThreadPoolExecutor(10) as ex:
-        results = list(ex.map(lambda src: fetch_source(src, frozenset(seen)), SOURCES))
+        results = list(ex.map(lambda src: fetch_source(src, frozenset(seen) | frozenset(nodate)), SOURCES))
     fresh = []
     for name, default, feed, items, err in results:
         status.append({"name": name, "ok": bool(feed), "n": len(items)})
@@ -279,6 +280,9 @@ def main():
             if SKIP_RE.search(t):
                 continue
             prev = seen.get(it["u"])
+            if name in HTML_LISTS and not it["ts"] and not prev:
+                nodate.add(it["u"])  # no publish date found: probably not an article
+                continue
             ts = it["ts"] or (prev["ts"] if prev else now)
             ts = min(ts, now)
             fresh.append({"t": t, "u": it["u"], "s": name, "c": category(name, default, t), "ts": ts})
@@ -295,11 +299,12 @@ def main():
         titles.add(key)
         items.append(it)
     items = items[:MAX_ITEMS]
-    if [i["u"] for i in items] == [i["u"] for i in old.get("items", [])]:
+    nodate = sorted(nodate)[-600:]
+    if [i["u"] for i in items] == [i["u"] for i in old.get("items", [])] and nodate == old.get("nodate", []):
         print("No new headlines.")
         return
     data = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "sources": status, "items": items}
+            "sources": status, "items": items, "nodate": nodate}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=0)
