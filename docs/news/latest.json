@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T22:41:07Z",
+"updated": "2026-12-07T22:51:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -543,13 +543,6 @@
 "ts": 1796541610
 },
 {
-"t": "DJI Goggles 3 Hacked to Support Analog FPV – No Extra Hardware Needed!",
-"u": "https://oscarliang.com/dji-goggles-3-visor-analog-hack/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796513983
-},
-{
 "t": "New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific",
 "u": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
 "s": "The War Zone",
@@ -590,13 +583,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796472300
-},
-{
-"t": "DJI Goggles 3: The New King of Analog FPV Goggles? Visor Analog Plugin Review & Tutorial",
-"u": "https://oscarliang.com/dji-goggles-3-visor-analog-review/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796470429
 },
 {
 "t": "Ukrainian Marines Destroyed a Tobol Electronic Warfare Station in Crimea Using Drones",
@@ -667,6 +653,13 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796407860
+},
+{
+"t": "DJI Goggles 3: The New King of Analog FPV Goggles? Visor Analog Plugin Review & Tutorial",
+"u": "https://oscarliang.com/dji-goggles-3-visor-analog-review/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796406722
 },
 {
 "t": "DJI Matrice 5T Gets Ground Station Relay, but No Range Figure Yet",
@@ -869,7 +862,7 @@
 "u": "https://oscarliang.com/setup-radiomaster-gx10/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1796337620
+"ts": 1796337527
 },
 {
 "t": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
@@ -1103,6 +1096,13 @@
 "ts": 1796182938
 },
 {
+"t": "DJI Goggles 3 Hacked to Support Analog FPV – No Extra Hardware Needed!",
+"u": "https://oscarliang.com/dji-goggles-3-visor-analog-hack/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796165957
+},
+{
 "t": "New Counter-Drone Magazine Launches: Read C-UAS Issue 1",
 "u": "https://cuashub.com/en/content/counter-drone-magazine-c-uas-launch/",
 "s": "CUAS Hub",
@@ -1129,13 +1129,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1796147088
-},
-{
-"t": "Best FPV Goggles in 2026: Beginner’s Guide to Analog and Digital FPV",
-"u": "https://oscarliang.com/fpv-goggles/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796143839
 },
 {
 "t": "Ukraine Takes Robotic Military Logistics to the Water With Its First Amphibious Ground Robot Triton",
