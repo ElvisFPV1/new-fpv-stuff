@@ -32,12 +32,16 @@ jobs:
       - run: pip install requests beautifulsoup4 lxml curl_cffi
       - name: Scrape all stores
         run: python scraper/scrape.py
+      - name: Collect latest drone-news headlines
+        run: python scraper/news_feed.py || echo "headline collection failed, keeping the old list"
       - name: Put the new list on top of the latest main (avoids clashes with other runs)
         run: |
           cp docs/products.json "$RUNNER_TEMP/products.json"
+          [ -f docs/news/latest.json ] && cp docs/news/latest.json "$RUNNER_TEMP/latest.json"
           git fetch --quiet origin main
           git reset --quiet --hard origin/main
           cp "$RUNNER_TEMP/products.json" docs/products.json
+          if [ -f "$RUNNER_TEMP/latest.json" ]; then mkdir -p docs/news; cp "$RUNNER_TEMP/latest.json" docs/news/latest.json; fi
       - name: Keep the old file if nothing changed (hourly heartbeat)
         run: |
           python - <<'EOF'
@@ -62,6 +66,7 @@ jobs:
           git config user.name "new-fpv-stuff-bot"
           git config user.email "actions@users.noreply.github.com"
           git add docs/products.json
+          [ -f docs/news/latest.json ] && git add docs/news/latest.json
           git diff --cached --quiet && exit 0
           git commit -m "Product update $(date -u '+%F %H:%M') UTC"
           for i in 1 2 3; do
@@ -69,7 +74,7 @@ jobs:
             # Someone pushed meanwhile: keep our fresh list on top of theirs and try again.
             git fetch --quiet origin main
             git reset --quiet --soft origin/main
-            git checkout origin/main -- . ':!docs/products.json'
+            git checkout origin/main -- . ':!docs/products.json' ':!docs/news/latest.json'
             git commit -m "Product update $(date -u '+%F %H:%M') UTC" || exit 0
           done
           exit 1

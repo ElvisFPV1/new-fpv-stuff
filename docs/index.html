@@ -132,6 +132,16 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 .nw-intro{font-size:18px;line-height:1.55;margin:0}
 .nw-filter{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 0 8px;padding:4px 0 2px;border-bottom:1px solid var(--line)}
 .nw-empty{margin:28px 0 0;font-size:15px;color:var(--mute)}
+.nw-live{margin:14px 0 36px}
+#news .nw-live h2{font:400 15px/1.4 var(--pix);letter-spacing:.03em;margin:0;padding-top:10px;border-top:3px solid var(--acc);display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.nw-live h2 small{font:400 12px Archivo,sans-serif;color:var(--mute);letter-spacing:0}
+.nw-live ul{list-style:none;padding:0;margin:6px 0 0}
+.nw-live li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}
+.nw-live time{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;padding-top:1px}
+.nw-live a{color:var(--ink);text-decoration:none}
+.nw-live a:hover{text-decoration:underline;text-underline-offset:3px}
+.nw-live li small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.nw-live .more{margin-top:12px}
 #news .nw-sec{margin:44px 0 0;padding-top:10px;border-top:3px solid var(--acc);font:400 15px/1.4 var(--pix);letter-spacing:.03em;scroll-margin-top:12px}
 .nw-story{margin:26px 0 0}
 .nw-story+.nw-story{padding-top:26px;border-top:1px solid var(--line)}
@@ -198,6 +208,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 
 <section class="wrap" id="news" lang="nb" hidden>
   <div class="chips nw-filter" id="nw-filter" role="group" aria-label="Velg kategorier"></div>
+  <section class="nw-live" id="nw-live" aria-label="Siste nytt" hidden></section>
   <div id="nw-body" aria-live="polite"><p class="status">Laster dagens dronenyheter…</p></div>
   <nav class="nw-arch" id="nw-arch" aria-label="Tidligere utgaver" hidden></nav>
 </section>
@@ -453,8 +464,22 @@ function nwApply(){document.querySelectorAll('#nw-body .nw-ed').forEach(ed=>{let
 $('nw-filter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
   if(!k)NWCAT.clear();else{NWCAT.has(k)?NWCAT.delete(k):NWCAT.add(k);if(NWCAT.size===NW_CATS.length)NWCAT.clear()}
   try{localStorage.setItem('nfs-news-cat',JSON.stringify([...NWCAT]))}catch(e){}
-  nwFilterBar();nwApply();nwFill()});
+  nwFilterBar();nwApply();nwLiveDraw();nwFill()});
 nwFilterBar();
+// "Siste nytt": headlines collected every 10 minutes by the site's GitHub job (news/latest.json), in the source's own language.
+let NWLIVE=null,NWLIVEN=8,NWLIVET=0;
+function nwAgo(ts){const m=Math.max(0,Math.round((Date.now()/1e3-ts)/60));if(m<60)return m+' min';const h=Math.round(m/60);if(h<24)return h+' t';const d=Math.round(h/24);return d===1?'i går':d+' d'}
+function nwLiveDraw(){const box=$('nw-live');if(!NWLIVE){box.hidden=true;return}
+  const all=(NWLIVE.items||[]).filter(x=>!NWCAT.size||NWCAT.has(x.c));box.hidden=false;
+  const list=all.slice(0,NWLIVEN);
+  box.innerHTML=`<h2><span>Siste nytt</span><small>Oppdateres hvert 10. minutt · overskrifter fra kildene</small></h2>`+
+    (list.length?`<ul>${list.map(x=>`<li><time>${esc(nwAgo(x.ts))}</time><div><a href="${esc(okUrl(x.u))}" target="_blank" rel="noopener">${esc(x.t)}</a><small>${esc(x.s)} · ${esc(x.c)}</small></div></li>`).join('')}</ul>`:'<p class="nw-empty">Ingen nye overskrifter i de valgte kategoriene akkurat nå.</p>')+
+    (all.length>NWLIVEN?`<button type="button" class="more" id="nw-live-more">Vis flere overskrifter</button>`:'');
+  const b=$('nw-live-more');if(b)b.onclick=()=>{NWLIVEN+=20;nwLiveDraw()}}
+function nwLive(){if($('news').hidden||document.hidden)return;NWLIVET=Date.now();
+  fetch('news/latest.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{NWLIVE=d;nwLiveDraw()}).catch(()=>{})}
+setInterval(nwLive,5*6e4);setInterval(()=>{if(NWLIVE)nwLiveDraw()},6e4);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-NWLIVET>6e4)nwLive()});
 function nwArch(posts,cur){const a=$('nw-arch');if(posts.length<2){a.hidden=true;return}a.hidden=false;
   a.innerHTML=`<h3>Alle utgaver</h3><ul>${posts.map(x=>`<li><a href="#news/${esc(x.date)}"${x.date===cur?' aria-current="page"':''}><span>${esc(x.title)}</span><small>${esc(noDate(x.date))}</small></a></li>`).join('')}</ul>`}
 // Older editions load one at a time below the current one as the reader scrolls down.
@@ -465,6 +490,7 @@ function nwMore(){if(NWBUSY||!NWQ.length||$('news').hidden)return;NWBUSY=true;co
   .finally(()=>{if(run!==NWRUN)return;NWBUSY=false;$('nw-more').hidden=!NWQ.length;nwFill()})}
 function nwFill(){const m=$('nw-more');if(m&&!m.hidden&&m.getBoundingClientRect().top<innerHeight+1200)nwMore()}
 function showNews(want){
+  if(Date.now()-NWLIVET>6e4)nwLive();
   newsIndex().then(idx=>{const posts=(idx.posts||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
     if(!posts.length)throw new Error('empty');
     const i=Math.max(0,posts.findIndex(x=>x.date===want)),d=posts[i].date;
