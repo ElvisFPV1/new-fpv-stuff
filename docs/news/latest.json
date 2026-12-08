@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T20:31:25Z",
+"updated": "2026-12-08T20:41:21Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "More Drones, Fewer Tanks: Denmark Shifting Its Rearmament Priorities Based on Lessons from War in Ukraine",
+"u": "https://militarnyi.com/en/news/more-drones-fewer-tanks-denmark-rearmament-priorities-lessons-ukraine/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1796762155
+},
+{
 "t": "Supplied Drones to Militants in Donbas: Two Men Charged in Germany",
 "u": "https://militarnyi.com/en/news/supplied-drones-militants-donbas-two-men-charged-germany/",
 "s": "Militarnyi",
@@ -186,7 +193,14 @@
 "ts": 1796761312
 },
 {
-"t": "New Federal Drone Rule Puts Chinese Batteries in the Crosshairs",
+"t": "DJI Mini 3 Combo Is $609 Again, but Two Batteries Push It Past 250 g",
+"u": "https://dronexl.co/2026/12/08/dji-mini-3-fly-more-combo-609-amazon-battery-plus-250g/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796761200
+},
+{
+"t": "New Federal Drone Rule Puts Foreign Batteries in the Crosshairs",
 "u": "https://dronelife.com/2026/12/08/federal-drone-battery-restrictions/",
 "s": "DroneLife",
 "c": "Resten av verden",
