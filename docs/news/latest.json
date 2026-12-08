@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T13:22:10Z",
+"updated": "2026-12-08T13:31:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -277,6 +277,13 @@
 "ts": 1796717420
 },
 {
+"t": "XTEND’s new AI device aims to simplify robotic operations",
+"u": "https://dronedj.com/2026/12/07/xtend-xos-command-ai-remote/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796716193
+},
+{
 "t": "One Platform, Many Robots: Two Canadian Technology Companies Debut a Robotic Utility Vehicle at CES 2027",
 "u": "https://www.suasnews.com/2026/12/one-platform-many-robots-two-canadian-technology-companies-debut-a-robotic-utility-vehicle-at-ces-2027/",
 "s": "sUAS News",
@@ -513,13 +520,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796648100
-},
-{
-"t": "XTEND’s new AI device aims to simplify robotic operations",
-"u": "https://dronedj.com/2026/12/07/xtend-xos-command-ai-remote/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796647793
 },
 {
 "t": "RAF Jet Downed Drone Flying at HMS Prince of Wales, MoD Says No Attack",
