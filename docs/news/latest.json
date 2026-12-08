@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T09:41:04Z",
+"updated": "2026-12-08T10:11:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "US Army selects L3Harris for USD500M C-UAS contract",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-selects-l3harris-for-usd500m-c-uas-contract/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796724127
+},
 {
 "t": "Ukraine’s ZIRKA and Sweden’s Saab to Cooperate on Counter-Drone Systems",
 "u": "https://militarnyi.com/en/news/zirka-and-saab-to-cooperate-on-counter-uas/",
