@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T10:32:32Z",
+"updated": "2026-12-08T10:41:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Achieves World First as AI-Powered Drone Takes Down Russia’s Jet-Powered Geran-5",
+"u": "https://united24media.com/defense-tech/ukraine-achieves-world-first-as-ai-powered-drone-takes-down-russias-jet-powered-geran-5-25041",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796726277
+},
 {
 "t": "Swedish Saab and Ukrainian NOCTIS integrate ZIRKA interceptor drone into air defense systems",
 "u": "https://dev.ua/en/news/spivpratsia-saab-ta-noctis-1796724679",
