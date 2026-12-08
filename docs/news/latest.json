@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:51:23Z",
+"updated": "2026-12-08T16:01:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "U.S. Mapping Standards Are Changing: Is Your Drone Data Ready?",
+"u": "https://dronelife.com/2026/12/08/us-mapping-standards-drone-data-nsrs/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796745062
+},
 {
 "t": "Robotic arm as an extension of the body. A participant in Neuralink trials showed how he controls the manipulator with the power of thought",
 "u": "https://dev.ua/en/news/talk-to-the-hand-1796743948",
@@ -1444,13 +1451,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1796142169
-},
-{
-"t": "Bærum vil beskytte drikkevannet. Kan bli 19 kvadratkilometer med flyforbud",
-"u": "https://www.dronemag.no/baerum-vil-beskytte-drikkevannet-kan-bli-19-kvadratkilometer-med-flyforbud/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1796140568
 }
 ],
 "nodate": [
