@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T17:51:19Z",
+"updated": "2026-12-08T19:51:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 37
+"n": 38
 },
 {
 "name": "Breaking Defense",
@@ -1465,13 +1465,6 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1796163445
-},
-{
-"t": "Ukraine’s VATAG Ground Robot Can Now Travel for Up to 12 Hours Without Stopping",
-"u": "https://united24media.com/defense-tech/ukraines-vatag-ground-robot-can-now-travel-for-up-to-12-hours-without-stopping-24877",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1796154335
 }
 ],
 "nodate": [
