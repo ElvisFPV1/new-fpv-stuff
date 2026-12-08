@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T16:31:27Z",
+"updated": "2026-12-08T16:51:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "Federal Drone Parts List Names Motors It Says Carry No Cyber Risk",
+"u": "https://dronexl.co/2026/12/08/fasc-asda-associated-elements-drone-parts-motors-batteries/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796747460
+},
+{
 "t": "USA Preparing for Flight Tests of the X-BAT Unmanned Vertical Takeoff and Landing Fighter Jet",
 "u": "https://militarnyi.com/en/news/usa-flight-tests-x-bat-unmanned-fighter-jet/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796747059
+},
+{
+"t": "Oakland Police Want 13 Skydio 911 Drones Inside a $12.9M Axon Deal",
+"u": "https://dronexl.co/2026/12/08/oakland-police-13-skydio-drones-axon-san-diego-fire-rescue-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796746440
 },
 {
 "t": "Fighting Wildfires Before They Spread: Seneca Launches Autonomous Firefighting Aircraft",
@@ -1484,6 +1498,7 @@
 "https://en.defence-ua.com/weapon_and_tech/china_unveils_a_loitering_munition_fired_straight_from_a_tanks_125mm_gun_offered_for_export_with_the_vt_4b-20641.html",
 "https://en.defence-ua.com/weapon_and_tech/germanys_acs_develops_cuon_modular_ugv_whose_wheels_can_be_swapped_for_tracks_in_the_field-20586.html",
 "https://en.defence-ua.com/weapon_and_tech/rheinmetall_unveils_rv_008_an_fpv_drone_that_doubles_as_smart_mine_with_warhead_that_swivels_to_pierce_600mm_of_armor_from_the_ground-20617.html",
+"https://en.defence-ua.com/weapon_and_tech/ukraine_uses_ai_powered_interceptor_drone_to_shoot_down_jet_powered_geran_5_drone_for_the_first_time_video-20685.html",
 "https://en.defence-ua.com/weapon_and_tech/what_could_be_new_version_of_aim_9x_missile_used_in_ukraine_to_shoot_down_russian_missiles_drones_what_makes_it_special-20596.html",
 "https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
 "https://united24media.com/defense-tech/polish-skyctrl-radars-get-upgrades-based-on-ukraines-experience-tracking-russian-drones-24509",
