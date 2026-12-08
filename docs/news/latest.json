@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T00:32:21Z",
+"updated": "2026-12-08T02:51:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -14,7 +14,7 @@
 {
 "name": "CUAS Hub",
 "ok": true,
-"n": 19
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -247,6 +247,13 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796662911
+},
+{
+"t": "US adds 4,250 APKWS Kits to arms package for Ukraine",
+"u": "https://cuashub.com/en/content/us-adds-4250-apkws-kits-to-arms-package-for-ukraine/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1796661190
 },
 {
 "t": "FlytBase supports Shell to self-authorise BVLOS drone flights",
