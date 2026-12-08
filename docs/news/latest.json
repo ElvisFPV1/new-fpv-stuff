@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T11:01:49Z",
+"updated": "2026-12-08T11:21:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "DataShapes AI and General Cherry build on collaborations to develop C-UAS tech",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/datashapes-ai-and-general-cherry-build-on-collaborations-to-develop-c-uas-tech/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796728422
+},
 {
 "t": "PANSA and the Polish Drone Alliance collaborate to support UAS testing and implementation",
 "u": "https://www.unmannedairspace.info/uncategorized/pansa-and-the-polish-drone-alliance-collaborate-to-support-uas-testing-and-implementation/",
