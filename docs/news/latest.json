@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T10:11:35Z",
+"updated": "2026-12-08T10:32:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Swedish Saab and Ukrainian NOCTIS integrate ZIRKA interceptor drone into air defense systems",
+"u": "https://dev.ua/en/news/spivpratsia-saab-ta-noctis-1796724679",
+"s": "dev.ua",
+"c": "Norden",
+"ts": 1796725260
+},
 {
 "t": "US Army selects L3Harris for USD500M C-UAS contract",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-selects-l3harris-for-usd500m-c-uas-contract/",
