@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T10:41:08Z",
+"updated": "2026-12-08T10:51:21Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Saab teams up with Ukraine’s NOCTIS to counter mass drone attacks",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saab-teams-up-with-ukraines-noctis-to-counter-mass-drone-attacks/",
+"s": "Unmanned Airspace",
+"c": "Krigen i Ukraina",
+"ts": 1796727036
+},
+{
+"t": "AI-powered interceptor drone shoots down Russian Geran-5 jet on oncoming course for the first time",
+"u": "https://dev.ua/en/news/zbyly-heran-5-1796725393",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796726700
+},
 {
 "t": "Ukraine Achieves World First as AI-Powered Drone Takes Down Russia’s Jet-Powered Geran-5",
 "u": "https://united24media.com/defense-tech/ukraine-achieves-world-first-as-ai-powered-drone-takes-down-russias-jet-powered-geran-5-25041",
