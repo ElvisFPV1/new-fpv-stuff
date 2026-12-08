@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T09:22:22Z",
+"updated": "2026-12-08T09:41:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -8,8 +8,8 @@
 },
 {
 "name": "Droneavisa",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "CUAS Hub",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine’s ZIRKA and Sweden’s Saab to Cooperate on Counter-Drone Systems",
+"u": "https://militarnyi.com/en/news/zirka-and-saab-to-cooperate-on-counter-uas/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1796722791
+},
 {
 "t": "DroneShield extends RfRecon’s capabilities for personnel, vehicle and fixed site applications",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-extends-rfrecons-capabilities-for-personnel-vehicle-and-fixed-site-applications/",
