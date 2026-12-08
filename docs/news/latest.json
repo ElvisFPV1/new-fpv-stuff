@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T08:31:23Z",
+"updated": "2026-12-08T09:22:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -8,8 +8,8 @@
 },
 {
 "name": "Droneavisa",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "CUAS Hub",
@@ -169,7 +169,7 @@
 {
 "name": "United24 Media",
 "ok": true,
-"n": 23
+"n": 22
 },
 {
 "name": "Digital State UA",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "DroneShield extends RfRecon’s capabilities for personnel, vehicle and fixed site applications",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-extends-rfrecons-capabilities-for-personnel-vehicle-and-fixed-site-applications/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796721606
+},
 {
 "t": "U.S. Selects Seven Companies to Develop MQ-9 Reaper Replacement Drone",
 "u": "https://militarnyi.com/en/news/u-s-to-develop-mq-9-reaper-replacement/",
