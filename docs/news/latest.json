@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:31:29Z",
+"updated": "2026-12-08T15:51:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Robotic arm as an extension of the body. A participant in Neuralink trials showed how he controls the manipulator with the power of thought",
+"u": "https://dev.ua/en/news/talk-to-the-hand-1796743948",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796744760
+},
 {
 "t": "BVLOS Rule Deadline Passes as Industry Calls for Regulatory Certainty",
 "u": "https://dronelife.com/2026/12/08/bvlos-rule-deadline-part-108-regulatory-review/",
