@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T07:02:30Z",
+"updated": "2026-12-08T08:01:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -153,8 +153,8 @@
 },
 {
 "name": "The Defender",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 6
 },
 {
 "name": "AIN Defense Tech",
@@ -1234,13 +1234,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796134260
-},
-{
-"t": "DJI opens Pilot 2 to custom plugins for enterprise drone operations",
-"u": "https://dronedj.com/2026/11/30/dji-pilot-2-drine-plugin/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796111863
 }
 ],
 "nodate": [
