@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T13:51:06Z",
+"updated": "2026-12-08T14:02:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -191,6 +191,20 @@
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1796735952
+},
+{
+"t": "Quantum Systems and LightWare LiDAR: autonomous flight, anywhere",
+"u": "https://www.suasnews.com/2026/12/quantum-systems-and-lightware-lidar-autonomous-flight-anywhere/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796734550
+},
+{
+"t": "Legal Notice regarding STARK Equity",
+"u": "https://www.suasnews.com/2026/12/legal-notice-regarding-stark-equity/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796734251
 },
 {
 "t": "First Head-On Interception: AI-Powered UAV from the Merops & Hornet Creators Shoots Down Geran-5",
