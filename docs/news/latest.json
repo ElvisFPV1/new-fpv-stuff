@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:21:05Z",
+"updated": "2026-12-08T15:31:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "BVLOS Rule Deadline Passes as Industry Calls for Regulatory Certainty",
+"u": "https://dronelife.com/2026/12/08/bvlos-rule-deadline-part-108-regulatory-review/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796743422
+},
 {
 "t": "British Navy Develops Uncrewed Project MAKO Countermine System in Six Months",
 "u": "https://militarnyi.com/en/news/british-uncrewed-project-mako-countermine/",
@@ -1437,13 +1444,6 @@
 "s": "Dronemagasinet",
 "c": "Norge",
 "ts": 1796140568
-},
-{
-"t": "Ukraine Unveils New FPV Drone Using Starlink for Satellite-Controlled Operations",
-"u": "https://united24media.com/defense-tech/ukraine-unveils-new-fpv-drone-using-starlink-for-satellite-controlled-operations-24864",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1796139044
 }
 ],
 "nodate": [
