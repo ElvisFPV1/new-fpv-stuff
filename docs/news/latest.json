@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T14:02:06Z",
+"updated": "2026-12-08T14:21:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 20
+"n": 21
 },
 {
 "name": "Unmanned Systems Technology",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "How to Plan a Real Estate Drone Flight Before You Arrive on Site",
+"u": "https://www.commercialuavnews.com/how-to-plan-a-real-estate-drone-flight",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796739060
+},
 {
 "t": "Army tests AI targeting system to down drones in CENTCOM",
 "u": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
@@ -1353,13 +1360,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1796139044
-},
-{
-"t": "Describe a Mixed Fleet to Buyers by Deliverable, Not by Airframe",
-"u": "https://www.commercialuavnews.com/describe-mixed-drone-fleet-by-deliverable-not-airframe",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1796134260
 }
 ],
 "nodate": [
@@ -1368,6 +1368,7 @@
 "https://digitalstate.gov.ua/news/tech/v-ukrayini-zapuskaiut-mission-control-yedynu-tsyfrovu-systemu-upravlinnia-dronamy",
 "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
 "https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
+"https://en.defence-ua.com/news/did_saudi_arabia_receive_ukrainian_fp_2_strike_drones_to_attack_houthis-20684.html",
 "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
 "https://en.defence-ua.com/news/two_russian_msta_s_howitzers_eliminated_by_ukrainian_himars_and_fpv_drones_video-20678.html",
 "https://en.defence-ua.com/news/ukraine_strikes_russian_buk_m3_air_defense_system_and_drone_control_infrastructure-20675.html",
