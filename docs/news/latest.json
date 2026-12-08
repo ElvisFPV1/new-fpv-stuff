@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T16:21:18Z",
+"updated": "2026-12-08T16:31:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "USA Preparing for Flight Tests of the X-BAT Unmanned Vertical Takeoff and Landing Fighter Jet",
+"u": "https://militarnyi.com/en/news/usa-flight-tests-x-bat-unmanned-fighter-jet/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796747059
+},
 {
 "t": "Fighting Wildfires Before They Spread: Seneca Launches Autonomous Firefighting Aircraft",
 "u": "https://dronelife.com/2026/12/08/seneca-ax-1-autonomous-firefighting-drones/",
@@ -1458,13 +1465,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1796147088
-},
-{
-"t": "Ukraine Takes Robotic Military Logistics to the Water With Its First Amphibious Ground Robot Triton",
-"u": "https://united24media.com/defense-tech/ukraine-takes-robotic-military-logistics-to-the-water-with-its-first-amphibious-ground-robot-triton-24865",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1796142169
 }
 ],
 "nodate": [
