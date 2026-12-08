@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T11:21:22Z",
+"updated": "2026-12-08T11:41:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Tekne to supply EW and C-UAS systems to help protect Gulf infrastructure",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/tekne-to-supply-ew-and-c-uas-systems-to-help-protect-gulf-infrastructure/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796729831
+},
+{
+"t": "Germany Develops Portable BRAVO Radar for Drone Detection",
+"u": "https://militarnyi.com/en/news/germany-bravo-radar-for-drone-detection/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1796729490
+},
 {
 "t": "DataShapes AI and General Cherry build on collaborations to develop C-UAS tech",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/datashapes-ai-and-general-cherry-build-on-collaborations-to-develop-c-uas-tech/",
