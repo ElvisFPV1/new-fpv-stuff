@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T13:31:29Z",
+"updated": "2026-12-08T13:51:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Army tests AI targeting system to down drones in CENTCOM",
+"u": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1796737500
+},
 {
 "t": "British Navy to Test Talon Jet Drone for Operations Alongside F-35B Fighters",
 "u": "https://militarnyi.com/en/news/british-navy-to-test-talon-with-f-35b/",
