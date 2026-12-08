@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T06:51:07Z",
+"updated": "2026-12-08T07:02:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -153,8 +153,8 @@
 },
 {
 "name": "The Defender",
-"ok": true,
-"n": 6
+"ok": false,
+"n": 0
 },
 {
 "name": "AIN Defense Tech",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "FIMI X8T V2027: The Evolution From Entry-Level to Enterprise Drone",
+"u": "https://www.firstquadcopter.com/news/fimi-x8t-v2027/",
+"s": "First Quadcopter",
+"c": "Hobby og FPV",
+"ts": 1796712832
+},
+{
+"t": "France Deports Two Russian ‘tourists’ Over Drone Flight Near Paris Defence HQ",
+"u": "https://www.uasvision.com/2026/12/08/france-deports-two-russian-tourists-over-drone-flight-near-paris-defence-hq/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1796712309
+},
 {
 "t": "Kratos and NCSIST Achieve Successful First Mighty Hornet IV Mission in Taiwan",
 "u": "https://www.uasvision.com/2026/12/08/kratos-and-ncsist-achieve-successful-first-mighty-hornet-iv-mission-in-taiwan/",
