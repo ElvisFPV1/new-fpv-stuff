@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T10:51:21Z",
+"updated": "2026-12-08T11:01:49Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "PANSA and the Polish Drone Alliance collaborate to support UAS testing and implementation",
+"u": "https://www.unmannedairspace.info/uncategorized/pansa-and-the-polish-drone-alliance-collaborate-to-support-uas-testing-and-implementation/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796727361
+},
 {
 "t": "Saab teams up with Ukraine’s NOCTIS to counter mass drone attacks",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saab-teams-up-with-ukraines-noctis-to-counter-mass-drone-attacks/",
