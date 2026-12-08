@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T21:11:13Z",
+"updated": "2026-12-08T21:31:41Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 38
+"n": 39
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part",
+"u": "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796765409
+},
 {
 "t": "Massive Fire Breaks Out at Oil Depot in Russia’s Krasnodar Krai Following Drone Strike",
 "u": "https://militarnyi.com/en/news/massive-fire-oil-depot-russia-krasnodar-krai-drone-strike/",
