@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T21:51:36Z",
+"updated": "2026-12-08T22:21:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -1507,20 +1507,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1796165957
-},
-{
-"t": "New Counter-Drone Magazine Launches: Read C-UAS Issue 1",
-"u": "https://cuashub.com/en/content/counter-drone-magazine-c-uas-launch/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1796163488
-},
-{
-"t": "Counter UAS Technology USA turns to testing, integration and homeland defense",
-"u": "https://cuashub.com/en/content/counter-uas-technology-usa-turns-to-testing-integration-and-homeland-defense/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1796163445
 }
 ],
 "nodate": [
