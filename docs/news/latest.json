@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T20:01:47Z",
+"updated": "2026-12-08T20:21:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "New Federal Drone Rule Puts Chinese Batteries in the Crosshairs",
+"u": "https://dronelife.com/2026/12/08/federal-drone-battery-restrictions/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796760930
+},
 {
 "t": "Federal Drone Parts List Names Motors It Says Carry No Cyber Risk",
 "u": "https://dronexl.co/2026/12/08/fasc-asda-associated-elements-drone-parts-motors-batteries/",
@@ -1474,6 +1481,7 @@
 "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
 "https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
 "https://en.defence-ua.com/news/did_saudi_arabia_receive_ukrainian_fp_2_strike_drones_to_attack_houthis-20684.html",
+"https://en.defence-ua.com/news/ethiopia_becomes_first_operator_of_chinas_wing_loong_iii_drone_weeks_after_receiving_12_su_35s_fighters_from_russia-20687.html",
 "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
 "https://en.defence-ua.com/news/two_russian_msta_s_howitzers_eliminated_by_ukrainian_himars_and_fpv_drones_video-20678.html",
 "https://en.defence-ua.com/news/ukraine_strikes_russian_buk_m3_air_defense_system_and_drone_control_infrastructure-20675.html",
