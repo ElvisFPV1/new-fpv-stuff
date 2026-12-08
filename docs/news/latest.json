@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T20:51:26Z",
+"updated": "2026-12-08T21:11:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -842,6 +842,13 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796624115
+},
+{
+"t": "Best FPV Drone Propellers: Beginner’s Guide to Size, Pitch and Recommendations",
+"u": "https://oscarliang.com/propellers/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796601609
 },
 {
 "t": "FBI: Local Police Detected 578 Drones Since July, Mitigated 32",
