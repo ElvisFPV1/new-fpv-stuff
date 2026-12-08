@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T14:41:27Z",
+"updated": "2026-12-08T15:01:59Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -14,7 +14,7 @@
 {
 "name": "CUAS Hub",
 "ok": true,
-"n": 18
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 21
+"n": 20
 },
 {
 "name": "Unmanned Systems Technology",
@@ -179,11 +179,39 @@
 ],
 "items": [
 {
+"t": "British Navy Develops Uncrewed Project MAKO Countermine System in Six Months",
+"u": "https://militarnyi.com/en/news/british-uncrewed-project-mako-countermine/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1796741559
+},
+{
 "t": "Airbus Tests H145 Unmanned Helicopter, Which Will Serve as the Basis for the U145 and MQ-72C Drones",
 "u": "https://militarnyi.com/en/news/airbus-tests-h145-unmanned-helicopter-which-will-serve-as-the-basis-for-the-u145-and-mq-72c-drones/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796740537
+},
+{
+"t": "DJI Lightbridge Chipmaker Kuxin More Than Doubles in Hong Kong Debut",
+"u": "https://dronexl.co/2026/12/08/dji-lightbridge-chipmaker-kuxin-hong-kong-ipo-debut/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796740500
+},
+{
+"t": "Shield AI Fires Up X-BAT in Kansas; Untethered Flight Set for 2027",
+"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-first-flight-2027/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796739420
+},
+{
+"t": "ePropelled Expands UAV Electronics Portfolio with New Motor Controllers and 4-in-1 ESC",
+"u": "https://www.suasnews.com/2026/12/epropelled-expands-uav-electronics-portfolio-with-new-motor-controllers-and-4-in-1-esc/",
+"s": "sUAS News",
+"c": "Hobby og FPV",
+"ts": 1796739350
 },
 {
 "t": "How to Plan a Real Estate Drone Flight Before You Arrive on Site",
@@ -200,11 +228,46 @@
 "ts": 1796737500
 },
 {
+"t": "DJI Pocket 4P Teleconverter Leaks At Zhuhai With A 30x Zoom Claim",
+"u": "https://dronexl.co/2026/12/08/dji-osmo-pocket-4p-teleconverter-leak-zhuhai-30x-zoom/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796737440
+},
+{
+"t": "Shield AI Lights X-BAT's Engine in Kansas; Free Flight Slips to 2027",
+"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-tethered-flight-2027/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796736660
+},
+{
+"t": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones In A Week",
+"u": "https://dronexl.co/2026/12/08/helsing-west-virginia-factory-115-hx-2-strike-drones-first-week/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796736480
+},
+{
 "t": "British Navy to Test Talon Jet Drone for Operations Alongside F-35B Fighters",
 "u": "https://militarnyi.com/en/news/british-navy-to-test-talon-with-f-35b/",
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1796735952
+},
+{
+"t": "L3Harris Wins Up to $500M Army Deal for Domestic Shield Drone Defense",
+"u": "https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796735580
+},
+{
+"t": "Red Cat Sued by Investors Over Military Pipeline Behind Its $150M Goal",
+"u": "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796734740
 },
 {
 "t": "Quantum Systems and LightWare LiDAR: autonomous flight, anywhere",
@@ -277,11 +340,25 @@
 "ts": 1796726277
 },
 {
+"t": "Ukraine’s NOCTIS and Saab sign agreement to develop autonomous C-UAS systems",
+"u": "https://cuashub.com/en/content/ukraines-noctis-and-saab-sign-agreement-to-develop-autonomous-c-uas-systems/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1796725606
+},
+{
 "t": "Swedish Saab and Ukrainian NOCTIS integrate ZIRKA interceptor drone into air defense systems",
 "u": "https://dev.ua/en/news/spivpratsia-saab-ta-noctis-1796724679",
 "s": "dev.ua",
 "c": "Norden",
 "ts": 1796725260
+},
+{
+"t": "Ukraine introduces points reward for destroying jet-powered Russian drones",
+"u": "https://cuashub.com/en/content/ukraine-introduces-points-reward-for-destroying-jet-powered-russian-drones/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1796724411
 },
 {
 "t": "US Army selects L3Harris for USD500M C-UAS contract",
