@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T14:21:06Z",
+"updated": "2026-12-08T14:41:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Airbus Tests H145 Unmanned Helicopter, Which Will Serve as the Basis for the U145 and MQ-72C Drones",
+"u": "https://militarnyi.com/en/news/airbus-tests-h145-unmanned-helicopter-which-will-serve-as-the-basis-for-the-u145-and-mq-72c-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796740537
+},
 {
 "t": "How to Plan a Real Estate Drone Flight Before You Arrive on Site",
 "u": "https://www.commercialuavnews.com/how-to-plan-a-real-estate-drone-flight",
