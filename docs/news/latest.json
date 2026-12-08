@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:01:59Z",
+"updated": "2026-12-08T15:21:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -197,14 +197,7 @@
 "u": "https://dronexl.co/2026/12/08/dji-lightbridge-chipmaker-kuxin-hong-kong-ipo-debut/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796740500
-},
-{
-"t": "Shield AI Fires Up X-BAT in Kansas; Untethered Flight Set for 2027",
-"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-first-flight-2027/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796739420
+"ts": 1796739600
 },
 {
 "t": "ePropelled Expands UAV Electronics Portfolio with New Motor Controllers and 4-in-1 ESC",
@@ -228,25 +221,11 @@
 "ts": 1796737500
 },
 {
-"t": "DJI Pocket 4P Teleconverter Leaks At Zhuhai With A 30x Zoom Claim",
-"u": "https://dronexl.co/2026/12/08/dji-osmo-pocket-4p-teleconverter-leak-zhuhai-30x-zoom/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796737440
-},
-{
-"t": "Shield AI Lights X-BAT's Engine in Kansas; Free Flight Slips to 2027",
-"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-tethered-flight-2027/",
+"t": "Shield AI Fires Up X-BAT in Kansas; Untethered Flight Set for 2027",
+"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-first-flight-2027/",
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796736660
-},
-{
-"t": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones In A Week",
-"u": "https://dronexl.co/2026/12/08/helsing-west-virginia-factory-115-hx-2-strike-drones-first-week/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1796736480
 },
 {
 "t": "British Navy to Test Talon Jet Drone for Operations Alongside F-35B Fighters",
@@ -254,20 +233,6 @@
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1796735952
-},
-{
-"t": "L3Harris Wins Up to $500M Army Deal for Domestic Shield Drone Defense",
-"u": "https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796735580
-},
-{
-"t": "Red Cat Sued by Investors Over Military Pipeline Behind Its $150M Goal",
-"u": "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796734740
 },
 {
 "t": "Quantum Systems and LightWare LiDAR: autonomous flight, anywhere",
@@ -284,11 +249,32 @@
 "ts": 1796734251
 },
 {
+"t": "DJI Pocket 4P Teleconverter Leaks At Zhuhai With A 30x Zoom Claim",
+"u": "https://dronexl.co/2026/12/08/dji-osmo-pocket-4p-teleconverter-leak-zhuhai-30x-zoom/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796733000
+},
+{
 "t": "First Head-On Interception: AI-Powered UAV from the Merops & Hornet Creators Shoots Down Geran-5",
 "u": "https://militarnyi.com/en/news/first-head-on-interception-of-geran-5/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796732731
+},
+{
+"t": "Shield AI Lights X-BAT's Engine in Kansas; Free Flight Slips to 2027",
+"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-tethered-flight-2027/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796731860
+},
+{
+"t": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones In A Week",
+"u": "https://dronexl.co/2026/12/08/helsing-west-virginia-factory-115-hx-2-strike-drones-first-week/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796731020
 },
 {
 "t": "Tekne to supply EW and C-UAS systems to help protect Gulf infrastructure",
@@ -298,11 +284,25 @@
 "ts": 1796729831
 },
 {
+"t": "L3Harris Wins Up to $500M Army Deal for Domestic Shield Drone Defense",
+"u": "https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796729820
+},
+{
 "t": "Germany Develops Portable BRAVO Radar for Drone Detection",
 "u": "https://militarnyi.com/en/news/germany-bravo-radar-for-drone-detection/",
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1796729490
+},
+{
+"t": "Red Cat Sued by Investors Over Military Pipeline Behind Its $150M Goal",
+"u": "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796729160
 },
 {
 "t": "DataShapes AI and General Cherry build on collaborations to develop C-UAS tech",
