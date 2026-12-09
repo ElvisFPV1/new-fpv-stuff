@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T16:41:35Z",
+"updated": "2026-12-09T16:51:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "ePropelled Launches UK-Built ESCs and Motor Controller",
+"u": "https://dronelife.com/2026/12/09/epropelled-launches-uk-built-escs-and-motor-controller/",
+"s": "DroneLife",
+"c": "Europa",
+"ts": 1796834988
+},
+{
+"t": "GEREON Unmanned Ground Vehicles Tested in Ukraine to Enter Service With Polish Army",
+"u": "https://militarnyi.com/en/news/gereon-unmanned-ground-vehicles-tested-in-ukraine-to-enter-service-with-polish-army/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796834859
+},
 {
 "t": "Japan Launches Prototype Heavy Support USV",
 "u": "https://militarnyi.com/en/news/japan-launches-prototype-heavy-support-usv/",
@@ -1741,6 +1755,7 @@
 "https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
 "https://en.defence-ua.com/news/did_saudi_arabia_receive_ukrainian_fp_2_strike_drones_to_attack_houthis-20684.html",
 "https://en.defence-ua.com/news/ethiopia_becomes_first_operator_of_chinas_wing_loong_iii_drone_weeks_after_receiving_12_su_35s_fighters_from_russia-20687.html",
+"https://en.defence-ua.com/news/how_could_ukraines_potential_eurofighter_typhoons_be_equipped_with_apkws_rockets_to_fight_russian_shahed_geran_drones-20696.html",
 "https://en.defence-ua.com/news/iran_claims_it_downed_or_captured_11_us_mqm_170_outlaw_drones_in_40_days_target_drones_possibly_repurposed_for_spying-20689.html",
 "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
 "https://en.defence-ua.com/news/two_russian_msta_s_howitzers_eliminated_by_ukrainian_himars_and_fpv_drones_video-20678.html",
