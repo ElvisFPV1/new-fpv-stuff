@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T13:21:18Z",
+"updated": "2026-12-09T13:31:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 41
+"n": 42
 },
 {
 "name": "Breaking Defense",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1796822435
+},
+{
+"t": "Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary",
+"u": "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1796822400
 },
 {
 "t": "Ukraine Plans to Outpace Russia in FPV Drone Production and Deliveries in 2027 and Increase Long-Range UAV Production",
@@ -1661,13 +1668,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796223120
-},
-{
-"t": "Why electronic countermeasures now have a shorter shelf life",
-"u": "https://cuashub.com/en/content/why-electronic-countermeasures-now-have-a-shorter-shelf-life/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1796217799
 }
 ],
 "nodate": [
