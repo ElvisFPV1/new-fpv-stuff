@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T13:51:14Z",
+"updated": "2026-12-09T14:23:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -153,8 +153,8 @@
 },
 {
 "name": "The Defender",
-"ok": true,
-"n": 6
+"ok": false,
+"n": 0
 },
 {
 "name": "AIN Defense Tech",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine plans to overtake Russia in the production of FPV drones and increase the number of long-range UAVs several times in 2027 — Khmara",
+"u": "https://dev.ua/en/news/narostyty-vyrobnytstvo-droniv-1796824656",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796825520
+},
 {
 "t": "EagleNXT appoints Steve Mathias interim Chief Operating Officer",
 "u": "https://www.unmannedairspace.info/latest-news-and-information/eaglenxt-appoints-steve-mathias-interim-chief-operating-officer/",
