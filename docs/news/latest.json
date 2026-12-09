@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T07:51:09Z",
+"updated": "2026-12-09T08:02:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Fra testarena til innkjøp – slik vurderer Forsvaret droner for dual-use",
+"u": "https://www.dronemag.no/fra-testarena-til-innkjop-slik-vurderer-forsvaret-droner-for-dual-use/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1796803222
+},
 {
 "t": "Heimevernssjefer vil korte veien fra idé til operativ bruk",
 "u": "https://www.dronemag.no/heimevernssjefer-vil-korte-veien-fra-ide-til-operativ-bruk/",
@@ -1563,13 +1570,6 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1796217799
-},
-{
-"t": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
-"u": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796198298
 }
 ],
 "nodate": [
