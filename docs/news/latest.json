@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T19:21:18Z",
+"updated": "2026-12-09T19:52:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 44
+"n": 45
 },
 {
 "name": "Breaking Defense",
@@ -179,11 +179,39 @@
 ],
 "items": [
 {
+"t": "Helvetis publishes a starting price for the Jabali fixed-wing VTOL drone: from USD 80,000 ready to fly",
+"u": "https://www.suasnews.com/2026/12/helvetis-publishes-a-starting-price-for-the-jabali-fixed-wing-vtol-drone-from-usd-80000-ready-to-fly/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796842844
+},
+{
 "t": "Russian Geran-4 Kamikaze Drone Found in Northern Moldova",
 "u": "https://militarnyi.com/en/news/russian-geran-4-kamikaze-drone-found-in-moldova/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796842759
+},
+{
+"t": "GOLDBECK SOLAR secures UK approval for autonomous maintenance drones",
+"u": "https://www.suasnews.com/2026/12/goldbeck-solar-secures-uk-approval-for-autonomous-maintenance-drones/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796842586
+},
+{
+"t": "Mercury Receives Large Orders to Produce Next-Generation GPS Guidance Modules for U.S. Army Precision Munitions",
+"u": "https://www.suasnews.com/2026/12/mercury-receives-large-orders-to-produce-next-generation-gps-guidance-modules-for-u-s-army-precision-munitions/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796842143
+},
+{
+"t": "uAvionix Launches pingModule, Its Smallest and Lightest ADS-B Receiver Ever, Built for High-Volume Drone OEMs",
+"u": "https://www.suasnews.com/2026/12/uavionix-launches-pingmodule-its-smallest-and-lightest-ads-b-receiver-ever-built-for-high-volume-drone-oems/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796841914
 },
 {
 "t": "Analog of Molniya-2: General Cherry Launches Khmarynka Strike UAV",
