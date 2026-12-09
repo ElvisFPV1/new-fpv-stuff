@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T17:02:17Z",
+"updated": "2026-12-09T17:11:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 42
+"n": 43
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,27 @@
 }
 ],
 "items": [
+{
+"t": "Germany Revives Army Air Defense Force To Counter Drone Threat",
+"u": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+"s": "The War Zone",
+"c": "Europa",
+"ts": 1796836106
+},
+{
+"t": "Lighthouse Avionics adds VICTOR V3 passive detection system to US C-UAS Marketplace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/lighthouse-avionics-adds-victor-v3-passive-detection-system-to-us-c-uas-marketplace/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796835762
+},
+{
+"t": "China’s NORINCO Presents Anti-Drone Robotic Dog Armed With Shotgun",
+"u": "https://militarnyi.com/en/news/china-s-norinco-presents-anti-drone-robotic-dog-armed-with-shotgun/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796835747
+},
 {
 "t": "GOLDBECK SOLAR Secures UK Approval for Drone-in-a-Box Solar Inspections",
 "u": "https://dronelife.com/2026/12/09/goldbeck-solar-secures-uk-approval-for-drone-in-a-box-solar-inspections/",
