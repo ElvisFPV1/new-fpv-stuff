@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T16:51:35Z",
+"updated": "2026-12-09T17:02:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "GOLDBECK SOLAR Secures UK Approval for Drone-in-a-Box Solar Inspections",
+"u": "https://dronelife.com/2026/12/09/goldbeck-solar-secures-uk-approval-for-drone-in-a-box-solar-inspections/",
+"s": "DroneLife",
+"c": "Europa",
+"ts": 1796835472
+},
 {
 "t": "ePropelled Launches UK-Built ESCs and Motor Controller",
 "u": "https://dronelife.com/2026/12/09/epropelled-launches-uk-built-escs-and-motor-controller/",
