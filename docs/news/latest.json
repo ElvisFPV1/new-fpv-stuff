@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T06:31:27Z",
+"updated": "2026-12-09T06:41:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -191,6 +191,13 @@
 "s": "UAS Vision",
 "c": "Krigen i Ukraina",
 "ts": 1796796937
+},
+{
+"t": "BNDES Visits Eve Air Mobility and Attends eVTOL Flight Demonstration",
+"u": "https://www.suasnews.com/2026/12/bndes-visits-eve-air-mobility-and-attends-evtol-flight-demonstration/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796796289
 },
 {
 "t": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
