@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T08:52:09Z",
+"updated": "2026-12-09T10:01:47Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian IT expert launches Drone Radar — a map of aerial targets over Ukraine. Ballistics are shown only after confirmation from multiple sources",
+"u": "https://dev.ua/en/news/droneradar-1796802467",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796810100
+},
 {
 "t": "Drone ground control station right in the browser: Ukrainian developer launches Mini GCS web application",
 "u": "https://dev.ua/en/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
