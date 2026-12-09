@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T13:02:06Z",
+"updated": "2026-12-09T13:11:21Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -198,6 +198,27 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796819761
+},
+{
+"t": "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles",
+"u": "https://www.suasnews.com/2026/12/denmark-fields-blaze-autonomous-interceptor-on-mobile-counter-drone-vehicles/",
+"s": "sUAS News",
+"c": "Norden",
+"ts": 1796819727
+},
+{
+"t": "Pixels on Target, Not resolution: Sizing a Thermal Payload for small UAVs",
+"u": "https://www.suasnews.com/2026/12/pixels-on-target-not-resolution-sizing-a-thermal-payload-for-small-uavs/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796819483
+},
+{
+"t": "Advanced Navigation opens UK PNT centre and targets European tech to speed up counter-drone and armour navigation",
+"u": "https://www.suasnews.com/2026/12/advanced-navigation-opens-uk-pnt-centre-and-targets-european-tech-to-speed-up-counter-drone-and-armour-navigation/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796819125
 },
 {
 "t": "Denmark deploys ORIGIN’s BLAZE interceptor on mobile counter-drone vehicles",
