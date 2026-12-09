@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T12:01:37Z",
+"updated": "2026-12-09T12:21:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Denmark deploys ORIGIN’s BLAZE interceptor on mobile counter-drone vehicles",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/denmark-deploys-origins-blaze-interceptor-on-mobile-counter-drone-vehicles/",
+"s": "Unmanned Airspace",
+"c": "Norden",
+"ts": 1796818658
+},
 {
 "t": "ARX ​​Robotics will deliver the first batch of GEREON ground robotic systems to the Polish Armed Forces",
 "u": "https://dev.ua/en/news/arx-robotics-postavyt-polshchi-drony-1796816835",
