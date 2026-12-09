@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T12:51:20Z",
+"updated": "2026-12-09T13:02:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Plans to Outpace Russia in FPV Drone Production and Deliveries in 2027 and Increase Long-Range UAV Production",
+"u": "https://militarnyi.com/en/news/ukraine-plans-to-outpace-russia-in-fpv-drone-production-and-deliveries-in-2027-and-increase-long-range-uav-production/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796821191
+},
 {
 "t": "Airbus Tiger helicopter used in operational counter-drone missions in the Middle East",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/airbus-tiger-helicopter-used-in-operational-counter-drone-missions-in-the-middle-east/",
