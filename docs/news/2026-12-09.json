@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-09",
+  "title": "KI-drone tok ned russisk jetdrone front mot front – og Saab går sammen med ukrainsk avskjæringsselskap",
+  "intro": "Dagens utgave handler om flere ting: UAS Norway vil sikre gratis luftromstilgang når U-space kommer, Saab inngår samarbeid med ukrainske NOCTIS og Danmark nærmer seg en ny lov om dronesensorer. EU vil bruke mobilnettet til å oppdage droner, og FPV-brikkeprodusenten bak Artosyn-videolinkene har gått på børs. Til slutt: Ukraina melder om verdens første avskjæring av en jetdrevet Geran-5 rett forfra.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "UAS Norway vil sikre at grunnleggende tilgang til luftrommet forblir gratis",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/11/26113023/norsk-u-space-over-ostlandskapet.png",
+          "imageCredit": "KI-illustrasjon, via Dronemagasinet",
+          "imageAlt": "Illustrasjon av U-space-luftrom over et østlandsk landskap",
+          "paras": [
+            "Styret i UAS Norway har vedtatt å sette i gang en utredning av U-space, det europeiske systemet for å styre dronetrafikk i delt luftrom. Målet er tydelig: Den grunnleggende tilgangen til luftrommet skal fortsatt være gratis for dronepiloter.",
+            "Norge vedtok sin U-space-forskrift i oktober 2024, basert på EU-regelverket. Systemet bygger på fire tjenester: nettverksidentifikasjon, informasjon om geografiske soner og restriksjoner, flygetillatelse og trafikkinformasjon. Det er i utformingen av disse tjenestene – og hvem som betaler – at foreningen vil være med fra starten.",
+            "UAS Norway opplyser også at prøveområdet med restriksjoner i Lommedalen i Bærum nå er avsluttet. Daglig leder Anders Martinsen uttaler seg i saken hos Dronemagasinet."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/uas-norway-utreder-u-space-vil-bevare-gratis-tilgang-til-luftrommet/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Saab inngår samarbeid med ukrainske NOCTIS om autonome antidronesystemer",
+          "image": "https://cuashub.com/wp-content/uploads/2026/12/zrk-saab_900x600.jpg",
+          "imageCredit": "Saab, via C-UAS Hub",
+          "imageAlt": "Saab-luftvernsystem",
+          "paras": [
+            "Svenske Saab og det ukrainske selskapet NOCTIS har signert en samarbeidsavtale om å utvikle autonome systemer mot droner. NOCTIS kunngjorde avtalen mandag 8. desember.",
+            "Arbeidsdelingen er enkel: Saab bidrar med sensorer og kommando- og kontrollsystemer, mens NOCTIS bidrar med sin teknologi for autonome avskjæringsdroner. Avtalen er nok et eksempel på at store europeiske forsvarsselskaper henter inn ukrainsk kamperfaring innen dronebekjempelse."
+          ],
+          "links": [
+            {
+              "name": "C-UAS Hub",
+              "url": "https://cuashub.com/en/content/ukraines-noctis-and-saab-sign-agreement-to-develop-autonomous-c-uas-systems/"
+            }
+          ]
+        },
+        {
+          "title": "Dansk lov om dronesensorer på privat eiendom skal opp til endelig votering 18. desember",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/11/16123937/skjermbilde-2026-11-16-kl.-12.30.09.png",
+          "imageCredit": "Skjermbilde, via Dronemagasinet",
+          "imageAlt": "Skjermbilde fra den danske lovsaken",
+          "paras": [
+            "Det danske lovforslaget L 95, som forsvarsminister Jeppe Bruus la fram 5. november, skal etter planen til tredje og siste behandling i Folketinget 18. desember. Loven vil gi Forsvaret rett til å kreve at eiendomsbesittere huser sensorer for dronedeteksjon, og eksisterende mobilmaster nevnes som aktuelle plasseringer.",
+            "Militære og offentlige områder skal prioriteres, og tvang på privat eiendom skal bare brukes når frivillige avtaler ikke strekker til. Sensorer kan ikke settes på eller rett ved boliger, barnehager, skoler eller sykehus. Eiere og leverandører av kritisk infrastruktur kan også pålegges å dele sanntidsdata fra eget deteksjonsutstyr. Forsvaret dekker kostnadene, og brudd kan straffes med bøter – ved forsett med inntil to års fengsel."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/danmark-vil-gi-forsvaret-adgang-til-a-sette-dronesensorer-pa-privat-eiendom/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "EUCOM-general: Hybride angrep krever felles svar fra NATO",
+          "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261204_DVIDS_gen_taylor_southern_border_9818491-scaled-e1796416145478.jpg",
+          "imageCredit": "Spc. Sean Hoch / US Department of War, via Breaking Defense",
+          "imageAlt": "Generalløytnant Curtis Taylor (arkivbilde)",
+          "paras": [
+            "Nestkommanderende i USAs europeiske kommando (EUCOM), generalløytnant Curtis Taylor, brukte LandEuro-konferansen i Wiesbaden til å snakke om hybride angrep mot NATO-land – blant annet droneaktiviteten over baser og flyplasser i høst.",
+            "Budskapet var at alliansen først må få på plass troverdig attribusjon, og deretter svare samlet. Taylor nevnte ikke Russland ved navn, men sa at det pågår en kampanje som tar sikte på å splitte NATO. Han oppfordret samtidig europeisk forsvarsindustri til å skalere opp produksjonen av antidronesystemer og rimelige avskjæringsvåpen."
+          ],
+          "links": [
+            {
+              "name": "Breaking Defense",
+              "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/"
+            }
+          ]
+        },
+        {
+          "title": "EU vil gjøre mobilnettet om til dronedetektor",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2024/05/shutterstock_2317670971-825x550.jpg",
+          "imageCredit": "Shutterstock, via Unmanned Airspace",
+          "imageAlt": "Mobilmast mot himmelen",
+          "paras": [
+            "EU-kommisjonen har åpnet en interesseinvitasjon for dronedeteksjon basert på mobilnettet. Tanken er å bruke selve mobilnettet som sensor, både for droner som er koblet til offentlige eller private nett, og for droner som ikke er tilkoblet i det hele tatt.",
+            "Opplegget har tre deler: KI-basert deteksjon av tilkoblede droner, «cellular sensing» av droner uten tilkobling, og integrasjon med kommando- og kontrollsystemer og antidronevåpen. Medlemslandene inviteres til å søke sammen med private partnere som teleoperatører og eiere av kritisk infrastruktur, og Ukraina kan delta i et konsortium. Lykkes øvelsen, vil Kommisjonen vurdere en ordinær finansieringsutlysning for pilotprosjekter i hele EU."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/european-commission-launches-call-for-cellular-based-dual-use-drone-detection-capabilities/"
+            }
+          ]
+        },
+        {
+          "title": "FIXAR 007 NG blir første baltiske drone med C3-merke",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2022/06/FIXAR-025.jpg?fit=1200%2C700&ssl=1",
+          "imageCredit": "FIXAR, via sUAS News",
+          "imageAlt": "FIXAR-drone med faste vinger",
+          "paras": [
+            "Den spanske tekniske kontrollinstansen EU Drone Port har gitt FIXAR 007 NG klassemerket C3 etter EU-forordning 2019/945. Dronen kan dermed flys i åpen kategori, underkategori A3, uten egen operasjonstillatelse.",
+            "Det betyr flyging innenfor synsvidde, maks 120 meter over bakken og minst 150 meter fra bolig-, nærings-, industri- og rekreasjonsområder. Flyging utenfor synsvidde krever fortsatt spesifikk kategori. FIXAR 007 NG er den første dronen konstruert i Baltikum som får C3-merket, og en av åtte C3-modeller EU Drone Port har sertifisert."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/fixar-drone-earns-eu-class-c3-certification/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Oakland-politiet vil ha 13 Skydio-droner som rykker ut på nødanrop",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-docks-rooftop-three-units.webp",
+          "imageCredit": "Skydio, via DroneXL",
+          "imageAlt": "Tre Skydio-dokkingstasjoner på et tak",
+          "paras": [
+            "Politiet i Oakland i California ønsker 13 Skydio X10-droner som del av en treårig Axon-kontrakt som også omfatter kroppskameraer, elektrosjokkvåpen og lagring av bevis. Med to års forlengelse kan avtalen koste opptil 12,9 millioner dollar over fem år.",
+            "Seks av dronene skal stå i dokkingstasjoner på tre tak og rykke ut på nødanrop, mens de sju andre skal sendes opp av betjenter i felt. Etter de foreslåtte reglene skal en takdrone først begynne å filme når den er framme på stedet, og stoppe før returen. Bystyret kan stemme over saken allerede 15. desember."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/08/oakland-police-13-skydio-drones-axon-san-diego-fire-rescue-drones/"
+            }
+          ]
+        },
+        {
+          "title": "Ukrainske General Cherry inngår antidrone-samarbeid med amerikanske DataShapesAI",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/general-cherry-fixed-wing-uav-20261208.webp",
+          "imageCredit": "General Cherry, via DroneXL",
+          "imageAlt": "Drone med faste vinger fra General Cherry",
+          "paras": [
+            "Amerikanske DataShapesAI, som lager KI-basert spektrumsanalyse, og ukrainske General Cherry skal kombinere sensorteknologi med avskjæringsdroner. Samarbeidet bygger på felles demonstrasjoner ved Yuma Proving Ground og for det amerikanske innenriksdepartementet i Oklahoma.",
+            "General Cherry ble grunnlagt i 2023 og lager FPV-angrepsdroner, fiberoptiske droner og avskjæringsdroner. Selskapet oppgir selv mer enn 11 000 bekreftede avskjæringer og kapasitet til opptil 100 000 avskjæringsdroner i måneden. Tallene kommer fra en pressemelding."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/08/datashapesai-general-cherry-counter-uas-partnership/"
+            }
+          ]
+        },
+        {
+          "title": "ParaZero får femte ordre i år på nettvern mot droner",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/parazero-defendair-net-pods-vehicle-20261208.webp",
+          "imageCredit": "ParaZero, via DroneXL",
+          "imageAlt": "DefendAir Net Pods montert på et kjøretøy",
+          "paras": [
+            "Israelske ParaZero har fått sin femte ordre i 2026 på DefendAir fra et stort israelsk forsvarsselskap – den fjerde fra en ny forretningsenhet hos samme kunde. Ordren gjelder DefendAir Net Pods med ingeniørstøtte og integrasjon i felt.",
+            "Systemet skyter ut nett og er ment som et ikke-eksplosivt siste forsvarslag for bakkekjøretøy mot angripende droner. ParaZero hevder 100 prosent treffsikkerhet i demonstrasjoner under realistiske forhold, men det er selskapets egen påstand."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/08/parazero-fifth-defendair-order-2026-ground-vehicle-protection/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Brikkeprodusenten bak Artosyn-videolinkene mer enn doblet seg på børsen",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-flip-rc-2-controller-pilot-drone-in-flight.webp",
+          "imageCredit": "DJI, via DroneXL",
+          "imageAlt": "Pilot med DJI-kontroller og drone i lufta",
+          "paras": [
+            "Hefei Kuxin Microelectronics, kjent blant FPV-piloter som Artosyn, steg 115,7 prosent første handelsdag på børsen i Hongkong og endte på 283 HK-dollar, mot en tegningskurs på 131,20. Børsnoteringen hentet rundt 450 millioner HK-dollar før kostnader.",
+            "Kuxins AR8030-brikke sitter i Caddx Ascent-videosenderen og i BetaFPVs ArtLink-system. En ikke navngitt dronemaker fra Shenzhen sto for 42,4 prosent av omsetningen i januar–mai 2026, og nyhetssiden Bamboo Works mener det kan være DJI. Selskapet omsatte for 498 millioner yuan i 2025 med en bruttomargin på 44,2 prosent. Mer kapital kan bety flere digitale videoalternativer for FPV-markedet framover."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/08/dji-lightbridge-chipmaker-kuxin-hong-kong-ipo-debut/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Verdens første: KI-styrt avskjæringsdrone tok ned jetdrevet Geran-5 rett forfra",
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/PERENNIAL-HEAD-ON-HORISONTAL_00_00_10_04_Still010_20261208-155714.jpg",
+          "imageCredit": "Perennial Autonomy / Brave1, via Kyiv Independent",
+          "imageAlt": "Stillbilde fra video av avskjæringen",
+          "paras": [
+            "Ukrainas forsvarsdepartement og Brave1 meldte mandag at en avskjæringsdrone for første gang har skutt ned en russisk jetdrevet Geran-5 i et frontalangrep. Dronen er utviklet av det amerikansk-ukrainske selskapet Perennial Autonomy, som også står bak Merops-avskjæringsdronene (Surveyor), Hornet-angrepsdroner og Bumblebee-FPV-droner.",
+            "Hvorfor er det viktig? For å ta igjen en Shahed bakfra har man trengt minst 20 prosent høyere fart enn målet. Et frontalangrep fjerner det kravet, men gir bare sekunder til å sikte. Autonomien må derfor ta seg av deteksjon, beregne skjæringspunktet og styre dronen med varmekamera i sluttfasen – noe som regnes som praktisk umulig for en menneskelig operatør.",
+            "Ifølge Brave1 jobber to utviklere i nettverket med KI for frontalavskjæring, og sju produsenter lager sluttfase-styringsmoduler for mål som flyr raskere enn 400 km/t. Dato, sted, avdeling og dronemodell er ikke offentliggjort."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/first-head-on-interception-of-geran-5/"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/"
+            },
+            {
+              "name": "United24",
+              "url": "https://united24media.com/defense-tech/ukraine-achieves-world-first-as-ai-powered-drone-takes-down-russias-jet-powered-geran-5-25041"
+            }
+          ]
+        },
+        {
+          "title": "Første russiske Ajax V300 skutt ned over Ukraina",
+          "image": "https://storage.united24media.com/thumbs/1200x630/e/7c/e01ca030865bf8631fa994ad46f257ce.png",
+          "imageCredit": "82. luftangrepsbrigade, via United24",
+          "imageAlt": "Dronebilde av Ajax V300",
+          "paras": [
+            "Droneenheten SUNSTRIKE i Ukrainas 82. luftangrepsbrigade har skutt ned en russisk Ajax V300 rekognoseringsdrone under operasjonen «Whale» i Oleksandrivka-retningen. Brigaden kaller det den første av typen som er tatt ned i ukrainsk luftrom, og sier de nå har ødelagt to.",
+            "Ajax V300 er en VTOL-drone med faste vinger fra et privat russisk selskap. Den skal koste opptil 100 000 dollar, og produsenten hevder den tåler elektronisk krigføring."
+          ],
+          "links": [
+            {
+              "name": "United24",
+              "url": "https://united24media.com/war-in-ukraine/russias-new-ajax-v300-reconnaissance-drone-makes-its-ukrainian-battlefield-debut-and-is-shot-down-24999"
+            }
+          ]
+        },
+        {
+          "title": "Fiberoptisk FPV-drone skutt opp fra bakkerobot",
+          "image": "https://en.defence-ua.com/media/illustration/articles/c676b11dc0301225.jpg",
+          "imageCredit": "Skjermbilde fra video, via Defense Express",
+          "imageAlt": "Bakkerobot med FPV-drone",
+          "paras": [
+            "Spesialstyrker fra 138. spesialsenter og HYDRA-enheten har skutt opp en fiberoptisk FPV-drone direkte fra et ubemannet bakkekjøretøy og brukt den til å treffe et russisk mål.",
+            "Vanligvis sendes FPV-droner opp fra operatørenes forberedte stillinger. Med bakkeroboten kan dronen starte langt unna de kjente oppskytningspunktene, og fiberkabelen gjør den immun mot radiojamming. Artikkelen oppgir ikke rekkevidde eller avstand."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/ukrainian_special_forces_launch_fiber_optic_fpv_drone_from_ground_robot_to_strike_russian_target_video-20633.html"
+            }
+          ]
+        },
+        {
+          "title": "FPV-droner jakter på russisk artilleri",
+          "image": "https://en.defence-ua.com/media/illustration/articles/b9e6b17362d89c5c.jpg",
+          "imageCredit": "Skjermbilde fra video, via Defense Express",
+          "imageAlt": "Dronebilde av russisk selvdrevet haubits",
+          "paras": [
+            "Ukrainas 8. luftangrepskorps melder at to russiske 2S19 Msta-S selvdrevne haubitser ble ødelagt i North Slobozhanske-retningen på én uke. Den ene ble truffet av HIMARS, mens den andre først ble truffet av en FPV-drone fra 68. brigade, så av en ny FPV-drone da den prøvde å trekke seg tilbake, før den ble ødelagt i et senere angrep. En Msta-S veier 42 tonn og koster anslagsvis 1,7–3,5 millioner dollar.",
+            "Samtidig meldte grensevakten at Apex-droneenheten i Forpost-brigaden gjorde flere FPV-angrep mot et annet russisk selvdrevet artillerisystem, helt til ammunisjonen om bord eksploderte og kjøretøyet brant ut."
+          ],
+          "links": [
+            {
+              "name": "Defense Express (Msta-S)",
+              "url": "https://en.defence-ua.com/news/two_russian_msta_s_howitzers_eliminated_by_ukrainian_himars_and_fpv_drones_video-20678.html"
+            },
+            {
+              "name": "Defense Express (Forpost)",
+              "url": "https://en.defence-ua.com/news/ukrainian_fpv_drones_destroy_russian_self_propelled_artillery_system_in_multiple_strikes_video-20690.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig."
+}
