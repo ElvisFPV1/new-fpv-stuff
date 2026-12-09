@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T12:41:12Z",
+"updated": "2026-12-09T12:51:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Airbus Tiger helicopter used in operational counter-drone missions in the Middle East",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/airbus-tiger-helicopter-used-in-operational-counter-drone-missions-in-the-middle-east/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796820384
+},
 {
 "t": "Zhuhai Air Show reflects China’s increasing capabilities in mobile, anti-swarm C-UAS",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/zhuhai-air-show-reflects-chinas-increasing-capabilities-in-mobile-anti-swarm-c-uas/",
