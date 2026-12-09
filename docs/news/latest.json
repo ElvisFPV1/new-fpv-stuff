@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T19:11:08Z",
+"updated": "2026-12-09T19:21:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -1752,13 +1752,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796246253
-},
-{
-"t": "JIATF-401 shifts C-UAS evaluation from one-off demos to continuous testing",
-"u": "https://cuashub.com/en/content/jiatf-401-shifts-c-uas-evaluation-from-one-off-demos-to-continuous-testing/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1796238978
 }
 ],
 "nodate": [
