@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T18:41:15Z",
+"updated": "2026-12-09T19:01:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Russian Geran-4 Kamikaze Drone Found in Northern Moldova",
+"u": "https://militarnyi.com/en/news/russian-geran-4-kamikaze-drone-found-in-moldova/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796842759
+},
 {
 "t": "Analog of Molniya-2: General Cherry Launches Khmarynka Strike UAV",
 "u": "https://militarnyi.com/en/news/analog-of-molniya-2-general-cherry-launches-khmarynka-strike-uav/",
@@ -1759,13 +1766,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796238370
-},
-{
-"t": "Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General",
-"u": "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796238056
 }
 ],
 "nodate": [
