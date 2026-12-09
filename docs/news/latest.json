@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T23:01:44Z",
+"updated": "2026-12-09T00:11:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 40
+"n": 41
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
+"u": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796775023
+},
 {
 "t": "China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare",
 "u": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare",
