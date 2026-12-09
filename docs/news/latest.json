@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T07:01:43Z",
+"updated": "2026-12-09T07:41:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,27 @@
 }
 ],
 "items": [
+{
+"t": "Red Cat Holdings (NASDAQ: RCAT) Faces Utah Federal Class Action Following 32% Stock Plunge",
+"u": "https://www.suasnews.com/2026/12/red-cat-holdings-nasdaq-rcat-faces-utah-federal-class-action-following-32-stock-plunge/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796800654
+},
+{
+"t": "K-State Salina’s partnership with the Kansas Highway Patrol protects crowds at Kansas State Fair",
+"u": "https://www.suasnews.com/2026/12/k-state-salinas-partnership-with-the-kansas-highway-patrol-protects-crowds-at-kansas-state-fair/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796799715
+},
+{
+"t": "Event 38 Delivers E455 VTOL UAS to U.S. Coast Guard Research and Development Center",
+"u": "https://www.suasnews.com/2026/12/event-38-delivers-e455-vtol-uas-to-u-s-coast-guard-research-and-development-center/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796799286
+},
 {
 "t": "Leidos to Boost Pentagon’s GPS-Denied Navigation by Mapping Earth’s Magnetic Field",
 "u": "https://www.uasvision.com/2026/12/09/leidos-to-boost-pentagons-gps-denied-navigation-by-mapping-earths-magnetic-field/",
