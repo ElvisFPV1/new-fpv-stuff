@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T11:51:40Z",
+"updated": "2026-12-09T12:01:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "ARX ​​Robotics will deliver the first batch of GEREON ground robotic systems to the Polish Armed Forces",
+"u": "https://dev.ua/en/news/arx-robotics-postavyt-polshchi-drony-1796816835",
+"s": "dev.ua",
+"c": "Europa",
+"ts": 1796817120
+},
 {
 "t": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
 "u": "https://dronedj.com/2026/12/09/archer-insitu-scaneagle-defense-drone/",
