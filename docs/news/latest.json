@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T10:01:47Z",
+"updated": "2026-12-09T10:31:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Russian-linked group threatens Estonian drone manufacturer Threod Systems after failed attack — intelligence agencies call it IPSO",
+"u": "https://dev.ua/en/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796811660
+},
 {
 "t": "Ukrainian IT expert launches Drone Radar — a map of aerial targets over Ukraine. Ballistics are shown only after confirmation from multiple sources",
 "u": "https://dev.ua/en/news/droneradar-1796802467",
