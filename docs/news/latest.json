@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T11:11:10Z",
+"updated": "2026-12-09T11:51:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
+"u": "https://dronedj.com/2026/12/09/archer-insitu-scaneagle-defense-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796816844
+},
 {
 "t": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
 "u": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
