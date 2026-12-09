@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T20:31:31Z",
+"updated": "2026-12-09T21:01:49Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 45
+"n": 46
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
+"u": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796849935
+},
 {
 "t": "US Air Force needs multiple large combat drone designs for different missions, general says",
 "u": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
