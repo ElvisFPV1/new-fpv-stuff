@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T17:11:25Z",
+"updated": "2026-12-09T18:01:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 43
+"n": 44
 },
 {
 "name": "Breaking Defense",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "Analog of Molniya-2: General Cherry Launches Khmarynka Strike UAV",
+"u": "https://militarnyi.com/en/news/analog-of-molniya-2-general-cherry-launches-khmarynka-strike-uav/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796839096
+},
+{
 "t": "Germany Revives Army Air Defense Force To Counter Drone Threat",
 "u": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
 "s": "The War Zone",
@@ -186,7 +193,7 @@
 "ts": 1796836106
 },
 {
-"t": "Lighthouse Avionics adds VICTOR V3 passive detection system to US C-UAS Marketplace",
+"t": "Lighthouse Avionics adds VICTOR V3 passive detection system to the JIATF-201 C-UAS Marketplace",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/lighthouse-avionics-adds-victor-v3-passive-detection-system-to-us-c-uas-marketplace/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
@@ -1766,13 +1773,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796236602
-},
-{
-"t": "Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested",
-"u": "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796233981
 }
 ],
 "nodate": [
