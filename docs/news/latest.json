@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T12:21:12Z",
+"updated": "2026-12-09T12:41:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Zhuhai Air Show reflects China’s increasing capabilities in mobile, anti-swarm C-UAS",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/zhuhai-air-show-reflects-chinas-increasing-capabilities-in-mobile-anti-swarm-c-uas/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796819761
+},
 {
 "t": "Denmark deploys ORIGIN’s BLAZE interceptor on mobile counter-drone vehicles",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/denmark-deploys-origins-blaze-interceptor-on-mobile-counter-drone-vehicles/",
