@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T15:41:27Z",
+"updated": "2026-12-09T16:21:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -153,8 +153,8 @@
 },
 {
 "name": "The Defender",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 6
 },
 {
 "name": "AIN Defense Tech",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Japan Launches Prototype Heavy Support USV",
+"u": "https://militarnyi.com/en/news/japan-launches-prototype-heavy-support-usv/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796833017
+},
+{
+"t": "DJI Is Building a Second HQ Tower Four Years After Sky City",
+"u": "https://dronexl.co/2026/12/09/dji-is-building-a-second-hq-tower-four-years-after-sky-city/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796831520
+},
 {
 "t": "uAvionix launches 2-gram ADS-B receiver for high-volume drone manufacturers",
 "u": "https://www.unmannedairspace.info/uncategorized/uavionix-launches-2-gram-ads-b-receiver-for-high-volume-drone-manufacturers/",
