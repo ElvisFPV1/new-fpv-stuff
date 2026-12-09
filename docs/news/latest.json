@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T04:21:17Z",
+"updated": "2026-12-09T06:31:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "DJI Neo 3: dette vet vi før lansering",
+"u": "https://droneavisa.no/dji-neo-3/",
+"s": "Droneavisa",
+"c": "Norge",
+"ts": 1796797800
+},
+{
+"t": "Ukraine’s Battery Breakthrough Could Keep Drones Flying in Freezing Cold",
+"u": "https://www.uasvision.com/2026/12/09/ukraines-battery-breakthrough-could-keep-drones-flying-in-freezing-cold/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1796796937
+},
 {
 "t": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
 "u": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
@@ -1500,13 +1514,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796198298
-},
-{
-"t": "Fiskeren som nå rydder Oslofjorden med undervannsdrone",
-"u": "https://droneavisa.no/fisker-rydder-oslofjorden-undervannsdrone/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1796193000
 }
 ],
 "nodate": [
