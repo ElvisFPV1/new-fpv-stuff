@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T08:02:38Z",
+"updated": "2026-12-09T08:52:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Drone ground control station right in the browser: Ukrainian developer launches Mini GCS web application",
+"u": "https://dev.ua/en/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796805720
+},
 {
 "t": "Fra testarena til innkjøp – slik vurderer Forsvaret droner for dual-use",
 "u": "https://www.dronemag.no/fra-testarena-til-innkjop-slik-vurderer-forsvaret-droner-for-dual-use/",
