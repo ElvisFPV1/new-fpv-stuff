@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T14:21:17Z",
+"updated": "2026-12-10T14:31:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796911799
+},
+{
+"t": "UK – UAS Advisory Committee",
+"u": "https://www.suasnews.com/2026/12/uk-uas-advisory-committee/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796910876
 },
 {
 "t": "Meet Pike and Stryzh—Ukraine’s New Strike Drones With Satellite Connectivity and Extended Range",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796324760
-},
-{
-"t": "Drones for Medical Transport: Rome Hosts First Night Flight Under Real-World Urban Conditions Between Two Hospitals",
-"u": "https://www.suasnews.com/2026/12/drones-for-medical-transport-rome-hosts-first-night-flight-under-real-world-urban-conditions-between-two-hospitals/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796324554
 }
 ],
 "nodate": [
