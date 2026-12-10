@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T06:52:40Z",
+"updated": "2026-12-10T07:02:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "X-BAT Vertical Takeoff Fighter Drone Nears First Flight",
+"u": "https://www.uasvision.com/2026/12/10/x-bat-vertical-takeoff-fighter-drone-nears-first-flight/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796885148
+},
 {
 "t": "China’s Shahed-Style Drones Ready for Mass Production",
 "u": "https://www.uasvision.com/2026/12/10/chinas-shahed-style-drones-ready-for-mass-production/",
