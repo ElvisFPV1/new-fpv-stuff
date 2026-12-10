@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T19:31:37Z",
+"updated": "2026-12-10T19:51:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Airbus pushes drone-killer role for Tiger helo after French success in Middle East",
+"u": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/",
+"s": "Breaking Defense",
+"c": "Europa",
+"ts": 1796932026
+},
 {
 "t": "UK selects Anduril for Apache drone wingman project",
 "u": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
@@ -1920,13 +1927,6 @@
 "s": "Dronemagasinet",
 "c": "Norge",
 "ts": 1796381883
-},
-{
-"t": "NATO to launch counter-drone eastern flank deterrence initiative next year",
-"u": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
-"s": "Defense News",
-"c": "Europa",
-"ts": 1796380486
 }
 ],
 "nodate": [
