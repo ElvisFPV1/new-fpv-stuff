@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T05:12:28Z",
+"updated": "2026-12-10T06:31:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Shell Tests Autonomous Offshore Drones to Speed Post-Hurricane Restarts in the Gulf of Mexico",
+"u": "https://www.uasvision.com/2026/12/10/shell-tests-autonomous-offshore-drones-to-speed-post-hurricane-restarts-in-the-gulf-of-mexico/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796883345
+},
 {
 "t": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
 "u": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
