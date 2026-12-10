@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T12:11:26Z",
+"updated": "2026-12-10T12:32:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+"u": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
+"s": "Defense News",
+"c": "Europa",
+"ts": 1796905653
+},
 {
 "t": "DAEDALUS Kicks Off: Unifly Helps Unlock Dynamic Altitude Layers for Drones",
 "u": "https://www.suasnews.com/2026/12/daedalus-kicks-off-unifly-helps-unlock-dynamic-altitude-layers-for-drones/",
@@ -1864,13 +1871,6 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1796307726
-},
-{
-"t": "Baines Simmons Launches Uncrewed Aviation Safety Training and Consultancy as Drone Operations Grow",
-"u": "https://www.suasnews.com/2026/12/baines-simmons-launches-uncrewed-aviation-safety-training-and-consultancy-as-drone-operations-grow/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796300944
 }
 ],
 "nodate": [
