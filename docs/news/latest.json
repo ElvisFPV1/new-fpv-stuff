@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T18:31:42Z",
+"updated": "2026-12-10T18:41:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "China Unveils High-Speed Unmanned Helicopter UX2",
+"u": "https://militarnyi.com/en/news/china-high-speed-unmanned-helicopter-ux2/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796927809
+},
 {
 "t": "Police Logs Detail Frantic Hunt For Drone Intruders Over Langley AFB",
 "u": "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796377443
-},
-{
-"t": "Drones Attack Temryuk Port, From Which Russia Ships Cargo to Occupied Crimea",
-"u": "https://militarnyi.com/en/news/drones-attack-temryuk-port-from-which-russia-ships-cargo-to-occupied-crimea/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796376117
 }
 ],
 "nodate": [
