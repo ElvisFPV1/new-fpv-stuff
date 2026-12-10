@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T15:31:32Z",
+"updated": "2026-12-10T15:51:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,11 +179,32 @@
 ],
 "items": [
 {
+"t": "What We Learned From Commercial UAV News Webinars in 2026",
+"u": "https://www.commercialuavnews.com/what-we-learned-from-commercial-uav-news-webinars-in-2026",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796917439
+},
+{
+"t": "Carr: More Covered List Additions Coming, but No Specifics",
+"u": "https://dronexl.co/2026/12/10/fcc-carr-covered-list-additions-2027-drones-robotics/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796916780
+},
+{
 "t": "General Cherry and U.S.-based DataShapesAI to Develop AI-Powered Counter-Drone Technologies",
 "u": "https://militarnyi.com/en/news/general-cherry-and-datashapesai-cooperation/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796916564
+},
+{
+"t": "Helsing Wins First US Military HX-2 Deal For Special Ops Exercise",
+"u": "https://dronexl.co/2026/12/10/helsing-first-us-military-hx-2-drone-contract/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796916060
 },
 {
 "t": "Ukraine’s Defense Forces Receive Ukrainian-German Furia Interceptors for Countering Shahed and Gerbera Drones",
@@ -1906,27 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796364657
-},
-{
-"t": "North American A-5 Vigilante – the 30-Ton Monster that Could Outrun Missiles",
-"u": "https://www.uasvision.com/2026/12/04/north-american-a-5-vigilante-the-30-ton-monster-that-could-outrun-missiles/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796364051
-},
-{
-"t": "Blinding the Drone, Dazzling the Market with Bullshit",
-"u": "https://www.suasnews.com/2026/12/blinding-the-drone-dazzling-the-market-with-bullshit/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796361856
-},
-{
-"t": "How to Setup the RadioMaster GX10: Beginner’s Guide and Best Settings",
-"u": "https://oscarliang.com/setup-radiomaster-gx10/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796337527
 }
 ],
 "nodate": [
