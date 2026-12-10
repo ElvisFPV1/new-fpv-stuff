@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T16:51:25Z",
+"updated": "2026-12-10T17:02:01Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The Race for Faster Autonomous Drones: Czech Researchers Target 350 km/h",
+"u": "https://dronelife.com/2026/12/10/high-speed-autonomous-drones-czech-research/",
+"s": "DroneLife",
+"c": "Europa",
+"ts": 1796921530
+},
 {
 "t": "U.S. Unmanned Fighter Jets FQ-42 and FQ-44 Covered Over 3,100 km Without Escort or Refueling",
 "u": "https://militarnyi.com/en/news/us-unmanned-fighter-jets-fq-42-fq-44-3100-km-without-escort-refueling/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796366701
-},
-{
-"t": "China’s FH-97A Loyal Wingman Drone Reappears as a Normal Aircraft",
-"u": "https://www.uasvision.com/2026/12/04/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-normal-aircraft/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796366455
 }
 ],
 "nodate": [
