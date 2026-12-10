@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T22:21:04Z",
+"updated": "2026-12-10T22:51:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 46
+"n": 45
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "DronePort appoints Thomas Van Lokeren as CEO",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/droneport-appoints-thomas-van-lokeren-as-ceo/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796942476
+},
 {
 "t": "Frantic Chase For Source Of Drones Over Langley AFB Detailed In New Documents",
 "u": "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1796389831
-},
-{
-"t": "Medical drones complete operations over Rome at night",
-"u": "https://www.unmannedairspace.info/uncategorized/medical-drones-complete-operations-over-rome-at-night/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796386648
 }
 ],
 "nodate": [
