@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T14:51:27Z",
+"updated": "2026-12-10T15:31:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "General Cherry and U.S.-based DataShapesAI to Develop AI-Powered Counter-Drone Technologies",
+"u": "https://militarnyi.com/en/news/general-cherry-and-datashapesai-cooperation/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796916564
+},
 {
 "t": "Ukraine’s Defense Forces Receive Ukrainian-German Furia Interceptors for Countering Shahed and Gerbera Drones",
 "u": "https://militarnyi.com/en/news/ukraine-receives-furia-interceptors/",
@@ -1920,13 +1927,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1796337527
-},
-{
-"t": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
-"u": "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796331666
 }
 ],
 "nodate": [
