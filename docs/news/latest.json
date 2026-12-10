@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T06:41:16Z",
+"updated": "2026-12-10T06:52:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "China’s Shahed-Style Drones Ready for Mass Production",
+"u": "https://www.uasvision.com/2026/12/10/chinas-shahed-style-drones-ready-for-mass-production/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1796884824
+},
+{
+"t": "Lockheed Martin Continues Testing in IFPC 2nd Interceptor Program",
+"u": "https://www.uasvision.com/2026/12/10/lockheed-martin-continues-testing-in-ifpc-2nd-interceptor-program/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796884237
+},
 {
 "t": "SORA 2.0 er ute fra nyttår – rundt 200 norske tillatelser bygger på den",
 "u": "https://droneavisa.no/sora-2-0-fjernes-nye-pdra-2027/",
@@ -578,6 +592,13 @@
 "ts": 1796796289
 },
 {
+"t": "Best FPV Drone Propellers: Beginner’s Guide to Size, Pitch and Recommendations",
+"u": "https://oscarliang.com/propellers/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796776588
+},
+{
 "t": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
 "u": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
 "s": "The War Zone",
@@ -589,7 +610,7 @@
 "u": "https://oscarliang.com/best-5-inch-fpv-drone-parts/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1796774408
+"ts": 1796774650
 },
 {
 "t": "China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare",
@@ -711,6 +732,13 @@
 "ts": 1796740537
 },
 {
+"t": "DJI Goggles 3 Hacked to Support Analog FPV – No Extra Hardware Needed!",
+"u": "https://oscarliang.com/dji-goggles-3-visor-analog-hack/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796739697
+},
+{
 "t": "DJI Lightbridge Chipmaker Kuxin More Than Doubles in Hong Kong Debut",
 "u": "https://dronexl.co/2026/12/08/dji-lightbridge-chipmaker-kuxin-hong-kong-ipo-debut/",
 "s": "DroneXL",
@@ -828,6 +856,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796728422
+},
+{
+"t": "DJI Goggles 3: The New King of Analog FPV Goggles? Visor Analog Plugin Review & Tutorial",
+"u": "https://oscarliang.com/dji-goggles-3-visor-analog-review/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796728387
 },
 {
 "t": "PANSA and the Polish Drone Alliance collaborate to support UAS testing and implementation",
@@ -1271,13 +1306,6 @@
 "ts": 1796624115
 },
 {
-"t": "Best FPV Drone Propellers: Beginner’s Guide to Size, Pitch and Recommendations",
-"u": "https://oscarliang.com/propellers/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796601609
-},
-{
 "t": "FBI: Local Police Detected 578 Drones Since July, Mitigated 32",
 "u": "https://dronexl.co/2026/12/06/fbi-local-police-578-drones-detected-32-mitigated-since-july/",
 "s": "DroneXL",
@@ -1472,13 +1500,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796407860
-},
-{
-"t": "DJI Goggles 3: The New King of Analog FPV Goggles? Visor Analog Plugin Review & Tutorial",
-"u": "https://oscarliang.com/dji-goggles-3-visor-analog-review/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796406722
 },
 {
 "t": "DJI Matrice 5T Gets Ground Station Relay, but No Range Figure Yet",
@@ -1681,7 +1702,7 @@
 "u": "https://oscarliang.com/setup-radiomaster-gx10/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1796337527
+"ts": 1796337620
 },
 {
 "t": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
@@ -1801,13 +1822,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796282122
-},
-{
-"t": "Boeing’s MQ-28 Ghost Bat Successfully Executes First Air-to-Ground Strike",
-"u": "https://www.uasvision.com/2026/12/03/boeings-mq-28-ghost-bat-successfully-executes-first-air-to-ground-strike/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796280359
 }
 ],
 "nodate": [
