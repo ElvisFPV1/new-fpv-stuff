@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T10:22:02Z",
+"updated": "2026-12-10T10:31:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Askalon demonstrates 3D drone tracking using passive acoustic sensors",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/askalon-demonstrates-3d-drone-tracking-using-passive-acoustic-sensors/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796898380
+},
 {
 "t": "Woman Killed in Kamikaze Drone Attack Targeting Colombian President’s Helicopter",
 "u": "https://militarnyi.com/en/news/killed-by-drone-for-colombian-president/",
