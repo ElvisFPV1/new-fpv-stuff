@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T15:51:11Z",
+"updated": "2026-12-10T16:00:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Greece Develops MAR-01 Underwater Drone for Mine Hunting and Submarine Detection",
+"u": "https://militarnyi.com/en/news/greece-develops-mar-01-underwater-drone/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796918055
+},
 {
 "t": "What We Learned From Commercial UAV News Webinars in 2026",
 "u": "https://www.commercialuavnews.com/what-we-learned-from-commercial-uav-news-webinars-in-2026",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796364920
-},
-{
-"t": "$175M Fueling Lift-Off: Heavy-Cargo Drone Maker Elroy Air Completes Merger Ahead of Nasdaq Debut",
-"u": "https://www.suasnews.com/2026/12/175m-fueling-lift-off-heavy-cargo-drone-maker-elroy-air-completes-merger-ahead-of-nasdaq-debut/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796364657
 }
 ],
 "nodate": [
