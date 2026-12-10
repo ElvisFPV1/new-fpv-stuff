@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T12:32:09Z",
+"updated": "2026-12-10T12:41:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -186,6 +186,20 @@
 "ts": 1796905653
 },
 {
+"t": "“First successful head-on interception of a Geran-5 drone by AI-powered Perennial C-UAS interceptor”",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/first-successful-head-on-interception-of-a-geran-5-drone-by-ai-powered-perennial-c-uas-interceptor/",
+"s": "Unmanned Airspace",
+"c": "Krigen i Ukraina",
+"ts": 1796904489
+},
+{
+"t": "SESAR project explores dynamic altitude layers to increase drone airspace capacity",
+"u": "https://www.unmannedairspace.info/uncategorized/sesar-project-explores-dynamic-altitude-layers-to-increase-drone-airspace-capacity/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796904272
+},
+{
 "t": "DAEDALUS Kicks Off: Unifly Helps Unlock Dynamic Altitude Layers for Drones",
 "u": "https://www.suasnews.com/2026/12/daedalus-kicks-off-unifly-helps-unlock-dynamic-altitude-layers-for-drones/",
 "s": "sUAS News",
@@ -212,6 +226,13 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796901360
+},
+{
+"t": "BAE Systems receives second order for dual-mode APKWS counter-UAS rockets",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/bae-systems-receives-second-order-for-dual-mode-apkws-counter-uas-rockets/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796900163
 },
 {
 "t": "Askalon demonstrates 3D drone tracking using passive acoustic sensors",
