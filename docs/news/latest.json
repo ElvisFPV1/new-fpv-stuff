@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T14:41:29Z",
+"updated": "2026-12-10T14:51:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -345,6 +345,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796902744
+},
+{
+"t": "Why making C-UAS systems work together on the move is proving difficult",
+"u": "https://cuashub.com/en/content/why-making-c-uas-systems-work-together-on-the-move-is-proving-difficult/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796902396
 },
 {
 "t": "UNWAVE expands its product line to include aircraft-type drones. What new products did the company show?",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796331666
-},
-{
-"t": "Flock Safety Cuts 28% of Staff, Makes Aerodome Its Own Drone Brand",
-"u": "https://dronexl.co/2026/12/03/flock-safety-layoffs-28-percent-aerodome-independent-drone-brand/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796326500
 }
 ],
 "nodate": [
