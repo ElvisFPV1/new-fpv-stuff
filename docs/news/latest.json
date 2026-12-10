@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T20:31:25Z",
+"updated": "2026-12-10T21:31:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 48
+"n": 47
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,34 @@
 }
 ],
 "items": [
+{
+"t": "ParaZero receives fifth DefendAir order from Israeli defence company",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-fifth-defendair-order-from-israeli-defence-company/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796938134
+},
+{
+"t": "Thermal Drone Pilot Who Tracks Deer Finds Missing German Shepherd",
+"u": "https://dronexl.co/2026/12/10/thermal-drone-finds-missing-german-shepherd-west-virginia/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796936220
+},
+{
+"t": "CBP Says Its Border Drone Ban Is A 'Control Box' To Learn Who Flies",
+"u": "https://dronexl.co/2026/12/10/cbp-says-border-drone-ban-control-box-learn-who-flies/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796935260
+},
+{
+"t": "Drone Firm Says Unlicensed Sprayers Pushed It Off New York Farms",
+"u": "https://dronexl.co/2026/12/10/new-york-drone-firm-backs-away-farm-spraying-unlicensed-operators/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796934420
+},
 {
 "t": "Airbus pushes drone-killer role for Tiger helo after French success in Middle East",
 "u": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/",
@@ -1899,34 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796386648
-},
-{
-"t": "Drone in a box deployment begins on Isle of Skye",
-"u": "https://www.unmannedairspace.info/uncategorized/bvlos-drone-in-a-box-deployment-begins-on-isle-of-skye/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796385527
-},
-{
-"t": "Criminal drone tactics in the homeland: thermal reconnaissance, coordination of hits and counter surveillance",
-"u": "https://cuashub.com/en/content/criminal-drone-tactics-in-the-homeland-thermal-reconnaissance-coordination-of-hits-and-counter-surveillance/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1796384004
-},
-{
-"t": "T-Systems and Vanea Defence form drone ‘dazzler’ partnership",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/t-systems-and-vanea-defence-form-drone-dazzler-partnership/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796382702
-},
-{
-"t": "Radionor ber staten dele mer risiko med teknologibedrifter",
-"u": "https://www.dronemag.no/radionor-ber-staten-dele-mer-risiko-med-teknologibedrifter/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1796381883
 }
 ],
 "nodate": [
