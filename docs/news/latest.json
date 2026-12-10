@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T12:41:24Z",
+"updated": "2026-12-10T13:02:03Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Range of 170 and 350 km: Ukrainian Company UNWAVE Unveils Pike and Strizh Attack Drones",
+"u": "https://militarnyi.com/en/news/range-170-350-km-unwave-unveils-pike-and-strizh-attack-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796907410
+},
+{
+"t": "EDA completes military drone trials for integration into European civil airspace",
+"u": "https://www.unmannedairspace.info/civilmilitary-integration/eda-completes-military-drone-trials-for-integration-into-european-civil-airspace/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796907264
+},
 {
 "t": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
 "u": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
