@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T17:02:01Z",
+"updated": "2026-12-10T17:31:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -256,7 +256,7 @@
 "ts": 1796910876
 },
 {
-"t": "Meet Pike and Stryzh—Ukraine’s New Strike Drones With Satellite Connectivity and Extended Range",
+"t": "Meet PIKE and SWIFT—Ukraine’s New Strike Drones With Satellite Connectivity and Extended Range",
 "u": "https://united24media.com/defense-tech/meet-pike-and-stryzh-ukraines-new-strike-drones-with-satellite-connectivity-and-extended-range-25123",
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
@@ -443,6 +443,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796890167
+},
+{
+"t": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
+"u": "https://dronedj.com/2026/12/09/archer-insitu-scaneagle-defense-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796888844
 },
 {
 "t": "X-BAT Vertical Takeoff Fighter Drone Nears First Flight",
@@ -744,13 +751,6 @@
 "s": "dev.ua",
 "c": "Europa",
 "ts": 1796817120
-},
-{
-"t": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
-"u": "https://dronedj.com/2026/12/09/archer-insitu-scaneagle-defense-drone/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796816844
 },
 {
 "t": "San Mateo County Tables $44M Axon Drone Deal Over Who Sees the Data",
