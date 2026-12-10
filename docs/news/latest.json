@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T13:22:31Z",
+"updated": "2026-12-10T13:42:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -179,6 +179,20 @@
 ],
 "items": [
 {
+"t": "Project COURAGEOUS² invites C-UAS suppliers to Seville port-protection trials",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/project-courageous%c2%b2-invites-c-uas-suppliers-to-seville-port-protection-trials/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796909880
+},
+{
+"t": "Auterion Raises $150M As 100,000 Drones Ship With Its Software",
+"u": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796909040
+},
+{
 "t": "Range of 170 and 350 km: Ukrainian Company UNWAVE Unveils Pike and Strizh Attack Drones",
 "u": "https://militarnyi.com/en/news/range-170-350-km-unwave-unveils-pike-and-strizh-attack-drones/",
 "s": "Militarnyi",
@@ -191,6 +205,13 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1796907264
+},
+{
+"t": "Reno Police Flew a Skydio Drone Over a Gathering, Flight Logs Show",
+"u": "https://dronexl.co/2026/12/10/reno-police-skydio-drone-gathering-flight-logs-protest-policy/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796906700
 },
 {
 "t": "When a Routine Drone Flight Becomes an Airspace Violation",
@@ -212,6 +233,13 @@
 "s": "sUAS News",
 "c": "Europa",
 "ts": 1796905103
+},
+{
+"t": "Portland Would Stop Taking Drone Hub Filings for 120 Days",
+"u": "https://dronexl.co/2026/12/10/portland-120-day-drone-delivery-facility-moratorium-ordinance/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796904720
 },
 {
 "t": "“First successful head-on interception of a Geran-5 drone by AI-powered Perennial C-UAS interceptor”",
@@ -247,6 +275,13 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796903827
+},
+{
+"t": "Russia Hints Terra Drone's Ukraine Exit Could Free Jailed Reporter",
+"u": "https://dronexl.co/2026/12/10/russia-terra-drone-ukraine-exit-japanese-journalist-yuki-imai/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1796903640
 },
 {
 "t": "Flytrex Joins Toast Partner Ecosystem",
@@ -1892,41 +1927,6 @@
 "s": "DroneLife",
 "c": "Europa",
 "ts": 1796321771
-},
-{
-"t": "SkyDrive Advances Plans for Commercial eVTOL Flights in Thailand and Miami",
-"u": "https://dronelife.com/2026/12/03/skydrive-evtol-thailand-miami/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796318650
-},
-{
-"t": "Drones Could Automatically Respond to Car Crashes Under New $4.75 Million Research Project",
-"u": "https://dronelife.com/2026/12/03/drones-car-crash-response-uc-riverside/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796317453
-},
-{
-"t": "Germany’s New €6.7B Space Weapons Plan Includes Lasers, Jamming and Robotic Satellites",
-"u": "https://united24media.com/defense-tech/germanys-new-eur67b-space-weapons-plan-includes-lasers-jamming-and-robotic-satellites-24934",
-"s": "United24 Media",
-"c": "Europa",
-"ts": 1796316550
-},
-{
-"t": "Romania seeks additional NATO counter-drone capabilities after Russian airspace violations",
-"u": "https://cuashub.com/en/content/romania-seeks-additional-nato-counter-drone-capabilities-after-russian-airspace-violations/",
-"s": "CUAS Hub",
-"c": "Krigen i Ukraina",
-"ts": 1796312071
-},
-{
-"t": "Rethinking Drone Propellers for a Busier Sky",
-"u": "https://www.commercialuavnews.com/rethinking-drone-propellers-for-a-busier-sky",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1796307780
 }
 ],
 "nodate": [
