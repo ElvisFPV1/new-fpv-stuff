@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T18:51:18Z",
+"updated": "2026-12-10T19:31:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 49
+"n": 48
 },
 {
 "name": "Breaking Defense",
@@ -205,6 +205,13 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796926223
+},
+{
+"t": "Wing's Atlanta Year One: 16 Sites, 300K Homes, No Delivery Count",
+"u": "https://dronexl.co/2026/12/10/wing-atlanta-one-year-16-sites-300k-homes-1-7m-miles/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796926200
 },
 {
 "t": "The Race for Faster Autonomous Drones: Czech Researchers Target 350 km/h",
@@ -1920,13 +1927,6 @@
 "s": "Defense News",
 "c": "Europa",
 "ts": 1796380486
-},
-{
-"t": "FlyFocus secures first Polaris reconnaissance UAV order from Polish Ministry of Defence",
-"u": "https://www.suasnews.com/2026/12/flyfocus-secures-first-polaris-reconnaissance-uav-order-from-polish-ministry-of-defence/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796380364
 }
 ],
 "nodate": [
