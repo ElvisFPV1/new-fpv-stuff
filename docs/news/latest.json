@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T17:31:36Z",
+"updated": "2026-12-10T18:11:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 47
+"n": 48
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Auterion raises $150 million to expand its military drone software",
+"u": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796926223
+},
 {
 "t": "The Race for Faster Autonomous Drones: Czech Researchers Target 350 km/h",
 "u": "https://dronelife.com/2026/12/10/high-speed-autonomous-drones-czech-research/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796375754
-},
-{
-"t": "Lockheed Martin and Drone Round : C-UAS Training for the Drone Age",
-"u": "https://www.uasvision.com/2026/12/04/lockheed-martin-and-drone-round-c-uas-training-for-the-drone-age/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796366701
 }
 ],
 "nodate": [
