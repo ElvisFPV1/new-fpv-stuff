@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T16:00:39Z",
+"updated": "2026-12-10T16:41:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 46
+"n": 47
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Bipartisan Senate Bill Would Expand Airspace Access for Recreational Drone and Model Aircraft Flyers",
+"u": "https://dronelife.com/2026/12/10/safe-sites-act-recreational-drone-airspace/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796920260
+},
 {
 "t": "Greece Develops MAR-01 Underwater Drone for Mine Hunting and Submarine Detection",
 "u": "https://militarnyi.com/en/news/greece-develops-mar-01-underwater-drone/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796365829
-},
-{
-"t": "Three New Iranian Military Drones",
-"u": "https://www.uasvision.com/2026/12/04/three-new-iranian-military-drones/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796364920
 }
 ],
 "nodate": [
