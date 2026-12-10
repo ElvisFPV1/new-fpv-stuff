@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T18:41:11Z",
+"updated": "2026-12-10T18:51:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "UK selects Anduril for Apache drone wingman project",
+"u": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
+"s": "Breaking Defense",
+"c": "Europa",
+"ts": 1796928254
+},
 {
 "t": "China Unveils High-Speed Unmanned Helicopter UX2",
 "u": "https://militarnyi.com/en/news/china-high-speed-unmanned-helicopter-ux2/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Europa",
 "ts": 1796380364
-},
-{
-"t": "Building Your Own Waterproof Drone",
-"u": "https://www.suasnews.com/2026/12/building-your-own-waterproof-drone/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796377443
 }
 ],
 "nodate": [
