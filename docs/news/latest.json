@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T18:11:11Z",
+"updated": "2026-12-10T18:31:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 48
+"n": 49
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Police Logs Detail Frantic Hunt For Drone Intruders Over Langley AFB",
+"u": "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796927374
+},
 {
 "t": "Auterion raises $150 million to expand its military drone software",
 "u": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796376117
-},
-{
-"t": "Ukrainian Drones Strike Sverdlov Plant, One of Russia’s Largest Explosives Manufacturers",
-"u": "https://militarnyi.com/en/news/ukrainian-drones-strike-sverdlov-plant-one-of-russia-s-largest-explosives-manufacturers/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796375754
 }
 ],
 "nodate": [
