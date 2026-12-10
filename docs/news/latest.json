@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T21:31:34Z",
+"updated": "2026-12-10T21:41:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -148,8 +148,8 @@
 },
 {
 "name": "Defense Express",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "The Defender",
@@ -190,21 +190,14 @@
 "u": "https://dronexl.co/2026/12/10/thermal-drone-finds-missing-german-shepherd-west-virginia/",
 "s": "DroneXL",
 "c": "Europa",
-"ts": 1796936220
+"ts": 1796935320
 },
 {
 "t": "CBP Says Its Border Drone Ban Is A 'Control Box' To Learn Who Flies",
 "u": "https://dronexl.co/2026/12/10/cbp-says-border-drone-ban-control-box-learn-who-flies/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796935260
-},
-{
-"t": "Drone Firm Says Unlicensed Sprayers Pushed It Off New York Farms",
-"u": "https://dronexl.co/2026/12/10/new-york-drone-firm-backs-away-farm-spraying-unlicensed-operators/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796934420
+"ts": 1796932980
 },
 {
 "t": "Airbus pushes drone-killer role for Tiger helo after French success in Middle East",
@@ -212,6 +205,13 @@
 "s": "Breaking Defense",
 "c": "Europa",
 "ts": 1796932026
+},
+{
+"t": "Drone Firm Says Unlicensed Sprayers Pushed It Off New York Farms",
+"u": "https://dronexl.co/2026/12/10/new-york-drone-firm-backs-away-farm-spraying-unlicensed-operators/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796930340
 },
 {
 "t": "UK selects Anduril for Apache drone wingman project",
@@ -246,7 +246,7 @@
 "u": "https://dronexl.co/2026/12/10/wing-atlanta-one-year-16-sites-300k-homes-1-7m-miles/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796926200
+"ts": 1796924520
 },
 {
 "t": "The Race for Faster Autonomous Drones: Czech Researchers Target 350 km/h",
@@ -351,14 +351,7 @@
 "u": "https://dronexl.co/2026/12/10/skydio-r10-power-loss-motor-driver-software-fix/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796908680
-},
-{
-"t": "Colombia's President Says Drone Targeted His Helicopter, Killing 2",
-"u": "https://dronexl.co/2026/12/10/colombia-drone-attack-president-helicopter-pasto-two-dead/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796907900
+"ts": 1796908440
 },
 {
 "t": "Range of 170 and 350 km: Ukrainian Company UNWAVE Unveils Pike and Strizh Attack Drones",
@@ -375,11 +368,18 @@
 "ts": 1796907264
 },
 {
+"t": "Colombia's President Says Drone Targeted His Helicopter, Killing 2",
+"u": "https://dronexl.co/2026/12/10/colombia-drone-attack-president-helicopter-pasto-two-dead/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796907240
+},
+{
 "t": "Reno Police Flew a Skydio Drone Over a Gathering, Flight Logs Show",
 "u": "https://dronexl.co/2026/12/10/reno-police-skydio-drone-gathering-flight-logs-protest-policy/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796906700
+"ts": 1796906640
 },
 {
 "t": "When a Routine Drone Flight Becomes an Airspace Violation",
@@ -459,13 +459,6 @@
 "ts": 1796903523
 },
 {
-"t": "Oppo Teases a Pocket Camera With a 1-Inch Sensor and Two Lenses",
-"u": "https://dronexl.co/2026/12/10/oppo-pocket-camera-1-inch-dual-lens-17-stops-dji-osmo-pocket/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796902860
-},
-{
 "t": "Russia Seeks Closure of Japan’s Terra Drone Project in Ukraine in Exchange for Journalist’s Release",
 "u": "https://militarnyi.com/en/news/end-of-terra-drone-for-journalist-release/",
 "s": "Militarnyi",
@@ -485,6 +478,13 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796901360
+},
+{
+"t": "Oppo Teases a Pocket Camera With a 1-Inch Sensor and Two Lenses",
+"u": "https://dronexl.co/2026/12/10/oppo-pocket-camera-1-inch-dual-lens-17-stops-dji-osmo-pocket/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796901300
 },
 {
 "t": "BAE Systems receives second order for dual-mode APKWS counter-UAS rockets",
