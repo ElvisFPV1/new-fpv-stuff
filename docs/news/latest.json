@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T16:41:13Z",
+"updated": "2026-12-10T16:51:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "U.S. Unmanned Fighter Jets FQ-42 and FQ-44 Covered Over 3,100 km Without Escort or Refueling",
+"u": "https://militarnyi.com/en/news/us-unmanned-fighter-jets-fq-42-fq-44-3100-km-without-escort-refueling/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796921208
+},
 {
 "t": "Bipartisan Senate Bill Would Expand Airspace Access for Recreational Drone and Model Aircraft Flyers",
 "u": "https://dronelife.com/2026/12/10/safe-sites-act-recreational-drone-airspace/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796366455
-},
-{
-"t": "2026 FAI World Drone Racing Championships Start December 9 in Guangzhou, China",
-"u": "https://www.uasvision.com/2026/12/04/2026-fai-world-drone-racing-championships-start-december-9-in-guangzhou-china/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796365829
 }
 ],
 "nodate": [
@@ -1935,6 +1935,7 @@
 "https://digitalstate.gov.ua/news/tech/v-ukrayini-zapuskaiut-mission-control-yedynu-tsyfrovu-systemu-upravlinnia-dronamy",
 "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
 "https://en.defence-ua.com/industries/china_plans_to_produce_up_to_100000_jet_powered_shahed_copies_a_year_right_next_to_volvo_and_toyota_car_body_production-20698.html",
+"https://en.defence-ua.com/industries/denmark_will_buy_drones_instead_of_new_tanks_but_without_drone_units_or_operators_its_lessons_from_ukraine_stay_on_paper-20705.html",
 "https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
 "https://en.defence-ua.com/news/bae_systems_new_dual_mode_apkws_rocket_promises_more_effective_drone_interceptions-20703.html",
 "https://en.defence-ua.com/news/did_saudi_arabia_receive_ukrainian_fp_2_strike_drones_to_attack_houthis-20684.html",
