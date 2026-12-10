@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T22:41:09Z",
+"updated": "2026-12-10T02:51:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -284,11 +284,25 @@
 "ts": 1796833017
 },
 {
+"t": "Denmark deploys ORIGIN BLAZE interceptors on mobile counter-drone vehicles",
+"u": "https://cuashub.com/en/content/denmark-deploys-origin-blaze-interceptors-on-mobile-counter-drone-vehicles/",
+"s": "CUAS Hub",
+"c": "Norden",
+"ts": 1796832455
+},
+{
 "t": "DJI Is Building a Second HQ Tower Four Years After Sky City",
 "u": "https://dronexl.co/2026/12/09/dji-is-building-a-second-hq-tower-four-years-after-sky-city/",
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796831520
+},
+{
+"t": "USNORTHCOM shifts C-UAS testing toward urban threats ahead of LA 2028",
+"u": "https://cuashub.com/en/content/usnorthcom-shifts-c-uas-testing-toward-urban-threats-ahead-of-la-2028/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796830871
 },
 {
 "t": "uAvionix launches 2-gram ADS-B receiver for high-volume drone manufacturers",
