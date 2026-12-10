@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T13:02:03Z",
+"updated": "2026-12-10T13:22:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -193,11 +193,25 @@
 "ts": 1796907264
 },
 {
+"t": "When a Routine Drone Flight Becomes an Airspace Violation",
+"u": "https://www.suasnews.com/2026/12/when-a-routine-drone-flight-becomes-anairspace-violation/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796905858
+},
+{
 "t": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
 "u": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
 "s": "Defense News",
 "c": "Europa",
 "ts": 1796905653
+},
+{
+"t": "The Structural Battery Company selected for NATO accelerator programme",
+"u": "https://www.suasnews.com/2026/12/the-structural-battery-company-selected-for-nato-accelerator-programme/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796905103
 },
 {
 "t": "“First successful head-on interception of a Geran-5 drone by AI-powered Perennial C-UAS interceptor”",
@@ -207,11 +221,25 @@
 "ts": 1796904489
 },
 {
+"t": "UAV Navigation-Grupo Oesía Advances Radar Low-Observability and Resilient Navigation Capabilities for Stealth Missions with Unmanned Vehicles",
+"u": "https://www.suasnews.com/2026/12/uav-navigation-grupo-oesia-advances-radar-low-observability-and-resilient-navigation-capabilities-for-stealth-missions-with-unmanned-vehicles/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796904470
+},
+{
 "t": "SESAR project explores dynamic altitude layers to increase drone airspace capacity",
 "u": "https://www.unmannedairspace.info/uncategorized/sesar-project-explores-dynamic-altitude-layers-to-increase-drone-airspace-capacity/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796904272
+},
+{
+"t": "Assisted Visual Line of Sight (AVLOS) – Proposal to permit use of an observer under certain conditions – (CD 2625US)",
+"u": "https://www.suasnews.com/2026/12/assisted-visual-line-of-sight-avlos-proposal-to-permit-use-of-an-observer-under-certain-conditions-cd-2625us/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796904180
 },
 {
 "t": "DAEDALUS Kicks Off: Unifly Helps Unlock Dynamic Altitude Layers for Drones",
@@ -1899,13 +1927,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796307780
-},
-{
-"t": "Italy studies M-346 light fighter for counter-drone missions",
-"u": "https://cuashub.com/en/content/italy-studies-m-346-light-fighter-for-counter-drone-missions/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1796307726
 }
 ],
 "nodate": [
