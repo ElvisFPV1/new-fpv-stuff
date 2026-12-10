@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T14:03:05Z",
+"updated": "2026-12-10T14:21:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "AeroNous wins NIS 37 million Israeli Ministry of Defense counter-drone order",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-wins-nis-37-million-israeli-ministry-of-defense-counter-drone-order/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796911799
+},
+{
 "t": "Meet Pike and Stryzh—Ukraine’s New Strike Drones With Satellite Connectivity and Extended Range",
 "u": "https://united24media.com/defense-tech/meet-pike-and-stryzh-ukraines-new-strike-drones-with-satellite-connectivity-and-extended-range-25123",
 "s": "United24 Media",
@@ -198,6 +205,20 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796909040
+},
+{
+"t": "Skydio Says R10 Drone Can Lose Power in Flight, in Rare Cases",
+"u": "https://dronexl.co/2026/12/10/skydio-r10-power-loss-motor-driver-software-fix/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796908680
+},
+{
+"t": "Colombia's President Says Drone Targeted His Helicopter, Killing 2",
+"u": "https://dronexl.co/2026/12/10/colombia-drone-attack-president-helicopter-pasto-two-dead/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796907900
 },
 {
 "t": "Range of 170 and 350 km: Ukrainian Company UNWAVE Unveils Pike and Strizh Attack Drones",
@@ -296,6 +317,13 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796903523
+},
+{
+"t": "Oppo Teases a Pocket Camera With a 1-Inch Sensor and Two Lenses",
+"u": "https://dronexl.co/2026/12/10/oppo-pocket-camera-1-inch-dual-lens-17-stops-dji-osmo-pocket/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796902860
 },
 {
 "t": "Russia Seeks Closure of Japan’s Terra Drone Project in Ukraine in Exchange for Journalist’s Release",
@@ -1899,34 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796324554
-},
-{
-"t": "USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise",
-"u": "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796324359
-},
-{
-"t": "Mobilicom Ltd. (NASDAQ: MOB) Expands Software Content in U.S. Defense Production Order as Electronic Warfare Reshapes Drone Procurement",
-"u": "https://www.suasnews.com/2026/12/mobilicom-ltd-nasdaq-mob-expands-software-content-in-u-s-defense-production-order-as-electronic-warfare-reshapes-drone-procurement/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796324248
-},
-{
-"t": "FIXAR drone earns EU Class C3 certification",
-"u": "https://www.suasnews.com/2026/12/fixar-drone-earns-eu-class-c3-certification/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796323715
-},
-{
-"t": "Exclusive FBI Op-Ed: Turning New Counter-Drone Authority Into Public Safety Capability",
-"u": "https://dronelife.com/2026/12/03/fbi-counter-drone-training-law-enforcement/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796323496
 }
 ],
 "nodate": [
