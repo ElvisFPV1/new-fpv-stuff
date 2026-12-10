@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T14:31:38Z",
+"updated": "2026-12-10T14:41:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine’s Defense Forces Receive Ukrainian-German Furia Interceptors for Countering Shahed and Gerbera Drones",
+"u": "https://militarnyi.com/en/news/ukraine-receives-furia-interceptors/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796913361
+},
 {
 "t": "AeroNous wins NIS 37 million Israeli Ministry of Defense counter-drone order",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-wins-nis-37-million-israeli-ministry-of-defense-counter-drone-order/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796326500
-},
-{
-"t": "Pentagon Calls NYT Report of 69 Lost Drones Mostly Inaccurate",
-"u": "https://dronexl.co/2026/12/03/pentagon-nyt-69-drones-lost-iran-war-reapers-gray-eagles/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796324760
 }
 ],
 "nodate": [
