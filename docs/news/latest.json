@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T06:31:35Z",
+"updated": "2026-12-11T06:51:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Who is Hiring Drone Operators in the US: December 2026",
+"u": "https://www.uasvision.com/2026/12/11/who-is-hiring-drone-operators-in-the-us-december-2026/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796971219
+},
+{
+"t": "Patria and General Cherry Demo AI Drone Swarm",
+"u": "https://www.uasvision.com/2026/12/11/patria-and-general-cherry-demo-ai-drone-swarm/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796970613
+},
 {
 "t": "uAvionix Announces pingModule ADS-B Receiver – Built for High-Volume Drone OEMs",
 "u": "https://www.uasvision.com/2026/12/11/uavionix-announces-pingmodule-ads-b-receiver-built-for-high-volume-drone-oems/",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796401860
-},
-{
-"t": "Drones, Air Taxis and Defense: Archer Acquisition Highlights a Converging Industry",
-"u": "https://dronelife.com/2026/12/04/archer-acquisition-drone-industry-consolidation/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796401151
-},
-{
-"t": "Rebel FPV Drone Struck Russian-Made Mi-17 Belonging to Myanmar’s Military Junta",
-"u": "https://militarnyi.com/en/news/rebel-fpv-struck-russian-made-mi-17-myanmar-junta/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796398472
 }
 ],
 "nodate": [
