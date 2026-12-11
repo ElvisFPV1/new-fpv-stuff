@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T07:01:42Z",
+"updated": "2026-12-11T07:23:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "Russia wants to build underground \"doomsday data centers\" in Arctic coal mines after Ukrainian drone strikes",
+"u": "https://dev.ua/en/news/russia-wants-to-build-underground-doomsday-data-centers-in-arctic-coal-mines-after-ukrainian-drone-strikes",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796973060
+},
+{
 "t": "Anduril to Build Helicopter Drones for British Army",
 "u": "https://www.uasvision.com/2026/12/11/anduril-to-build-helicopter-drones-for-british-army/",
 "s": "UAS Vision",
@@ -205,6 +212,13 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796970033
+},
+{
+"t": "NMITE opens expressions of interest for pioneering Radio Frequency Engineering MSc as new Professor appointed to lead programme",
+"u": "https://www.suasnews.com/2026/12/nmite-opens-expressions-of-interest-for-pioneering-radio-frequency-engineering-msc-as-new-professor-appointed-to-lead-programme/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796969830
 },
 {
 "t": "Gloster Javelin – the 15-Ton Monster Too Dangerous to Slow Down",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796403720
-},
-{
-"t": "From Drone Data to Asset Intelligence: Trevor Perrott, Co-Founder Censys Technologies on the Drone Radio Show!",
-"u": "https://dronelife.com/2026/12/04/drone-asset-intelligence-censys-technologies/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796403067
-},
-{
-"t": "Heavy-Cargo Drones Attract New Investment as Elroy Air Goes Public",
-"u": "https://dronelife.com/2026/12/04/heavy-cargo-drones-elroy-air-public-investment/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796402190
 }
 ],
 "nodate": [
