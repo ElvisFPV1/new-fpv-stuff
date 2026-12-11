@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T12:01:46Z",
+"updated": "2026-12-11T12:11:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Gangs sentenced for smuggling contraband into UK prisons by drone",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/gangs-sentenced-for-smuggling-contraband-into-uk-prisons-by-drone/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796990955
+},
 {
 "t": "Triton Amphibious UGV Tested for Crossing Rivers Through Thin Ice",
 "u": "https://militarnyi.com/en/news/triton-test-for-crossing-rivers-through-ice/",
@@ -1920,13 +1927,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796455007
-},
-{
-"t": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
-"u": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796422050
 }
 ],
 "nodate": [
