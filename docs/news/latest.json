@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T06:21:18Z",
+"updated": "2026-12-11T06:31:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "uAvionix Announces pingModule ADS-B Receiver – Built for High-Volume Drone OEMs",
+"u": "https://www.uasvision.com/2026/12/11/uavionix-announces-pingmodule-ads-b-receiver-built-for-high-volume-drone-oems/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796970033
+},
 {
 "t": "Gloster Javelin – the 15-Ton Monster Too Dangerous to Slow Down",
 "u": "https://www.uasvision.com/2026/12/11/gloster-javelin-the-15-ton-monster-too-dangerous-to-slow-down/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796398472
-},
-{
-"t": "Dronavia launches discounted replacement programme for Kronos drone parachutes",
-"u": "https://www.suasnews.com/2026/12/dronavia-launches-discounted-replacement-programme-for-kronos-drone-parachutes/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796396617
 }
 ],
 "nodate": [
