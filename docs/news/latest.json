@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T15:01:53Z",
+"updated": "2026-12-11T15:41:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 20
+"n": 21
 },
 {
 "name": "Unmanned Systems Technology",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+"u": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+"s": "Defense News",
+"c": "Resten av verden",
+"ts": 1797003432
+},
 {
 "t": "50 km Range and Starlink Connectivity: Reactive Drone Unveils Kazhan Mini S Drone",
 "u": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796563721
-},
-{
-"t": "Netherlands Buys Polish Piorun Missiles as US Stingers Run Short",
-"u": "https://dronexl.co/2026/12/06/netherlands-piorun-manpads-stinger-shortage-drone-threat/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1796563320
 }
 ],
 "nodate": [
