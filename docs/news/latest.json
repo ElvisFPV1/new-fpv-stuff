@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T14:22:11Z",
+"updated": "2026-12-11T14:51:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
+"u": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797000311
+},
+{
+"t": "Will BVLOS-Ready Cities Have a Competitive Advantage?",
+"u": "https://www.commercialuavnews.com/bvlos-ready-cities-competitive-advantage",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796999524
+},
 {
 "t": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
 "u": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796560560
-},
-{
-"t": "Vampire Bomber Downs Four Russian FPVs With Its Props, SkyFall Says",
-"u": "https://dronexl.co/2026/12/06/skyfall-vampire-bomber-four-russian-fpv-drones-propellers/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1796557680
-},
-{
-"t": "DJI Mimo update makes editing camera footage a one-tap affair",
-"u": "https://dronedj.com/2026/12/05/new-dji-mimo-app-update/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796541610
 }
 ],
 "nodate": [
