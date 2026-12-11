@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T10:32:48Z",
+"updated": "2026-12-11T11:02:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -138,8 +138,8 @@
 },
 {
 "name": "DIY Drones",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Militarnyi",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Dynateq to build modular, scalable C-UAS following European tests",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/dynateq-to-build-modular-scalable-c-uas-following-european-tests/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796986528
+},
 {
 "t": "Nordic Unmanned med ny dronekontrakt i EU for 86 millioner",
 "u": "https://www.dronemag.no/nordic-unmanned-med-ny-dronekontrakt-i-eu-for-86-millioner/",
@@ -1920,13 +1927,6 @@
 "s": "Breaking Defense",
 "c": "Resten av verden",
 "ts": 1796414790
-},
-{
-"t": "Osage Nation Starts $7M Drone Factory at Old Tulsa Police Hangar",
-"u": "https://dronexl.co/2026/12/04/osage-nation-tulsa-police-helicopter-hangar-drone-factory-skyway/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796413380
 }
 ],
 "nodate": [
