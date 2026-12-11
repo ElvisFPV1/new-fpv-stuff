@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T11:02:57Z",
+"updated": "2026-12-11T11:31:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "US Army seeks non-kinetic C-UAS capabilities to protect vehicles",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-seeks-non-kinetic-c-uas-capabilities-to-protect-vehicles/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796988284
+},
 {
 "t": "Dynateq to build modular, scalable C-UAS following European tests",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/dynateq-to-build-modular-scalable-c-uas-following-european-tests/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1796418300
-},
-{
-"t": "China tested a space-based interceptor: Report",
-"u": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-"s": "Breaking Defense",
-"c": "Resten av verden",
-"ts": 1796414790
 }
 ],
 "nodate": [
