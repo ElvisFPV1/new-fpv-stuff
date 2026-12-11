@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T12:41:24Z",
+"updated": "2026-12-11T13:41:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The Case for Hardware-Agnostic Drone Operations",
+"u": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796995838
+},
 {
 "t": "New competition launched to find soldier-portable C-UAS for US Army",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/new-competition-launched-to-find-soldier-portable-c-uas-for-us-army/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796472300
-},
-{
-"t": "Ukrainian Marines Destroyed a Tobol Electronic Warfare Station in Crimea Using Drones",
-"u": "https://militarnyi.com/en/news/ukrainian-marines-destroy-tobol-electronic-warfare-station-crimea/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796463283
 }
 ],
 "nodate": [
