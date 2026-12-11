@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T06:01:57Z",
+"updated": "2026-12-11T06:11:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "‘Shazam for Drones’ Startup Monava Selected for NATO 2027 DIANA Cohort",
+"u": "https://www.suasnews.com/2026/12/shazam-for-drones-startup-monava-selected-for-nato-2027-diana-cohort/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796968332
+},
+{
+"t": "Texas A&M University and Near Earth AutonomyPartner on Autonomous Firefighting Helicopters",
+"u": "https://www.suasnews.com/2026/12/texas-am-university-and-near-earth-autonomypartner-on-autonomous-firefighting-helicopters/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796966913
+},
 {
 "t": "DroneXL Opens a Free Drone Pilot Directory, Certificate Required",
 "u": "https://dronexl.co/2026/12/10/dronexl-drone-service-providers-directory-launch/",
@@ -1913,20 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796396400
-},
-{
-"t": "Can We Integrate Thousands of Drones into the NAS Without AI?",
-"u": "https://www.commercialuavnews.com/integrate-thousands-of-drones-into-nas-without-ai",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1796395714
-},
-{
-"t": "US redirects $30 million savings from Ukraine program to send APKWS to Middle East",
-"u": "https://cuashub.com/en/content/us-redirects-30-million-savings-from-ukraine-program-to-send-apkws-to-middle-east/",
-"s": "CUAS Hub",
-"c": "Krigen i Ukraina",
-"ts": 1796390908
 }
 ],
 "nodate": [
