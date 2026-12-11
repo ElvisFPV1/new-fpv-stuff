@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T20:01:33Z",
+"updated": "2026-12-11T20:11:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Russia Plans to Double Jet Drone Launches to 200 Per Day — Defense Intelligence of Ukraine",
+"u": "https://militarnyi.com/en/news/russia-double-jet-drone-200-per-day-diu/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797019739
+},
 {
 "t": "Russia Starts Building Underground Facilities in Alabuga to Boost Production of Geran-5s",
 "u": "https://militarnyi.com/en/news/russia-underground-facilities-alabuga-boost-production-geran-5s/",
@@ -1920,13 +1927,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1796601609
-},
-{
-"t": "FBI: Local Police Detected 578 Drones Since July, Mitigated 32",
-"u": "https://dronexl.co/2026/12/06/fbi-local-police-578-drones-detected-32-mitigated-since-july/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796593380
 }
 ],
 "nodate": [
