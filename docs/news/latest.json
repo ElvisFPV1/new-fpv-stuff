@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T07:41:11Z",
+"updated": "2026-12-11T08:22:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -184,6 +184,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796974654
+},
+{
+"t": "Australia – Proposed indexation of the commercial drone registration levy – (CD 2621SS)",
+"u": "https://www.suasnews.com/2026/12/australia-proposed-indexation-of-the-commercial-drone-registration-levy-cd-2621ss/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796974423
 },
 {
 "t": "Russia wants to build underground \"doomsday data centers\" in Arctic coal mines after Ukrainian drone strikes",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796407860
-},
-{
-"t": "DJI Goggles 3: The New King of Analog FPV Goggles? Visor Analog Plugin Review & Tutorial",
-"u": "https://oscarliang.com/dji-goggles-3-visor-analog-review/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796406722
 }
 ],
 "nodate": [
