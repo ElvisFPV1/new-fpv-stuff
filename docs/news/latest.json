@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T20:11:17Z",
+"updated": "2026-12-11T20:21:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine's Vartovyi Simulator Now Trains Crews to Shoot Down Geran-4, Geran-5, and Banderol",
+"u": "https://united24media.com/defense-tech/ukraines-vartovyi-simulator-now-trains-crews-to-shoot-down-geran-4-geran-5-and-banderol-25163",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797019984
+},
 {
 "t": "Russia Plans to Double Jet Drone Launches to 200 Per Day — Defense Intelligence of Ukraine",
 "u": "https://militarnyi.com/en/news/russia-double-jet-drone-200-per-day-diu/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796624115
-},
-{
-"t": "Best FPV Drone Propellers: Beginner’s Guide to Size, Pitch and Recommendations",
-"u": "https://oscarliang.com/propellers/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796601609
 }
 ],
 "nodate": [
