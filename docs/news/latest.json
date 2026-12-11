@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T08:22:23Z",
+"updated": "2026-12-11T09:42:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -138,8 +138,8 @@
 },
 {
 "name": "DIY Drones",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Militarnyi",
@@ -198,6 +198,13 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796973060
+},
+{
+"t": "Auterion raises $150 million to expand its military drone software",
+"u": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796973023
 },
 {
 "t": "Anduril to Build Helicopter Drones for British Army",
@@ -324,13 +331,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796927809
-},
-{
-"t": "Auterion raises $150 million to expand its military drone software",
-"u": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796926223
 },
 {
 "t": "Wing's Atlanta Year One: 16 Sites, 300K Homes, No Delivery Count",
