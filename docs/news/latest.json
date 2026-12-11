@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T06:51:11Z",
+"updated": "2026-12-11T07:01:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Anduril to Build Helicopter Drones for British Army",
+"u": "https://www.uasvision.com/2026/12/11/anduril-to-build-helicopter-drones-for-british-army/",
+"s": "UAS Vision",
+"c": "Europa",
+"ts": 1796971657
+},
 {
 "t": "Who is Hiring Drone Operators in the US: December 2026",
 "u": "https://www.uasvision.com/2026/12/11/who-is-hiring-drone-operators-in-the-us-december-2026/",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796402190
-},
-{
-"t": "Grex Defense Hires a Phoenix Ghost Lobbyist Before Showing an Aircraft",
-"u": "https://dronexl.co/2026/12/04/grex-defense-lobbyist-covenant-roberti-autonomous-aircraft/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796401860
 }
 ],
 "nodate": [
