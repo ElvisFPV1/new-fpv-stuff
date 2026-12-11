@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T20:31:29Z",
+"updated": "2026-12-11T21:21:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 46
+"n": 47
 },
 {
 "name": "Breaking Defense",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
+"u": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1797020040
+},
+{
 "t": "Ukraine's Vartovyi Simulator Now Trains Crews to Shoot Down Geran-4, Geran-5, and Banderol",
 "u": "https://united24media.com/defense-tech/ukraines-vartovyi-simulator-now-trains-crews-to-shoot-down-geran-4-geran-5-and-banderol-25163",
 "s": "United24 Media",
@@ -191,6 +198,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797019739
+},
+{
+"t": "Arrow Air Asks the Public to Design Its 485-Pound Open-Source Ag Drone",
+"u": "https://dronexl.co/2026/12/11/arrow-air-caribou-pt2-open-source-heavy-lift-hexacopter/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797019020
 },
 {
 "t": "Russia Starts Building Underground Facilities in Alabuga to Boost Production of Geran-5s",
@@ -281,7 +295,7 @@
 "u": "https://dronexl.co/2026/12/11/anduril-uk-27m-project-nyx-apache-loyal-wingman/",
 "s": "DroneXL",
 "c": "Europa",
-"ts": 1796996460
+"ts": 1796996400
 },
 {
 "t": "The Case for Hardware-Agnostic Drone Operations",
@@ -295,21 +309,21 @@
 "u": "https://dronexl.co/2026/12/11/safe-sites-act-s-5874-recreational-drone-fixed-sites-class-e-airspace/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796995440
+"ts": 1796995320
 },
 {
 "t": "AUVSI Asks House To Hand Counter-Drone Powers To Ports And Pipelines",
 "u": "https://dronexl.co/2026/12/11/auvsi-feddersen-house-testimony-counter-drone-authority-critical-infrastructure/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796995140
+"ts": 1796994780
 },
 {
 "t": "NORAD Pick Can't Say Who Redacted Port Shuaiba Wounded Count",
 "u": "https://dronexl.co/2026/12/11/frank-norad-northcom-hearing-port-shuaiba-drone-report/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796994720
+"ts": 1796994240
 },
 {
 "t": "New competition launched to find soldier-portable C-UAS for US Army",
@@ -358,7 +372,7 @@
 "u": "https://dronexl.co/2026/12/11/met-police-prison-drone-gangs-95-arrests-19-million-contraband/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1796987400
+"ts": 1796986800
 },
 {
 "t": "Dynateq to build modular, scalable C-UAS following European tests",
@@ -1913,20 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796625615
-},
-{
-"t": "“We Fight Differently” Is Not a Plan: The Risk of Dismissing Ukraine’s Drone Warfare Lessons",
-"u": "https://www.uasvision.com/2026/12/07/we-fight-differently-is-not-a-plan-the-risk-of-dismissing-ukraines-drone-warfare-lessons/",
-"s": "UAS Vision",
-"c": "Krigen i Ukraina",
-"ts": 1796625058
-},
-{
-"t": "Textron Systems Awarded $31M Contracts for Aerosonde Supporting Maritime Operations Aboard Four US Navy Ships",
-"u": "https://www.uasvision.com/2026/12/07/textron-systems-awarded-31m-contracts-for-aerosonde-supporting-maritime-operations-aboard-four-us-navy-ships/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796624115
 }
 ],
 "nodate": [
