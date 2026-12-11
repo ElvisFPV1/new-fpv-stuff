@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T06:11:10Z",
+"updated": "2026-12-11T06:21:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Gloster Javelin – the 15-Ton Monster Too Dangerous to Slow Down",
+"u": "https://www.uasvision.com/2026/12/11/gloster-javelin-the-15-ton-monster-too-dangerous-to-slow-down/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796968831
+},
 {
 "t": "‘Shazam for Drones’ Startup Monava Selected for NATO 2027 DIANA Cohort",
 "u": "https://www.suasnews.com/2026/12/shazam-for-drones-startup-monava-selected-for-nato-2027-diana-cohort/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796396617
-},
-{
-"t": "\"The drones went into the first assault, and only after them - our soldiers.\" How paratroopers used unmanned systems during Operation Whale",
-"u": "https://dev.ua/en/news/operatsiia-kyt-1796394618",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796396400
 }
 ],
 "nodate": [
