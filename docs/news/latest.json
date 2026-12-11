@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T12:11:32Z",
+"updated": "2026-12-11T12:41:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -179,11 +179,32 @@
 ],
 "items": [
 {
+"t": "New competition launched to find soldier-portable C-UAS for US Army",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/new-competition-launched-to-find-soldier-portable-c-uas-for-us-army/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796992430
+},
+{
+"t": "Airvolute selected for the NATO DIANA 2027 Accelerator Programme",
+"u": "https://www.suasnews.com/2026/12/airvolute-selected-for-the-nato-diana-2027-accelerator-programme/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796991096
+},
+{
 "t": "Gangs sentenced for smuggling contraband into UK prisons by drone",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/gangs-sentenced-for-smuggling-contraband-into-uk-prisons-by-drone/",
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1796990955
+},
+{
+"t": "Sovereign Hunter trials innovative UK autonomous tech",
+"u": "https://www.suasnews.com/2026/12/sovereign-hunter-trials-innovative-uk-autonomous-tech/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796990566
 },
 {
 "t": "Triton Amphibious UGV Tested for Crossing Rivers Through Thin Ice",
@@ -1906,27 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796463283
-},
-{
-"t": "Assembly Dronenthusiast posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/how-agricultural-spraying-drones-compare-to-tractors-and-manual-s",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1796463157
-},
-{
-"t": "A Chinese office-space company just bet $135M on US drones",
-"u": "https://dronedj.com/2026/12/04/aero-velocity-ucommune-drone-us/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796457485
-},
-{
-"t": "DJI Matrice 5T drone update brings better thermal inspections",
-"u": "https://dronedj.com/2026/12/04/dji-matrice-5t-drone-firmware/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796455007
 }
 ],
 "nodate": [
