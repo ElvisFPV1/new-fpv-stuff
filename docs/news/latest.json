@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T22:51:19Z",
+"updated": "2026-12-11T00:11:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 45
+"n": 46
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "DroneXL Opens a Free Drone Pilot Directory, Certificate Required",
+"u": "https://dronexl.co/2026/12/10/dronexl-drone-service-providers-directory-launch/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796946180
+},
 {
 "t": "DronePort appoints Thomas Van Lokeren as CEO",
 "u": "https://www.unmannedairspace.info/latest-news-and-information/droneport-appoints-thomas-van-lokeren-as-ceo/",
@@ -1920,13 +1927,6 @@
 "s": "CUAS Hub",
 "c": "Krigen i Ukraina",
 "ts": 1796390908
-},
-{
-"t": "Italy updates AAM plan, focuses on nationwide scaling of drone and mobility operations",
-"u": "https://www.unmannedairspace.info/uncategorized/italy-updates-aam-plan-focuses-on-nationwide-scaling-of-drone-and-mobility-operations/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1796389831
 }
 ],
 "nodate": [
