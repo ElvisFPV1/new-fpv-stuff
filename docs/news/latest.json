@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T11:31:34Z",
+"updated": "2026-12-11T12:01:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Triton Amphibious UGV Tested for Crossing Rivers Through Thin Ice",
+"u": "https://militarnyi.com/en/news/triton-test-for-crossing-rivers-through-ice/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796990390
+},
 {
 "t": "US Army seeks non-kinetic C-UAS capabilities to protect vehicles",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-seeks-non-kinetic-c-uas-capabilities-to-protect-vehicles/",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796422050
-},
-{
-"t": "House Puts 700 World Cup Drone Seizures Beside Ukraine and Iran",
-"u": "https://dronexl.co/2026/12/04/house-drone-threats-hearing-world-cup-ukraine-iran-gimenez/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1796418300
 }
 ],
 "nodate": [
@@ -1961,6 +1961,7 @@
 "https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
 "https://united24media.com/defense-tech/polish-skyctrl-radars-get-upgrades-based-on-ukraines-experience-tracking-russian-drones-24509",
 "https://united24media.com/defense-tech/russias-mysterious-new-jet-powered-drone-izdeliye-k5-spotted-on-ukraines-frontline-24768",
+"https://united24media.com/defense-tech/ukraine-takes-robotic-military-logistics-to-the-water-with-its-first-amphibious-ground-robot-triton-24865",
 "https://united24media.com/defense-tech/ukraine-unveils-black-betty-a-cheaper-ai-guided-strike-drone-that-has-already-targeted-russias-buk-m3-24626",
 "https://united24media.com/defense-tech/ukraine-unveils-new-fpv-drone-using-starlink-for-satellite-controlled-operations-24864",
 "https://united24media.com/defense-tech/ukraines-drone-technology-goes-transatlantic-as-taf-industries-signs-deal-with-canadas-draganfly-24664",
