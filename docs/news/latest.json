@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T15:41:15Z",
+"updated": "2026-12-11T15:51:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -186,6 +186,13 @@
 "ts": 1797003432
 },
 {
+"t": "Portland Votes 10-0 for Drone Hub Freeze; Next Rules Could Ban Them",
+"u": "https://dronexl.co/2026/12/11/portland-council-passes-120-day-drone-delivery-hub-moratorium/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797002760
+},
+{
 "t": "50 km Range and Starlink Connectivity: Reactive Drone Unveils Kazhan Mini S Drone",
 "u": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/",
 "s": "Militarnyi",
@@ -205,6 +212,13 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796999524
+},
+{
+"t": "DJI Agriculture Launches T120 and Moves Into Irrigation in China",
+"u": "https://dronexl.co/2026/12/11/dji-agriculture-t120-supply-station-sv-smart-irrigation-china/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796998980
 },
 {
 "t": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796570520
-},
-{
-"t": "QuantX Drone Detects a Sunken Shipwreck Without Ever Seeing It",
-"u": "https://dronexl.co/2026/12/06/quantx-labs-sentio-quantum-magnetometer-drone-shipwreck/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796567760
-},
-{
-"t": "Vampire Bomber Drone Fends Off Attack by Four Russian Interceptor Drones",
-"u": "https://militarnyi.com/en/news/vampire-bomber-drone-fends-off-attack-by-four-russian-interceptor-drones/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796563721
 }
 ],
 "nodate": [
