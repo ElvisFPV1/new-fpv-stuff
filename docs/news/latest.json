@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T18:21:07Z",
+"updated": "2026-12-11T20:01:33Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,27 @@
 }
 ],
 "items": [
+{
+"t": "Russia Starts Building Underground Facilities in Alabuga to Boost Production of Geran-5s",
+"u": "https://militarnyi.com/en/news/russia-underground-facilities-alabuga-boost-production-geran-5s/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797018957
+},
+{
+"t": "Claire Morgan commented on Patrick Meier's blog post Using Cargo Drones for Peer-to-Peer Medical Deliveries",
+"u": "https://diydrones.com/profiles/blogs/using-cargo-drones-for-peer-to-peer-medical-deliveries?commentId=7447824%3AComment%3A2250702",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797018678
+},
+{
+"t": "Saildrone Is Hiring a Network Engineer in Alameda, California",
+"u": "https://dronexl.co/2026/12/11/saildrone-is-hiring-a-network-engineer-in-alameda-california/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797016680
+},
 {
 "t": "Russians Kill 25 People in Drone Attacks on Two Buses in Zaporizhzhia",
 "u": "https://militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia/",
@@ -1906,27 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796593380
-},
-{
-"t": "82nd Air Assault Brigade Shoots Down Two Russian Ayaks V300 Reconnaissance UAVs Despite EW Resistance",
-"u": "https://militarnyi.com/en/news/82nd-air-assault-brigade-shoots-down-two-russian-ayaks-v300-reconnaissance-uavs-despite-ew-resistance/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796589819
-},
-{
-"t": "From FPV Drones to Ballistic Missiles: Ukraine’s Commander-in-Chief Outlines Four Areas for Developing Air Defense",
-"u": "https://militarnyi.com/en/news/from-fpv-drones-to-ballistic-missiles-ukraine-s-commander-in-chief-outlines-four-areas-for-developing-air-defense/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796582214
-},
-{
-"t": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)",
-"u": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796578700
 }
 ],
 "nodate": [
