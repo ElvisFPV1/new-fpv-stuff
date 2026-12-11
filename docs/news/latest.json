@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T09:42:17Z",
+"updated": "2026-12-11T09:51:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Australia proposes new rules for flying drones with observers",
+"u": "https://www.unmannedairspace.info/uncategorized/australia-proposes-new-rules-for-flying-drones-with-observers/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796981565
+},
 {
 "t": "Drones Attack Acron Chemical Plant in Russian Veliky Novgorod and Ust-Luga Port",
 "u": "https://militarnyi.com/en/news/drones-attack-acron-chemical-plant-russia/",
@@ -1920,13 +1927,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796408627
-},
-{
-"t": "Ucommune Drops China Offices to Become Ohio Drone Firm Aero Velocity",
-"u": "https://dronexl.co/2026/12/04/ucommune-aero-velocity-ohio-drone-reverse-merger-135m/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796407860
 }
 ],
 "nodate": [
