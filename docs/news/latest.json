@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T13:41:29Z",
+"updated": "2026-12-11T14:01:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
+"u": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796997099
+},
 {
 "t": "The Case for Hardware-Agnostic Drone Operations",
 "u": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796477820
-},
-{
-"t": "New Jersey Drone Panic Returns On Reddit, But No Agency Confirms It",
-"u": "https://dronexl.co/2026/12/05/new-jersey-mystery-drones-return-reddit-no-agency-confirmation/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796472300
 }
 ],
 "nodate": [
