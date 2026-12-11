@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T14:01:57Z",
+"updated": "2026-12-11T14:22:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -186,11 +186,39 @@
 "ts": 1796997099
 },
 {
+"t": "Anduril Wins UK Apache Drone Wingman Deal in a UK-Only Tender",
+"u": "https://dronexl.co/2026/12/11/anduril-uk-27m-project-nyx-apache-loyal-wingman/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796996460
+},
+{
 "t": "The Case for Hardware-Agnostic Drone Operations",
 "u": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796995838
+},
+{
+"t": "Senate Bill Would Extend Fixed-Site Drone Rule Into Class E Airspace",
+"u": "https://dronexl.co/2026/12/11/safe-sites-act-s-5874-recreational-drone-fixed-sites-class-e-airspace/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796995440
+},
+{
+"t": "AUVSI Asks House To Hand Counter-Drone Powers To Ports And Pipelines",
+"u": "https://dronexl.co/2026/12/11/auvsi-feddersen-house-testimony-counter-drone-authority-critical-infrastructure/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796995140
+},
+{
+"t": "NORAD Pick Can't Say Who Redacted Port Shuaiba Wounded Count",
+"u": "https://dronexl.co/2026/12/11/frank-norad-northcom-hearing-port-shuaiba-drone-report/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796994720
 },
 {
 "t": "New competition launched to find soldier-portable C-UAS for US Army",
@@ -233,6 +261,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796988284
+},
+{
+"t": "Met: London Prison Drone Gangs Sold Drops for Up to £3,000",
+"u": "https://dronexl.co/2026/12/11/met-police-prison-drone-gangs-95-arrests-19-million-contraband/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796987400
 },
 {
 "t": "Dynateq to build modular, scalable C-UAS following European tests",
@@ -1892,41 +1927,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796541610
-},
-{
-"t": "New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific",
-"u": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796503981
-},
-{
-"t": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
-"u": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796491204
-},
-{
-"t": "Russian Rubicon Bases Struck in Berdiansk: Command Post and Drone Depot Destroyed",
-"u": "https://militarnyi.com/en/news/russian-rubicon-bases-struck-berdiansk-command-post-drone-depot/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796489995
-},
-{
-"t": "NOPD Drones Took 240 Calls in a Month, and 41 Needed No Officer",
-"u": "https://dronexl.co/2026/12/05/nopd-drones-240-calls-irvine-menorah-baltimore-county-dundalk/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796483580
-},
-{
-"t": "Pennsylvania Revives Drone Trespass Bill That Set No Altitude Floor",
-"u": "https://dronexl.co/2026/12/05/pennsylvania-drone-trespass-bill-ciresi-hb-1926-no-altitude-floor/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796477820
 }
 ],
 "nodate": [
