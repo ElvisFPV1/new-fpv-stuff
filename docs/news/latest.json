@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T17:21:22Z",
+"updated": "2026-12-11T18:21:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Russians Kill 25 People in Drone Attacks on Two Buses in Zaporizhzhia",
+"u": "https://militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797012754
+},
 {
 "t": "Ukraine's Klyn Drone Swarm Gets Through Russian Jamming on First Combat Mission",
 "u": "https://united24media.com/defense-tech/ukraines-klyn-drone-swarm-gets-through-russian-jamming-on-first-combat-mission-25158",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796578700
-},
-{
-"t": "Air Force Seeks DJI Mavic 4 Pro For ICBM Base. DJI Never Sold It Here",
-"u": "https://dronexl.co/2026/12/06/air-force-dji-mavic-4-pro-fe-warren-icbm-base-counter-drone/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796573460
 }
 ],
 "nodate": [
