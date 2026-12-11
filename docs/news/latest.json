@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T14:51:32Z",
+"updated": "2026-12-11T15:01:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "50 km Range and Starlink Connectivity: Reactive Drone Unveils Kazhan Mini S Drone",
+"u": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797000922
+},
 {
 "t": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
 "u": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1796563320
-},
-{
-"t": "Pueblo Police Drone Finds 3 People and a Bearded Dragon Lost in Smoke",
-"u": "https://dronexl.co/2026/12/06/pueblo-police-drone-thermal-lake-minnequa-fire-rescue/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796560560
 }
 ],
 "nodate": [
