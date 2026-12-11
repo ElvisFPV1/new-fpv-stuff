@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T09:51:35Z",
+"updated": "2026-12-11T10:32:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Nordic Unmanned med ny dronekontrakt i EU for 86 millioner",
+"u": "https://www.dronemag.no/nordic-unmanned-med-ny-dronekontrakt-i-eu-for-86-millioner/",
+"s": "Dronemagasinet",
+"c": "Norden",
+"ts": 1796984738
+},
 {
 "t": "Australia proposes new rules for flying drones with observers",
 "u": "https://www.unmannedairspace.info/uncategorized/australia-proposes-new-rules-for-flying-drones-with-observers/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796413380
-},
-{
-"t": "Around the Commercial Drone Industry: AED Delivery, Drone Racing, Delivery Crash",
-"u": "https://www.commercialuavnews.com/aed-delivery-drone-racing-delivery-crash",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1796408627
 }
 ],
 "nodate": [
