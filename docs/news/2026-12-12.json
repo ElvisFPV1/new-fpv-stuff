@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-12",
+  "title": "Ukrainsk droneverm slapp gjennom russisk jamming i første kampoppdrag – og Nordic Unmanned sikrer ny EU-kontrakt",
+  "intro": "Lørdagens utgave starter i Sandnes, der Nordic Unmanned har landet sin andre EU-kontrakt i år. Videre ser vi på Patrias nye KI-sverm fra Finland, en svensk «Shazam for droner», dronegjengene som smuglet narkotika og våpen inn i London-fengsler, og DJIs nye gigantdrone for landbruket. Fra Ukraina kommer nyheten om at dronesvermen Klyn er brukt i strid for første gang, mens etterretningen advarer om at Russland vil doble bruken av jetdrevne droner.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Nordic Unmanned får ny EU-kontrakt verdt over 86 millioner kroner",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/11111415/6b183eae6549f14d92ab28b4-6b183ea46548874b2753a100-m400-aellia-nu.jpeg",
+          "imageCredit": "Nordic Unmanned, via Dronemagasinet",
+          "imageAlt": "Drone med utslippssensor fra Aellia",
+          "paras": [
+            "Sandnes-selskapet Nordic Unmanned har signert sin andre rammeavtale med EUs sjøsikkerhetsbyrå EMSA i år. Den nye avtalen er verdt over 86 millioner kroner over fire år, melder Dronemagasinet.",
+            "Oppdraget er å måle utslipp av svovel- og nitrogenoksider fra skip med lette droner, som kan opereres både fra land og fra fartøy. Målingene skal hjelpe myndighetene å målrette inspeksjonene mot skip som trolig bryter reglene. Selve utslippssensoren leveres av underleverandøren Aellia, tidligere kjent som Aeromon.",
+            "Kontrakten ble tildelt i august, deretter fulgte tester av oppsettet, og rammeavtalen ble signert i november. Tidligere i år, i mai, fikk selskapet en EMSA-avtale på 7 millioner euro for skipsbasert overvåking med VTOL-droner. Nordic Unmanned har levert dronetjenester til EMSA siden 2019.",
+            "Administrerende direktør Ole Benjamin Wike understreker at verdien ligger i hva myndighetene kan bruke dataene til. Selskapet gikk konkurs i februar 2025, men boet ble kjøpt av en investorgruppe. I dag har det et LUC-sertifikat fra EASA, operasjoner i over 20 land og mer enn 24 000 BVLOS-flytimer sammen med Stellaire."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/nordic-unmanned-med-ny-dronekontrakt-i-eu-for-86-millioner/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Patria viser KI-svermen SWARMR sammen med ukrainske General Cherry",
+          "image": "https://www.uasvision.com/wp-content/uploads/2026/12/Patria-SWARMR_0.jpg",
+          "imageCredit": "Patria, via UAS Vision",
+          "imageAlt": "Patria SWARMR-droner",
+          "paras": [
+            "Finske Patria har holdt en lukket demonstrasjon på et øvingsfelt i Finland, der selskapet viste fram nye ubemannede systemer. Med på laget var ukrainske General Cherry, som Patria planlegger et felles selskap med for å tilby skalerbar dronekapasitet til europeisk forsvar.",
+            "Hovedattraksjonen var SWARMR, et KI-basert dronesystem som kjører på operativsystemet NestOS fra det europeiske forsvars-KI-laboratoriet NestAI. Svermen kan settes sammen av to typer droner: Scout-droner for rekognosering og skadevurdering, og Striker-droner som står for selve angrepet.",
+            "Dronene deler data over et mesh-nettverk, der speiderdronene holder kontakten med operatørene. Et menneske skal godkjenne hver eneste angrepsbeslutning. Ifølge Patria er KI-en laget for å kunne videreutvikles etter at systemet er tatt i bruk, etter hvert som trusselbildet endrer seg."
+          ],
+          "links": [
+            {
+              "name": "UAS Vision",
+              "url": "https://www.uasvision.com/2026/12/11/patria-and-general-cherry-demo-ai-drone-swarm/"
+            }
+          ]
+        },
+        {
+          "title": "Svensk «Shazam for droner» tatt opp i NATOs DIANA-program",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/Monava-microphone-ball.webp?fit=600%2C475&ssl=1",
+          "imageCredit": "Monava, via sUAS News",
+          "imageAlt": "Monavas mikrofonsensor for dronedeteksjon",
+          "paras": [
+            "Göteborg-selskapet Monava er valgt ut til NATOs innovasjonsakselerator DIANA for 2027. Selskapet ble grunnlagt i 2021, har 22 ansatte og oppdager droner ved hjelp av lyd.",
+            "Passive mikrofonmatriser og maskinlæring brukes til å oppdage, peile og følge droner uten å sende ut noe signal selv. Ifølge selskapet kan en FPV-drone med last oppdages på 1,3 kilometers avstand, men rekkevidden avhenger av dronens lydbilde, støy, vær og plassering av sensoren. Produktene heter N-90, N-360 og N-490, der sistnevnte er fire sensorer montert på et kjøretøy for full dekning rundt.",
+            "Systemene er allerede i bruk i Ukraina og hos det svenske forsvaret. Navnet kommer for øvrig fra «Monitoring Avalanches» – teknologien startet som skredovervåking."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/shazam-for-drones-startup-monava-selected-for-nato-2027-diana-cohort/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "London-gjenger tok opptil 3000 pund per droneleveranse inn i fengsler",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/met-police-bodycam-officer-baton-drone-london.webp",
+          "imageCredit": "Metropolitan Police, via DroneXL",
+          "imageAlt": "Bilde fra kroppskamera der en politibetjent slår ned en drone med batong",
+          "paras": [
+            "Londonpolitiet (Met) har lagt fram resultatene av en langvarig jakt på dronegjenger som fløy narkotika, mobiltelefoner og våpen inn i fengsler. Gjengene annonserte tjenestene på sosiale medier og tok opptil 3000 pund per tur. Pilotene ble dirigert til riktig cellevindu, og innsatte dro pakkene inn gjennom gitteret med lange pinner.",
+            "Siden januar 2025 har politiet arrestert 95 personer og beslaglagt 30 droner, 15 våpen, to skytevåpen, 2500 mobiltelefoner, over 300 000 pund i kontanter og 395 kilo cannabis. Politiet anslår verdien av smuglergodset til 19 millioner pund innenfor murene.",
+            "Fem menn fra tre ulike etterforskninger er de siste tre ukene dømt til til sammen 36 år og ni måneder i fengsel. Én pilot ble knyttet til 226 flyvninger. I en annen sak slo en politibetjent ned en drone med batong, og flydata fra minnekortet beviste at to menn hadde fløyet 63 leveranser inn i fengsler. Den britiske regjeringen bruker 75 millioner pund på fysisk sikring av fengslene."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/11/met-police-prison-drone-gangs-95-arrests-19-million-contraband/"
+            },
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/gangs-sentenced-for-smuggling-contraband-into-uk-prisons-by-drone/"
+            }
+          ]
+        },
+        {
+          "title": "Slovakiske Airvolute med i NATO DIANA med åpen droneplattform",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/airvolute-diana.webp?fit=600%2C338&ssl=1",
+          "imageCredit": "Airvolute, via sUAS News",
+          "imageAlt": "Airvolute og NATO DIANA",
+          "paras": [
+            "Også Airvolute er tatt opp i DIANA-kullet for 2027, under utfordringen for autonomi i ubemannede systemer på tvers av domener. Selskapet er ett av 23 i denne kategorien og ett av 140 i hele kullet – og det eneste fra Slovakia eller Tsjekkia.",
+            "Airvolute lager flykontrolleren DroneCore og programvaren DroneCore.OS, med åpen arkitektur. Ifølge selskapet bygger over 100 droneprodusenter i mer enn 30 land på plattformen. Det seks måneder lange programmet starter i januar."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/airvolute-selected-for-the-nato-diana-2027-accelerator-programme/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "DJI lanserer landbruksdronen T120 – med 87 liter sprøytetank",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+          "imageCredit": "DroneXL",
+          "imageAlt": "Illustrasjonsbilde av DJI-droner",
+          "paras": [
+            "DJI Agriculture lanserte torsdag den store landbruksdronen T120 i Kina. Den kan bære 87 kilo væske for sprøyting, og spredetanken rommer 150 liter. Med vinsj kan dronen løfte 90 kilo. Ifølge DJI har T120 en 256-linjers lidar og 25 prosent mer regnekraft i flykontrolleren.",
+            "Til dronen hører en ny påfyllingsstasjon som fyller 70 liter i minuttet, og to ladere på til sammen 36 kW. DJI hevder to minutter på stasjonen er nok til å sende dronen ut igjen. Samtidig går selskapet inn i vanning med SV-systemet, der smarte ventiler styres over DJIs radiolink med én kilometers rekkevidde.",
+            "Pris er ikke oppgitt, og det er foreløpig ingen planer om salg utenfor Kina."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/11/dji-agriculture-t120-supply-station-sv-smart-irrigation-china/"
+            }
+          ]
+        },
+        {
+          "title": "Arrow Air ber publikum designe en 220 kilos åpen kildekode-drone",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/arrow-caribou-pt15-hexacopter-texas.webp",
+          "imageCredit": "Arrow Air, via DroneXL",
+          "imageAlt": "Arrows heksakopter Caribou PT1.5 i Texas",
+          "paras": [
+            "Arrow Air inviterer publikum til å være med og designe Caribou PT2, en tung heksakopter med åpen kildekode for sprøyting, spredning og frakt. Dagens utkast har en avgangsvekt på rundt 220 kilo og tar om lag 66 kilo last.",
+            "Forgjengeren PT1 ble rundt 40 kilo tyngre enn målet, og selskapet påpeker at hvert kilo struktur koster ett kilo nyttelast. PT1 bruker seks Hobbywing XRotor X15-motorer med 1600 millimeter propeller. Tyske LBA har godkjent gratis testflyvninger under SORA 2.5 fram til oktober 2028. Designet er lisensiert under CERN-OHL-S v2, som krever at avledede design også forblir åpne."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/11/arrow-air-caribou-pt2-open-source-heavy-lift-hexacopter/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Dronesvermen Klyn kom gjennom russisk jamming i første kampoppdrag",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-strike-drone-night-launch-unmanned-systems-brigade.webp",
+          "imageCredit": "Generalstaben i Ukraina / Wikimedia Commons (CC BY 4.0), via DroneXL – arkivbilde",
+          "imageAlt": "Ukrainsk angrepsdrone skytes opp om natten (arkivbilde)",
+          "paras": [
+            "Ukrainas generalstab melder at svermteknologien Klyn («Kile») er brukt i strid for første gang. Systemet lar én operatør styre en hel gruppe droner samtidig. Et mannskap fra 429. ubemannede systemer-brigade «Achilles» fløy oppdraget, og dronene skal ha kommet seg gjennom et område dekket av russisk elektronisk krigføring og fram til målet.",
+            "Klyn er utviklet internt i forsvaret av en innovasjonsenhet sammen med Ukrainas nasjonale vitenskapsakademi. Generalstaben beskriver systemet som billig, enkelt å produsere og mulig å montere på eksisterende droner. Det tåler forstyrrelser på sambandet og fungerer uten satellittnavigasjon eller bakkeinfrastruktur. Generalstaben kaller det svermteknologi, ikke kunstig intelligens.",
+            "Antall droner, dronetype, sted og mål er ikke oppgitt. Major Sharlotta Khmelnytska påpeker at vellykkede tester bare er halve jobben – den vanskeligste oppgaven nå er å skalere systemet ut til flere avdelinger."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraines-klyn-drone-swarm-gets-through-russian-jamming-on-first-combat-mission-25158"
+            }
+          ]
+        },
+        {
+          "title": "Etterretningen: Russland vil sende 200 jetdroner om dagen – bygger under jorden i Alabuga",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/yelabuga-1-1.jpg",
+          "imageCredit": "Strategic Aviation / WorldView-Legion-02, Vantor, via Militarnyi",
+          "imageAlt": "Satellittbilde av byggeplassen i Alabuga spesialøkonomiske sone",
+          "paras": [
+            "Ukrainas militære etterretning (HUR) advarer om at Russland planlegger å øke bruken av jetdrevne droner mot Ukraina til minst 200 om dagen i 2027. Det opplyser nestsjef generalmajor Vadym Skibitskyj. Ifølge analytikere som viser til flyvåpenets rapporter, sender Russland i dag rundt 100–110 slike droner per døgn, så målet vil omtrent doble trusselen.",
+            "Samtidig viser satellittbilder analysert av Telegram-kanalen Strategic Aviation at Russland bygger underjordiske anlegg i Alabuga i Tatarstan for produksjon og lagring av jetdroner og små kryssermissiler av typen Geran-5. Byggingen startet i vår. Per 10. desember skal fire verksteder være ferdige, mens to til er i sluttfasen. Disse skal brukes til montering. Målet er en produksjon på minst 200 enheter om dagen fra Alabuga."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi (200 per dag)",
+              "url": "https://militarnyi.com/en/news/russia-double-jet-drone-200-per-day-diu/"
+            },
+            {
+              "name": "Militarnyi (Alabuga)",
+              "url": "https://militarnyi.com/en/news/russia-underground-facilities-alabuga-boost-production-geran-5s/"
+            }
+          ]
+        },
+        {
+          "title": "Kazhan Mini S: ukrainsk quadkopter med Starlink og 50 km rekkevidde",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Kazhan-Mini-S-dron-1.jpg",
+          "imageCredit": "Reactive Drone, via Militarnyi",
+          "imageAlt": "Quadkopteren Kazhan Mini S",
+          "paras": [
+            "Den ukrainske produsenten Reactive Drone har lagt til Kazhan Mini S i produktfamilien sin. Det er en firemotors quadkopter for oppdrag ved fronten og i nærmeste bakre område.",
+            "Ifølge produsenten tar dronen opptil 3 kilo last, flyr i inntil 90 km/t og opp til 400 meters høyde. Rekkevidden er 50 kilometer, med en operativ radius på 25 kilometer, og den tåler vind på 10 m/s. Gimbalen er stabilisert i tre akser og har dagkamera med 10x optisk zoom og et termisk kamera på 640×480 piksler med 9x zoom.",
+            "Det mest interessante er sambandet: Dronen bruker Starlink for både styring og video, nettopp for å holde forbindelsen under russisk jamming. Den skal kunne angripe kjøretøy og stillinger, legge miner og frakte ammunisjon, samband og medisinsk utstyr til fronten. Reactive Drone oppgir en kapasitet på opptil 8000 droner og luftsystemer i måneden."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/"
+            }
+          ]
+        },
+        {
+          "title": "Treningssimulatoren Vartovyi lærer mannskaper å skyte ned Geran-5",
+          "image": "https://storage.united24media.com/og/9/fc/b295790a09b877df65b217fcb810cfc9.jpg",
+          "imageCredit": "L7 Simulators, via United24 Media",
+          "imageAlt": "Vartovyi-simulatoren",
+          "paras": [
+            "L7 Simulators har oppdatert treningssystemet Vartovyi slik at mannskaper på avskjæringsdroner nå kan øve mot Geran-4, jetdrevne Geran-5 og kryssermissilet S8000 Banderol. Simulatoren støtter både individuell og gruppetrening, og hver økt registreres slik at instruktørene kan følge utviklingen over tid.",
+            "Behovet er stort: Bare i oktober skjøt ukrainske styrker ned over 8000 luftmål. Over en halv million soldater fra mer enn 150 avdelinger har trent på L7s simulatorer, ifølge Militarnyi."
+          ],
+          "links": [
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraines-vartovyi-simulator-now-trains-crews-to-shoot-down-geran-4-geran-5-and-banderol-25163"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for denne lørdagen. Neste utgave kommer i morgen tidlig."
+}
