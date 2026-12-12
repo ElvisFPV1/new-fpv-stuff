@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T09:21:10Z",
+"updated": "2026-12-12T10:32:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Geran-5 K5-K: Ready-Made Missile Components Manufactured in China",
+"u": "https://militarnyi.com/en/news/geran-5-k5-k-ready-made-components-manufactured-in-china/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797071002
+},
 {
 "t": "In Veliky Novgorod, Drones Attacked OKB-Planeta Plant—Manufacturer of Components for Iskander Missiles",
 "u": "https://militarnyi.com/en/news/veliky-novgorod-drone-attack-okb-planeta-plant/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Krigen i Ukraina",
 "ts": 1796637985
-},
-{
-"t": "Russia’s Molniya Drone Family Expands—But Its Production Still Relies on Foreign Technology, HUR Reveals",
-"u": "https://united24media.com/defense-tech/russias-molniya-drone-family-expands-but-its-production-still-relies-on-foreign-technology-hur-reveals-25000",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1796637152
 }
 ],
 "nodate": [
