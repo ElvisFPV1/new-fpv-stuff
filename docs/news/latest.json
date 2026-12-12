@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T03:12:20Z",
+"updated": "2026-12-12T09:21:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "In Veliky Novgorod, Drones Attacked OKB-Planeta Plant—Manufacturer of Components for Iskander Missiles",
+"u": "https://militarnyi.com/en/news/veliky-novgorod-drone-attack-okb-planeta-plant/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797067194
+},
 {
 "t": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
 "u": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/",
@@ -1920,13 +1927,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1796637152
-},
-{
-"t": "Korea launches new challenge to realise UAM services",
-"u": "https://www.unmannedairspace.info/uncategorized/korea-launches-new-challenge-to-realise-uam-services/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796635703
 }
 ],
 "nodate": [
