@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T01:01:56Z",
+"updated": "2026-12-12T03:12:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -240,6 +240,13 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1797009393
+},
+{
+"t": "The US is failing to capitalize on Ukraine’s battlefield experience",
+"u": "https://cuashub.com/en/content/the-us-is-failing-to-capitalize-on-ukraines-battlefield-experience/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1797006108
 },
 {
 "t": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796635703
-},
-{
-"t": "Redwire Awarded Follow-On Orders to Modernize and Sustain Marine Corps Stalker UAS Fleet",
-"u": "https://www.uasvision.com/2026/12/07/redwire-awarded-follow-on-orders-to-modernize-and-sustain-marine-corps-stalker-uas-fleet/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796625941
 }
 ],
 "nodate": [
