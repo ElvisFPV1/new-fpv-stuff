@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T10:32:30Z",
+"updated": "2026-12-12T11:21:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "SAFE Perimeter joins JIATF-401 C-UAS marketplace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/safe-perimeter-joins-jiatf-401-c-uas-marketplace/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797073959
+},
 {
 "t": "Geran-5 K5-K: Ready-Made Missile Components Manufactured in China",
 "u": "https://militarnyi.com/en/news/geran-5-k5-k-ready-made-components-manufactured-in-china/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796638488
-},
-{
-"t": "Sky Spy raises $6.7m to scale signal intelligence systems after 150+ successful combat missions in Ukraine",
-"u": "https://www.suasnews.com/2026/12/sky-spy-raises-6-7m-to-scale-signal-intelligence-systems-after-150-successful-combat-missions-in-ukraine/",
-"s": "sUAS News",
-"c": "Krigen i Ukraina",
-"ts": 1796637985
 }
 ],
 "nodate": [
