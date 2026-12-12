@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-11",
+  "title": "Auterion henter 150 millioner dollar og Helsing selger HX-2 til USA – og ny ukrainsk Starlink-drone",
+  "intro": "Fredagens utgave handler mye om penger og produksjon: To europeiske droneselskaper har fått store gjennombrudd, Skydio advarer om strømbrudd i R10, og en drone kan ha vært rettet mot Colombias president. Fra Ukraina har vi nye detaljer om angrepet på dronefabrikken i Taganrog, to nye angrepsdroner og vennlig-fiende-identifisering for bakkeroboter.",
+  "sections": [
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Auterion henter 150 millioner dollar – 100 000 droner med programvaren sendt til strid i år",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/auterion-airlogix-seth-x-strike-drone-germany.webp",
+          "imageCredit": "Auterion, via DroneXL",
+          "imageAlt": "Seth X-angrepsdrone på Auterions Airlogix-produksjonslinje i Tyskland",
+          "paras": [
+            "Droneprogramvareselskapet Auterion har hentet 150 millioner dollar i en overtegnet Series C-runde. Runden ble ledet av Valor Equity Partners, med 137 Ventures og eksisterende investorer på laget. Ifølge DroneXL, som viser til Resilience Media, er selskapet nå verdsatt til rundt 1,75 milliarder dollar etter runden – omtrent tre ganger så mye som ved forrige runde høsten 2025. Auterion har selv ikke bekreftet verdsettelsen.",
+            "Selskapet oppgir at 100 000 droner med Auterion-teknologi er sendt ut til kampbruk i løpet av 2026. Over 50 000 Shrike-angrepsdroner med SkyFall-systemet er levert til Ukraina, og over 5000 systemer er levert til Ukraina med Airlogix under en kontrakt med den tyske regjeringen. Ifølge Reuters er Berlins bestilling av de første 50 000 Shrike-dronene verdt rundt 90 millioner euro.",
+            "Pengene skal gå til produksjon i Manassas i Virginia og i Tyskland, og til programvareplattformen Auterion Fabric. Toppsjef Lorenz Meier sier at allierte styrker vil ha droner fra mange produsenter – og Auterion vil være programvaren som binder dem sammen."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/"
+            }
+          ]
+        },
+        {
+          "title": "Helsing får sin første amerikanske militærkontrakt for HX-2",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/07/helsing-hx-2-strike-drone-factory-west-virginia-front.jpg",
+          "imageCredit": "Helsing, via DroneXL",
+          "imageAlt": "Helsing HX-2-angrepsdrone foran fabrikken i West Virginia",
+          "paras": [
+            "Det tyske forsvarsselskapet Helsing har bekreftet sin første produksjonskontrakt med det amerikanske forsvaret for angrepsdronen HX-2. Avtalen ble inngått 9. desember med et kontor for spesialoperasjoner i Pentagon, og de første dronene skal brukes av amerikanske spesialstyrker under øvelsen Sonic Spear ved Camp Shelby i Mississippi.",
+            "Verken Helsing eller Pentagon har oppgitt verdien av kontrakten eller hvor mange droner det gjelder. HX-2 veier rundt 12 kilo, har opptil 100 km rekkevidde og en toppfart på rundt 220 km/t. Helsing bygger dronene blant annet ved en ny fabrikk i Martinsburg i West Virginia, som ifølge DroneXL nå lager 115 droner i uka. Selskapets eget anslag om at dronen treffer i rundt 80 prosent av tilfellene i forstyrrede miljøer, er ikke uavhengig bekreftet."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/10/helsing-first-us-military-hx-2-drone-contract/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Colombias president: Dronen bommet på helikopteret mitt – to sivile drept",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombian-air-force-uh-60l-black-hawk-flares.webp",
+          "imageCredit": "Andrés Ramírez / Wikimedia Commons, via DroneXL",
+          "imageAlt": "Arkivbilde fra 2011 av et UH-60L Black Hawk-helikopter fra det colombianske flyvåpenet",
+          "paras": [
+            "En drone med sprengstoff styrtet onsdag 9. desember inn i et syverksted i bydelen El Bosque i Pasto i Colombia. To sivile ble drept. President Abelardo de la Espriella sier at dronen var sendt mot helikopteret hans, men bommet, og han har beordret 300 militærpolitifolk til byen.",
+            "Forsvarsminister Jorge Mora har ifølge Infobae antydet at målet heller kan ha vært stedet der presidenten skulle tas imot. Etterforskerne har nevnt mulige bakmenn, men ingenting er bekreftet. Samme dag drepte et annet droneangrep minst tre personer i El Tarra. Ifølge Reuters har det vært rundt 500 droneangrep i Colombia siden starten av 2024, med 35 drepte soldater og 475 skadde."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/10/colombia-drone-attack-president-helicopter-pasto-two-dead/"
+            }
+          ]
+        },
+        {
+          "title": "Skydio advarer: R10 kan miste strømmen i lufta",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/R10-Image-02-w.jpg",
+          "imageCredit": "Skydio, via DroneXL",
+          "imageAlt": "Skydio R10-drone (arkivbilde)",
+          "paras": [
+            "Skydio har publisert et sikkerhetsvarsel for R10-dronen. En motordriver på strømkortet kan svikte. Som regel skjer det på bakken når dronen slås på, men i sjeldne tilfeller kan dronen miste strømmen under flyging og styrte.",
+            "Operatører bes slutte å bruke R10-droner som ikke vil starte, eller som har mistet strømmen. Programvareversjon 47.70.30 kom 9. desember og endrer hvordan motordriverne håndteres ved oppstart og avslåing. Skydio sier flyegenskapene ikke påvirkes, men har ikke oppgitt hvor mange droner som er berørt."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/10/skydio-r10-power-loss-motor-driver-software-fix/"
+            }
+          ]
+        },
+        {
+          "title": "Group14 og Amprius skal bygge amerikansk forsyningskjede for dronebatterier",
+          "paras": [
+            "Group14 Technologies og Amprius Technologies har inngått en flerårig leveranseavtale. Amprius skal bruke Group14s amerikanskproduserte silisium-karbon-anodemateriale, SCC55, i SiCore-cellene sine, som brukes i droner.",
+            "Målet er batterier som oppfyller amerikanske krav til opprinnelse i forsvarsleveranser, slik at droneprodusenter slipper å være avhengige av kinesiske celler. Volum og pris er ikke oppgitt. Amprius fikk i september tildelt opptil 75 millioner dollar for å øke produksjonen av dronebatterier i USA."
+          ],
+          "links": [
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/09/domestic-drone-battery-supply-chain-group14-amprius/"
+            }
+          ]
+        },
+        {
+          "title": "BAE og L3Harris kappes om 70 mm-raketter som jakter droner på egen hånd",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bae-apkws-dual-mode-counter-uas-rocket.webp",
+          "imageCredit": "BAE Systems, via DroneXL",
+          "imageAlt": "Illustrasjon av BAEs APKWS-rakett med to søkere",
+          "paras": [
+            "BAE Systems har fått en ny bestilling fra Eglin-basen på 200 prototyper av en APKWS-rakett med to søkere: Den styres av laser ved utskyting, før en infrarød søker i nesen tar over. Kontrakten har et tak på 145 millioner dollar, og testing mot mål i lufta starter i 2027.",
+            "Poenget er pris: En APKWS-rakett koster rundt 35 000 dollar, mot 500 000 til over én million for en vanlig luft-til-luft-missil, og en F-15E kan bære opptil 42 av dem. Samtidig har L3Harris skutt en rakett med radiosøker fra en bakkebasert VAMPIRE-utskyter i Arizona sammen med den amerikanske marinen."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/09/bae-apkws-dual-mode-l3harris-rf-seeker-70mm-counter-drone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Generalstaben bekrefter: Tre verksteder ødelagt ved dronefabrikken i Taganrog",
+          "image": "https://assets.kyivindependent.com/content/images/2026/06/GettyImages-2276167283_20260603-162824.jpg",
+          "imageCredit": "Genya Savilov / AFP via Getty Images, via The Kyiv Independent",
+          "imageAlt": "Illustrasjonsbilde: Ukrainsk langtrekkende drone skytes opp",
+          "paras": [
+            "Ukrainas generalstab har bekreftet et angrep på verksteder ved Atlant-Aero-fabrikken i Taganrog i Russland 9. desember. Ifølge generalstaben ble tre verksteder ødelagt og ett skadet, og angrepet startet en brann. Atlant-Aero lager angreps- og rekognoseringsdronene Molnija og deler til Orion-droner, ifølge generalstaben og SBU.",
+            "Guvernøren i Rostov-regionen melder om 9 drepte og 78 skadde i byen, og regionen har erklært 11. desember som sørgedag. Guvernøren sa ikke om selve fabrikken ble skadet, og The Kyiv Independent har ikke kunnet bekrefte skadene. Fabrikken ble også truffet av Neptun-missiler i april."
+          ],
+          "links": [
+            {
+              "name": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/"
+            }
+          ]
+        },
+        {
+          "title": "Droneangrep mot industrisone i Nevinnomyssk",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/10/evgenymaloletka_574464531_18532493341033594_8797245031203662871_n.jpg",
+          "imageCredit": "Evgeniy Maloletka, via Militarnyi",
+          "imageAlt": "Arkivbilde av ukrainske langtrekkende AN-196 Ljutyj-droner",
+          "paras": [
+            "Natt til 10. desember ble industrisonen i Nevinnomyssk i Stavropol-regionen angrepet av droner. Dronetrusselen varte i nesten seks timer, og guvernøren meldte om nedfall av dronerester i industrisonen.",
+            "Det sannsynlige målet er kjemifabrikken Nevinnomyssk Azot, som lager ammoniakk, ammoniumnitrat og andre komponenter til sprengstoff. Ukrainske droner har angrepet området før, og 26. november ble det nærliggende varmekraftverket som forsyner fabrikken truffet."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/drones-strike-industrial-zone-nevinnomyssk/"
+            }
+          ]
+        },
+        {
+          "title": "UNWAVE viser angrepsdronene PIKE og SWIFT – med Starlink og 350 km rekkevidde",
+          "image": "https://storage.united24media.com/og/9/16/1f73af50791635b55e32513e2e050169.png",
+          "imageCredit": "UNWAVE, via UNITED24 Media",
+          "imageAlt": "PIKE-dronen fra UNWAVE",
+          "paras": [
+            "Det ukrainske selskapet UNWAVE har lansert to nye angrepsdroner, utviklet sammen med Sky Composite Engineering. PIKE kommuniserer via Starlink, har dag- og varmekamera, flytid på opptil to timer, 170 km rekkevidde og tre kilo nyttelast.",
+            "SWIFT (på ukrainsk Stryzj) har forbrenningsmotor, toppfart på 160 km/t, 350 km rekkevidde og 15 kilo nyttelast. Et komplett SWIFT-system består av ti droner, en bakkekontrollstasjon og en utskytingsrampe. Selskapet har også rekognoseringsdronen STEPPE WIND-R med 2 timer og 40 minutter flytid, og planlegger en versjon for flyfoto og muligens en for peiling av radiosignaler."
+          ],
+          "links": [
+            {
+              "name": "UNITED24 Media",
+              "url": "https://united24media.com/defense-tech/meet-pike-and-stryzh-ukraines-new-strike-drones-with-satellite-connectivity-and-extended-range-25123"
+            }
+          ]
+        },
+        {
+          "title": "Over 2000 bakkeroboter får venn-eller-fiende-identifisering",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/DELTA_TechUnity_UA_DroneID-1.jpg",
+          "imageCredit": "TechUnity, via Militarnyi",
+          "imageAlt": "Illustrasjon av UA DroneID integrert i kontrollprogramvaren AetherLink GS",
+          "paras": [
+            "TechUnity har lagt inn venn-eller-fiende-identifisering fra UA DroneID i kontrollprogramvaren AetherLink GS for ubemannede bakkekjøretøy. Posisjonen til robotene vises dermed på det digitale kartet i slagmarksystemet DELTA, noe som skal redusere faren for å skyte på egne styrker.",
+            "Funksjonen er tilgjengelig på over 2000 bakkeroboter, men er ifølge TechUnity fortsatt i innføringsfasen. Programvaren jobber sammen med selskapets innebygde datamaskin JARVIS, som brukes av over 25 produsenter, og kan oppdage innkommende droner – også FPV – i kamerabildet fra roboten, inkludert med varmekamera."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/techunity-control-station-with-the-delta/"
+            }
+          ]
+        },
+        {
+          "title": "Russland vil ha Terra Drone ut av Ukraina i bytte mot fengslet journalist",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Hokkajdo-Simbun-3-1-1.jpg",
+          "imageCredit": "Skjermbilde fra TASS-video, via Militarnyi",
+          "imageAlt": "Japansk journalist pågrepet i Russland",
+          "paras": [
+            "Ifølge japanske Shueisha Online, som viser til diplomatiske kilder, knytter Moskva løslatelsen av den japanske journalisten Yuki Imai fra Hokkaido Shimbun til at japanske Terra Drone avslutter prosjektet sitt i Ukraina. Imai ble pågrepet av FSB i Juzjno-Sakhalinsk 13. oktober.",
+            "Terra Drone investerte i mars i den ukrainske avskjæringsdroneprodusenten Amazing Drones. Resultatet, Terra A1, har vært i bruk siden april, og Terra A2 siden mai. Russlands utenriksdepartement har kalt investeringen en åpent fiendtlig handling."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/end-of-terra-drone-for-journalist-release/"
+            },
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/10/russia-terra-drone-ukraine-exit-japanese-journalist-yuki-imai/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for denne gang. Neste utgave kommer i morgen tidlig."
+}

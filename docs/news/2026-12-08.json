@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-08",
+  "title": "Norge betaler for antidrone-raketter til Ukraina – og britisk kampfly skjøt ned drone på vei mot hangarskip",
+  "intro": "Dagens utgave handler om norskfinansierte APKWS-sett til Ukraina, en kameradrone som krasjet bak en dansk alpinist, en RAF-jager som stoppet en drone ved HMS Prince of Wales, en KI som flyr en hobbydrone uten kart – og ukrainske F-16-piloter som jakter Shahed-droner med 30-dollars granater.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Norge finansierer 4250 nye antidrone-sett til Ukraina",
+          "image": "https://cuashub.com/wp-content/uploads/2026/12/apkws-rockets_900x600.jpg",
+          "imageCredit": "CUAS Hub",
+          "imageAlt": "APKWS-raketter",
+          "paras": [
+            "USA har lagt inntil 4250 APKWS-sett (Advanced Precision Kill Weapon System) til en tidligere annonsert våpenpakke til Ukraina. Settene gjør vanlige, ustyrte 70-millimeters raketter om til laserstyrte presisjonsvåpen, og de har blitt et populært og relativt billig verktøy mot droner.",
+            "Den norske vinklingen er at hele pakken, verdt 2,68 milliarder dollar, finansieres av Norge. Totalverdien endres ikke av tillegget. Ifølge CUAS Hub skal det amerikanske utenriksdepartementet ha varslet Kongressen."
+          ],
+          "links": [
+            {
+              "name": "CUAS Hub",
+              "url": "https://cuashub.com/en/content/us-adds-4250-apkws-kits-to-arms-package-for-ukraine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Kameradrone krasjet rett bak dansk alpinist i verdenscupen",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/beaver-creek-birds-of-prey-world-cup-course.webp",
+          "imageCredit": "Davepark, CC BY-SA 3.0, via DroneXL",
+          "imageAlt": "Birds of Prey-løypa i Beaver Creek (arkivbilde fra 2011)",
+          "paras": [
+            "Under storslalåm-rennet i verdenscupen i Beaver Creek i Colorado søndag falt en kameradrone ned og knuste i løypa bare noen meter bak danske Christian Borgnaes, omtrent ett minutt ut i hans første omgang.",
+            "Borgnaes ble ikke skadet og kjørte videre, men endte utenfor topp 30 og fikk ikke gå andre omgang, som Marco Odermatt vant. Mandag morgen var verken operatøren, dronen eller årsaken kjent. Hendelsen minner om da en kameradrone styrtet rett bak Marcel Hirscher i 2015."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/07/beaver-creek-world-cup-camera-drone-crash-borgnaes/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "RAF-jager skjøt ned drone på vei mot HMS Prince of Wales",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hms-prince-of-wales-red-sea-transit-carrier-strike-group.webp",
+          "imageCredit": "UK Ministry of Defence, OGL v1.0, via DroneXL",
+          "imageAlt": "HMS Prince of Wales i Rødehavet",
+          "paras": [
+            "En ny dokumentar på Channel 4 avslører at et britisk Typhoon-fly skjøt ned en lavtflygende drone som var på vei mot hangarskipet HMS Prince of Wales i Rødehavet under fjorårets deployering. Dronen kom fra den Houthi-kontrollerte kysten av Jemen og fløy i rundt 185 km/t i omtrent 300 meters høyde.",
+            "Flyet var sendt fra RAF Akrotiri på Kypros, og pilotene klassifiserte målet som fiendtlig. Det britiske forsvarsdepartementet understreker at det ikke var et angrep på hangarskipet, og at dronen ble ødelagt på god avstand. Nøyaktig dato holdes hemmelig."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/07/raf-typhoon-drone-hms-prince-of-wales-red-sea/"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/unidentified-drone-british-aircraft-carrier-hms-prince-of-wales/"
+            }
+          ]
+        },
+        {
+          "title": "Quantum Systems får NATO-rammeavtale for Twister",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/03/dron-Twister-3-1-1.jpg",
+          "imageCredit": "Quantum Systems, via Militarnyi",
+          "imageAlt": "Twister-drone fra Quantum Systems",
+          "paras": [
+            "Tyske Quantum Systems har fått en flerårig rammeavtale med NATOs innkjøpsbyrå NSPA om leveranser av rekognoseringsdronen Twister. Avtalen gjør at NATO-land og andre godkjente NSPA-kunder kan kjøpe Twister med vedlikehold og støtte gjennom én felles kontrakt.",
+            "Twister er laget for kortholds rekognosering og overvåking og bruker selskapets KI-baserte MOSAIC UXS-programvare til planlegging og styring. Flere NATO-land bruker allerede dronen. Verdi og antall er ikke oppgitt."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/quantum-systems-nato-twister-drone-purchase/"
+            }
+          ]
+        },
+        {
+          "title": "Estisk-amerikanske Sky Spy henter 6,7 millioner dollar",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/spy-sky.jpeg?fit=617%2C324&ssl=1",
+          "imageCredit": "Sky Spy, via sUAS News",
+          "imageAlt": "Sky Spy",
+          "paras": [
+            "Sky Spy, et amerikansk-estisk selskap grunnlagt i 2024, har hentet 6,7 millioner dollar i en såkornrunde der Hensoldt er strategisk investor. Produktet SkyAgent 001 er en passiv sensor for signaletterretning som monteres på små droner.",
+            "Ifølge selskapet har systemet fløyet over 150 kampoppdrag i Ukraina, og de første kundeordrene er på plass. Sky Spy hevder sensorene er fem til ti ganger billigere enn alternativene, og vil nå skalere produksjonen og bygge team i EU og USA."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/sky-spy-raises-6-7m-to-scale-signal-intelligence-systems-after-150-successful-combat-missions-in-ukraine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Houthi-drone traff kjent skyskraper i Riyadh",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/faisaliah-tower-riyadh.webp",
+          "imageCredit": "الشيخ هيثم الدخين, CC BY-SA 4.0, via DroneXL",
+          "imageAlt": "Al Faisaliah Tower i Riyadh",
+          "paras": [
+            "En drone fra Houthi-bevegelsen traff Al Faisaliah Tower i Riyadh søndag, dagen etter at gruppen hadde utpekt bygget som mål og bedt folk forlate det. Saudiske myndigheter melder ingen skadde, og bare mindre skader på fasaden.",
+            "Houthiene kaller angrepet gjengjeldelse for et angrep i Sanaa. Ifølge DroneXL er det femte gang på en måned at et kontortårn i den saudiske hovedstaden blir truffet."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/07/houthi-drone-riyadh-faisaliah-tower/"
+            }
+          ]
+        },
+        {
+          "title": "FBI: Lokalt politi oppdaget 578 droner siden juli",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-military-police-dronegun-counter-drone-training-bavaria.webp",
+          "imageCredit": "U.S. Army / Sgt. 1st Class Tanisha Karn, via DroneXL",
+          "imageAlt": "Soldat trener med antidronevåpen",
+          "paras": [
+            "FBI har lagt frem de første tallene fra lokalt politis antidronearbeid i USA. Siden juli har politi i 14 delstater gjennomført 73 operasjoner, oppdaget 578 droner og grepet inn mot 32 av dem – omtrent én av 18.",
+            "125 betjenter fra 95 etater har fullført FBIs kurs i å faktisk ta ned droner, og inntil 320 til skal utdannes neste år. Under fotball-VM ble det til sammenligning oppdaget rundt 1700 droner i vertsbyene."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/06/fbi-local-police-578-drones-detected-32-mitigated-since-july/"
+            }
+          ]
+        },
+        {
+          "title": "Droner gjorde australsk øy musefri",
+          "image": "https://dronelife.com/wp-content/uploads/2026/12/DroneBaiting_12_@DBCA-scaled-e1796664250724.jpg",
+          "imageCredit": "DBCA, via DroneLife",
+          "imageAlt": "Drone slipper åte over Browse Island",
+          "paras": [
+            "Browse Island, et 17 hektar stort korallrev rundt 180 kilometer utenfor Kimberley-kysten i Vest-Australia, er nå erklært fri for invaderende husmus. I oktober 2025 slapp en spesialbygd heksakopter rundt 700 kilo åte, ti kilo per tur.",
+            "Kontroller i april, oktober og november i år fant ingen mus. Ifølge DroneLife er det verdens første forsøk på å utrydde en museart fra en øy med droner. Neste prosjekt er rotter på Adele Island."
+          ],
+          "links": [
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/07/w-a-island-declared-mouse-free-with-help-from-drones/"
+            }
+          ]
+        },
+        {
+          "title": "Russisk firma selger flyfoto tatt av duer med hjerneimplantater",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/neiry-pigeon-biodrone-glove.webp",
+          "imageCredit": "Neiry, via DroneXL",
+          "imageAlt": "Due med implantat fra Neiry",
+          "paras": [
+            "Det Moskva-baserte nevroteknologiselskapet Neiry tar nå betalt for flyfoto tatt av duer med hjerneimplantater. Prisen starter på 300 000 rubler per kvadratkilometer, og selskapet hevder fuglene kan fly der droner er forbudt og ikke trenger luftromstillatelse.",
+            "Forskere er skeptiske, og det finnes ingen fagfellevurderte resultater. En nevroforsker sa til CNN at han tviler på at man egentlig trenger duer til dette."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/07/neiry-pigeon-biodrone-aerial-photography-service/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Claude fløy en Tello til 1000 kroner – uten kart og uten sensorer",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ryze-tello-ai-pilot-oleksandr-gorpynich.webp",
+          "imageCredit": "Oleksandr Gorpynich, via DroneXL",
+          "imageAlt": "Ryze Tello styrt av KI",
+          "paras": [
+            "Den ukrainske utvikleren Oleksandr Gorpynich lot KI-modellen Claude fly en Ryze Tello til rundt 100 dollar fra en gang og inn i stua for å finne et bilde på veggen – uten plantegning og uten hender på stikkene. Dronen har bare ett frontkamera og en høydesensor under.",
+            "Claude ser kamerabildet og kaller verktøy, mens dybdemodellen Depth Anything V2 på en Mac fungerer som sikkerhetsvakt og stopper enhver bevegelse som ville brakt dronen nærmere enn 35 cm et hinder. Hvert steg tar rundt ni sekunder, og begge flyvningene tok under to minutter uten kollisjon.",
+            "Til sammenligning trengte Anthropics egen test i sommer et kart, og dronen fløy likevel i veggen. Gorpynich vil nå prøve raskere modeller og maskinvare om bord, med søk og redning som mål."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/07/claude-ryze-tello-drone-finds-hidden-picture-no-map/"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652190"
+            }
+          ]
+        },
+        {
+          "title": "DJI skal visstnok øke prisene igjen 19. desember – nå også på droner",
+          "paras": [
+            "Ansatte i DJI-butikker i Kina sier at prisene øker 19. desember, og at denne runden også omfatter droner som Avata og Neo. Det blir i så fall DJIs andre prisøkning i år, etter økningen 18. november.",
+            "DJI har ikke bekreftet noe, og det er ikke oppgitt hvor store økningene blir."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/07/dji-second-price-increase-december-19-drones-avata-neo-osmo-action/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "F-16-piloter skyter ned Shahed-droner med 30-dollars granater",
+          "image": "https://dev.ua/storage/images/83/30/52/23/derived/47480ba5fedd9f9a7164ca570356def3.webp",
+          "imageCredit": "Air & Space Forces Magazine, via dev.ua",
+          "imageAlt": "Ukrainsk F-16",
+          "paras": [
+            "Med henvisning til The Atlantic skriver dev.ua at ukrainske F-16-piloter skyter ned russiske angrepsdroner med flyets 20 mm Vulcan-kanon i stedet for dyre missiler. De bruker gamle M56-granater til rundt 30 dollar stykket, ofte om natten og fra dobbelt så lang avstand som amerikanske standarder anbefaler.",
+            "Én avdeling alene har skutt ned over 2500 Shahed-droner og over 600 kryssermissiler, og det beste esset har over 300 nedskytinger. Den største begrensningen er mangel på fly og ammunisjon."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/ukrainski-piloty-vytyskaiut-maksymum-z-f-16-dlia-zbyttia-droniv-1796647474"
+            }
+          ]
+        },
+        {
+          "title": "Fem ganger så mange poeng for å ta ned jetdrevne Shahed",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/medium_e-points-for-jet-shaheds-site-en-jpg-5a41636069-750x450.webp",
+          "imageCredit": "Ministry of Defence of Ukraine, via Unmanned Airspace",
+          "imageAlt": "Grafikk om e-poeng for jetdroner",
+          "paras": [
+            "Ukrainas forsvarsdepartement gir nå enheter fem ganger så mange kamppoeng for bekreftede treff på de jetdrevne Geran-4 og Geran-5 med kortholds luftvern, sammenlignet med en vanlig stempelmotor-Shahed. Avskjæringsdroner og autonome tårn nevnes som aktuelle virkemidler.",
+            "Poengene kan løses inn i Brave1 Market mot nye droner og utstyr."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ukraine-to-award-combat-points-for-destroying-russian-jet-powered-drones/"
+            }
+          ]
+        },
+        {
+          "title": "Russlands Molnija-familie: seks versjoner – og kinesisk elektronikk",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Modyfikatsiyi-seriyi-rosijskyh-BpLA-Molnyya-e1796644922491.jpg",
+          "imageCredit": "DIU, via Militarnyi",
+          "imageAlt": "Oversikt over Molnija-droner",
+          "paras": [
+            "Ukrainsk militær etterretning har publisert detaljer om seks versjoner av den russiske Molnija-dronen: Molnija-1 og -2 for angrep, en rekognoseringsversjon, avskjæreren Molnija-PVO, Molnija-13 med fire elektriske motorer og Molnija-DVS med bensinmotor.",
+            "DVS-versjonen har 3,55 meter vingespenn, maks avgangsvekt på 29 kilo, kan bære opptil 16 kilo og bruker en kinesisk DLE60 totaktsmotor – samme type som i tidlige Gerbera-droner. Hovedprodusenten Atlant-Aero i Taganrog bruker utstyr fra sju kinesiske og én amerikansk produsent, og elektronikken er i stor grad standardisert og kinesisk. Etterretningen har navngitt 20 selskaper og 80 nøkkelpersoner i produksjonen."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/russia-6-versions-molniya-drones-molniya-dvs-details-diu/"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/russias-molniya-drone-family-expands-but-its-production-still-relies-on-foreign-technology-hur-reveals-25000"
+            }
+          ]
+        },
+        {
+          "title": "Stellarion viser angrepsdronen Dominor med 500 km rekkevidde",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/st_dominor_release4-scaled-1-1024x572.jpg",
+          "imageCredit": "Stellarion, via Militarnyi",
+          "imageAlt": "Dominor-dronen",
+          "paras": [
+            "Ukrainske Stellarion har vist frem Dominor, en flyvingedrone for angrep mot mål på operativ dybde. Den har inntil 500 km rekkevidde, opptil fire timers flytid, 130 km/t marsjfart og kan bære opptil 10 kilo.",
+            "Operatøren styrer dronen inn mot målet via et fremovervendt kamera, enten dagkamera eller dag- og termisk kamera. Dronen er i siste fase av testing før sertifisering."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/stellarion-dominor-strike-drone-range-500km/"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/dominor-1796649983"
+            }
+          ]
+        },
+        {
+          "title": "TAF Industries lanserer retningsbestemt EW-system",
+          "image": "https://dev.ua/storage/images/27/25/24/60/derived/d8538fdefde9ee547c94519ffa3fa96a.webp",
+          "imageCredit": "TAF Industries, via dev.ua",
+          "imageAlt": "Quasar D fra TAF Industries",
+          "paras": [
+            "Dronemakeren TAF Industries går inn i elektronisk krigføring med Quasar D. I stedet for en «boble» rundt en posisjon konsentrerer systemet jammingen i en sektor for å beskytte innflygingen mot stillingen.",
+            "Systemet er basert på programvaredefinert radio og kan oppdateres mot nye trusler, kan fjernstyres over internett og kan motta trusseldata fra etterretningssystemene Iceberg og SkyMap. Det kan bestilles via Brave1 Market."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/taf-industries-reb-1796653556"
+            }
+          ]
+        },
+        {
+          "title": "Droner tok ut sjeldent russisk Zjitel-system verdt 10 millioner dollar",
+          "image": "https://en.defence-ua.com/media/illustration/articles/3f66b16e69748715.jpg",
+          "imageCredit": "Skjermbilde fra video, via Defense Express",
+          "imageAlt": "Russisk R-330Zh Zjitel",
+          "paras": [
+            "Droneoperatører fra grensevaktens Strix-enhet har ødelagt et russisk R-330Zh Zjitel-system for elektronisk krigføring, som kan forstyrre satellittnavigasjon og dronekontroll. Systemet anslås å koste rundt 10 millioner dollar, og de fleste tidligere tapene av slike systemer har skyldtes artilleri.",
+            "Samtidig melder 82. luftangrepsbrigade at deres avskjæringsdroner tok ned to russiske Ayaks V300 rekognoseringsdroner, til tross for at produsenten reklamerer med motstand mot elektronisk krigføring og 7,5 timers flytid."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/ukrainian_drone_operators_destroy_rare_russian_r_330zh_zhitel_electronic_warfare_system_video-20674.html"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/82nd-air-assault-brigade-shoots-down-two-russian-ayaks-v300-reconnaissance-uavs-despite-ew-resistance/"
+            }
+          ]
+        },
+        {
+          "title": "Bakkerobot slepte amerikansk haubits i stilling for første gang",
+          "image": "https://en.defence-ua.com/media/illustration/articles/2a96b141eac6983e.jpg",
+          "imageCredit": "Skjermbilde fra video, via Defense Express",
+          "imageAlt": "Bakkerobot sleper M119-haubits",
+          "paras": [
+            "3. angrepsbrigade har for første gang brukt en fjernstyrt bakkerobot til å slepe en amerikansk M119-haubits på 105 mm frem til skyteposisjon. Ruten var under konstant trussel fra russiske FPV-droner, og soldatene bygde selv en egen slepeinnretning til roboten."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/ukraines_3rd_assault_brigade_uses_ground_robot_to_tow_american_m119_howitzer_video-20651.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig."
+}

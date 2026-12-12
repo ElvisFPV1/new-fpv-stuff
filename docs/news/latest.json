@@ -1,0 +1,1986 @@
+{
+"updated": "2026-12-12T22:51:12Z",
+"sources": [
+{
+"name": "Dronemagasinet",
+"ok": true,
+"n": 10
+},
+{
+"name": "Droneavisa",
+"ok": true,
+"n": 10
+},
+{
+"name": "CUAS Hub",
+"ok": true,
+"n": 19
+},
+{
+"name": "Unmanned Airspace",
+"ok": true,
+"n": 10
+},
+{
+"name": "Defense Advancement",
+"ok": false,
+"n": 0
+},
+{
+"name": "UAS Weekly",
+"ok": false,
+"n": 0
+},
+{
+"name": "Defense News",
+"ok": true,
+"n": 10
+},
+{
+"name": "DroneDJ",
+"ok": true,
+"n": 25
+},
+{
+"name": "DroneXL",
+"ok": true,
+"n": 30
+},
+{
+"name": "The Drone Girl",
+"ok": false,
+"n": 0
+},
+{
+"name": "Droneblog",
+"ok": true,
+"n": 10
+},
+{
+"name": "DroneLife",
+"ok": true,
+"n": 10
+},
+{
+"name": "sUAS News",
+"ok": true,
+"n": 10
+},
+{
+"name": "Commercial UAV News",
+"ok": true,
+"n": 21
+},
+{
+"name": "Unmanned Systems Technology",
+"ok": false,
+"n": 0
+},
+{
+"name": "UAS Vision",
+"ok": true,
+"n": 10
+},
+{
+"name": "The War Zone",
+"ok": true,
+"n": 41
+},
+{
+"name": "Breaking Defense",
+"ok": true,
+"n": 15
+},
+{
+"name": "Oscar Liang",
+"ok": true,
+"n": 10
+},
+{
+"name": "Dronethusiast",
+"ok": true,
+"n": 10
+},
+{
+"name": "First Quadcopter",
+"ok": true,
+"n": 1
+},
+{
+"name": "Airbuzz",
+"ok": true,
+"n": 10
+},
+{
+"name": "Half Chrome",
+"ok": true,
+"n": 10
+},
+{
+"name": "DroneDeploy",
+"ok": false,
+"n": 0
+},
+{
+"name": "DJI Enterprise",
+"ok": true,
+"n": 10
+},
+{
+"name": "Skydio",
+"ok": false,
+"n": 0
+},
+{
+"name": "Pix4D",
+"ok": false,
+"n": 0
+},
+{
+"name": "DIY Drones",
+"ok": true,
+"n": 10
+},
+{
+"name": "Militarnyi",
+"ok": true,
+"n": 16
+},
+{
+"name": "Defense Express",
+"ok": true,
+"n": 30
+},
+{
+"name": "The Defender",
+"ok": true,
+"n": 6
+},
+{
+"name": "AIN Defense Tech",
+"ok": false,
+"n": 0
+},
+{
+"name": "dev.ua",
+"ok": true,
+"n": 30
+},
+{
+"name": "United24 Media",
+"ok": true,
+"n": 22
+},
+{
+"name": "Digital State UA",
+"ok": true,
+"n": 26
+}
+],
+"items": [
+{
+"t": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
+"u": "https://dronexl.co/2026/12/12/pakistan-drone-bill-section-188a-prison-unauthorized-flights/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797093720
+},
+{
+"t": "Skyports Drone Services Hires Drone Hub Operators in Singapore",
+"u": "https://dronexl.co/2026/12/12/skyports-drone-services-hires-drone-hub-operators-in-singapore/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797092700
+},
+{
+"t": "SFPD Ended a Chase and Let a Skydio Drone Track a Car Reported Stolen",
+"u": "https://dronexl.co/2026/12/12/sfpd-drone-pursuit-stolen-car-alpr-skydio-video/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797087660
+},
+{
+"t": "Russia wants to shut down Terra Drone's activities in Ukraine. Why are a Japanese journalist and a tobacco company detained here?",
+"u": "https://dev.ua/en/news/terra-drone-shantazh-rusni-1797084345",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797085800
+},
+{
+"t": "Syracuse Airport Police Charge Pilot Accused of 50+ Drone Flights",
+"u": "https://dronexl.co/2026/12/12/syracuse-airport-drone-pilot-charged-50-flights/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797085440
+},
+{
+"t": "Secret Service Says It Can Bring Down G20 Drones as Miami Ban Grows",
+"u": "https://dronexl.co/2026/12/12/secret-service-g20-drone-detection-mitigation-miami-tfr-changes/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797083820
+},
+{
+"t": "Iran Claims Its EW Landed 3 US Red Dragon Drones Built to Beat Jamming",
+"u": "https://dronexl.co/2026/12/12/irgc-claims-ew-landed-three-us-red-dragon-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797082740
+},
+{
+"t": "Bukele Video Shows Drones Tracking and Striking Gang Suspects in Haiti",
+"u": "https://dronexl.co/2026/12/12/bukele-haiti-drone-strike-video-carrefour-gangs/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797080580
+},
+{
+"t": "Russia Deploys AI-Powered Drones Against Kyiv, Potentially Raising Risk to Civilians",
+"u": "https://united24media.com/defense-tech/russia-deploys-ai-powered-drones-against-kyiv-potentially-raising-risk-to-civilians-25172",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797077628
+},
+{
+"t": "51 Drones Hits 400K Subscribers, Gives Away Antigravity A1 Bundle",
+"u": "https://dronexl.co/2026/12/12/51-drones-400000-subscribers-antigravity-a1-infinity-bundle-giveaway/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797076920
+},
+{
+"t": "Pentagon's $100M Drone Fleet Contest Goes to Anduril, Palantir, SpaceX",
+"u": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797075240
+},
+{
+"t": "SAFE Perimeter joins JIATF-401 C-UAS marketplace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/safe-perimeter-joins-jiatf-401-c-uas-marketplace/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797073959
+},
+{
+"t": "DJI Pocket 4P Firmware Switches D-Log Automatically Between Cameras",
+"u": "https://dronexl.co/2026/12/12/dji-pocket-4p-firmware-d-log-switch-cameras-jake-sloan/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797073860
+},
+{
+"t": "Geran-5 K5-K: Ready-Made Missile Components Manufactured in China",
+"u": "https://militarnyi.com/en/news/geran-5-k5-k-ready-made-components-manufactured-in-china/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797071002
+},
+{
+"t": "In Veliky Novgorod, Drones Attacked OKB-Planeta Plant—Manufacturer of Components for Iskander Missiles",
+"u": "https://militarnyi.com/en/news/veliky-novgorod-drone-attack-okb-planeta-plant/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797067194
+},
+{
+"t": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
+"u": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1797020040
+},
+{
+"t": "Ukraine's Vartovyi Simulator Now Trains Crews to Shoot Down Geran-4, Geran-5, and Banderol",
+"u": "https://united24media.com/defense-tech/ukraines-vartovyi-simulator-now-trains-crews-to-shoot-down-geran-4-geran-5-and-banderol-25163",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797019984
+},
+{
+"t": "Russia Plans to Double Jet Drone Launches to 200 Per Day — Defense Intelligence of Ukraine",
+"u": "https://militarnyi.com/en/news/russia-double-jet-drone-200-per-day-diu/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797019739
+},
+{
+"t": "Arrow Air Asks the Public to Design Its 485-Pound Open-Source Ag Drone",
+"u": "https://dronexl.co/2026/12/11/arrow-air-caribou-pt2-open-source-heavy-lift-hexacopter/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797019020
+},
+{
+"t": "Russia Starts Building Underground Facilities in Alabuga to Boost Production of Geran-5s",
+"u": "https://militarnyi.com/en/news/russia-underground-facilities-alabuga-boost-production-geran-5s/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797018957
+},
+{
+"t": "Claire Morgan commented on Patrick Meier's blog post Using Cargo Drones for Peer-to-Peer Medical Deliveries",
+"u": "https://diydrones.com/profiles/blogs/using-cargo-drones-for-peer-to-peer-medical-deliveries?commentId=7447824%3AComment%3A2250702",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797018678
+},
+{
+"t": "Saildrone Is Hiring a Network Engineer in Alameda, California",
+"u": "https://dronexl.co/2026/12/11/saildrone-is-hiring-a-network-engineer-in-alameda-california/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797016680
+},
+{
+"t": "Russians Kill 25 People in Drone Attacks on Two Buses in Zaporizhzhia",
+"u": "https://militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797012754
+},
+{
+"t": "Ukraine's Klyn Drone Swarm Gets Through Russian Jamming on First Combat Mission",
+"u": "https://united24media.com/defense-tech/ukraines-klyn-drone-swarm-gets-through-russian-jamming-on-first-combat-mission-25158",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797009393
+},
+{
+"t": "The US is failing to capitalize on Ukraine’s battlefield experience",
+"u": "https://cuashub.com/en/content/the-us-is-failing-to-capitalize-on-ukraines-battlefield-experience/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1797006108
+},
+{
+"t": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+"u": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+"s": "Defense News",
+"c": "Resten av verden",
+"ts": 1797003432
+},
+{
+"t": "Portland Votes 10-0 for Drone Hub Freeze; Next Rules Could Ban Them",
+"u": "https://dronexl.co/2026/12/11/portland-council-passes-120-day-drone-delivery-hub-moratorium/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797002760
+},
+{
+"t": "50 km Range and Starlink Connectivity: Reactive Drone Unveils Kazhan Mini S Drone",
+"u": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797000922
+},
+{
+"t": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
+"u": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797000311
+},
+{
+"t": "Will BVLOS-Ready Cities Have a Competitive Advantage?",
+"u": "https://www.commercialuavnews.com/bvlos-ready-cities-competitive-advantage",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796999524
+},
+{
+"t": "DJI Agriculture Launches T120 and Moves Into Irrigation in China",
+"u": "https://dronexl.co/2026/12/11/dji-agriculture-t120-supply-station-sv-smart-irrigation-china/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796998980
+},
+{
+"t": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
+"u": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796997099
+},
+{
+"t": "Anduril Wins UK Apache Drone Wingman Deal in a UK-Only Tender",
+"u": "https://dronexl.co/2026/12/11/anduril-uk-27m-project-nyx-apache-loyal-wingman/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796996400
+},
+{
+"t": "The Case for Hardware-Agnostic Drone Operations",
+"u": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796995838
+},
+{
+"t": "Senate Bill Would Extend Fixed-Site Drone Rule Into Class E Airspace",
+"u": "https://dronexl.co/2026/12/11/safe-sites-act-s-5874-recreational-drone-fixed-sites-class-e-airspace/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796995320
+},
+{
+"t": "AUVSI Asks House To Hand Counter-Drone Powers To Ports And Pipelines",
+"u": "https://dronexl.co/2026/12/11/auvsi-feddersen-house-testimony-counter-drone-authority-critical-infrastructure/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796994780
+},
+{
+"t": "NORAD Pick Can't Say Who Redacted Port Shuaiba Wounded Count",
+"u": "https://dronexl.co/2026/12/11/frank-norad-northcom-hearing-port-shuaiba-drone-report/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796994240
+},
+{
+"t": "New competition launched to find soldier-portable C-UAS for US Army",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/new-competition-launched-to-find-soldier-portable-c-uas-for-us-army/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796992430
+},
+{
+"t": "Airvolute selected for the NATO DIANA 2027 Accelerator Programme",
+"u": "https://www.suasnews.com/2026/12/airvolute-selected-for-the-nato-diana-2027-accelerator-programme/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796991096
+},
+{
+"t": "Gangs sentenced for smuggling contraband into UK prisons by drone",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/gangs-sentenced-for-smuggling-contraband-into-uk-prisons-by-drone/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796990955
+},
+{
+"t": "Sovereign Hunter trials innovative UK autonomous tech",
+"u": "https://www.suasnews.com/2026/12/sovereign-hunter-trials-innovative-uk-autonomous-tech/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796990566
+},
+{
+"t": "Triton Amphibious UGV Tested for Crossing Rivers Through Thin Ice",
+"u": "https://militarnyi.com/en/news/triton-test-for-crossing-rivers-through-ice/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796990390
+},
+{
+"t": "US Army seeks non-kinetic C-UAS capabilities to protect vehicles",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-seeks-non-kinetic-c-uas-capabilities-to-protect-vehicles/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796988284
+},
+{
+"t": "Met: London Prison Drone Gangs Sold Drops for Up to £3,000",
+"u": "https://dronexl.co/2026/12/11/met-police-prison-drone-gangs-95-arrests-19-million-contraband/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796986800
+},
+{
+"t": "Dynateq to build modular, scalable C-UAS following European tests",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/dynateq-to-build-modular-scalable-c-uas-following-european-tests/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796986528
+},
+{
+"t": "Nordic Unmanned med ny dronekontrakt i EU for 86 millioner",
+"u": "https://www.dronemag.no/nordic-unmanned-med-ny-dronekontrakt-i-eu-for-86-millioner/",
+"s": "Dronemagasinet",
+"c": "Norden",
+"ts": 1796984738
+},
+{
+"t": "Australia proposes new rules for flying drones with observers",
+"u": "https://www.unmannedairspace.info/uncategorized/australia-proposes-new-rules-for-flying-drones-with-observers/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796981565
+},
+{
+"t": "Drones Attack Acron Chemical Plant in Russian Veliky Novgorod and Ust-Luga Port",
+"u": "https://militarnyi.com/en/news/drones-attack-acron-chemical-plant-russia/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796974654
+},
+{
+"t": "Australia – Proposed indexation of the commercial drone registration levy – (CD 2621SS)",
+"u": "https://www.suasnews.com/2026/12/australia-proposed-indexation-of-the-commercial-drone-registration-levy-cd-2621ss/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796974423
+},
+{
+"t": "Russia wants to build underground \"doomsday data centers\" in Arctic coal mines after Ukrainian drone strikes",
+"u": "https://dev.ua/en/news/russia-wants-to-build-underground-doomsday-data-centers-in-arctic-coal-mines-after-ukrainian-drone-strikes",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796973060
+},
+{
+"t": "Auterion raises $150 million to expand its military drone software",
+"u": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796973023
+},
+{
+"t": "Anduril to Build Helicopter Drones for British Army",
+"u": "https://www.uasvision.com/2026/12/11/anduril-to-build-helicopter-drones-for-british-army/",
+"s": "UAS Vision",
+"c": "Europa",
+"ts": 1796971657
+},
+{
+"t": "Who is Hiring Drone Operators in the US: December 2026",
+"u": "https://www.uasvision.com/2026/12/11/who-is-hiring-drone-operators-in-the-us-december-2026/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796971219
+},
+{
+"t": "Patria and General Cherry Demo AI Drone Swarm",
+"u": "https://www.uasvision.com/2026/12/11/patria-and-general-cherry-demo-ai-drone-swarm/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796970613
+},
+{
+"t": "uAvionix Announces pingModule ADS-B Receiver – Built for High-Volume Drone OEMs",
+"u": "https://www.uasvision.com/2026/12/11/uavionix-announces-pingmodule-ads-b-receiver-built-for-high-volume-drone-oems/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796970033
+},
+{
+"t": "NMITE opens expressions of interest for pioneering Radio Frequency Engineering MSc as new Professor appointed to lead programme",
+"u": "https://www.suasnews.com/2026/12/nmite-opens-expressions-of-interest-for-pioneering-radio-frequency-engineering-msc-as-new-professor-appointed-to-lead-programme/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796969830
+},
+{
+"t": "Gloster Javelin – the 15-Ton Monster Too Dangerous to Slow Down",
+"u": "https://www.uasvision.com/2026/12/11/gloster-javelin-the-15-ton-monster-too-dangerous-to-slow-down/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796968831
+},
+{
+"t": "‘Shazam for Drones’ Startup Monava Selected for NATO 2027 DIANA Cohort",
+"u": "https://www.suasnews.com/2026/12/shazam-for-drones-startup-monava-selected-for-nato-2027-diana-cohort/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796968332
+},
+{
+"t": "Texas A&M University and Near Earth AutonomyPartner on Autonomous Firefighting Helicopters",
+"u": "https://www.suasnews.com/2026/12/texas-am-university-and-near-earth-autonomypartner-on-autonomous-firefighting-helicopters/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796966913
+},
+{
+"t": "FPV Shopping List – Best FPV Drones, Parts & Gear",
+"u": "https://oscarliang.com/fpv-shopping-list/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796947231
+},
+{
+"t": "DroneXL Opens a Free Drone Pilot Directory, Certificate Required",
+"u": "https://dronexl.co/2026/12/10/dronexl-drone-service-providers-directory-launch/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796946180
+},
+{
+"t": "DronePort appoints Thomas Van Lokeren as CEO",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/droneport-appoints-thomas-van-lokeren-as-ceo/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796942476
+},
+{
+"t": "Frantic Chase For Source Of Drones Over Langley AFB Detailed In New Documents",
+"u": "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796940972
+},
+{
+"t": "ParaZero receives fifth DefendAir order from Israeli defence company",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-fifth-defendair-order-from-israeli-defence-company/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796938134
+},
+{
+"t": "Thermal Drone Pilot Who Tracks Deer Finds Missing German Shepherd",
+"u": "https://dronexl.co/2026/12/10/thermal-drone-finds-missing-german-shepherd-west-virginia/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796935320
+},
+{
+"t": "CBP Says Its Border Drone Ban Is A 'Control Box' To Learn Who Flies",
+"u": "https://dronexl.co/2026/12/10/cbp-says-border-drone-ban-control-box-learn-who-flies/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796932980
+},
+{
+"t": "Airbus pushes drone-killer role for Tiger helo after French success in Middle East",
+"u": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/",
+"s": "Breaking Defense",
+"c": "Europa",
+"ts": 1796932026
+},
+{
+"t": "Drone Firm Says Unlicensed Sprayers Pushed It Off New York Farms",
+"u": "https://dronexl.co/2026/12/10/new-york-drone-firm-backs-away-farm-spraying-unlicensed-operators/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796930340
+},
+{
+"t": "UK selects Anduril for Apache drone wingman project",
+"u": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
+"s": "Breaking Defense",
+"c": "Europa",
+"ts": 1796928254
+},
+{
+"t": "China Unveils High-Speed Unmanned Helicopter UX2",
+"u": "https://militarnyi.com/en/news/china-high-speed-unmanned-helicopter-ux2/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796927809
+},
+{
+"t": "Wing's Atlanta Year One: 16 Sites, 300K Homes, No Delivery Count",
+"u": "https://dronexl.co/2026/12/10/wing-atlanta-one-year-16-sites-300k-homes-1-7m-miles/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796924520
+},
+{
+"t": "The Race for Faster Autonomous Drones: Czech Researchers Target 350 km/h",
+"u": "https://dronelife.com/2026/12/10/high-speed-autonomous-drones-czech-research/",
+"s": "DroneLife",
+"c": "Europa",
+"ts": 1796921530
+},
+{
+"t": "U.S. Unmanned Fighter Jets FQ-42 and FQ-44 Covered Over 3,100 km Without Escort or Refueling",
+"u": "https://militarnyi.com/en/news/us-unmanned-fighter-jets-fq-42-fq-44-3100-km-without-escort-refueling/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796921208
+},
+{
+"t": "Bipartisan Senate Bill Would Expand Airspace Access for Recreational Drone and Model Aircraft Flyers",
+"u": "https://dronelife.com/2026/12/10/safe-sites-act-recreational-drone-airspace/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796920260
+},
+{
+"t": "Greece Develops MAR-01 Underwater Drone for Mine Hunting and Submarine Detection",
+"u": "https://militarnyi.com/en/news/greece-develops-mar-01-underwater-drone/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796918055
+},
+{
+"t": "What We Learned From Commercial UAV News Webinars in 2026",
+"u": "https://www.commercialuavnews.com/what-we-learned-from-commercial-uav-news-webinars-in-2026",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796917439
+},
+{
+"t": "Carr: More Covered List Additions Coming, but No Specifics",
+"u": "https://dronexl.co/2026/12/10/fcc-carr-covered-list-additions-2027-drones-robotics/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796916780
+},
+{
+"t": "General Cherry and U.S.-based DataShapesAI to Develop AI-Powered Counter-Drone Technologies",
+"u": "https://militarnyi.com/en/news/general-cherry-and-datashapesai-cooperation/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796916564
+},
+{
+"t": "Helsing Wins First US Military HX-2 Deal For Special Ops Exercise",
+"u": "https://dronexl.co/2026/12/10/helsing-first-us-military-hx-2-drone-contract/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796916060
+},
+{
+"t": "Ukraine’s Defense Forces Receive Ukrainian-German Furia Interceptors for Countering Shahed and Gerbera Drones",
+"u": "https://militarnyi.com/en/news/ukraine-receives-furia-interceptors/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796913361
+},
+{
+"t": "AeroNous wins NIS 37 million Israeli Ministry of Defense counter-drone order",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-wins-nis-37-million-israeli-ministry-of-defense-counter-drone-order/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796911799
+},
+{
+"t": "UK – UAS Advisory Committee",
+"u": "https://www.suasnews.com/2026/12/uk-uas-advisory-committee/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796910876
+},
+{
+"t": "Meet PIKE and SWIFT—Ukraine’s New Strike Drones With Satellite Connectivity and Extended Range",
+"u": "https://united24media.com/defense-tech/meet-pike-and-stryzh-ukraines-new-strike-drones-with-satellite-connectivity-and-extended-range-25123",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796910763
+},
+{
+"t": "Project COURAGEOUS² invites C-UAS suppliers to Seville port-protection trials",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/project-courageous%c2%b2-invites-c-uas-suppliers-to-seville-port-protection-trials/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796909880
+},
+{
+"t": "Auterion Raises $150M As 100,000 Drones Ship With Its Software",
+"u": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796909040
+},
+{
+"t": "Skydio Says R10 Drone Can Lose Power in Flight, in Rare Cases",
+"u": "https://dronexl.co/2026/12/10/skydio-r10-power-loss-motor-driver-software-fix/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796908440
+},
+{
+"t": "Range of 170 and 350 km: Ukrainian Company UNWAVE Unveils Pike and Strizh Attack Drones",
+"u": "https://militarnyi.com/en/news/range-170-350-km-unwave-unveils-pike-and-strizh-attack-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796907410
+},
+{
+"t": "EDA completes military drone trials for integration into European civil airspace",
+"u": "https://www.unmannedairspace.info/civilmilitary-integration/eda-completes-military-drone-trials-for-integration-into-european-civil-airspace/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796907264
+},
+{
+"t": "Colombia's President Says Drone Targeted His Helicopter, Killing 2",
+"u": "https://dronexl.co/2026/12/10/colombia-drone-attack-president-helicopter-pasto-two-dead/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796907240
+},
+{
+"t": "Reno Police Flew a Skydio Drone Over a Gathering, Flight Logs Show",
+"u": "https://dronexl.co/2026/12/10/reno-police-skydio-drone-gathering-flight-logs-protest-policy/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796906640
+},
+{
+"t": "When a Routine Drone Flight Becomes an Airspace Violation",
+"u": "https://www.suasnews.com/2026/12/when-a-routine-drone-flight-becomes-anairspace-violation/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796905858
+},
+{
+"t": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+"u": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
+"s": "Defense News",
+"c": "Europa",
+"ts": 1796905653
+},
+{
+"t": "The Structural Battery Company selected for NATO accelerator programme",
+"u": "https://www.suasnews.com/2026/12/the-structural-battery-company-selected-for-nato-accelerator-programme/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796905103
+},
+{
+"t": "Portland Would Stop Taking Drone Hub Filings for 120 Days",
+"u": "https://dronexl.co/2026/12/10/portland-120-day-drone-delivery-facility-moratorium-ordinance/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796904720
+},
+{
+"t": "“First successful head-on interception of a Geran-5 drone by AI-powered Perennial C-UAS interceptor”",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/first-successful-head-on-interception-of-a-geran-5-drone-by-ai-powered-perennial-c-uas-interceptor/",
+"s": "Unmanned Airspace",
+"c": "Krigen i Ukraina",
+"ts": 1796904489
+},
+{
+"t": "UAV Navigation-Grupo Oesía Advances Radar Low-Observability and Resilient Navigation Capabilities for Stealth Missions with Unmanned Vehicles",
+"u": "https://www.suasnews.com/2026/12/uav-navigation-grupo-oesia-advances-radar-low-observability-and-resilient-navigation-capabilities-for-stealth-missions-with-unmanned-vehicles/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796904470
+},
+{
+"t": "SESAR project explores dynamic altitude layers to increase drone airspace capacity",
+"u": "https://www.unmannedairspace.info/uncategorized/sesar-project-explores-dynamic-altitude-layers-to-increase-drone-airspace-capacity/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796904272
+},
+{
+"t": "Assisted Visual Line of Sight (AVLOS) – Proposal to permit use of an observer under certain conditions – (CD 2625US)",
+"u": "https://www.suasnews.com/2026/12/assisted-visual-line-of-sight-avlos-proposal-to-permit-use-of-an-observer-under-certain-conditions-cd-2625us/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796904180
+},
+{
+"t": "DAEDALUS Kicks Off: Unifly Helps Unlock Dynamic Altitude Layers for Drones",
+"u": "https://www.suasnews.com/2026/12/daedalus-kicks-off-unifly-helps-unlock-dynamic-altitude-layers-for-drones/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796903827
+},
+{
+"t": "Russia Hints Terra Drone's Ukraine Exit Could Free Jailed Reporter",
+"u": "https://dronexl.co/2026/12/10/russia-terra-drone-ukraine-exit-japanese-journalist-yuki-imai/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1796903640
+},
+{
+"t": "Flytrex Joins Toast Partner Ecosystem",
+"u": "https://www.suasnews.com/2026/12/flytrex-joins-toast-partner-ecosystem/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796903523
+},
+{
+"t": "Russia Seeks Closure of Japan’s Terra Drone Project in Ukraine in Exchange for Journalist’s Release",
+"u": "https://militarnyi.com/en/news/end-of-terra-drone-for-journalist-release/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796902744
+},
+{
+"t": "Why making C-UAS systems work together on the move is proving difficult",
+"u": "https://cuashub.com/en/content/why-making-c-uas-systems-work-together-on-the-move-is-proving-difficult/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796902396
+},
+{
+"t": "UNWAVE expands its product line to include aircraft-type drones. What new products did the company show?",
+"u": "https://dev.ua/en/news/unwave-rozshyriuie-liniiku-produktsii-na-drony-litakovoho-typu-yaki-novynky-pokazala-kompaniia-1796900750",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796901360
+},
+{
+"t": "Oppo Teases a Pocket Camera With a 1-Inch Sensor and Two Lenses",
+"u": "https://dronexl.co/2026/12/10/oppo-pocket-camera-1-inch-dual-lens-17-stops-dji-osmo-pocket/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796901300
+},
+{
+"t": "BAE Systems receives second order for dual-mode APKWS counter-UAS rockets",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/bae-systems-receives-second-order-for-dual-mode-apkws-counter-uas-rockets/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796900163
+},
+{
+"t": "Askalon demonstrates 3D drone tracking using passive acoustic sensors",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/askalon-demonstrates-3d-drone-tracking-using-passive-acoustic-sensors/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796898380
+},
+{
+"t": "Woman Killed in Kamikaze Drone Attack Targeting Colombian President’s Helicopter",
+"u": "https://militarnyi.com/en/news/killed-by-drone-for-colombian-president/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796893720
+},
+{
+"t": "Drones Strike Industrial Zone in Russia’s Nevinnomyssk, Where Explosives Components Are Manufactured",
+"u": "https://militarnyi.com/en/news/drones-strike-industrial-zone-nevinnomyssk/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796890167
+},
+{
+"t": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
+"u": "https://dronedj.com/2026/12/09/archer-insitu-scaneagle-defense-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796888844
+},
+{
+"t": "X-BAT Vertical Takeoff Fighter Drone Nears First Flight",
+"u": "https://www.uasvision.com/2026/12/10/x-bat-vertical-takeoff-fighter-drone-nears-first-flight/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796885148
+},
+{
+"t": "China’s Shahed-Style Drones Ready for Mass Production",
+"u": "https://www.uasvision.com/2026/12/10/chinas-shahed-style-drones-ready-for-mass-production/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1796884824
+},
+{
+"t": "Lockheed Martin Continues Testing in IFPC 2nd Interceptor Program",
+"u": "https://www.uasvision.com/2026/12/10/lockheed-martin-continues-testing-in-ifpc-2nd-interceptor-program/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796884237
+},
+{
+"t": "SORA 2.0 er ute fra nyttår – rundt 200 norske tillatelser bygger på den",
+"u": "https://droneavisa.no/sora-2-0-fjernes-nye-pdra-2027/",
+"s": "Droneavisa",
+"c": "Norge",
+"ts": 1796884200
+},
+{
+"t": "Shell Tests Autonomous Offshore Drones to Speed Post-Hurricane Restarts in the Gulf of Mexico",
+"u": "https://www.uasvision.com/2026/12/10/shell-tests-autonomous-offshore-drones-to-speed-post-hurricane-restarts-in-the-gulf-of-mexico/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796883345
+},
+{
+"t": "DJI Price Going Up Soon in December – Will Goggles 3 and O4 Air Units Get More Expensive?",
+"u": "https://oscarliang.com/dji-price-going-up-2026/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796864462
+},
+{
+"t": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
+"u": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796849935
+},
+{
+"t": "US Air Force needs multiple large combat drone designs for different missions, general says",
+"u": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
+"s": "Defense News",
+"c": "Resten av verden",
+"ts": 1796848016
+},
+{
+"t": "Helvetis publishes a starting price for the Jabali fixed-wing VTOL drone: from USD 80,000 ready to fly",
+"u": "https://www.suasnews.com/2026/12/helvetis-publishes-a-starting-price-for-the-jabali-fixed-wing-vtol-drone-from-usd-80000-ready-to-fly/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796842844
+},
+{
+"t": "Russian Geran-4 Kamikaze Drone Found in Northern Moldova",
+"u": "https://militarnyi.com/en/news/russian-geran-4-kamikaze-drone-found-in-moldova/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796842759
+},
+{
+"t": "GOLDBECK SOLAR secures UK approval for autonomous maintenance drones",
+"u": "https://www.suasnews.com/2026/12/goldbeck-solar-secures-uk-approval-for-autonomous-maintenance-drones/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796842586
+},
+{
+"t": "Mercury Receives Large Orders to Produce Next-Generation GPS Guidance Modules for U.S. Army Precision Munitions",
+"u": "https://www.suasnews.com/2026/12/mercury-receives-large-orders-to-produce-next-generation-gps-guidance-modules-for-u-s-army-precision-munitions/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796842143
+},
+{
+"t": "uAvionix Launches pingModule, Its Smallest and Lightest ADS-B Receiver Ever, Built for High-Volume Drone OEMs",
+"u": "https://www.suasnews.com/2026/12/uavionix-launches-pingmodule-its-smallest-and-lightest-ads-b-receiver-ever-built-for-high-volume-drone-oems/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796841914
+},
+{
+"t": "Analog of Molniya-2: General Cherry Launches Khmarynka Strike UAV",
+"u": "https://militarnyi.com/en/news/analog-of-molniya-2-general-cherry-launches-khmarynka-strike-uav/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796839096
+},
+{
+"t": "Germany Revives Army Air Defense Force To Counter Drone Threat",
+"u": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+"s": "The War Zone",
+"c": "Europa",
+"ts": 1796836106
+},
+{
+"t": "Lighthouse Avionics adds VICTOR V3 passive detection system to the JIATF-201 C-UAS Marketplace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/lighthouse-avionics-adds-victor-v3-passive-detection-system-to-us-c-uas-marketplace/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796835762
+},
+{
+"t": "China’s NORINCO Presents Anti-Drone Robotic Dog Armed With Shotgun",
+"u": "https://militarnyi.com/en/news/china-s-norinco-presents-anti-drone-robotic-dog-armed-with-shotgun/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796835747
+},
+{
+"t": "GOLDBECK SOLAR Secures UK Approval for Drone-in-a-Box Solar Inspections",
+"u": "https://dronelife.com/2026/12/09/goldbeck-solar-secures-uk-approval-for-drone-in-a-box-solar-inspections/",
+"s": "DroneLife",
+"c": "Europa",
+"ts": 1796835472
+},
+{
+"t": "ePropelled Launches UK-Built ESCs and Motor Controller",
+"u": "https://dronelife.com/2026/12/09/epropelled-launches-uk-built-escs-and-motor-controller/",
+"s": "DroneLife",
+"c": "Europa",
+"ts": 1796834988
+},
+{
+"t": "GEREON Unmanned Ground Vehicles Tested in Ukraine to Enter Service With Polish Army",
+"u": "https://militarnyi.com/en/news/gereon-unmanned-ground-vehicles-tested-in-ukraine-to-enter-service-with-polish-army/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796834859
+},
+{
+"t": "Japan Launches Prototype Heavy Support USV",
+"u": "https://militarnyi.com/en/news/japan-launches-prototype-heavy-support-usv/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796833017
+},
+{
+"t": "Denmark deploys ORIGIN BLAZE interceptors on mobile counter-drone vehicles",
+"u": "https://cuashub.com/en/content/denmark-deploys-origin-blaze-interceptors-on-mobile-counter-drone-vehicles/",
+"s": "CUAS Hub",
+"c": "Norden",
+"ts": 1796832455
+},
+{
+"t": "DJI Is Building a Second HQ Tower Four Years After Sky City",
+"u": "https://dronexl.co/2026/12/09/dji-is-building-a-second-hq-tower-four-years-after-sky-city/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796831520
+},
+{
+"t": "USNORTHCOM shifts C-UAS testing toward urban threats ahead of LA 2028",
+"u": "https://cuashub.com/en/content/usnorthcom-shifts-c-uas-testing-toward-urban-threats-ahead-of-la-2028/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796830871
+},
+{
+"t": "uAvionix launches 2-gram ADS-B receiver for high-volume drone manufacturers",
+"u": "https://www.unmannedairspace.info/uncategorized/uavionix-launches-2-gram-ads-b-receiver-for-high-volume-drone-manufacturers/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796830081
+},
+{
+"t": "Building a Domestic Drone Battery Supply Chain: Group14 and Amprius Sign Multi-Year Deal",
+"u": "https://dronelife.com/2026/12/09/domestic-drone-battery-supply-chain-group14-amprius/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796829916
+},
+{
+"t": "How Dual-Use Companies Approach Domestic Drone Production",
+"u": "https://www.commercialuavnews.com/how-dual-use-companies-approach-domestic-drone-production",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796827234
+},
+{
+"t": "Ukraine plans to overtake Russia in the production of FPV drones and increase the number of long-range UAVs several times in 2027 — Khmara",
+"u": "https://dev.ua/en/news/narostyty-vyrobnytstvo-droniv-1796824656",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796825520
+},
+{
+"t": "EagleNXT appoints Steve Mathias interim Chief Operating Officer",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/eaglenxt-appoints-steve-mathias-interim-chief-operating-officer/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796824127
+},
+{
+"t": "China Pitches Strike Drones Built Like Cars, Up to 100,000 a Year",
+"u": "https://dronexl.co/2026/12/09/china-cs-200-cs-500-drones-100000-a-year-gj-12-zhuhai/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796823240
+},
+{
+"t": "Vertical Aerospace secures joint UK-EU certification basis for Valo eVTOL",
+"u": "https://www.unmannedairspace.info/urban-air-mobility/vertical-aerospace-secures-joint-uk-eu-certification-basis-for-valo-evtol/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796822435
+},
+{
+"t": "Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary",
+"u": "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1796822400
+},
+{
+"t": "BAE and L3Harris Race to Make 70mm Drone Killers Fire-and-Forget",
+"u": "https://dronexl.co/2026/12/09/bae-apkws-dual-mode-l3harris-rf-seeker-70mm-counter-drone/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796822220
+},
+{
+"t": "Ukraine Plans to Outpace Russia in FPV Drone Production and Deliveries in 2027 and Increase Long-Range UAV Production",
+"u": "https://militarnyi.com/en/news/ukraine-plans-to-outpace-russia-in-fpv-drone-production-and-deliveries-in-2027-and-increase-long-range-uav-production/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796821191
+},
+{
+"t": "Airbus Tiger helicopter used in operational counter-drone missions in the Middle East",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/airbus-tiger-helicopter-used-in-operational-counter-drone-missions-in-the-middle-east/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796820384
+},
+{
+"t": "Elbit Sells Protest-Hit UK Drone Engine Plant; Buyer Vows Israel Exit",
+"u": "https://dronexl.co/2026/12/09/elbit-sells-uav-engines-shenstone-breal-group/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796820180
+},
+{
+"t": "Zhuhai Air Show reflects China’s increasing capabilities in mobile, anti-swarm C-UAS",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/zhuhai-air-show-reflects-chinas-increasing-capabilities-in-mobile-anti-swarm-c-uas/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796819761
+},
+{
+"t": "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles",
+"u": "https://www.suasnews.com/2026/12/denmark-fields-blaze-autonomous-interceptor-on-mobile-counter-drone-vehicles/",
+"s": "sUAS News",
+"c": "Norden",
+"ts": 1796819727
+},
+{
+"t": "Pixels on Target, Not resolution: Sizing a Thermal Payload for small UAVs",
+"u": "https://www.suasnews.com/2026/12/pixels-on-target-not-resolution-sizing-a-thermal-payload-for-small-uavs/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796819483
+},
+{
+"t": "Advanced Navigation opens UK PNT centre and targets European tech to speed up counter-drone and armour navigation",
+"u": "https://www.suasnews.com/2026/12/advanced-navigation-opens-uk-pnt-centre-and-targets-european-tech-to-speed-up-counter-drone-and-armour-navigation/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796819125
+},
+{
+"t": "Bryan, Texas Approves 911 Drones That Can't Patrol or Use Force",
+"u": "https://dronexl.co/2026/12/09/bryan-texas-skydio-911-drones-axon-irvine-porch-pirates/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796818920
+},
+{
+"t": "Denmark deploys ORIGIN’s BLAZE interceptor on mobile counter-drone vehicles",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/denmark-deploys-origins-blaze-interceptor-on-mobile-counter-drone-vehicles/",
+"s": "Unmanned Airspace",
+"c": "Norden",
+"ts": 1796818658
+},
+{
+"t": "ARX ​​Robotics will deliver the first batch of GEREON ground robotic systems to the Polish Armed Forces",
+"u": "https://dev.ua/en/news/arx-robotics-postavyt-polshchi-drony-1796816835",
+"s": "dev.ua",
+"c": "Europa",
+"ts": 1796817120
+},
+{
+"t": "San Mateo County Tables $44M Axon Drone Deal Over Who Sees the Data",
+"u": "https://dronexl.co/2026/12/09/san-mateo-county-tables-axon-skydio-drone-first-responder-deal/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796816220
+},
+{
+"t": "AeroVironment Books $1.2B in a Quarter as Red Cat Faces Investor Suit",
+"u": "https://dronexl.co/2026/12/09/aerovironment-q2-fiscal-2027-record-backlog-red-cat-sued/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796815080
+},
+{
+"t": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
+"u": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
+"s": "Breaking Defense",
+"c": "Norden",
+"ts": 1796814000
+},
+{
+"t": "Russian-linked group threatens Estonian drone manufacturer Threod Systems after failed attack — intelligence agencies call it IPSO",
+"u": "https://dev.ua/en/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796811660
+},
+{
+"t": "Ukrainian IT expert launches Drone Radar — a map of aerial targets over Ukraine. Ballistics are shown only after confirmation from multiple sources",
+"u": "https://dev.ua/en/news/droneradar-1796802467",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796810100
+},
+{
+"t": "Drone ground control station right in the browser: Ukrainian developer launches Mini GCS web application",
+"u": "https://dev.ua/en/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796805720
+},
+{
+"t": "Fra testarena til innkjøp – slik vurderer Forsvaret droner for dual-use",
+"u": "https://www.dronemag.no/fra-testarena-til-innkjop-slik-vurderer-forsvaret-droner-for-dual-use/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1796803222
+},
+{
+"t": "Heimevernssjefer vil korte veien fra idé til operativ bruk",
+"u": "https://www.dronemag.no/heimevernssjefer-vil-korte-veien-fra-ide-til-operativ-bruk/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1796802650
+},
+{
+"t": "Red Cat Holdings (NASDAQ: RCAT) Faces Utah Federal Class Action Following 32% Stock Plunge",
+"u": "https://www.suasnews.com/2026/12/red-cat-holdings-nasdaq-rcat-faces-utah-federal-class-action-following-32-stock-plunge/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796800654
+},
+{
+"t": "K-State Salina’s partnership with the Kansas Highway Patrol protects crowds at Kansas State Fair",
+"u": "https://www.suasnews.com/2026/12/k-state-salinas-partnership-with-the-kansas-highway-patrol-protects-crowds-at-kansas-state-fair/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796799715
+},
+{
+"t": "Event 38 Delivers E455 VTOL UAS to U.S. Coast Guard Research and Development Center",
+"u": "https://www.suasnews.com/2026/12/event-38-delivers-e455-vtol-uas-to-u-s-coast-guard-research-and-development-center/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796799286
+},
+{
+"t": "Leidos to Boost Pentagon’s GPS-Denied Navigation by Mapping Earth’s Magnetic Field",
+"u": "https://www.uasvision.com/2026/12/09/leidos-to-boost-pentagons-gps-denied-navigation-by-mapping-earths-magnetic-field/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796798753
+},
+{
+"t": "Insitu Gets $80M ScanEagle Upgrades Contract for Middle East",
+"u": "https://www.uasvision.com/2026/12/09/insitu-gets-80m-scaneagle-upgrades-contract-for-middle-east/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796798443
+},
+{
+"t": "Quantum Systems Awarded NATO Framework Contract for Twister UAS",
+"u": "https://www.uasvision.com/2026/12/09/quantum-systems-awarded-nato-framework-contract-for-twister-uas/",
+"s": "UAS Vision",
+"c": "Europa",
+"ts": 1796797806
+},
+{
+"t": "DJI Neo 3: dette vet vi før lansering",
+"u": "https://droneavisa.no/dji-neo-3/",
+"s": "Droneavisa",
+"c": "Norge",
+"ts": 1796797800
+},
+{
+"t": "Ukraine’s Battery Breakthrough Could Keep Drones Flying in Freezing Cold",
+"u": "https://www.uasvision.com/2026/12/09/ukraines-battery-breakthrough-could-keep-drones-flying-in-freezing-cold/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1796796937
+},
+{
+"t": "BNDES Visits Eve Air Mobility and Attends eVTOL Flight Demonstration",
+"u": "https://www.suasnews.com/2026/12/bndes-visits-eve-air-mobility-and-attends-evtol-flight-demonstration/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796796289
+},
+{
+"t": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
+"u": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796775023
+},
+{
+"t": "The Best 5-inch FPV Drones and Parts",
+"u": "https://oscarliang.com/best-5-inch-fpv-drone-parts/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796774408
+},
+{
+"t": "China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare",
+"u": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare",
+"s": "The War Zone",
+"c": "Krigen i Ukraina",
+"ts": 1796766548
+},
+{
+"t": "Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part",
+"u": "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796765409
+},
+{
+"t": "Massive Fire Breaks Out at Oil Depot in Russia’s Krasnodar Krai Following Drone Strike",
+"u": "https://militarnyi.com/en/news/massive-fire-oil-depot-russia-krasnodar-krai-drone-strike/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796762815
+},
+{
+"t": "More Drones, Fewer Tanks: Denmark Shifting Its Rearmament Priorities Based on Lessons from War in Ukraine",
+"u": "https://militarnyi.com/en/news/more-drones-fewer-tanks-denmark-rearmament-priorities-lessons-ukraine/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1796762155
+},
+{
+"t": "Supplied Drones to Militants in Donbas: Two Men Charged in Germany",
+"u": "https://militarnyi.com/en/news/supplied-drones-militants-donbas-two-men-charged-germany/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1796761312
+},
+{
+"t": "DJI Mini 3 Combo Is $609 Again, but Two Batteries Push It Past 250 g",
+"u": "https://dronexl.co/2026/12/08/dji-mini-3-fly-more-combo-609-amazon-battery-plus-250g/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796761200
+},
+{
+"t": "New Federal Drone Rule Puts Foreign Batteries in the Crosshairs",
+"u": "https://dronelife.com/2026/12/08/federal-drone-battery-restrictions/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796760930
+},
+{
+"t": "Federal Drone Parts List Names Motors It Says Carry No Cyber Risk",
+"u": "https://dronexl.co/2026/12/08/fasc-asda-associated-elements-drone-parts-motors-batteries/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796747460
+},
+{
+"t": "USA Preparing for Flight Tests of the X-BAT Unmanned Vertical Takeoff and Landing Fighter Jet",
+"u": "https://militarnyi.com/en/news/usa-flight-tests-x-bat-unmanned-fighter-jet/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796747059
+},
+{
+"t": "Oakland Police Want 13 Skydio 911 Drones Inside a $12.9M Axon Deal",
+"u": "https://dronexl.co/2026/12/08/oakland-police-13-skydio-drones-axon-san-diego-fire-rescue-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796746440
+},
+{
+"t": "Fighting Wildfires Before They Spread: Seneca Launches Autonomous Firefighting Aircraft",
+"u": "https://dronelife.com/2026/12/08/seneca-ax-1-autonomous-firefighting-drones/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796746092
+},
+{
+"t": "Ukraine’s Robotic Army Is Growing Fast—and 203,000 Missions Prove It",
+"u": "https://united24media.com/defense-tech/ukraines-robotic-army-is-growing-fast-and-203000-missions-prove-it-25055",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796745923
+},
+{
+"t": "U.S. Mapping Standards Are Changing: Is Your Drone Data Ready?",
+"u": "https://dronelife.com/2026/12/08/us-mapping-standards-drone-data-nsrs/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796745062
+},
+{
+"t": "Robotic arm as an extension of the body. A participant in Neuralink trials showed how he controls the manipulator with the power of thought",
+"u": "https://dev.ua/en/news/talk-to-the-hand-1796743948",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796744760
+},
+{
+"t": "BVLOS Rule Deadline Passes as Industry Calls for Regulatory Certainty",
+"u": "https://dronelife.com/2026/12/08/bvlos-rule-deadline-part-108-regulatory-review/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796743422
+},
+{
+"t": "British Navy Develops Uncrewed Project MAKO Countermine System in Six Months",
+"u": "https://militarnyi.com/en/news/british-uncrewed-project-mako-countermine/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1796741559
+},
+{
+"t": "Airbus Tests H145 Unmanned Helicopter, Which Will Serve as the Basis for the U145 and MQ-72C Drones",
+"u": "https://militarnyi.com/en/news/airbus-tests-h145-unmanned-helicopter-which-will-serve-as-the-basis-for-the-u145-and-mq-72c-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796740537
+},
+{
+"t": "DJI Lightbridge Chipmaker Kuxin More Than Doubles in Hong Kong Debut",
+"u": "https://dronexl.co/2026/12/08/dji-lightbridge-chipmaker-kuxin-hong-kong-ipo-debut/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796739600
+},
+{
+"t": "ePropelled Expands UAV Electronics Portfolio with New Motor Controllers and 4-in-1 ESC",
+"u": "https://www.suasnews.com/2026/12/epropelled-expands-uav-electronics-portfolio-with-new-motor-controllers-and-4-in-1-esc/",
+"s": "sUAS News",
+"c": "Hobby og FPV",
+"ts": 1796739350
+},
+{
+"t": "How to Plan a Real Estate Drone Flight Before You Arrive on Site",
+"u": "https://www.commercialuavnews.com/how-to-plan-a-real-estate-drone-flight",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796739060
+},
+{
+"t": "Army tests AI targeting system to down drones in CENTCOM",
+"u": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1796737500
+},
+{
+"t": "Shield AI Fires Up X-BAT in Kansas; Untethered Flight Set for 2027",
+"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-first-flight-2027/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796736660
+},
+{
+"t": "British Navy to Test Talon Jet Drone for Operations Alongside F-35B Fighters",
+"u": "https://militarnyi.com/en/news/british-navy-to-test-talon-with-f-35b/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1796735952
+},
+{
+"t": "Quantum Systems and LightWare LiDAR: autonomous flight, anywhere",
+"u": "https://www.suasnews.com/2026/12/quantum-systems-and-lightware-lidar-autonomous-flight-anywhere/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1796734550
+},
+{
+"t": "Legal Notice regarding STARK Equity",
+"u": "https://www.suasnews.com/2026/12/legal-notice-regarding-stark-equity/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796734251
+},
+{
+"t": "DJI Pocket 4P Teleconverter Leaks At Zhuhai With A 30x Zoom Claim",
+"u": "https://dronexl.co/2026/12/08/dji-osmo-pocket-4p-teleconverter-leak-zhuhai-30x-zoom/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796733000
+},
+{
+"t": "First Head-On Interception: AI-Powered UAV from the Merops & Hornet Creators Shoots Down Geran-5",
+"u": "https://militarnyi.com/en/news/first-head-on-interception-of-geran-5/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796732731
+},
+{
+"t": "Shield AI Lights X-BAT's Engine in Kansas; Free Flight Slips to 2027",
+"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-tethered-flight-2027/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796731860
+},
+{
+"t": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones In A Week",
+"u": "https://dronexl.co/2026/12/08/helsing-west-virginia-factory-115-hx-2-strike-drones-first-week/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1796731020
+},
+{
+"t": "Tekne to supply EW and C-UAS systems to help protect Gulf infrastructure",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/tekne-to-supply-ew-and-c-uas-systems-to-help-protect-gulf-infrastructure/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796729831
+},
+{
+"t": "L3Harris Wins Up to $500M Army Deal for Domestic Shield Drone Defense",
+"u": "https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796729820
+},
+{
+"t": "Germany Develops Portable BRAVO Radar for Drone Detection",
+"u": "https://militarnyi.com/en/news/germany-bravo-radar-for-drone-detection/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1796729490
+},
+{
+"t": "Red Cat Sued by Investors Over Military Pipeline Behind Its $150M Goal",
+"u": "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796729160
+},
+{
+"t": "DataShapes AI and General Cherry build on collaborations to develop C-UAS tech",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/datashapes-ai-and-general-cherry-build-on-collaborations-to-develop-c-uas-tech/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796728422
+},
+{
+"t": "PANSA and the Polish Drone Alliance collaborate to support UAS testing and implementation",
+"u": "https://www.unmannedairspace.info/uncategorized/pansa-and-the-polish-drone-alliance-collaborate-to-support-uas-testing-and-implementation/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1796727361
+},
+{
+"t": "Saab teams up with Ukraine’s NOCTIS to counter mass drone attacks",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saab-teams-up-with-ukraines-noctis-to-counter-mass-drone-attacks/",
+"s": "Unmanned Airspace",
+"c": "Krigen i Ukraina",
+"ts": 1796727036
+},
+{
+"t": "AI-powered interceptor drone shoots down Russian Geran-5 jet on oncoming course for the first time",
+"u": "https://dev.ua/en/news/zbyly-heran-5-1796725393",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796726700
+},
+{
+"t": "Ukraine Achieves World First as AI-Powered Drone Takes Down Russia’s Jet-Powered Geran-5",
+"u": "https://united24media.com/defense-tech/ukraine-achieves-world-first-as-ai-powered-drone-takes-down-russias-jet-powered-geran-5-25041",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1796726277
+},
+{
+"t": "Ukraine’s NOCTIS and Saab sign agreement to develop autonomous C-UAS systems",
+"u": "https://cuashub.com/en/content/ukraines-noctis-and-saab-sign-agreement-to-develop-autonomous-c-uas-systems/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1796725606
+},
+{
+"t": "Swedish Saab and Ukrainian NOCTIS integrate ZIRKA interceptor drone into air defense systems",
+"u": "https://dev.ua/en/news/spivpratsia-saab-ta-noctis-1796724679",
+"s": "dev.ua",
+"c": "Norden",
+"ts": 1796725260
+},
+{
+"t": "Ukraine introduces points reward for destroying jet-powered Russian drones",
+"u": "https://cuashub.com/en/content/ukraine-introduces-points-reward-for-destroying-jet-powered-russian-drones/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1796724411
+},
+{
+"t": "US Army selects L3Harris for USD500M C-UAS contract",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-selects-l3harris-for-usd500m-c-uas-contract/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796724127
+},
+{
+"t": "Ukraine’s ZIRKA and Sweden’s Saab to Cooperate on Counter-Drone Systems",
+"u": "https://militarnyi.com/en/news/zirka-and-saab-to-cooperate-on-counter-uas/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1796722791
+},
+{
+"t": "DroneShield extends RfRecon’s capabilities for personnel, vehicle and fixed site applications",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-extends-rfrecons-capabilities-for-personnel-vehicle-and-fixed-site-applications/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796721606
+},
+{
+"t": "U.S. Selects Seven Companies to Develop MQ-9 Reaper Replacement Drone",
+"u": "https://militarnyi.com/en/news/u-s-to-develop-mq-9-reaper-replacement/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796717420
+},
+{
+"t": "XTEND’s new AI device aims to simplify robotic operations",
+"u": "https://dronedj.com/2026/12/07/xtend-xos-command-ai-remote/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1796716193
+},
+{
+"t": "One Platform, Many Robots: Two Canadian Technology Companies Debut a Robotic Utility Vehicle at CES 2027",
+"u": "https://www.suasnews.com/2026/12/one-platform-many-robots-two-canadian-technology-companies-debut-a-robotic-utility-vehicle-at-ces-2027/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796714400
+},
+{
+"t": "FIMI X8T V2027: The Evolution From Entry-Level to Enterprise Drone",
+"u": "https://www.firstquadcopter.com/news/fimi-x8t-v2027/",
+"s": "First Quadcopter",
+"c": "Hobby og FPV",
+"ts": 1796712832
+},
+{
+"t": "France Deports Two Russian ‘tourists’ Over Drone Flight Near Paris Defence HQ",
+"u": "https://www.uasvision.com/2026/12/08/france-deports-two-russian-tourists-over-drone-flight-near-paris-defence-hq/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1796712309
+},
+{
+"t": "Kratos and NCSIST Achieve Successful First Mighty Hornet IV Mission in Taiwan",
+"u": "https://www.uasvision.com/2026/12/08/kratos-and-ncsist-achieve-successful-first-mighty-hornet-iv-mission-in-taiwan/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796712040
+},
+{
+"t": "Autonomous Soaring Flight: from Theory to Reality – DARPA",
+"u": "https://www.uasvision.com/2026/12/08/autonomous-soaring-flight-from-theory-to-reality-darpa/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1796711424
+},
+{
+"t": "HENSOLDT Backs Ukraine-Tested SIGINT Startup Sky Spy",
+"u": "https://www.uasvision.com/2026/12/08/hensoldt-backs-ukraine-tested-sigint-startup-sky-spy/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1796710558
+},
+{
+"t": "CAA Statutory Charges Consultation 2027 – 2028",
+"u": "https://www.suasnews.com/2026/12/caa-statutory-charges-consultation-2027-2028-2/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796707516
+},
+{
+"t": "DroneShield Expands RfRecon for Dismounted, Vehicle and Expeditionary Operations",
+"u": "https://www.suasnews.com/2026/12/droneshield-expands-rfrecon-for-dismounted-vehicle-and-expeditionary-operations/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796707233
+},
+{
+"t": "The Engine Room Comes Home",
+"u": "https://www.suasnews.com/2026/12/the-engine-room-comes-home/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796706533
+},
+{
+"t": "How public aircraft rules govern unmanned aircraft in United States airspace",
+"u": "https://www.suasnews.com/2026/12/how-public-aircraft-rules-govern-unmanned-aircraft-in-united-states-airspace/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1796705402
+},
+{
+"t": "DroneXL Jobs Launches With 4,461 Drone Roles; 1,170 Need a Clearance",
+"u": "https://dronexl.co/2026/12/07/dronexl-jobs-launch-drone-job-board/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796689080
+},
+{
+"t": "X-BAT VTOL “Fighter” Drone Nears First Flight",
+"u": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796678952
+},
+{
+"t": "X-BAT VTOL ‘Fighter’ Drone Achieves Engine Light-Off",
+"u": "https://www.twz.com/air/x-bat-vtol-fighter-drone-achieves-engine-light-off",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796678365
+},
+{
+"t": "Wing, DoorDash to start drone deliveries to 50 new communities in ten US cities",
+"u": "https://www.unmannedairspace.info/uncategorized/wing-doordash-to-start-drone-deliveries-to-50-new-communities-in-ten-us-cities/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796668424
+},
+{
+"t": "Stellarion Unveils Dominor Strike Drone with a Range of Up to 500 km",
+"u": "https://militarnyi.com/en/news/stellarion-dominor-strike-drone-range-500km/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796668054
+},
+{
+"t": "Unidentified Drone Flew Toward British Aircraft Carrier HMS Prince of Wales: It Was Intercepted in the Sky",
+"u": "https://militarnyi.com/en/news/unidentified-drone-british-aircraft-carrier-hms-prince-of-wales/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1796665583
+},
+{
+"t": "As Drone Companies Expand into the U.S., Who Will They Hire? DRONELIFE Exclusive Guest Post.",
+"u": "https://dronelife.com/2026/12/07/drone-industry-hiring-us-expansion/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796664816
+},
+{
+"t": "W.A. Island Declared Mouse Free With Help From Drones",
+"u": "https://dronelife.com/2026/12/07/w-a-island-declared-mouse-free-with-help-from-drones/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1796664570
+},
+{
+"t": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+"u": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+"s": "Defense News",
+"c": "Europa",
+"ts": 1796663972
+},
+{
+"t": "Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles",
+"u": "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1796662911
+},
+{
+"t": "US adds 4,250 APKWS Kits to arms package for Ukraine",
+"u": "https://cuashub.com/en/content/us-adds-4250-apkws-kits-to-arms-package-for-ukraine/",
+"s": "CUAS Hub",
+"c": "Krigen i Ukraina",
+"ts": 1796661190
+},
+{
+"t": "FlytBase supports Shell to self-authorise BVLOS drone flights",
+"u": "https://www.unmannedairspace.info/uncategorized/flytbase-supports-shell-to-self-authorise-bvlos-drone-flights/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796659027
+},
+{
+"t": "US clarifies lawful use of drone detection technologies",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-clarifies-lawful-use-of-drone-detection-technologies/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796654991
+},
+{
+"t": "TAF Industries introduced the Quasar D electronic warfare system to counter drones on the approaches to military positions",
+"u": "https://dev.ua/en/news/taf-industries-reb-1796653556",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796654820
+},
+{
+"t": "Looking Back at Commercial UAV News’ 2026 Reports",
+"u": "https://www.commercialuavnews.com/commercial-uav-news-2026-drone-industry-reports",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1796653482
+},
+{
+"t": "Ukrainian taught AI Claude to fly a $100 drone without sensors and a room map",
+"u": "https://dev.ua/en/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652190",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796653080
+},
+{
+"t": "US Marine Corps seeks new radar for MADIS counter-drone vehicles",
+"u": "https://cuashub.com/en/content/us-marine-corps-seeks-new-radar-for-madis-counter-drone-vehicles/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1796652927
+},
+{
+"t": "Neiry Now Sells Pigeon Aerial Photography as a Way Around Drone Rules",
+"u": "https://dronexl.co/2026/12/07/neiry-pigeon-biodrone-aerial-photography-service/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796652120
+},
+{
+"t": "Houthi Drone Hits Riyadh's Faisaliah Tower a Day After Naming It",
+"u": "https://dronexl.co/2026/12/07/houthi-drone-riyadh-faisaliah-tower/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1796650920
+},
+{
+"t": "ICAO’s advanced air mobility Bangkok summit lays the pathway to a global UTM template",
+"u": "https://www.unmannedairspace.info/news-first/icaos-advanced-air-mobility-bangkok-summit-lays-the-ground-for-a-global-utm-template/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1796650829
+},
+{
+"t": "Ukrainian manufacturer Stellarion has shown off a new Dominor drone. It is capable of hitting targets at a distance of up to 500 km.",
+"u": "https://dev.ua/en/news/dominor-1796649983",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1796650500
+},
+{
+"t": "Russia Already Has Six Versions of the Molniya Drones, Including the Molniya-DVS Version with a Gasoline Engine—Details from the DIU",
+"u": "https://militarnyi.com/en/news/russia-6-versions-molniya-drones-molniya-dvs-details-diu/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1796649451
+}
+],
+"nodate": [
+"https://digitalstate.gov.ua/news/tech/aeromotors-masshtabuye-vlasne-vyrobnytstvo-dvyhuniv-dlia-droniv",
+"https://digitalstate.gov.ua/news/tech/brave1-to-present-ukrainian-drones-and-defense-tech-to-us-investors",
+"https://digitalstate.gov.ua/news/tech/v-ukrayini-zapuskaiut-mission-control-yedynu-tsyfrovu-systemu-upravlinnia-dronamy",
+"https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
+"https://en.defence-ua.com/events/from_royal_parades_in_london_to_drones_in_ukraines_armed_forces_withstanding_russias_invasion-20723.html",
+"https://en.defence-ua.com/industries/airbus_pitches_its_tiger_attack_helicopter_as_a_drone_killer_after_french_tigers_downed_iranian_uavs_in_the_gulf-20718.html",
+"https://en.defence-ua.com/industries/china_imposes_export_controls_on_its_robot_wolves_from_december_29_guarding_possible_stepping_stone_to_combat_humanoids-20712.html",
+"https://en.defence-ua.com/industries/china_plans_to_produce_up_to_100000_jet_powered_shahed_copies_a_year_right_next_to_volvo_and_toyota_car_body_production-20698.html",
+"https://en.defence-ua.com/industries/denmark_will_buy_drones_instead_of_new_tanks_but_without_drone_units_or_operators_its_lessons_from_ukraine_stay_on_paper-20705.html",
+"https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
+"https://en.defence-ua.com/news/bae_systems_new_dual_mode_apkws_rocket_promises_more_effective_drone_interceptions-20703.html",
+"https://en.defence-ua.com/news/did_saudi_arabia_receive_ukrainian_fp_2_strike_drones_to_attack_houthis-20684.html",
+"https://en.defence-ua.com/news/ethiopia_becomes_first_operator_of_chinas_wing_loong_iii_drone_weeks_after_receiving_12_su_35s_fighters_from_russia-20687.html",
+"https://en.defence-ua.com/news/how_could_ukraines_potential_eurofighter_typhoons_be_equipped_with_apkws_rockets_to_fight_russian_shahed_geran_drones-20696.html",
+"https://en.defence-ua.com/news/iran_claims_it_downed_or_captured_11_us_mqm_170_outlaw_drones_in_40_days_target_drones_possibly_repurposed_for_spying-20689.html",
+"https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
+"https://en.defence-ua.com/news/thousands_of_hx_2_drones_have_already_arrived_in_ukraine_while_the_us_is_producing_as_many_as_it_wants_despite_having_no_contract-20710.html",
+"https://en.defence-ua.com/news/two_russian_msta_s_howitzers_eliminated_by_ukrainian_himars_and_fpv_drones_video-20678.html",
+"https://en.defence-ua.com/news/ukraine_strikes_russian_buk_m3_air_defense_system_and_drone_control_infrastructure-20675.html",
+"https://en.defence-ua.com/news/ukraines_3rd_assault_brigade_uses_ground_robot_to_tow_american_m119_howitzer_video-20651.html",
+"https://en.defence-ua.com/news/ukraines_armed_forces_use_klyn_drone_swarm_controlled_by_single_operator_in_combat_for_first_time-20732.html",
+"https://en.defence-ua.com/news/ukraines_forces_strike_russian_rubicon_drone_center_in_occupied_berdiansk_for_third_time-20655.html",
+"https://en.defence-ua.com/news/ukrainian_drone_operators_destroy_rare_russian_r_330zh_zhitel_electronic_warfare_system_video-20674.html",
+"https://en.defence-ua.com/news/ukrainian_fpv_drones_destroy_russian_self_propelled_artillery_system_in_multiple_strikes_video-20690.html",
+"https://en.defence-ua.com/news/ukrainian_naval_drones_hunting_russian_kalibr_submarines_for_britain_sounds_tempting_but_the_uk_only_hired_contractors_to_watch_them-20695.html",
+"https://en.defence-ua.com/weapon_and_tech/americas_1980s_abrams_ttb_tested_an_unmanned_turret_paved_the_way_for_a_140mm_block_iii_but_ended_up_in_museum-20671.html",
+"https://en.defence-ua.com/weapon_and_tech/china_built_new_trimaran_drone_to_ensure_pla_navy_advantage_over_us_navy-20731.html",
+"https://en.defence-ua.com/weapon_and_tech/china_unveils_a_loitering_munition_fired_straight_from_a_tanks_125mm_gun_offered_for_export_with_the_vt_4b-20641.html",
+"https://en.defence-ua.com/weapon_and_tech/germanys_acs_develops_cuon_modular_ugv_whose_wheels_can_be_swapped_for_tracks_in_the_field-20586.html",
+"https://en.defence-ua.com/weapon_and_tech/poland_calls_its_san_counter_drone_system_test_a_success_though_the_apkws_launcher_was_empty_and_one_turret_reportedly_kept_missing-20719.html",
+"https://en.defence-ua.com/weapon_and_tech/rheinmetall_unveils_rv_008_an_fpv_drone_that_doubles_as_smart_mine_with_warhead_that_swivels_to_pierce_600mm_of_armor_from_the_ground-20617.html",
+"https://en.defence-ua.com/weapon_and_tech/ukraine_uses_ai_powered_interceptor_drone_to_shoot_down_jet_powered_geran_5_drone_for_the_first_time_video-20685.html",
+"https://en.defence-ua.com/weapon_and_tech/what_could_be_new_version_of_aim_9x_missile_used_in_ukraine_to_shoot_down_russian_missiles_drones_what_makes_it_special-20596.html",
+"https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
+"https://united24media.com/defense-tech/polish-skyctrl-radars-get-upgrades-based-on-ukraines-experience-tracking-russian-drones-24509",
+"https://united24media.com/defense-tech/russias-mysterious-new-jet-powered-drone-izdeliye-k5-spotted-on-ukraines-frontline-24768",
+"https://united24media.com/defense-tech/two-ukrainian-defense-tech-giants-join-forces-to-build-a-global-leader-in-drone-autonomy-and-onboard-cameras-24871",
+"https://united24media.com/defense-tech/ukraine-takes-robotic-military-logistics-to-the-water-with-its-first-amphibious-ground-robot-triton-24865",
+"https://united24media.com/defense-tech/ukraine-unveils-black-betty-a-cheaper-ai-guided-strike-drone-that-has-already-targeted-russias-buk-m3-24626",
+"https://united24media.com/defense-tech/ukraine-unveils-new-fpv-drone-using-starlink-for-satellite-controlled-operations-24864",
+"https://united24media.com/defense-tech/ukraines-drone-technology-goes-transatlantic-as-taf-industries-signs-deal-with-canadas-draganfly-24664",
+"https://united24media.com/defense-tech/ukraines-farsight-vision-brings-battle-tested-ai-drone-navigation-to-the-netherlands-24644",
+"https://united24media.com/defense-tech/ukraines-german-lynx-kf41-can-turn-its-cannon-into-a-giant-shotgun-against-russian-drones-24777",
+"https://united24media.com/defense-tech/ukraines-heavy-vatag-ground-drone-proves-it-can-tow-12-tons-in-latest-trials-24695",
+"https://united24media.com/defense-tech/ukraines-vatag-ground-robot-can-now-travel-for-up-to-12-hours-without-stopping-24877",
+"https://united24media.com/defense-tech/us-made-puma-drones-were-grounded-by-electronic-warfare-ukraine-has-now-upgraded-them-to-fight-back-24528",
+"https://united24media.com/war-in-ukraine/russia-is-developing-a-new-geran-6-missile-and-its-speed-could-be-a-problem-for-ukraine-24493",
+"https://www.commercialuavnews.com/infrastructure-transport",
+"https://www.commercialuavnews.com/news/infrastructure-transport",
+"https://www.commercialuavnews.com/news/public-safety-emergency-services",
+"https://www.commercialuavnews.com/public-safety-emergency-services",
+"https://www.commercialuavnews.com/subscribe"
+]
+}

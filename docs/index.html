@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eceef1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<title>NEW FPV STUFF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+/* A parts list, not a landing page. Product photos are the only pictures.
+   Light grey page so the stores' white product shots sit on it as plain tiles.
+   One FPV detail: the wordmark and the status line use a pixel face like the
+   Betaflight OSD. Prop orange only marks what is selected. No cards, no pills,
+   no glows. Archivo (narrower width) so long product names fit. */
+:root{color-scheme:light dark;
+--bg:light-dark(#eceef1,#14161a);--ink:light-dark(#121417,#eceef1);--mute:light-dark(#575d66,#9ba2ac);
+--line:light-dark(#cfd4da,#2b2f36);--field:light-dark(#fff,#1d2025);--tile:light-dark(#dfe3e8,#22262c);
+--acc:#ef4f12;--acctext:light-dark(#b23708,#ff8150);
+--pix:"Silkscreen",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,-apple-system,sans-serif;font-variation-settings:"wdth" 100;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px,4vw,env(safe-area-inset-right))}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+/* masthead */
+.mast{padding-top:max(28px,env(safe-area-inset-top));padding-bottom:22px;display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:start}
+h1{margin:0;font:400 clamp(38px,8.4vw,92px)/.95 var(--pix);letter-spacing:-.01em}
+.nav{display:flex;gap:2px;padding-top:6px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-weight:600;text-decoration:none;color:var(--mute);border-bottom:3px solid transparent}
+.nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
+.lede{grid-column:1/-1;margin:10px 0 0;max-width:46em;font-size:17px}
+.osd{grid-column:1/-1;margin:6px 0 0;font:400 13px/1.6 var(--pix);color:var(--mute);display:flex;flex-wrap:wrap;gap:2px 22px}
+.osd b{font-weight:400;color:var(--ink)}
+.status{grid-column:1/-1;margin:8px 0 0;color:var(--mute)}
+.status:empty{display:none}
+
+/* toolbar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0 0}
+.row{display:flex;gap:8px;align-items:center}
+.search{flex:1;position:relative}
+.search input{width:100%;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:16px Archivo,sans-serif;padding:0 12px 0 38px}
+.search svg{position:absolute;left:12px;top:13px;width:18px;height:18px;stroke:var(--mute);pointer-events:none}
+select{height:44px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:15px Archivo,sans-serif;padding:0 8px;max-width:42vw;cursor:pointer}
+.region{position:relative;flex:none}
+.region summary{list-style:none;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:15px Archivo,sans-serif;padding:0 28px 0 10px;cursor:pointer;white-space:nowrap;display:flex;align-items:center;position:relative;user-select:none}
+.region summary::-webkit-details-marker{display:none}
+.region summary::after{content:"";position:absolute;right:11px;top:18px;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+.region[open] summary::after{top:21px;transform:rotate(-135deg)}
+.regmenu{position:absolute;right:0;top:48px;z-index:30;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 0;min-width:190px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.regmenu label{display:flex;align-items:center;gap:10px;padding:0 14px;min-height:42px;font:15px Archivo,sans-serif;color:var(--ink);cursor:pointer}
+.regmenu label:hover{background:var(--field)}
+.regmenu input{width:18px;height:18px;margin:0;accent-color:var(--acc)}
+.regmenu small{margin-left:auto;color:var(--mute);font-size:12px;font-variant-numeric:tabular-nums}
+.regmenu hr{border:0;border-top:1px solid var(--line);margin:4px 0}
+.region summary .s{display:none}
+.chips,.facet{display:flex;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar,.facet::-webkit-scrollbar{display:none}
+.chips{margin-top:6px;gap:0}
+.chips button,.facet button{flex:none;background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);font:500 15px Archivo,sans-serif;cursor:pointer;white-space:nowrap}
+.chips button{min-height:44px;padding:0 11px}
+.chips button:first-child{padding-left:0}
+.chips button small,.facet button small{font-size:12px;margin-left:4px;color:var(--mute);font-variant-numeric:tabular-nums}
+.chips button:hover,.facet button:hover{color:var(--ink)}
+.chips button[aria-pressed=true]{color:var(--ink);font-weight:650;border-bottom-color:var(--acc)}
+.facets{border-top:1px solid var(--line)}
+.facet{align-items:center;gap:0;padding:0}
+.facet>span{flex:none;width:76px;font-size:13px;color:var(--mute)}
+.facet button{min-height:40px;padding:0 10px;font-size:14px}
+.facet button[aria-pressed=true]{color:var(--ink);font-weight:650;border-bottom-color:var(--acc)}
+
+/* feed */
+main.wrap{padding-top:16px;padding-bottom:48px}
+.count{margin:0 0 14px;font-size:14px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:28px 18px;grid-auto-flow:dense}
+.card{display:flex;flex-direction:column}
+.pic{display:block;position:relative;aspect-ratio:4/3;background:#fff;border-radius:4px;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8%}
+.tile{position:absolute;inset:0;background:var(--tile);display:grid;place-items:center}
+.tile svg{width:38px;height:38px;stroke:var(--mute);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.body{padding-top:9px;display:flex;flex-direction:column;flex:1}
+.top{margin:0 0 3px;font-size:13px;color:var(--mute);display:flex;gap:10px;flex-wrap:wrap}
+.top .today{color:var(--acctext);font-weight:600}
+.card h2{margin:0;font:600 15px/1.3 Archivo,sans-serif;font-variation-settings:"wdth" 88;overflow-wrap:anywhere}
+.card h2 a{text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card h2 a:hover{text-decoration:underline;text-underline-offset:3px}
+.specs{margin:4px 0 0;font-size:13px;color:var(--mute)}
+.foot{margin:auto 0 0;padding-top:8px;display:flex;justify-content:space-between;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
+.price{font-weight:700;font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.price.none{font-weight:400;font-size:14px;color:var(--mute)}
+.orig{margin-left:6px;font-size:13px;color:var(--mute);white-space:nowrap}
+.go{font-size:14px;font-weight:600;white-space:nowrap;text-underline-offset:3px;text-decoration-color:var(--acc);text-decoration-thickness:2px}
+.go:hover{color:var(--acctext)}
+.also{margin:6px 0 0;font-size:13px;color:var(--mute)}
+.also a{color:var(--ink);white-space:nowrap}
+.card.lead{grid-column:span 2;grid-row:span 2}
+.card.lead h2{font-size:clamp(17px,2vw,24px);font-variation-settings:"wdth" 92}
+.card.lead .price{font-size:20px}
+.empty{grid-column:1/-1;padding:56px 0;color:var(--mute)}
+.more{display:block;margin:24px 0 0;height:44px;padding:0 18px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
+
+/* about + sources */
+#about{max-width:720px;padding-top:24px;padding-bottom:56px}
+#about h2{font:600 24px/1.25 Archivo,sans-serif;margin:24px 0 8px}
+#about p{margin:0 0 14px}
+#about table{width:100%;border-collapse:collapse;font-size:15px}
+#about td,#about th{text-align:left;padding:7px 0;border-bottom:1px solid var(--line)}
+#about th{font-weight:600;color:var(--mute);font-size:13px}
+#about td:last-child,#about th:last-child{text-align:right;white-space:nowrap}
+.st-ok{color:light-dark(#1e7a45,#5fd193)}.st-off{color:var(--mute)}
+.ledger{border-top:1px solid var(--line);padding-top:24px;padding-bottom:calc(48px + env(safe-area-inset-bottom));color:var(--mute);font-size:14px}
+.ledger h3{font:600 17px Archivo,sans-serif;color:var(--ink);margin:0 0 10px}
+.src{columns:4 190px;column-gap:24px;margin:0 0 16px;padding:0;list-style:none}
+.src li{break-inside:avoid;padding:2px 0}
+.src a{color:var(--ink)}
+.src li.off a{color:var(--mute)}
+.src small{margin-left:6px;font-variant-numeric:tabular-nums}
+.ledger p{max-width:46em}
+.fresh{position:fixed;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:50;border:0;border-radius:6px;padding:11px 16px;font:600 15px Archivo,sans-serif;background:var(--ink);color:var(--bg);cursor:pointer;white-space:nowrap}
+
+/* news: a daily written drone-news digest in Norwegian. Same quiet type as About,
+   one photo per story from the source, orange rule above each section. */
+#news{max-width:720px;padding-top:20px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+.nw-kick{margin:0;font:400 13px/1.6 var(--pix);color:var(--mute);display:flex;flex-wrap:wrap;gap:2px 18px}
+.nw-kick b{font-weight:400;color:var(--ink)}
+#news h2{font:700 clamp(26px,4.6vw,38px)/1.12 Archivo,sans-serif;margin:8px 0 14px;text-wrap:balance}
+.nw-intro{font-size:18px;line-height:1.55;margin:0}
+.nw-filter{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 0 8px;padding:4px 0 2px;border-bottom:1px solid var(--line)}
+.nw-empty{margin:28px 0 0;font-size:15px;color:var(--mute)}
+.nw-live{margin:14px 0 36px}
+#news .nw-live h2{font:400 15px/1.4 var(--pix);letter-spacing:.03em;margin:0;padding-top:10px;border-top:3px solid var(--acc);display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.nw-live h2 small{font:400 12px Archivo,sans-serif;color:var(--mute);letter-spacing:0}
+.nw-live ul{list-style:none;padding:0;margin:6px 0 0}
+.nw-live li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}
+.nw-live time{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;padding-top:1px}
+.nw-live a{color:var(--ink);text-decoration:none}
+.nw-live a:hover{text-decoration:underline;text-underline-offset:3px}
+.nw-live li small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.nw-live .more{margin-top:12px}
+#news .nw-sec{margin:44px 0 0;padding-top:10px;border-top:3px solid var(--acc);font:400 15px/1.4 var(--pix);letter-spacing:.03em;scroll-margin-top:12px}
+.nw-story{margin:26px 0 0}
+.nw-story+.nw-story{padding-top:26px;border-top:1px solid var(--line)}
+.nw-story h3{font:650 22px/1.25 Archivo,sans-serif;margin:0 0 12px;text-wrap:balance}
+.nw-fig{margin:0 0 14px}
+.nw-fig a{display:block}
+.nw-fig img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--tile)}
+.nw-fig figcaption{font-size:12px;color:var(--mute);margin-top:6px}
+.nw-story p{margin:0 0 12px;font-size:17px;line-height:1.62}
+.nw-src{font-size:14px;color:var(--mute)}
+.nw-src a{color:var(--ink);font-weight:600;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;white-space:nowrap}
+.nw-outro{margin:40px 0 0;font-size:17px}
+.nw-note{margin:10px 0 0;font-size:13px;color:var(--mute)}
+.nw-older{margin-top:64px;padding-top:28px;border-top:6px double var(--line)}
+.nw-prev{margin:0 0 10px;font:600 13px Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acctext)}
+#nw-more{margin-top:40px}
+.nw-arch{margin-top:48px;border-top:1px solid var(--line);padding-top:22px}
+.nw-arch h3{font:600 17px Archivo,sans-serif;margin:0 0 6px}
+.nw-arch ul{list-style:none;padding:0;margin:0}
+.nw-arch li{border-bottom:1px solid var(--line)}
+.nw-arch a{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:46px;padding:8px 0;text-decoration:none}
+.nw-arch a:hover span{text-decoration:underline;text-underline-offset:3px}
+.nw-arch a[aria-current=page]{font-weight:650}
+.nw-arch small{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+@media(max-width:600px){
+  .mast{grid-template-columns:1fr}.nav{order:-1;justify-self:end;margin:-14px -10px -8px 0;padding-top:0}
+  .row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none;font-size:14px}.region summary{font-size:14px;padding:0 24px 0 8px}.region summary::after{right:9px}.region summary .l{display:none}.region summary .s{display:inline}.region{flex:none}.regmenu{left:auto}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+  .card h2{font-size:14px}.lede{font-size:16px}
+  .facet>span{width:auto;padding-right:8px}
+}
+</style>
+</head>
+<body>
+<header class="wrap mast">
+  <h1>NEW FPV STUFF</h1>
+  <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">Feed</a><a href="#news" id="nav-news">News</a><a href="#about" id="nav-about">About</a></nav>
+  <p class="lede" id="lede">New FPV gear from shops and manufacturers, newest first, on one page. Prices are in NOK before shipping, VAT and customs. Tap a product to buy it at the store.</p>
+  <p class="osd" id="osd" aria-label="Status"><span><b id="osd-st">--/--</b> stores read</span><span><b id="osd-n">---</b> items</span><span>updated <b id="ago">--</b></span></p>
+  <p class="status" id="meta">Loading the product list…</p>
+</header>
+
+<div class="bar" id="barwrap">
+  <div class="wrap">
+    <div class="row">
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" type="search" placeholder="Search motors, O4, ELRS…" aria-label="Search products" autocomplete="off"></label>
+      <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
+      <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="90">3 months</option><option value="7">7 days</option><option value="1">24 hours</option><option value="100000">All time</option></select>
+      <details class="region" id="region"><summary id="regsum" aria-label="Choose which countries' stores to show">All regions</summary>
+        <div class="regmenu" role="group" aria-label="Store regions">
+          <label><input type="checkbox" value="all" checked>All<small id="rc-all"></small></label><hr>
+          <label><input type="checkbox" value="ua" checked>Ukrainian<small id="rc-ua"></small></label>
+          <label><input type="checkbox" value="no" checked>Norway<small id="rc-no"></small></label>
+          <label><input type="checkbox" value="other" checked>Other<small id="rc-other"></small></label>
+          <label><input type="checkbox" value="ru" checked>Orcs<small id="rc-ru"></small></label>
+        </div></details>
+      <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option><option value="pwh" data-spec="pw">Power, high to low</option><option value="pwl" data-spec="pw">Power, low to high</option><option value="fqh" data-spec="fq">Frequency, high to low</option><option value="fql" data-spec="fq">Frequency, low to high</option></select>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Category"></div>
+    <div class="facets" id="bands" hidden></div>
+  </div>
+</div>
+
+<section class="wrap" id="news" lang="nb" hidden>
+  <div class="chips nw-filter" id="nw-filter" role="group" aria-label="Velg kategorier"></div>
+  <section class="nw-live" id="nw-live" aria-label="Siste nytt" hidden></section>
+  <div id="nw-body" aria-live="polite"><p class="status">Laster dagens dronenyheter…</p></div>
+  <nav class="nw-arch" id="nw-arch" aria-label="Tidligere utgaver" hidden></nav>
+</section>
+
+<section class="wrap" id="about" hidden>
+  <h2>How this page works</h2>
+  <p>A script visits every source listed below, collects the newest products with picture and price, converts the price to NOK with that day's exchange rate from Norges Bank, and rebuilds this page. The page loads the newest list each time you open it.</p>
+  <p>Products are sorted by launch date: the date the store published the product when the store tells us, otherwise the date the store uploaded the product picture. When neither exists, the card says "Spotted" with the day this site first saw it. The default view is the last 30 days.</p>
+  <p>When several stores sell the same product it is shown once (from Elefun when Elefun has it), and the others are listed under "Also at". Band, protocol and output power for VTX, VRX and radio gear are read from the product name, so check the store page before you buy. Some stores block scripts and can't be read on some days; they show in grey below.</p>
+  <p>The region menu in the toolbar picks which stores to show: All, Ukrainian (makers and shops in Ukraine, marked UA below), Norway (Elefun), Other (everyone else) and Orcs (Russian shops, marked RU below). Tick any combination; a product shows when at least one of its stores is in a ticked region. Your choice is remembered on this device.</p>
+  <p>Product names are shown in English. Names from Ukrainian and Russian sites are translated (by hand for the first list, then automatically for new products); the store page you open is in the store's own language. Search finds both the English and the original name.</p>
+  <p id="about-meta"></p>
+  <h2>Sources</h2>
+  <table><thead><tr><th>Source</th><th>Status</th><th>Products</th></tr></thead><tbody id="about-src"></tbody></table>
+</section>
+
+<main class="wrap" id="feed">
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <div id="sentinel" aria-hidden="true" style="height:1px"></div>
+  <button class="more" id="more" hidden>Show more</button>
+</main>
+
+<footer class="wrap ledger" id="ledger">
+  <h3>Sources</h3>
+  <ul class="src" id="src"></ul>
+  <p>Exchange rates today: <span id="rates"></span>. Grey stores couldn't be read on the latest run, so their newest products may be missing.</p>
+</footer>
+
+<button type="button" id="fresh" class="fresh" hidden></button>
+<script>
+{
+const CATS=[
+ ['jammer','Jammers',/^(?!.*(indicator|tester|detector|detection|electronic support|analy[sz]|scanner|noise|capacitor|filter|індикатор|тестер|детектор)).*(jamm|suppressor|suppression|\bew\b|\breb\b|electronic warfare|counter[- ]?(uav|drone)|anti-?(drone|uav)|drone (shield|dome|blocker)|глушилк|глушител|подавител|подавлен|придушувач|(^|[^а-яёіїєґa-z])р[еэ]б([^а-яёіїєґa-z]|$)|радиоэлектронн|радіоелектронн|протидії|противодейств|антидрон)/],
+ ['detector','Drone detectors',/\bew\b.*(indicator|tester)|(indicator|tester).*\bew\b|detector|detection|детектор|виявлен|chuika|чуйка|reconnaissance|розвідк|arrakis|dzyha|spectrum analy|сканер част|радар|radar/],
+ ['charger','Chargers & power',/charger|power supply|\blader\b|powerstage|power adapter|зарядн|блок живлення|перетворювач/],
+ ['frame','Frames',/frame|canopy|(^|\s)рама(\s|$)/],
+ ['prop','Props',/\bprops?\b|propell|juicy|hurricane|fury \d|\d-?blade|пропелер/],
+ ['motor','Motors',/motor|\d{3,5} ?kv\b|мотор|двигун/],
+ ['battery','Batteries',/mah|lipo|li-?ion|lihv|battery|batteri|акумулятор|батаре|батка/],
+ ['drone','Drones & kits',/\b(bnf|pnp|rtf)\b|quadcopter|whoop|cinewhoop|\bdrone\b|flying wing|airplane|glider|titan x\d|helion|chimera|specter|nazgul|tinyhawk|mobula|meteor ?\d+ pro ii (elrs|brushless|developer)|aquila|antigravity|avata|elegant50|tinygo|corsair|flylens|manta|curve micro p18|soccer|mojito gt|fpv kit|дрон|квадрокоптер|коптер|mavic|matrice|dji mini/],
+ ['antenna','Antennas',/antenna|antenne|matchstick|singularity|x-21|stubby|bardpole|lollipop|pagoda|patch|антен/],
+ ['fc','FC, ESC & GPS',/flight controller|\besc\b|\bstack\b|\baio\b|pixhawk|\bgps\b|\bbec\b|power module|baseboard|rtk|airspeed|4 ?in ?1|4-in-1|польотн|контрол\S* польоту|стек|регулятор|gps модуль/],
+ ['goggles','Goggles & monitors',/goggle|monitor|\bvr0\d|headset|videobriller|skyviz|dominator|\bhdo\b|\bhdo\+|окуляри|монітор|шолом/],
+ ['vtx','VTX',/^(?!.*(filter|\blens|programmer|mount|antenna|cable|case|\bnd ?\d)).*(\bvtx\b|video transmitter|air unit|fpv transmitte|vtx\/camera|lite kit|\bunify\b|\bmaten\b|\bvista\b|відеопередавач)/],
+ ['vrx','VRX',/\bvrx\b|video receiver|rx port|receiver module|fpv receiver|analog receiver|5[.,]8 ?g\w* .*receiver|rapidfire|steadyview|sphere link|відеоприймач/],
+ ['radio','Radio transmitters',/^(?!.*(\bcase\b|\bbag\b|strap|lanyard|bracket|button|plug set|screw|airflow|cover|shell|screen|cnc parts|glove|holder|stand)).*(transmitter|literadio|tandem|\bnx\d+|ecos|ex14|velox|x14rs|x-lite|gx1\d|tx16s|nexradio|\bt1[45]\b|remote controller|tx module|jr module|nano tx|micro tx|\bradio\b|zorro|boxer|pocket|sender|пульт|апаратур)/],
+ ['rx','Radio receivers',/receiver|mottaker|\brx\b|lr\d\d|ghost hybrid|\ber\d+\b|\bep\d\b|crsf nano|tracer|приймач/],
+ ['camera','Cameras & lenses',/camera|kamera|\blens\b|filter|gimbal|camlink|ratel|runcam|thumb|action cam|\bo4\b|камер/],
+ ['gear','Tools & gear',/./]];
+const SPEC=new Set(['vtx','vrx','radio','rx']);
+const PWC=new Set(['vtx','radio','rx']),FQC=new Set(['vtx','vrx','radio','rx','antenna','jammer']);
+const num=v=>parseFloat(String(v).replace(',','.'));
+function cellsOf(n){const out=new Set();for(const m of n.matchAll(/(?:^|[^\w.])(\d{1,2})\s?s(?:\d?p)?(?![a-zа-я])/gi)){const c=+m[1];if(c>=1&&c<=14)out.add(c)}return [...out]}
+function inchLabel(v){if(!(v>0)||v>16)return null;if(v<2)return '<2"';if(v>=10)return '10"+';return (Math.round(v*2)/2)+'"'}
+function frameInch(n){const out=new Set();for(const m of n.matchAll(/(\d{1,2}(?:[.,]\d)?)\s*(?:"|”|″|''|-?\s?inch|\s?in\b|\s?zoll|\s?дюйм)/gi)){const l=inchLabel(num(m[1]));if(l)out.add(l)}return [...out]}
+function propInch(n){const t=n.toLowerCase();let v=null,m;
+  if((m=t.match(/(\d{1,2}(?:[.,]\d)?)\s*(?:"|”|″|-?\s?inch|\s?zoll|\s?дюйм)/)))v=num(m[1]);
+  else if((m=t.match(/(\d{1,2}(?:[.,]\d+)?)\s*[x×]\s*\d/)))v=num(m[1]);
+  else if((m=t.match(/(\d{2,3})\s?mm/)))v=+m[1]/25.4;
+  else if((m=t.match(/(?:^|[^\d.])(\d)(\d)(\d{2,3})f?(?![\d.])/))){v=m[1]==='1'&&+m[2]<=3&&m[3].length===2?+(m[1]+m[2]):+(m[1]+'.'+m[2])}
+  const l=inchLabel(v);return l?[l]:[]}
+const KVB=[[0,999,'<1000'],[1000,1499,'1000–1499'],[1500,1999,'1500–1999'],[2000,2999,'2000–2999'],[3000,4999,'3000–4999'],[5000,9999,'5000–9999'],[10000,99999,'10000+']];
+function kvOf(n){const out=new Set(),t=n.replace(/(\d{3,5})\s*\/\s*(?=\d{3,5}\s*kv)/gi,'$1kv/');for(const m of t.matchAll(/(\d{3,5})\s?kv/gi)){const k=+m[1];const b=KVB.find(x=>k>=x[0]&&k<=x[1]);if(b)out.add(b[2])}return [...out]}
+const ordIn=l=>l.startsWith('<')?0:parseFloat(l)||99;
+const bandF={id:'band',label:'Band',get:o=>o.fb||[],name:k=>BAND[k]?.[0]||k,ord:k=>BAND[k]?.[1]||0};
+const PROTO=[['elrs',/\belrs\b|expresslrs|express ?lrs/],['crossfire',/crossfire|\bcrsf nano\b/],['frsky',/frsky|\baccst\b|\baccess\b|\barcher\b|\br9 ?(mm|mx|slim|mini)?\b|r-xsr|\bxm\+/]];
+const protoOf=o=>{const s=o.n.toLowerCase(),p=PROTO.find(x=>x[1].test(s));return p?p[0]:'other'};
+function rxBandOf(o){const f=o.fb||[],out=[];if(f.includes('2.4'))out.push('2.4');if(f.includes('900'))out.push('900');if(out.length)return out;
+  const s=o.n.toLowerCase();if(/2[.,]4 ?g/.test(s))return ['2.4'];if(/868|915|\b900 ?m/.test(s))return ['900'];
+  const p=protoOf(o);if(p==='crossfire')return ['900'];if(p==='frsky')return [/\br9/.test(s)?'900':'2.4'];if(/ghost|tracer/.test(s))return ['2.4'];return ['other']}
+const protoF={id:'proto',label:'Protocol',get:o=>[protoOf(o)],name:k=>({elrs:'ELRS',crossfire:'Crossfire',frsky:'FrSky',other:'Other'})[k]||k,ord:k=>({elrs:1,crossfire:2,frsky:3,other:9})[k]||8};
+const rxBandF={id:'band',label:'Band',get:rxBandOf,name:k=>({'2.4':'2.4 GHz','900':'868/915 MHz',other:'Other'})[k]||k,ord:k=>({'2.4':1,'900':2,other:9})[k]||8};
+const FACETS={jammer:[bandF],vtx:[bandF],vrx:[bandF],radio:[bandF],rx:[protoF,rxBandF],antenna:[bandF],
+ battery:[{id:'cells',label:'Cells',get:o=>cellsOf(o.n).map(c=>c+'S'),name:k=>k,ord:k=>parseInt(k)}],
+ frame:[{id:'size',label:'Size',get:o=>frameInch(o.n),name:k=>k,ord:ordIn}],
+ prop:[{id:'size',label:'Size',get:o=>propInch(o.n),name:k=>k,ord:ordIn}],
+ motor:[{id:'kv',label:'KV',get:o=>kvOf(o.n),name:k=>k,ord:k=>k.startsWith('<')?0:parseInt(k)}]};
+const facetOk=(o,skip)=>(FACETS[cat]||[]).every(f=>f.id===skip||!sel[f.id]||f.get(o).includes(sel[f.id]));
+const BAND={'433':['433 MHz',433],'900':['868–915 MHz',900],'1.3':['1.0–1.4 GHz',1200],'1.6':['1.4–1.9 GHz',1650],'2.1':['1.9–2.3 GHz',2100],'2.4':['2.4 GHz',2450],'3.3':['3.0–3.5 GHz',3300],'3.8':['3.5–4.2 GHz',3850],'4.4':['4.2–4.7 GHz',4450],'4.9':['4.7–5.3 GHz',5000],'5.8':['5.8 GHz',5800],'6.2':['6.0–7.2 GHz',6400],'7.5':['7.2–8.0 GHz',7600],'8.5':['8.0–9.6 GHz',8800]};
+const fmtPw=mw=>mw>=1000?(+(mw/1000).toFixed(2))+' W':mw+' mW';
+const ICON={
+ vtx:'<rect x="8" y="18" width="24" height="20" rx="3"/><path d="M32 24h4M20 18V8M14 8c4-4 8-4 12 0M11 5c6-6 12-6 18 0"/><circle cx="20" cy="28" r="3"/>',
+ vrx:'<rect x="8" y="22" width="32" height="18" rx="3"/><path d="M14 22L10 6M34 22l4-16M16 31h16"/>',
+ goggles:'<path d="M5 18c0-3 2-5 5-5h28c3 0 5 2 5 5v8c0 3-2 5-5 5h-7l-3-4h-8l-3 4h-7c-3 0-5-2-5-5z"/><circle cx="15" cy="22" r="3"/><circle cx="33" cy="22" r="3"/>',
+ camera:'<rect x="8" y="12" width="32" height="26" rx="4"/><circle cx="24" cy="25" r="8"/><circle cx="24" cy="25" r="3"/>',
+ drone:'<circle cx="10" cy="10" r="6"/><circle cx="38" cy="10" r="6"/><circle cx="10" cy="38" r="6"/><circle cx="38" cy="38" r="6"/><path d="M14 14l7 7M34 14l-7 7M14 34l7-7M34 34l-7-7"/><rect x="19" y="19" width="10" height="10" rx="2"/>',
+ motor:'<ellipse cx="24" cy="12" rx="13" ry="4"/><path d="M11 12v20c0 2.2 5.8 4 13 4s13-1.8 13-4V12"/><path d="M24 4v8M17 22v8M24 23v9M31 22v8"/>',
+ battery:'<rect x="8" y="12" width="30" height="24" rx="3"/><path d="M38 20h3v8h-3M16 24h6M19 21v6M27 24h5"/>',
+ prop:'<g transform="translate(24 24) scale(.33)"><path d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(120)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/><path transform="rotate(240)" d="M0-6C18-12 46-11 66-3c2 2 2 5-2 6C44 8 18 8 0 6z"/></g><circle cx="24" cy="24" r="3"/>',
+ frame:'<path d="M8 8l32 32M40 8L8 40"/><rect x="18" y="18" width="12" height="12" rx="2"/><circle cx="8" cy="8" r="3"/><circle cx="40" cy="8" r="3"/><circle cx="8" cy="40" r="3"/><circle cx="40" cy="40" r="3"/>',
+ charger:'<rect x="9" y="10" width="30" height="28" rx="4"/><path d="M26 15l-7 10h7l-4 9 9-12h-7l3-7z"/>',
+ antenna:'<ellipse cx="24" cy="13" rx="11" ry="7"/><path d="M24 20v22M19 42h10"/>',
+ video:'<path d="M5 18c0-3 2-5 5-5h28c3 0 5 2 5 5v8c0 3-2 5-5 5h-7l-3-4h-8l-3 4h-7c-3 0-5-2-5-5z"/><circle cx="15" cy="22" r="3"/><circle cx="33" cy="22" r="3"/>',
+ radio:'<rect x="7" y="18" width="34" height="22" rx="5"/><path d="M14 18V7M15 29a3 3 0 1 0 0 .1M33 29a3 3 0 1 0 0 .1"/><path d="M15 29v-6M33 29v-6"/>',
+ rx:'<rect x="12" y="20" width="20" height="16" rx="2"/><path d="M16 36v4M22 36v4M28 36v4M32 24c6 0 8-6 8-14"/><circle cx="18" cy="26" r="1.5"/>',
+ fc:'<rect x="10" y="10" width="28" height="28" rx="3"/><rect x="19" y="19" width="10" height="10"/><path d="M4 17h6M4 24h6M4 31h6M38 17h6M38 24h6M38 31h6M17 4v6M24 4v6M31 4v6"/>',
+ jammer:'<rect x="9" y="22" width="30" height="18" rx="3"/><path d="M15 22V8M24 22V6M33 22V8M15 31h18"/><path d="M6 6l36 36"/>',
+ gear:'<path d="M30 8a8 8 0 0 0-8 10L8 32a4 4 0 0 0 6 6l14-14a8 8 0 0 0 10-8l-5 3-4-1-1-4z"/>'};
+const STOP=new Set('fpv drone drones quadcopter brushless the for with w and a of version edition pcs pc 1pc 1stk stk set pack 2 pcs - new'.split(' '));
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>/^https?:\/\//.test(u)?u:'#';
+const toks=n=>n.toLowerCase().replace(/caddxfpv|caddx fpv/g,'caddx').replace(/[()\[\],/&+"'″:–-]/g,' ').split(/\s+/).filter(t=>t&&!STOP.has(t)).map(t=>t.length>3&&!/\d/.test(t)?t.replace(/s$/,''):t);
+function same(a,b){
+  const da=a.t.filter(t=>/\d/.test(t)),db=b.t.filter(t=>/\d/.test(t));
+  const [sm,lg]=da.length<=db.length?[da,db]:[db,da];
+  if(!sm.every(t=>lg.includes(t))||!lg.every(t=>sm.includes(t)||/^\d+kv$/.test(t)))return false;
+  const A=new Set(a.t),B=new Set(b.t);let i=0;A.forEach(t=>B.has(t)&&i++);
+  return i/(A.size+B.size-i)>=.6||(i===Math.min(A.size,B.size)&&i>=4);
+}
+const catOf=n=>{const s=n.toLowerCase(),h=s.split(/\s(?:for|w\/|with|til|compatible|kompatibel)\s/)[0];const a=CATS.find(c=>c[2].test(h))[0];return a!=='gear'?a:CATS.find(c=>c[2].test(s))[0]};
+const REGS=['ua','no','other','ru'];let REG=new Set(REGS),PEND_ST='',SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',sel={},PAGE=60,SINCE='';let NOW=Date.now();const DAY=864e5;
+function build(d){
+  d.sources.forEach(s=>SRC[s.k]=s);
+  const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
+  const order=[],keys=d.sources.map(s=>s.k).filter(k=>by[k]);
+  for(let i=0;keys.some(k=>by[k][i]);i++)keys.forEach(k=>by[k][i]&&order.push(by[k][i]));
+  const out=[];
+  order.forEach(it=>{
+    const x={...it,t:toks(it.n),also:[]};
+    const hit=out.find(o=>o.s!==x.s&&!o.also.some(a=>a.s===x.s)&&same(o,x));
+    if(hit){
+      if(x.s==='elefun'){const keep={...hit};Object.assign(hit,{...x,also:[...hit.also,keep].map(a=>({...a,also:[]}))})}else hit.also.push(x);
+      const f=[hit.f,x.f].sort()[0];hit.f=f}
+    else out.push(x);
+  });
+  out.forEach((o,i)=>{o.c2=catOf(o.n);o.i=i;o.k=(o.n+' '+(o.n0||'')+' '+(SRC[o.s]?.name||'')+' '+o.also.map(a=>(a.n0||a.n)+' '+SRC[a.s]?.name).join(' ')).toLowerCase()});
+  SINCE=d.since||out.map(o=>o.f).sort()[0]||'';
+  const when=o=>o.d?{t:Date.parse(o.d),q:o.dq||'store'}:(o.f&&o.f>SINCE?{t:Date.parse(o.f+'T06:00:00'),q:'seen'}:null);
+  out.forEach(o=>{const ks=[o,...o.also].map(when).filter(w=>w&&!isNaN(w.t));const w=ks.sort((a,b)=>a.t-b.t)[0];o.t0=w?w.t:null;o.tq=w?w.q:'unknown'});
+  return out;
+}
+const kr=v=>v==null?'':'kr\u00a0'+Math.round(v).toLocaleString('nb-NO').replace(/\u00a0/g,'\u202f');
+const orig=o=>{if(o.pr==null||o.c==='NOK')return '';const v=(+o.pr).toLocaleString('en-US',{minimumFractionDigits:o.pr>=1000?0:2,maximumFractionDigits:o.pr>=1000?0:2});return o.c==='USD'?'$'+v:o.c==='GBP'?'£'+v:o.c==='EUR'?'€'+v:o.c==='UAH'?v+' ₴':o.c+' '+v};
+function card(o){
+  const s=SRC[o.s]||{name:o.s},u=esc(okUrl(o.u));
+  const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]}</svg></div>`;
+  const img=o.img?`<img src="${esc(okUrl(o.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const p=this.parentNode;this.remove();p&&(p.querySelector('.tile').hidden=false)">`:'';
+  const price=o.nok!=null?`<span><span class="price">${kr(o.nok)}</span>${o.c!=='NOK'?`<span class="orig">${esc(orig(o))}</span>`:''}</span>`:`<span class="price none">Price on store page</span>`;
+  const today=o.t0!=null&&NOW-o.t0<DAY;
+  const when=o.t0!=null?`<span class="${today?'today':''}" title="${o.tq==='seen'?'First seen by this site':o.tq==='image'?'Picture uploaded by the store':'Published by the store'}">${o.tq==='seen'?'Spotted':'Launched'} ${rel(o.t0)}</span>`:'';
+  const n=o.also.length+1;
+  const specs=SPEC.has(o.c2)?[o.c2==='rx'&&protoOf(o)!=='other'?protoF.name(protoOf(o)):'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw&&o.c2!=='vrx'?fmtPw(o.pw):''].filter(Boolean):[];
+  const also=o.also.length?`<p class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}</a>${a.nok!=null?' '+kr(a.nok):''}`).join(', ')}</p>`:'';
+  return `<article class="card"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}${glyph}</a><div class="body">
+  <p class="top">${when}${n>1?`<span>${n} stores</span>`:''}</p>
+  <h2><a href="${u}" target="_blank" rel="noopener"${o.n0?` title="${esc(o.n0)}" lang="en"`:''}>${esc(o.n)}</a></h2>${specs.length?`<p class="specs">${specs.map(esc).join(' / ')}</p>`:''}
+  <p class="foot">${price}<a class="go" href="${u}" target="_blank" rel="noopener" aria-label="Open ${esc(o.n)} at ${esc(s.name)} (new tab)">${esc(s.name)} ↗</a></p>${also}</div></article>`;
+}
+const regOf=k=>{const s=SRC[k]||{};return s.region||(s.ua?'ua':k==='elefun'?'no':'other')};
+const regOk=o=>REG.size===REGS.length||[o,...o.also].some(x=>REG.has(regOf(x.s)));
+const inBase=o=>inTime(o)&&regOk(o);
+function regUI(){
+  const box=$('region');box.querySelectorAll('input').forEach(i=>{i.checked=i.value==='all'?REG.size===REGS.length:REG.has(i.value)});
+  const nm={ua:'Ukrainian',no:'Norway',other:'Other',ru:'Orcs'};
+  const on=REGS.filter(r=>REG.has(r)),sh={ua:'UA',no:'NO',other:'Other',ru:'Orcs'};
+  $('regsum').innerHTML=REG.size===REGS.length?'<span class="l">All regions</span><span class="s">All</span>':`<span class="l">${on.map(r=>nm[r]).join(' + ')}</span><span class="s">${on.map(r=>sh[r]).join('+')}</span>`;
+  const n={ua:0,no:0,other:0,ru:0};ALL.filter(inTime).forEach(o=>{const rs=new Set([o,...o.also].map(x=>regOf(x.s)));rs.forEach(r=>n[r]++)});
+  const all=ALL.filter(inTime).length;$('rc-all').textContent=all;REGS.forEach(r=>$('rc-'+r).textContent=n[r]);
+}
+function inTime(o){const w=+$('when').value||30,cut=NOW-w*DAY;return o.t0!=null?o.t0>=cut:(w>=30&&Date.parse(SINCE+'T00:00:00')>=cut)}
+function rel(t){const d=Math.floor((NOW-t)/DAY);return d<=0?'today':d===1?'yesterday':d<30?d+' days ago':new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}
+function apply(reset=true){
+  if(reset)BASE=ALL.filter(inBase);
+  const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),st=$('store').value;
+  view=BASE.filter(o=>(!cat||o.c2===cat)&&facetOk(o)&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
+  const so=$('sort').value;
+  if(!so)view.sort((a,b)=>(b.t0??-1)-(a.t0??-1)||a.i-b.i);
+  else if(PWC.has(cat)&&(so==='pwh'||so==='pwl')){const d=so==='pwl'?1:-1;view.sort((a,b)=>(a.pw==null)-(b.pw==null)||d*((a.pw||0)-(b.pw||0)))}
+  else if(FQC.has(cat)&&(so==='fqh'||so==='fql')){const d=so==='fql'?1:-1,f=o=>o.fb&&o.fb.length?Math[d>0?'min':'max'](...o.fb.map(b=>BAND[b]?.[1]||0)):null;view.sort((a,b)=>(f(a)==null)-(f(b)==null)||d*((f(a)||0)-(f(b)||0)))}
+  else if(so==='lo'||so==='hi'){const d=so==='lo'?1:-1;view.sort((a,b)=>(a.nok==null)-(b.nok==null)||d*((a.nok||0)-(b.nok||0)))}
+  if(reset){shown=0;$('grid').innerHTML=''}
+  const next=view.slice(shown,shown+PAGE);shown+=next.length;
+  $('grid').insertAdjacentHTML('beforeend',next.map(card).join(''));
+  if(reset&&!so&&!q.length&&innerWidth>600)$('grid').firstElementChild?.classList.add('lead');
+  if(!view.length){
+    const older=st?ALL.filter(o=>(o.s===st||o.also.some(a=>a.s===st))&&(!cat||o.c2===cat)).length:0,nm=st?(SRC[st]?.name||st):'';
+    const act=[cat&&CATS.find(c=>c[0]===cat)?.[1],...(FACETS[cat]||[]).filter(f=>sel[f.id]).map(f=>'“'+f.name(sel[f.id])+'”'),q.length&&('search “'+q.join(' ')+'”')].filter(Boolean);
+    $('grid').innerHTML=`<p class="empty">${older&&$('when').value!=='100000'?`${esc(nm)} has ${older} product${older===1?'':'s'} here, but none launched in this time window.<br><button type="button" class="more" id="widen">Show all ${older} from ${esc(nm)}</button>`:`Nothing matches${act.length?' with '+esc(act.join(' + ')):''}.`+(act.length?`<br><button type="button" class="more" id="clearf">Clear filters</button>`:'<br>Try a longer time window.')}</p>`;
+    $('clearf')?.addEventListener('click',()=>{cat='';sel={};$('q').value='';chips();apply()});
+    $('widen')?.addEventListener('click',()=>{$('when').value='100000';chips();apply()});
+  }
+  $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
+  $('more').hidden=shown>=view.length||'IntersectionObserver' in window;
+  try{localStorage.setItem('nfs',JSON.stringify({cat,st,so:$('sort').value,sel,wh:$('when').value,rg:[...REG],v2:1}))}catch(e){}
+}
+function bandChips(){
+  const el=$('bands'),FS=FACETS[cat];el.hidden=!FS;
+  document.querySelectorAll('#sort [data-spec]').forEach(o=>{const on=o.dataset.spec==='pw'?PWC.has(cat):FQC.has(cat);o.hidden=!on;o.disabled=!on});
+  const sel0=$('sort').selectedOptions[0];if(sel0&&sel0.disabled)$('sort').value='';
+  if(!FS){sel={};el.innerHTML='';return}
+  Object.keys(sel).forEach(k=>{if(!FS.some(f=>f.id===k))delete sel[k]});
+  const inCat=BASE.filter(o=>o.c2===cat);
+  el.innerHTML=FS.map(F=>{
+    const pool=inCat.filter(o=>facetOk(o,F.id)),n={};pool.forEach(o=>F.get(o).forEach(b=>n[b]=(n[b]||0)+1));
+    if(sel[F.id]&&!n[sel[F.id]])delete sel[F.id];
+    const keys=Object.keys(n).sort((a,b)=>F.ord(a)-F.ord(b)),cur=sel[F.id]||'';
+    return `<div class="facet" role="group" aria-label="${esc(F.label)}"><span>${esc(F.label)}</span>`+[['','Any',pool.length],...keys.map(k=>[k,F.name(k),n[k]])].map(([k,l,c])=>`<button type="button" data-f="${esc(F.id)}" data-b="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}<small>${c}</small></button>`).join('')+'</div>';
+  }).join('');
+}
+function storeOpts(){
+  const el=$('store'),cur=el.value||PEND_ST,n={};PEND_ST='';BASE.forEach(o=>{n[o.s]=(n[o.s]||0)+1;o.also.forEach(a=>n[a.s]=(n[a.s]||0)+1)});
+  el.innerHTML=`<option value="">All stores</option>`+SOURCES.filter(s=>s.ok&&REG.has(regOf(s.k))).map(s=>`<option value="${esc(s.k)}">${esc(s.name)} (${n[s.k]||0})</option>`).join('');
+  el.value=cur;if(el.value!==cur)el.value='';
+}
+function chips(){if(cat&&!ALL.some(o=>o.c2===cat&&inBase(o)))cat='';
+  BASE=ALL.filter(inBase);storeOpts();regUI();const st=$('store').value,pool=st?BASE.filter(o=>o.s===st||o.also.some(a=>a.s===st)):BASE;
+  const n={};pool.forEach(o=>n[o.c2]=(n[o.c2]||0)+1);if(cat&&!n[cat]){cat='';sel={}}
+  const list=[['','All',pool.length],...CATS.filter(c=>n[c[0]]).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'})).map(c=>[c[0],c[1],n[c[0]]])];
+  bandChips();$('chips').innerHTML=list.map(([k,l,c])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}<small>${c}</small></button>`).join('');
+  const on=$('chips').querySelector('[aria-pressed=true]');if(on&&cat)$('chips').scrollLeft=on.offsetLeft-$('chips').offsetLeft-16;
+}
+$('bands').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;if(b.dataset.b)sel[f]=b.dataset.b;else delete sel[f];bandChips();apply()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;sel={};chips();apply();b.scrollIntoView({block:'nearest',inline:'center'})});
+let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
+$('store').addEventListener('change',()=>{chips();apply()});$('sort').addEventListener('change',()=>apply());$('when').addEventListener('change',()=>{chips();apply()});
+$('more').addEventListener('click',()=>apply(false));
+$('region').addEventListener('change',e=>{const i=e.target;if(i.tagName!=='INPUT')return;
+  if(i.value==='all')REG=new Set(REGS);
+  else if(i.checked)REG.add(i.value);
+  else if(REG.size>1)REG.delete(i.value);
+  chips();apply()});
+document.addEventListener('click',e=>{const b=$('region');if(b.open&&!b.contains(e.target))b.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('region').open=false});
+function fill(){let n=0;while(n++<20&&shown<view.length&&!$('feed').hidden&&$('sentinel').getBoundingClientRect().top<innerHeight+1500)apply(false)}
+if('IntersectionObserver' in window){new IntersectionObserver(()=>fill(),{rootMargin:'1500px 0px'}).observe($('sentinel'))}
+let ft=0;addEventListener('scroll',()=>{if(!ft)ft=setTimeout(()=>{ft=0;fill()},150)},{passive:true});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('svg').forEach(v=>v.pauseAnimations&&v.pauseAnimations());
+// News: one written digest per weekday, stored as news/<date>.json, listed in news/index.json.
+const NO_DAY=['søndag','mandag','tirsdag','onsdag','torsdag','fredag','lørdag'];
+const NO_MON=['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
+function noDate(s){const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');if(!m)return s||'';const d=new Date(+m[1],+m[2]-1,+m[3]);return `${NO_DAY[d.getDay()]} ${d.getDate()}. ${NO_MON[d.getMonth()]} ${d.getFullYear()}`}
+let NWIDX=null,NWSHOWN='';
+function newsIndex(){return NWIDX?Promise.resolve(NWIDX):fetch('news/index.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>NWIDX=d)}
+function nwFig(st){if(!st.image)return '';const u=esc(okUrl(st.links&&st.links[0]?st.links[0].url:''));return `<figure class="nw-fig"><a href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(okUrl(st.image))}" alt="${esc(st.imageAlt||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>${st.imageCredit?`<figcaption>Foto: ${esc(st.imageCredit)}</figcaption>`:''}</figure>`}
+function nwStory(st){const links=(st.links||[]).map(l=>`<a href="${esc(okUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} ↗</a>`).join(' · ');
+  return `<article class="nw-story"><h3>${esc(st.title)}</h3>${nwFig(st)}${(st.paras||[]).map(t=>`<p>${esc(t)}</p>`).join('')}${links?`<p class="nw-src">Les mer: ${links}</p>`:''}</article>`}
+function nwEdition(p,first){
+  const secs=p.sections||[],d=esc(p.date);
+  return `<article class="nw-ed${first?'':' nw-older'}" id="nw-${d}" aria-label="Dronenyheter ${esc(noDate(p.date))}">
+  ${first?'':'<p class="nw-prev">Forrige utgave</p>'}
+  <p class="nw-kick"><span>Dronenyheter</span><span><b>${esc(noDate(p.date))}</b></span></p>
+  <h2>${esc(p.title)}</h2>${p.intro?`<p class="nw-intro">${esc(p.intro)}</p>`:''}
+  ${secs.map((s,i)=>`<div class="nw-group" data-cat="${esc(s.name)}"><h2 class="nw-sec" id="nw-${d}-s${i}">${esc(s.name)}</h2>${(s.stories||[]).map(nwStory).join('')}</div>`).join('')}
+  <p class="nw-empty" hidden>Ingen saker i de valgte kategoriene i denne utgaven.</p>
+  ${p.outro?`<p class="nw-outro">${esc(p.outro)}</p>`:''}</article>`}
+// Category filter: "Alle" or any combination of sections; remembered on this device.
+const NW_CATS=['Norge','Norden','Europa','Resten av verden','Hobby og FPV','Krigen i Ukraina'];
+let NWCAT=new Set();try{const m=JSON.parse(localStorage.getItem('nfs-news-cat')||'[]');if(Array.isArray(m))NWCAT=new Set(m.filter(x=>NW_CATS.includes(x)))}catch(e){}
+function nwFilterBar(){$('nw-filter').innerHTML=[['','Alle'],...NW_CATS.map(c=>[c,c])].map(([k,l])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${k?NWCAT.has(k):!NWCAT.size}">${esc(l)}</button>`).join('')}
+function nwApply(){document.querySelectorAll('#nw-body .nw-ed').forEach(ed=>{let n=0;
+  ed.querySelectorAll('.nw-group').forEach(g=>{const on=!NWCAT.size||NWCAT.has(g.dataset.cat);g.hidden=!on;if(on)n++});
+  const e=ed.querySelector('.nw-empty');if(e)e.hidden=n>0})}
+$('nw-filter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
+  if(!k)NWCAT.clear();else{NWCAT.has(k)?NWCAT.delete(k):NWCAT.add(k);if(NWCAT.size===NW_CATS.length)NWCAT.clear()}
+  try{localStorage.setItem('nfs-news-cat',JSON.stringify([...NWCAT]))}catch(e){}
+  nwFilterBar();nwApply();nwLiveDraw();nwFill()});
+nwFilterBar();
+// "Siste nytt": headlines collected every 10 minutes by the site's GitHub job (news/latest.json), in the source's own language.
+let NWLIVE=null,NWLIVEN=8,NWLIVET=0;
+function nwAgo(ts){const m=Math.max(0,Math.round((Date.now()/1e3-ts)/60));if(m<60)return m+' min';const h=Math.round(m/60);if(h<24)return h+' t';const d=Math.round(h/24);return d===1?'i går':d+' d'}
+function nwLiveDraw(){const box=$('nw-live');if(!NWLIVE){box.hidden=true;return}
+  const all=(NWLIVE.items||[]).filter(x=>!NWCAT.size||NWCAT.has(x.c));box.hidden=false;
+  const list=all.slice(0,NWLIVEN);
+  box.innerHTML=`<h2><span>Siste nytt</span><small>Oppdateres hvert 10. minutt · overskrifter fra kildene</small></h2>`+
+    (list.length?`<ul>${list.map(x=>`<li><time>${esc(nwAgo(x.ts))}</time><div><a href="${esc(okUrl(x.u))}" target="_blank" rel="noopener">${esc(x.t)}</a><small>${esc(x.s)} · ${esc(x.c)}</small></div></li>`).join('')}</ul>`:'<p class="nw-empty">Ingen nye overskrifter i de valgte kategoriene akkurat nå.</p>')+
+    (all.length>NWLIVEN?`<button type="button" class="more" id="nw-live-more">Vis flere overskrifter</button>`:'');
+  const b=$('nw-live-more');if(b)b.onclick=()=>{NWLIVEN+=20;nwLiveDraw()}}
+function nwLive(){if($('news').hidden||document.hidden)return;NWLIVET=Date.now();
+  fetch('news/latest.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{NWLIVE=d;nwLiveDraw()}).catch(()=>{})}
+setInterval(nwLive,5*6e4);setInterval(()=>{if(NWLIVE)nwLiveDraw()},6e4);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-NWLIVET>6e4)nwLive()});
+function nwArch(posts,cur){const a=$('nw-arch');if(posts.length<2){a.hidden=true;return}a.hidden=false;
+  a.innerHTML=`<h3>Alle utgaver</h3><ul>${posts.map(x=>`<li><a href="#news/${esc(x.date)}"${x.date===cur?' aria-current="page"':''}><span>${esc(x.title)}</span><small>${esc(noDate(x.date))}</small></a></li>`).join('')}</ul>`}
+// Older editions load one at a time below the current one as the reader scrolls down.
+let NWQ=[],NWBUSY=false,NWRUN=0;
+function nwGet(d){return fetch('news/'+d+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})}
+function nwMore(){if(NWBUSY||!NWQ.length||$('news').hidden)return;NWBUSY=true;const run=NWRUN,d=NWQ.shift();
+  nwGet(d).then(p=>{if(run!==NWRUN)return;$('nw-list').insertAdjacentHTML('beforeend',nwEdition(p,false));nwApply()}).catch(()=>{})
+  .finally(()=>{if(run!==NWRUN)return;NWBUSY=false;$('nw-more').hidden=!NWQ.length;nwFill()})}
+function nwFill(){const m=$('nw-more');if(m&&!m.hidden&&m.getBoundingClientRect().top<innerHeight+1200)nwMore()}
+function showNews(want){
+  if(Date.now()-NWLIVET>6e4)nwLive();
+  newsIndex().then(idx=>{const posts=(idx.posts||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
+    if(!posts.length)throw new Error('empty');
+    const i=Math.max(0,posts.findIndex(x=>x.date===want)),d=posts[i].date;
+    if(d===NWSHOWN){nwArch(posts,d);return}
+    const run=++NWRUN;
+    return nwGet(d).then(p=>{if(run!==NWRUN)return;NWSHOWN=d;NWBUSY=false;NWQ=posts.slice(i+1).map(x=>x.date);
+      $('nw-body').innerHTML=`<div id="nw-list">${nwEdition(p,true)}</div><button type="button" class="more" id="nw-more"${NWQ.length?'':' hidden'}>Vis forrige utgave</button>
+      <p class="nw-note">Oppsummert og oversatt fra kildene som er lenket under hver sak. Bildene tilhører kildene og fotografene som er oppgitt. Gamle utgaver blir liggende, så du kan scrolle bakover og ta igjen det du har gått glipp av.</p>`;
+      $('nw-more').onclick=nwMore;nwApply();nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – NEW FPV STUFF';nwFill()})})
+  .catch(()=>{$('nw-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
+let nwT=0;addEventListener('scroll',()=>{if(!nwT)nwT=setTimeout(()=>{nwT=0;nwFill()},150)},{passive:true});
+function route(){const h=location.hash,ab=h==='#about',nw=h==='#news'||h.startsWith('#news/');
+  $('about').hidden=!ab;$('news').hidden=!nw;$('feed').hidden=ab||nw;$('barwrap').hidden=ab||nw;$('ledger').hidden=ab||nw;
+  $('lede').hidden=nw;$('osd').hidden=nw;$('meta').hidden=nw;
+  $('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-news').setAttribute('aria-current',nw?'page':'false');$('nav-feed').setAttribute('aria-current',ab||nw?'false':'page');
+  if(!nw)document.title='NEW FPV STUFF';
+  if(nw){showNews(h.slice(6));window.scrollTo(0,0)}else if(ab)window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+let UPD=0,UPDS='',busy=false;
+function setUpd(d){
+  const t=Date.parse(d.updatedUtc||'');UPD=!isNaN(t)?t:Date.parse(d.updated.replace(' ','T'));UPDS=d.updatedUtc||d.updated;
+  const dt=new Date(UPD);return isNaN(dt)?d.updated:dt.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', '+dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
+}
+function ago(){if(!UPD||isNaN(UPD))return '';const m=Math.max(0,Math.round((Date.now()-UPD)/6e4));return m<1?'just now':m<60?m+' min ago':m<1440?Math.floor(m/60)+' h '+(m%60)+' min ago':Math.floor(m/1440)+' days ago'}
+setInterval(()=>{const a=$('ago');if(a)a.textContent=ago()},30e3);
+function getList(){return fetch('products.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})}
+function show(d,first){
+  NOW=Date.now();
+  d.sources.sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
+  SOURCES=d.sources;
+  ALL=build(d);
+  const ok=d.sources.filter(s=>s.ok);
+  const when=setUpd(d);
+  $('meta').textContent='';$('ago').textContent=ago();$('ago').parentNode.title='Updated '+when;
+  $('osd-st').textContent=`${ok.length}/${d.sources.length}`;$('osd-n').textContent=`${ALL.length}`;
+
+  $('src').innerHTML=d.sources.map(s=>`<li${s.ok?'':' class="off"'}><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok?`<small>${esc(s.count)}</small>`:''}</li>`).join('');
+  if(d.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>d.rates[c]).map(c=>`1 ${c} = ${(+d.rates[c]).toFixed(2)} NOK`).join(', ')+(d.rateSource?' ('+d.rateSource+')':'');
+  if(first)try{const m=JSON.parse(localStorage.getItem('nfs')||'{}');if(m.cat&&ALL.some(o=>o.c2===m.cat))cat=m.cat;if(m.so)$('sort').value=m.so;if(m.wh)$('when').value=m.wh;if(m.sel&&typeof m.sel==='object'&&!Array.isArray(m.sel))sel=m.sel;if(Array.isArray(m.rg)){const r=m.rg.filter(x=>REGS.includes(x));if(!m.v2&&['ua','no','other'].every(x=>r.includes(x)))r.push('ru');if(r.length)REG=new Set(r)}else if(m.ua===false)REG=new Set(['no','other']);if(m.st&&ok.some(s=>s.k===m.st&&REG.has(regOf(s.k))))PEND_ST=m.st}catch(e){}
+  $('about-meta').textContent=`Last update: ${when}. ${ALL.length} products from ${ok.length} of ${d.sources.length} sources.`+(d.rates?` Exchange rates (${d.rateSource||''}): `+Object.entries(d.rates).filter(([c])=>c!=='NOK').map(([c,v])=>`1 ${c} = ${(+v).toFixed(2)} NOK`).join(', ')+'.':'');
+  $('about-src').innerHTML=d.sources.map(s=>`<tr><td><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${regOf(s.k)==='ua'?' <small>UA</small>':regOf(s.k)==='no'?' <small>NO</small>':regOf(s.k)==='ru'?' <small>RU</small>':''}</td><td class="${s.ok?'st-ok':'st-off'}">${s.ok?'Read':'Not readable'}</td><td>${s.ok?esc(s.count):'–'}</td></tr>`).join('');
+  chips();apply();
+}
+getList().then(d=>show(d,true)).catch(err=>{$('meta').textContent='Couldn’t load the product list right now. Reload the page to try again.'});
+// Look for a newer list while the page is open, and whenever it comes back to the screen.
+let PENDING=null,lastCheck=Date.now();
+function check(){
+  if(busy||document.hidden||!UPDS)return;busy=true;lastCheck=Date.now();
+  getList().then(d=>{
+    if((d.updatedUtc||d.updated)===UPDS)return;
+    const known=new Set(ALL.flatMap(o=>[o.u,...o.also.map(a=>a.u)]));
+    const fresh=d.items.filter(it=>!known.has(it.u)).length;
+    const top=scrollY<300&&!$('feed').hidden&&!$('q').value;
+    if(!fresh&&!top){setUpd(d);$('ago').textContent=ago();return}
+    if(top){PENDING=null;$('fresh').hidden=true;show(d,false);return}
+    PENDING=d;// no pop-up: the new list is shown quietly the next time the reader is back at the top
+  }).catch(()=>{}).finally(()=>{busy=false});
+}
+setInterval(check,2*6e4);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastCheck>3e4)check()});
+addEventListener('pageshow',e=>{if(e.persisted)check()});
+addEventListener('scroll',()=>{if(PENDING&&scrollY<300&&!$('feed').hidden&&!$('q').value){const d=PENDING;PENDING=null;show(d,false)}},{passive:true});
+}
+</script>
+</body>
+</html>
