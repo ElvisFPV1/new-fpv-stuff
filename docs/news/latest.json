@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T22:51:12Z",
+"updated": "2026-12-12T00:11:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -478,6 +478,13 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796966913
+},
+{
+"t": "FPV Shopping List – Best FPV Drones, Parts & Gear",
+"u": "https://oscarliang.com/fpv-shopping-list/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1796947231
 },
 {
 "t": "DroneXL Opens a Free Drone Pilot Directory, Certificate Required",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796625941
-},
-{
-"t": "China Develops Tank Barrel Launched Drone",
-"u": "https://www.uasvision.com/2026/12/07/china-develops-tank-barrel-launched-drone/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796625615
 }
 ],
 "nodate": [
