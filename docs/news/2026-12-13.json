@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-13",
+  "title": "Russiske jetdroner finner veien med kamera og KI over Kyiv – og Iran hevder å ha tatt kontroll over tre amerikanske Red Dragon-droner",
+  "intro": "Søndagens utgave samler det viktigste fra de siste par døgnene: nordiske forsvarsfolk som vil korte ned veien fra dronetest til innkjøp, et fransk kamphelikopter som har fått ny jobb som dronejeger, tall fra Helsings nye amerikanske fabrikk, et lite ADS-B-modul på to gram – og ny innsikt i hvordan Russlands jetdroner navigerer når GPS-en er jammet.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Fra test til innkjøp: Forsvaret og Heimevernet vil ha raskere vei for droner",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/11/04102201/0hot0702.jpg",
+          "imageCredit": "Hans O. Torgersen, via Dronemagasinet",
+          "imageAlt": "Panel med heimevernssjefer fra Norge, Sverige og Danmark på Forsvarskonferansen",
+          "paras": [
+            "To paneldebatter på Forsvarskonferansen i Trøndelag handlet om det samme problemet: Det tar for lang tid fra en drone eller et sensorsystem fungerer i en test til det faktisk blir kjøpt inn og tatt i bruk. FFI-direktør Kenneth Ruud understreket at en vellykket test alene ikke er nok – det må finnes et reelt problem, et operativt behov og noen som kan følge opp. FFI har bygget testarenaen ICE worx, der bedrifter kan prøve løsninger sammen med Forsvaret, og Forsvaret har startet et eget droneprogram der markedet er kartlagt med forespørsler om informasjon.",
+            "Danske Lars Bo Larsen fra det nasjonale forsvarsteknologisenteret tok til orde for at de nordiske landene bør gjenbruke hverandres kravspesifikasjoner – er noe godt nok for Norge og Sverige, kan Danmark kopiere det.",
+            "I et eget panel møttes heimevernssjefene Frode Ommundsen (Norge), Mattias Ardin (Sverige) og Gunner Arpe Nielsen (Danmark). Budskapet var å starte med problemet, ikke produktet. Svenske Hemvärnet arrangerer en «Battle Week» der målet er at løsninger skal være produsert eller bestilt innen seks måneder. Hemvärnet har i dag rundt 23 000 soldater og et mål om 27 000, mens det danske Hjemmeværnet teller rundt 45 000 personer."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet – Heimevernssjefer vil korte veien",
+              "url": "https://www.dronemag.no/heimevernssjefer-vil-korte-veien-fra-ide-til-operativ-bruk/"
+            },
+            {
+              "name": "Dronemagasinet – Fra testarena til innkjøp",
+              "url": "https://www.dronemag.no/fra-testarena-til-innkjop-slik-vurderer-forsvaret-droner-for-dual-use/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Airbus vil gjøre Tiger-helikopteret til dronejeger",
+          "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Capture-decran-le-2026-12-10-a-11.48.18-scaled-e1796932714392-1024x576.png",
+          "imageCredit": "Airbus, via Breaking Defense",
+          "imageAlt": "Airbus Tiger kamphelikopter",
+          "paras": [
+            "Etter at franske Tiger-helikoptre skjøt ned iranske droner i Midtøsten, markedsfører Airbus nå helikopteret som en plattform mot droner. Fire Tiger ble sendt til Persiabukta tidlig i 2026, og ble raskt modifisert på to punkter: de fikk datalinken Link 16, og luft-til-luft-missilet Mistral ble lagt til ved siden av 30 mm-kanonen.",
+            "MBDA bekreftet i juli at Mistral 3 er integrert og skutt skarpt fra Tiger MK2. Ifølge Breaking Defense er det likevel skeptikere, blant annet i tenketanken RUSI, som stiller spørsmål ved hvor godt helikoptre overlever på en moderne slagmark full av droner."
+          ],
+          "links": [
+            {
+              "name": "Breaking Defense",
+              "url": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/"
+            }
+          ]
+        },
+        {
+          "title": "Helsing lager 115 HX-2 i uka i USA – uten amerikansk kontrakt i bunn",
+          "image": "https://en.defence-ua.com/media/illustration/articles/3956b1ad27964765.jpg",
+          "imageCredit": "Defense Express",
+          "imageAlt": "Angrepsdronen HX-2 fra Helsing",
+          "paras": [
+            "Vi skrev torsdag om Helsings første amerikanske kontrakt. Nå kommer det flere tall: Fabrikken i West Virginia produserer 115 HX-2 i uka i startfasen og skal opp i inntil 2000 i måneden, ifølge Helsing US til Axios. Fabrikken i München skal allerede ligge over 1000 i måneden.",
+            "I amerikanske tester traff 15 av 17 HX-2 målet. Dronen veier 12 kilo, har 100 km rekkevidde og flyr i rundt 220 km/t. Tusenvis er allerede levert til Ukraina, skriver Defense Express."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/thousands_of_hx_2_drones_have_already_arrived_in_ukraine_while_the_us_is_producing_as_many_as_it_wants_despite_having_no_contract-20710.html"
+            }
+          ]
+        },
+        {
+          "title": "Tsjekkiske forskere vil lage en selvflygende drone som går i 350 km/t",
+          "image": "https://dronelife.com/wp-content/uploads/2026/12/017-1-scaled.jpg",
+          "imageCredit": "DroneLife",
+          "imageAlt": "Forsker ved det tekniske universitetet i Praha",
+          "paras": [
+            "Det tekniske universitetet i Praha (CTU) har satt seg som mål å bygge en autonom drone som både kan fly i 350 km/t og sveve effektivt. Prosjektet ledes av Robert Pěnička og Jakub Suchý, og er ett av fem som får inntil 245 000 euro over to år gjennom universitetets nye forskningsprogram.",
+            "Ideen er å utvikle flyskrog og autonomi sammen, i stedet for hver for seg. Bruksområdene som nevnes er blant annet skogbrannovervåking, søk og redning og «drone som første respons». Til sammenligning er verdensrekorden for en menneskestyrt quadkopter på rundt 658 km/t – og det er nettopp slike hastigheter Pěnička drømmer om å nå uten pilot."
+          ],
+          "links": [
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/10/high-speed-autonomous-drones-czech-research/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Iran hevder å ha «landet» tre amerikanske Red Dragon-droner med jamming",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/aerovironment-red-dragon-attack-drone.webp",
+          "imageCredit": "AeroVironment, via DroneXL",
+          "imageAlt": "Illustrasjon av AeroVironments angrepsdrone Red Dragon",
+          "paras": [
+            "Iranske Revolusjonsgarden påstår at deres elektroniske krigføring tok kontroll over tre amerikanske Red Dragon-droner i sørlig iransk luftrom og fikk dem ned på bakken. Påstanden ble publisert fredag og gjengitt av Xinhua og TASS, men uten tidspunkt, enhet, bilder eller video.",
+            "Red Dragon er AeroVironments enveis angrepsdrone, som den amerikanske hæren kjøpte i mars. Produsenten sier at den navigerer uten GPS – nettopp for å tåle jamming. Verken Pentagon, CENTCOM eller AeroVironment hadde kommentert saken lørdag."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/12/irgc-claims-ew-landed-three-us-red-dragon-drones/"
+            }
+          ]
+        },
+        {
+          "title": "Anduril, Palantir og SpaceX vinner Pentagons konkurranse om å styre droneflåter",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/typhoon-unmanned-surface-vessel-keen-sword-iwakuni.webp",
+          "imageCredit": "Lance Cpl. Isaac De Leon / U.S. Marine Corps, via DroneXL",
+          "imageAlt": "Ubemannet overflatefartøy under øvelsen Keen Sword",
+          "paras": [
+            "Anduril, Palantir og SpaceX er kåret til vinnere av DIUs konkurranse Autonomous Vehicle Orchestrator. Målet er at én operatør skal kunne styre en blandet flåte av ubemannede farkoster med tale, tekst og KI-baserte planleggingsverktøy.",
+            "Konkurransen fikk over 200 bidrag og ble testet både live og i simulator med ubemannede båter. Det var satt av inntil 100 millioner dollar, men beløpene vinnerne får er ikke offentliggjort."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/"
+            }
+          ]
+        },
+        {
+          "title": "Bukele viser video av droneangrep mot gjenger i Haiti",
+          "image": "https://lanouvelletribune.info/wp-content/uploads/2026/04/Bukele.webp",
+          "imageCredit": "Rawpixel, via La Nouvelle Tribune",
+          "imageAlt": "Portrett av El Salvadors president Nayib Bukele",
+          "paras": [
+            "El Salvadors president Nayib Bukele har lagt ut en video som viser hvordan droner følger og angriper gjengmedlemmer i Carrefour i Haiti, i en sekvens over tre dager: overvåking fra lufta, sporing og til slutt et målrettet angrep. Han begrunner presisjonen med at gjengene bruker sivile som menneskelige skjold.",
+            "El Salvador har rundt 2500 soldater i Haiti etter at fire salvadoranske flyteknikere ble kidnappet i oktober. Hvilken dronetype som brukes, går ikke fram av opptakene."
+          ],
+          "links": [
+            {
+              "name": "La Nouvelle Tribune",
+              "url": "https://lanouvelletribune.info/2026/12/haiti-bukele-deploie-des-drones-de-precision-et-avertit-les-gangs/"
+            }
+          ]
+        },
+        {
+          "title": "Pakistan vil gi minst to års fengsel for ulovlig droneflyging",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pakistan-parliament-house-islamabad-national-assembly.webp",
+          "imageCredit": "Mhtoori, CC BY-SA 4.0, via DroneXL",
+          "imageAlt": "Parlamentsbygningen i Islamabad",
+          "paras": [
+            "Pakistans innenriksminister Mohsin Raza Naqvi har lagt fram et lovforslag som innfører en ny paragraf 188A i straffeloven: Den som flyr drone i strid med en kunngjort restriksjon, risikerer mellom to og tre års fengsel og bot på inntil én million rupi (rundt 3600 dollar).",
+            "Forslaget er sendt til komitébehandling og er ikke vedtatt. DroneXL påpeker at teksten ikke stiller krav om forsett – også en uvitende pilot kan i prinsippet rammes."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/12/pakistan-drone-bill-section-188a-prison-unauthorized-flights/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "uAvionix lanserer ADS-B-mottaker på to gram",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/uavionix-pingmodule-adsb-receiver-20261209.webp",
+          "imageCredit": "uAvionix, via DroneXL",
+          "imageAlt": "pingModule på evalueringskort",
+          "paras": [
+            "uAvionix har lansert pingModule, en ADS-B-mottaker som veier bare to gram og loddes rett på flykontrollerkortet. Modulen tar imot både 1090ES og 978 MHz UAT samtidig, bruker 150 mW og sender data ut som MAVLink. Den måler 17 × 20,5 × 3,15 mm.",
+            "Den er laget for droneprodusenter og integratorer som vil at dronene skal «se» bemannede fly i nærheten. Et evalueringskort er også tilgjengelig."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/12/uavionix-pingmodule-2-gram-ads-b-receiver-drone-oems/"
+            }
+          ]
+        },
+        {
+          "title": "51 Drones runder 400 000 abonnenter – deler ut Antigravity A1",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/51-drones-400000-subscribers-antigravity-giveaway-sweater.webp",
+          "imageCredit": "51 Drones, via DroneXL",
+          "imageAlt": "Russ fra 51 Drones i julegenser",
+          "paras": [
+            "YouTube-kanalen 51 Drones har passert 400 000 abonnenter, og feirer med å gi bort en Antigravity A1 Infinity-pakke verdt rundt 1200 dollar – 360-graders kameradrone med briller, kontroller og ekstra batterier. Konkurransen er åpen over hele verden fram til 23. desember.",
+            "Kanalen advarer samtidig mot svindlere: de ber aldri om penger og tar ikke kontakt via Telegram eller WhatsApp."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/12/51-drones-400000-subscribers-antigravity-a1-infinity-bundle-giveaway/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "«Susanin»: Russiske jetdroner finner målet med kamera når GPS-en er jammet",
+          "image": "https://storage.united24media.com/og/3/89/91a2f3a2271d8961cbf54f76a1534893.png",
+          "imageCredit": "UNITED24 Media",
+          "imageAlt": "Illustrasjon av russisk jetdrone",
+          "paras": [
+            "Noen av Russlands jetdrevne Geran-4 og Geran-5 har fått et system kalt Susanin. Når satellittnavigasjon og radiosamband blir jammet, sammenligner dronen bilder fra eget kamera med forhåndslastede satellittbilder for å finne målet. Ifølge Ukrainas sanksjonsrådgiver Vladyslav Vlasiuk hadde noen av dronene som angrep sentrum av Kyiv dette systemet.",
+            "Analytiker Ivan Luzghin anslår at hver tredje eller fjerde jetdrone i dagangrepene 2.–3. desember hadde Susanin, og at testingen over tette bysentre startet i slutten av november. Den ukrainske radioeksperten Serhii «Flash» Beskrestnov kaller systemet fortsatt upresist – noe som kan øke risikoen for sivile."
+          ],
+          "links": [
+            {
+              "name": "UNITED24 Media",
+              "url": "https://united24media.com/defense-tech/russia-deploys-ai-powered-drones-against-kyiv-potentially-raising-risk-to-civilians-25172"
+            }
+          ]
+        },
+        {
+          "title": "Kinesiske ferdigmoduler i nedskutt Geran-5 K5-K",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Zbyta-rosijska-malogabarytna-krylata-raketa-Geran-5-K5-K.Foto-Vladyslav-Vlasyuk-1.jpg",
+          "imageCredit": "Vladyslav Vlasiuk, via Militarnyi",
+          "imageAlt": "Nedskutt russisk Geran-5 K5-K",
+          "paras": [
+            "En nedskutt Geran-5 K5-K – en liten kryssermissilvariant av jetdronen – er plukket fra hverandre. Den inneholdt komponenter fra USA, Taiwan, Japan og Tyskland, blant annet prosessorer fra Texas Instruments og navigasjonsmoduler fra SinoGNSS. Et kinesisk mesh-modem av typen XK-F358 fra Shenzhen Xingkai Technology satt også om bord.",
+            "Strømfordelingsenheten kommer ferdig produsert fra Kina til fabrikken i Alabuga, og turbojetmotoren TRD-200 settes sammen der med kinesiske deler. Flere komponenter er fra 2025 og 2026, noe Vlasiuk tolker som at forsyningene fortsetter til tross for sanksjoner."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/geran-5-k5-k-ready-made-components-manufactured-in-china/"
+            }
+          ]
+        },
+        {
+          "title": "Droner angrep fabrikk for Iskander-komponenter i Veliky Novgorod",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/moment-prylotu-po-zavodu-planeta-1.jpg",
+          "imageCredit": "Exilenova+, via Militarnyi",
+          "imageAlt": "Øyeblikket en drone treffer i nærheten av fabrikken Planeta",
+          "paras": [
+            "Natt til 12. desember ble OKB-Planeta i Veliky Novgorod angrepet av droner. Fabrikken lager mikroelektronikk og UHF-komponenter til Iskander-M- og Kinzhal-missiler, ifølge ukrainsk militær etterretning, og har over 700 ansatte.",
+            "Den lokale guvernøren Aleksandr Dronov bekreftet angrepet. Det ble meldt om brann ved en transformatorstasjon i nærheten."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/veliky-novgorod-drone-attack-okb-planeta-plant/"
+            }
+          ]
+        },
+        {
+          "title": "Ukraina vil passere Russland i FPV-produksjon i 2027",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/FPV.jpg",
+          "imageCredit": "Unmanned Systems Forces, via Militarnyi",
+          "imageAlt": "Ukrainsk soldat med FPV-drone",
+          "paras": [
+            "Forsvarsminister Jevhenij Khmara sier at Ukraina planlegger å gå forbi Russland i både produksjon og leveranser av FPV-droner til forsvaret i 2027. Samtidig skal produksjonen av langtrekkende droner – både jetdrevne og med forbrenningsmotor – økes flere ganger.",
+            "Finansiering og produsentenes kapasitet er de viktigste begrensningene. Målet er å ta initiativet gjennom teknologisk overlegenhet med færre soldater ved fronten. Konkrete produksjonstall ble ikke oppgitt."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukraine-plans-to-outpace-russia-in-fpv-drone-production-and-deliveries-in-2027-and-increase-long-range-uav-production/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var søndagens utgave. Neste utgave kommer i morgen tidlig – med alt som har skjedd i helgen."
+}
