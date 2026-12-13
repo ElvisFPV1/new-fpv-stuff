@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T22:51:12Z",
+"updated": "2026-12-13T03:02:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 21
+"n": 20
 },
 {
 "name": "Unmanned Systems Technology",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -1977,6 +1977,8 @@
 "https://united24media.com/defense-tech/ukraines-vatag-ground-robot-can-now-travel-for-up-to-12-hours-without-stopping-24877",
 "https://united24media.com/defense-tech/us-made-puma-drones-were-grounded-by-electronic-warfare-ukraine-has-now-upgraded-them-to-fight-back-24528",
 "https://united24media.com/war-in-ukraine/russia-is-developing-a-new-geran-6-missile-and-its-speed-could-be-a-problem-for-ukraine-24493",
+"https://www.commercialuavnews.com/drones-environmental-intelligence-platforms-offshore-operations",
+"https://www.commercialuavnews.com/flytbase-launches-octane-platform-oil-gas-enterprise-drone-programs",
 "https://www.commercialuavnews.com/infrastructure-transport",
 "https://www.commercialuavnews.com/news/infrastructure-transport",
 "https://www.commercialuavnews.com/news/public-safety-emergency-services",
