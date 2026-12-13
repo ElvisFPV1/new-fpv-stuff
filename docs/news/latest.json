@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T14:41:34Z",
+"updated": "2026-12-13T15:32:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -247,6 +247,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797147069
+},
+{
+"t": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
+"u": "https://oscarliang.com/table-prop-motor-lipo-weight/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797120033
 },
 {
 "t": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
@@ -1920,13 +1927,6 @@
 "s": "CUAS Hub",
 "c": "Krigen i Ukraina",
 "ts": 1796661190
-},
-{
-"t": "FlytBase supports Shell to self-authorise BVLOS drone flights",
-"u": "https://www.unmannedairspace.info/uncategorized/flytbase-supports-shell-to-self-authorise-bvlos-drone-flights/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796659027
 }
 ],
 "nodate": [
