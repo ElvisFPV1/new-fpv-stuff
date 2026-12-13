@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T10:21:59Z",
+"updated": "2026-12-13T12:41:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Russia Plans Five New Bars-Rubicon Units to Defend Against Ukrainian Drones",
+"u": "https://militarnyi.com/en/news/russia-five-bars-rubicon-against-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797165628
+},
 {
 "t": "Poland Orders German Vector AI Drones Tested in Ukraine",
 "u": "https://militarnyi.com/en/news/poland-orders-german-vector-ai-drones-tested-in-ukraine/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796650829
-},
-{
-"t": "Ukrainian manufacturer Stellarion has shown off a new Dominor drone. It is capable of hitting targets at a distance of up to 500 km.",
-"u": "https://dev.ua/en/news/dominor-1796649983",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796650500
 }
 ],
 "nodate": [
