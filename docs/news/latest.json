@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T12:41:24Z",
+"updated": "2026-12-13T12:51:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The Armed Forces of Ukraine first used the \"Wedge\" technology in combat, which allows one operator to control a swarm of drones even under the influence of electronic warfare.",
+"u": "https://dev.ua/en/news/klyn-1797164423",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797165900
+},
 {
 "t": "Russia Plans Five New Bars-Rubicon Units to Defend Against Ukrainian Drones",
 "u": "https://militarnyi.com/en/news/russia-five-bars-rubicon-against-drones/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796650920
-},
-{
-"t": "ICAO’s advanced air mobility Bangkok summit lays the pathway to a global UTM template",
-"u": "https://www.unmannedairspace.info/news-first/icaos-advanced-air-mobility-bangkok-summit-lays-the-ground-for-a-global-utm-template/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796650829
 }
 ],
 "nodate": [
