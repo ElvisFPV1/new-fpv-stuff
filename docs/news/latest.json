@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T03:41:29Z",
+"updated": "2026-12-13T07:31:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Poland Orders German Vector AI Drones Tested in Ukraine",
+"u": "https://militarnyi.com/en/news/poland-orders-german-vector-ai-drones-tested-in-ukraine/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797147069
+},
 {
 "t": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
 "u": "https://dronexl.co/2026/12/12/pakistan-drone-bill-section-188a-prison-unauthorized-flights/",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796650500
-},
-{
-"t": "Russia Already Has Six Versions of the Molniya Drones, Including the Molniya-DVS Version with a Gasoline Engine—Details from the DIU",
-"u": "https://militarnyi.com/en/news/russia-6-versions-molniya-drones-molniya-dvs-details-diu/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796649451
 }
 ],
 "nodate": [
