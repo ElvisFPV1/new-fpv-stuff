@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T15:32:10Z",
+"updated": "2026-12-13T17:21:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 40
+"n": 39
 },
 {
 "name": "Breaking Defense",
@@ -153,8 +153,8 @@
 },
 {
 "name": "The Defender",
-"ok": true,
-"n": 6
+"ok": false,
+"n": 0
 },
 {
 "name": "AIN Defense Tech",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
+"u": "https://dronexl.co/2026/12/13/forterra-is-hiring-a-staff-mechanical-engineer-in-maryland/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797181200
+},
 {
 "t": "Aston Martin F1 Staff Left Over Ondas Drone Deal, Guardian Reports",
 "u": "https://dronexl.co/2026/12/13/aston-martin-f1-staff-ondas-israeli-drone-sponsorship/",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796662911
-},
-{
-"t": "US adds 4,250 APKWS Kits to arms package for Ukraine",
-"u": "https://cuashub.com/en/content/us-adds-4250-apkws-kits-to-arms-package-for-ukraine/",
-"s": "CUAS Hub",
-"c": "Krigen i Ukraina",
-"ts": 1796661190
 }
 ],
 "nodate": [
