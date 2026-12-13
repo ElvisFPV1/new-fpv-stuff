@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T12:51:18Z",
+"updated": "2026-12-13T14:41:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 41
+"n": 40
 },
 {
 "name": "Breaking Defense",
@@ -179,6 +179,27 @@
 ],
 "items": [
 {
+"t": "Aston Martin F1 Staff Left Over Ondas Drone Deal, Guardian Reports",
+"u": "https://dronexl.co/2026/12/13/aston-martin-f1-staff-ondas-israeli-drone-sponsorship/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797168960
+},
+{
+"t": "Commerce Opens Drone Tariff Relief for US Factories but Sets No Clock",
+"u": "https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797168360
+},
+{
+"t": "DJI Pocket 4P Teleconverter Is Official At 299 Yuan, In China Only",
+"u": "https://dronexl.co/2026/12/13/dji-osmo-pocket-4p-teleconverter-official-china-299-yuan/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797167160
+},
+{
 "t": "The Armed Forces of Ukraine first used the \"Wedge\" technology in combat, which allows one operator to control a swarm of drones even under the influence of electronic warfare.",
 "u": "https://dev.ua/en/news/klyn-1797164423",
 "s": "dev.ua",
@@ -191,6 +212,34 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797165628
+},
+{
+"t": "Army Puts Loaded Missile Launchers on Palm Beach as Drone TFRs Start",
+"u": "https://dronexl.co/2026/12/13/palm-beach-army-missile-launchers-norad-tfr-january-3/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797164220
+},
+{
+"t": "Air Force Chief Flew the F-15EX That Sent Fury After a Live Target",
+"u": "https://dronexl.co/2026/12/13/air-force-chief-f-15ex-yfq-44-fury-aim-120-live-target-emerald-flag/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797162480
+},
+{
+"t": "Bars Missile-Drone Maker Hit By Phishing, Surveillance In Germany",
+"u": "https://dronexl.co/2026/12/13/bars-missile-drone-maker-germany-phishing-surveillance/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1797161520
+},
+{
+"t": "Marines 3D Print And Fly A Drone Against The Clock At Camp Pendleton",
+"u": "https://dronexl.co/2026/12/13/marines-3d-print-fly-drone-steel-knight-26-camp-pendleton/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797159900
 },
 {
 "t": "Poland Orders German Vector AI Drones Tested in Ukraine",
@@ -1878,55 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796659027
-},
-{
-"t": "US clarifies lawful use of drone detection technologies",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-clarifies-lawful-use-of-drone-detection-technologies/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796654991
-},
-{
-"t": "TAF Industries introduced the Quasar D electronic warfare system to counter drones on the approaches to military positions",
-"u": "https://dev.ua/en/news/taf-industries-reb-1796653556",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796654820
-},
-{
-"t": "Looking Back at Commercial UAV News’ 2026 Reports",
-"u": "https://www.commercialuavnews.com/commercial-uav-news-2026-drone-industry-reports",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1796653482
-},
-{
-"t": "Ukrainian taught AI Claude to fly a $100 drone without sensors and a room map",
-"u": "https://dev.ua/en/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652190",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796653080
-},
-{
-"t": "US Marine Corps seeks new radar for MADIS counter-drone vehicles",
-"u": "https://cuashub.com/en/content/us-marine-corps-seeks-new-radar-for-madis-counter-drone-vehicles/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1796652927
-},
-{
-"t": "Neiry Now Sells Pigeon Aerial Photography as a Way Around Drone Rules",
-"u": "https://dronexl.co/2026/12/07/neiry-pigeon-biodrone-aerial-photography-service/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796652120
-},
-{
-"t": "Houthi Drone Hits Riyadh's Faisaliah Tower a Day After Naming It",
-"u": "https://dronexl.co/2026/12/07/houthi-drone-riyadh-faisaliah-tower/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796650920
 }
 ],
 "nodate": [
