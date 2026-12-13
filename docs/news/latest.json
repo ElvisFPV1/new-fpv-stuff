@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T03:11:20Z",
+"updated": "2026-12-13T03:41:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Commercial UAV News",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 20
 },
 {
 "name": "Unmanned Systems Technology",
@@ -1978,12 +1978,14 @@
 "https://united24media.com/defense-tech/ukraines-vatag-ground-robot-can-now-travel-for-up-to-12-hours-without-stopping-24877",
 "https://united24media.com/defense-tech/us-made-puma-drones-were-grounded-by-electronic-warfare-ukraine-has-now-upgraded-them-to-fight-back-24528",
 "https://united24media.com/war-in-ukraine/russia-is-developing-a-new-geran-6-missile-and-its-speed-could-be-a-problem-for-ukraine-24493",
+"https://www.commercialuavnews.com/aed-delivery-drone-racing-delivery-crash",
 "https://www.commercialuavnews.com/drones-environmental-intelligence-platforms-offshore-operations",
 "https://www.commercialuavnews.com/flytbase-launches-octane-platform-oil-gas-enterprise-drone-programs",
 "https://www.commercialuavnews.com/infrastructure-transport",
 "https://www.commercialuavnews.com/news/infrastructure-transport",
 "https://www.commercialuavnews.com/news/public-safety-emergency-services",
 "https://www.commercialuavnews.com/public-safety-emergency-services",
-"https://www.commercialuavnews.com/subscribe"
+"https://www.commercialuavnews.com/subscribe",
+"https://www.commercialuavnews.com/vertipuertos-earn-revenue-vertiports-before-evtols-fly"
 ]
 }
