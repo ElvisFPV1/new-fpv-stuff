@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T01:01:45Z",
+"updated": "2026-12-14T03:31:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "ha yang posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/the-race-to-build-the-ultimate-drone-interceptor-who-is-leading-t",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797219064
+},
 {
 "t": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
 "u": "https://dronexl.co/2026/12/13/forterra-is-hiring-a-staff-mechanical-engineer-in-maryland/",
@@ -1920,13 +1927,6 @@
 "s": "Defense News",
 "c": "Europa",
 "ts": 1796663972
-},
-{
-"t": "Give Fighter Aircraft Automatic Gun Engagement Software To Shoot Down Drones And Cruise Missiles",
-"u": "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796662911
 }
 ],
 "nodate": [
