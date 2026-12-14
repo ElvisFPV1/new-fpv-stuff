@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T20:01:52Z",
+"updated": "2026-12-14T22:11:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
+"u": "https://dronexl.co/2026/12/14/dronexl-projects-launch-drone-jobs-directory-marketplace/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797284760
+},
 {
 "t": "Joby starts test flights between two vertiports in Dubai",
 "u": "https://www.unmannedairspace.info/uncategorized/joby-starts-test-flights-between-two-vertiports-in-dubai/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796746440
-},
-{
-"t": "Fighting Wildfires Before They Spread: Seneca Launches Autonomous Firefighting Aircraft",
-"u": "https://dronelife.com/2026/12/08/seneca-ax-1-autonomous-firefighting-drones/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796746092
 }
 ],
 "nodate": [
