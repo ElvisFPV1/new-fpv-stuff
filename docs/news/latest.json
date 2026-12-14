@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T03:31:28Z",
+"updated": "2026-12-14T03:41:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -184,6 +184,13 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797219064
+},
+{
+"t": "How to Waterproof FPV Drones with Conformal Coating",
+"u": "https://oscarliang.com/waterproofing-drone-electronics/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797206453
 },
 {
 "t": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796664570
-},
-{
-"t": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
-"u": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
-"s": "Defense News",
-"c": "Europa",
-"ts": 1796663972
 }
 ],
 "nodate": [
