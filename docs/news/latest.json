@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T12:11:18Z",
+"updated": "2026-12-14T12:41:49Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Starting at 85,900 UAH and Controlled via Starlink: Ukraine Codifies the Ptashka-17 Starlink Strike FPV Drone",
+"u": "https://militarnyi.com/en/news/ukraine-codifies-ptashka-17-starlink-fpv/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797251727
+},
 {
 "t": "STARK announces AI-enabled integrated counter-drone system",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/stark-announces-ai-enabled-integrated-counter-drone-system/",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Norden",
 "ts": 1796725260
-},
-{
-"t": "Ukraine introduces points reward for destroying jet-powered Russian drones",
-"u": "https://cuashub.com/en/content/ukraine-introduces-points-reward-for-destroying-jet-powered-russian-drones/",
-"s": "CUAS Hub",
-"c": "Krigen i Ukraina",
-"ts": 1796724411
 }
 ],
 "nodate": [
