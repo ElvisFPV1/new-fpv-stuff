@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T08:11:13Z",
+"updated": "2026-12-14T08:23:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Aerial Medical Evacuation: 43rd Mechanized Brigade Conducts Third Successful Casualty Extraction Using a Heavy Shot UAV",
+"u": "https://militarnyi.com/en/news/third-successful-evacuation-by-a-heavy-uav/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797236378
+},
 {
 "t": "Drones Strike Nikolskoye Oil Pumping Station on Russia’s Druzhba Pipeline in Tambov Region",
 "u": "https://militarnyi.com/en/news/drones-strike-nikolskoye-oil-station/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796706533
-},
-{
-"t": "How public aircraft rules govern unmanned aircraft in United States airspace",
-"u": "https://www.suasnews.com/2026/12/how-public-aircraft-rules-govern-unmanned-aircraft-in-united-states-airspace/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796705402
 }
 ],
 "nodate": [
