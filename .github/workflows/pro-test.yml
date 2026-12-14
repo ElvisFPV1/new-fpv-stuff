@@ -1,0 +1,20 @@
+name: Test pro scraper
+on:
+  push:
+    branches: [pro-test2]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests beautifulsoup4 lxml curl_cffi
+      - run: python scraper/pro_scrape.py --force 2>&1 | tee docs/pro-log.txt
+      - run: |
+          git config user.name "new-fpv-stuff-bot"; git config user.email "actions@users.noreply.github.com"
+          git add docs/cuas.json docs/commercial.json docs/pro-log.txt || true
+          git commit -m "pro test output [skip ci]" && git push

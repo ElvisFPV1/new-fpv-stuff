@@ -31,8 +31,9 @@ ROOT = S.ROOT
 OUT = {"cuas": os.path.join(ROOT, "docs", "cuas.json"), "cam": os.path.join(ROOT, "docs", "commercial.json")}
 OSLO = S.OSLO
 EVERY_MIN = 55          # minutes between real runs
-GLOBAL_LIMIT = 9 * 60   # seconds for the whole run
-SITE_LIMIT = 75         # seconds per maker
+GLOBAL_LIMIT = 14 * 60  # seconds for the whole run
+SITE_LIMIT = 150        # seconds per maker
+BROWSER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pro_browser.json")
 REUSE_DAYS = 3
 
 # ---------------------------------------------------------------- http
@@ -68,7 +69,7 @@ CUAS_SUBS = [  # key, regex (title + description + url)
     ("missiles", r"missile|rocket|\bapkws\b|surface-to-air|ракет"),
     ("nets", r"\bnet ?(gun|cannon|capture|launcher)|netgun|capture net|\bnets?\b.*capture|parachute|сетк|сітк"),
     ("cyber", r"takeover|take-over|take over|cyber|protocol (manipulation|exploit)|spoof|safe landing|hijack|mitigat\w* by control"),
-    ("c2", r"command (and|&) control|\bc2\b|\bc4i\b|c-uas (platform|software|system)|integrated (system|solution|platform)|sensor fusion|multi[- ]sensor|layered|software platform|airspace (security|management) (platform|software)"),
+    ("c2", r"command[- ](and|&)[- ]control|\bc2\b|\bc4i\b|battle management|c-uas (software|c2)"),
 ]
 CUAS_SUBS = [(k, re.compile(r, re.I)) for k, r in CUAS_SUBS]
 DETECT = {"radar", "acoustic", "rf", "visual", "remoteid"}
@@ -167,20 +168,29 @@ def match_subs(text):
     return [k for k, rx in CUAS_SUBS if rx.search(text)]
 
 
+RID_RX = re.compile(r"receiv|scanner|detect|sensor|monitor|listen|identif\w* (of )?drones", re.I)
+RID_TX = re.compile(r"beacon|transmitter|broadcast module|for (any|your) drone|snap-?on|mini 4g|\bmodule\b|tracker for", re.I)
+
+
 def cuas_classify(name, desc, url, seed_cats=None):
     if seed_cats:
         subs = list(seed_cats)
+        for x in match_subs(f"{name} {url.replace('-', ' ')}") + match_subs(desc)[:3]:  # what the page itself says
+            if x not in subs and x != "c2" and not (x == "remoteid" and "remoteid" not in seed_cats):
+                subs.append(x)
     else:
         t = f"{name} || {url.replace('-', ' ').replace('_', ' ')}"
         subs = match_subs(t)                      # name and url first
         if not subs:
             subs = match_subs(desc)[:3]           # then the description
+    if "remoteid" in subs and not (seed_cats and "remoteid" in seed_cats) and (RID_TX.search(name) or not RID_RX.search(f"{name} {desc}")):
+        subs.remove("remoteid")  # Remote ID senders are not counter-drone products
     cs = []
     if any(s in DETECT for s in subs):
         cs.append("detect")
     if any(s in COUNTER for s in subs):
         cs.append("counter")
-    if "c2" in subs or len(cs) == 2:
+    if "c2" in subs:
         cs.append("c2")
     sub = [s for s in subs if s != "c2"]
     return cs, sub
@@ -319,6 +329,42 @@ def home_links(base, url):
     return out
 
 
+HUB = re.compile(r"/(products?|solutions?|systems?|counter|c-?uas|cuas|anti-?drones?|drones?|defen[cs]e|portfolio|catalog\w*|technolog\w*|capabilit\w*|uas|uav|equipment|platforms?|shop|store|effectors?|sensors?|detection|mitigation|produ\w*|offer\w*)", re.I)
+
+
+def crawl_links(base, url, mode, kind, deadline):
+    """Links on the home page and on up to 10 product/solution overview pages."""
+    host = urlparse(base).netloc.replace("www.", "")
+    out = {}
+    def harvest(u, html_text):
+        found = []
+        for a in BeautifulSoup(html_text, "lxml").find_all("a", href=True):
+            h = urljoin(u, a["href"]).split("#")[0].split("?")[0]
+            if urlparse(h).netloc.replace("www.", "") == host:
+                out.setdefault(h, ""); found.append(h)
+        return found
+    hubs, ok = [], False
+    for u in dict.fromkeys([url, base + "/"]):
+        try:
+            hubs += harvest(u, fetch(u)); ok = True
+        except Exception:
+            pass
+    if not ok:
+        raise RuntimeError("home page not readable")
+    slug_rx = SLUG_CUAS if mode == "cuas" else SLUG_CAM
+    hubs = [h for h in dict.fromkeys(hubs) if 0 < urlparse(h).path.rstrip("/").count("/") <= 3 and HUB.search(urlparse(h).path)
+            and not BAD_PATH.search(urlparse(h).path + "/") and (kind != "b" or slug_rx.search(urlparse(h).path))]
+    hubs.sort(key=lambda h: (LANG_SEG.search(urlparse(h).path) is not None, urlparse(h).path.count("/")))
+    for h in hubs[:10]:
+        if time.time() > deadline:
+            break
+        try:
+            harvest(h, fetch(h))
+        except Exception:
+            pass
+    return out
+
+
 SLUG_CUAS = re.compile(r"counter|c-?uas|cuas|anti-?drone|drone|uas\b|uav|jamm|intercept|laser|hpm|microwave|radar|rf-|remote-?id|detect|defeat|shield|dome|sentry|guard", re.I)
 SLUG_CAM = re.compile(r"drone|uav|uas\b|copter|vtol|multirotor|multicopter|aircraft|mapping|lidar", re.I)
 
@@ -405,6 +451,65 @@ CUR_OF = {"China": "USD", "United States": "USD", "United Kingdom": "GBP", "Germ
           "Canada": "CAD", "Australia": "AUD", "Norway": "NOK", "Japan": "JPY", "India": "INR", "Russia": "RUB", "Ukraine": "UAH"}
 
 
+# ---------------------------------------------------------------- pictures and pages from a search engine
+LOGO = re.compile(r"logo|favicon|placeholder|default[-_]?(image|og|share)|og[-_]default|social[-_]share", re.I)
+
+
+def image_find(q):
+    """First image result (Bing thumbnail, which any page may show) for products the maker's page has no picture for."""
+    try:
+        t = fetch("https://www.bing.com/images/search?q=" + requests.utils.quote(q) + "&form=HDRSC2&first=1&setlang=en", timeout=12)
+    except Exception:
+        return ""
+    import html as H
+    for m in re.finditer(r'\bm="(\{[^"]+\})"', t):
+        try:
+            j = json.loads(H.unescape(m.group(1)))
+        except Exception:
+            continue
+        if j.get("turl"):
+            return j["turl"].split("&")[0] + "&w=500&h=400"
+    m = re.search(r'src2?="(https://tse\d\.mm\.bing\.net/th[^"]+)"', t)
+    return m.group(1).replace("&amp;", "&") if m else ""
+
+
+def web_find(base, q):
+    """A product page on the maker's own site, from a web search."""
+    host = urlparse(base).netloc.replace("www.", "")
+    from urllib.parse import unquote, parse_qs
+    import base64
+    urls = []
+    try:
+        t = fetch("https://html.duckduckgo.com/html/?q=" + requests.utils.quote(f"site:{host} {q}"), timeout=12)
+        urls += [unquote(m.group(1)) for m in re.finditer(r'uddg=([^&"]+)', t)]
+    except Exception:
+        pass
+    if not urls:
+        try:
+            t = fetch("https://www.bing.com/search?q=" + requests.utils.quote(f"site:{host} {q}") + "&setlang=en", timeout=12)
+            for m in re.finditer(r'<h2[^>]*><a[^>]+href="(https?://[^"]+)"', t):
+                u = m.group(1).replace("&amp;", "&")
+                if "bing.com/ck/" in u:
+                    try:
+                        enc = parse_qs(urlparse(u).query).get("u", [""])[0][2:]
+                        u = base64.urlsafe_b64decode(enc + "=" * (-len(enc) % 4)).decode()
+                    except Exception:
+                        continue
+                urls.append(u)
+        except Exception:
+            pass
+    for u in urls:
+        if urlparse(u).netloc.replace("www.", "") == host and urlparse(u).path.strip("/") and not BAD_PATH.search(urlparse(u).path + "/"):
+            return u.split("#")[0]
+    return None
+
+
+try:
+    BROWSER_PAGES = json.load(open(BROWSER, encoding="utf-8"))
+except Exception:
+    BROWSER_PAGES = {}
+
+
 # ---------------------------------------------------------------- one maker
 def read_maker(src, mode, prev):
     key, name, url, country, kind, seeds = src
@@ -413,7 +518,7 @@ def read_maker(src, mode, prev):
     today = datetime.datetime.now(OSLO).date().isoformat()
     items, err, how = [], None, ""
     old = {it["u"]: it for it in prev}
-    lim = 10 if kind in ("s", "f") else 6
+    lim = (30 if mode == "cuas" else 20) if kind in ("s", "f") else 12
 
     def keep(it):
         if it["u"] and it["n"] and it["u"] not in {x["u"] for x in items}:
@@ -433,7 +538,14 @@ def read_maker(src, mode, prev):
         it["cn"] = country
         return it
 
+    bp = {pg["u"]: pg for pg in BROWSER_PAGES.get(key, [])}
+
     def read_page(u, lastmod=""):
+        if u in bp:
+            g = bp[u]
+            nm = g.get("h") if 3 <= len(g.get("h") or "") <= 70 and not GENERIC_TITLE.match(g.get("h") or "") else (re.split(r"\s+[|–—·:]\s+|\s+-\s+", g.get("o") or g.get("t") or "")[0])
+            return {"n": nm, "u": u, "pr": None, "c": CUR_OF.get(country, "USD"), "img": g.get("i") or "", "d": None, "x": g.get("d") or "",
+                    "rd": today, "lm": "", "art": g.get("ty") == "article"}
         o = old.get(u)
         if o and o.get("rd") and (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(o["rd"])).days < REUSE_DAYS:
             return dict(o)
@@ -474,12 +586,23 @@ def read_maker(src, mode, prev):
             cands = sitemap_urls(base, t_end - 20); how = how or "sitemap"
         except Exception as e:
             err = str(e)
-        if not cands or not any(product_like(u, base, kind, mode) for u in cands):
-            try:
-                cands.update(home_links(base, url)); how = how or "links"
-            except Exception as e:
-                err = f"{err or ''} {e}".strip()
+        try:
+            for u, lm in crawl_links(base, url, mode, kind, t_end - 40).items():
+                cands.setdefault(u, lm)
+            how = how or "links"; err = None if cands else err
+        except Exception as e:
+            err = f"{err or ''} {e}".strip()
+    for pg in BROWSER_PAGES.get(key, []):  # pages read with a real browser (sites that block GitHub)
+        cands.setdefault(pg["u"], "")
     pl = {u: lm for u, lm in cands.items() if product_like(u, base, kind, mode)}
+    if kind in ("s", "f") and len(cands) <= 120:  # small site: every page may be a product (the name and text checks decide)
+        host = urlparse(base).netloc.replace("www.", "")
+        for u, lm in cands.items():
+            pth = urlparse(u).path.rstrip("/")
+            if (urlparse(u).netloc.replace("www.", "") == host and pth and pth.count("/") <= 3 and not BAD_PATH.search(pth + "/")
+                    and not re.search(r"\.(pdf|jpe?g|png|gif|zip|xml|mp4|svg)$", pth, re.I) and len(pth.rsplit("/", 1)[-1].split("-")) <= 6
+                    and not (mode == "cam" and CAM_ONLY_BAD.search(pth + "/"))):
+                pl.setdefault(u, lm)
     paths = {urlparse(u).path.rstrip("/") for u in pl}
     pl = {u: lm for u, lm in pl.items() if not any(urlparse(u).path.rstrip("/").startswith(q + "/") for q in paths if q.count("/") >= 2)}
     en = {u: lm for u, lm in pl.items() if not LANG_SEG.search(urlparse(u).path)}
@@ -495,6 +618,8 @@ def read_maker(src, mode, prev):
         pool = list(pl) + [c for c in cands if c not in pl and not BAD_PATH.search(urlparse(c).path + "/") and not LANG_SEG.search(urlparse(c).path)
                             and len(urlparse(c).path.rstrip("/").rsplit("/", 1)[-1].split("-")) <= 6]
         u = surl or resolve_seed(sname, pool) or None
+        if not u and time.time() < t_end:
+            u = web_find(base, f"{name} {sname}")
         it = read_page(u) if u else None
         if it is None:
             it = {"n": sname, "u": u or url, "pr": None, "c": CUR_OF.get(country, "USD"), "img": "", "d": None, "x": "", "rd": None}
@@ -507,7 +632,7 @@ def read_maker(src, mode, prev):
             keep(it)
 
     # 4. newest product pages not yet listed
-    order = sorted(pl.items(), key=lambda kv: kv[1] or "", reverse=True)
+    order = sorted(pl.items(), key=lambda kv: (bool(PRODUCT_PATH.search(urlparse(kv[0]).path)) or bool(re.search(r"\d", urlparse(kv[0]).path.rsplit("/", 1)[-1])), kv[1] or ""), reverse=True)
     added = 0
     for u, lm in order:
         if added >= lim or time.time() > t_end:
@@ -541,6 +666,15 @@ def read_maker(src, mode, prev):
         if it:
             keep(it); added += 1
 
+    for it in items:
+        o = old.get(it["u"]) or {}
+        if (not it.get("img") or LOGO.search(it["img"])) and o.get("img") and o.get("ims"):
+            it["img"], it["ims"] = o["img"], 1
+    for it in items:
+        if (not it.get("img") or LOGO.search(it["img"])) and time.time() < t_end + 30:
+            im = image_find(f"{name} {it['n']}" + (" drone" if mode == "cam" else ""))
+            if im:
+                it["img"], it["ims"] = im, 1
     if not items and not err:
         err = "no products found"
     for it in items:
