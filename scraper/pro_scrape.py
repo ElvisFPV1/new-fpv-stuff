@@ -93,7 +93,7 @@ FPV_ITEM = re.compile(r"\bfpv\b|whoop|freestyle|\bbnf\b|\bpnp\b|\brtf\b|tinyhawk
 CINELIFT = re.compile(r"cine ?lift|x8\b|octo|heavy ?lift|thicc|siccario|qav-?pro|money ?shot|banggod|\bhl\b|red komodo", re.I)
 
 BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents\w*|incidents|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
-                      r"download-center|params|academy|press-releases?\w*|news-archive|integrations?\w*|attachments|accessories|technical-documentation|buy|specs|"
+                      r"download-center|open-role|open-roles|params|academy|press-releases?\w*|news-archive|integrations?\w*|attachments|accessories|technical-documentation|buy|specs|"
                       r"knowledge\w*|learn|training|updates|announcements|the-counter-drone-zone|real-shots|comparison|compare|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
                       r"support|downloads?|faq|case-stud(y|ies)|whitepapers?|login|cart|checkout|account|search|feed|wp-content|wp-json|team|leadership|partners?|history|sustainability|"
                       r"library|resources|insights|articles?|stories|story|video|videos|gallery|podcast|newsletter|sitemap|policy|policies|cdn-cgi|page/\d|publications?|awards?)(/|$)", re.I)
@@ -105,7 +105,7 @@ CAM_ONLY_BAD = re.compile(r"/(solutions?|industr(y|ies)|applications?|use-cases?
 MODEL = re.compile(r"\d|\b[A-Z]{2,}|™|®|\b[A-Z][a-z]+[A-Z]|[A-Z]-[A-Z]")
 NEWSY = re.compile(r"\b(launch(es|ed)?|announc\w*|joins?|partner(s|ship)?|opens?|supports?|deploy(s|ed)|kills?|attacks?|strikes?|halts?|demonstrat\w*|successful|wins?|awarded|contracts?|selected|unveil\w*|showcase|exhibit\w*|"
                    r"webinar|press|how to|what is|why|guide|tips|compar\w*|vs\.?|regulations?|registration|certification|academy|summit|expo|insights?|real shots|e-?book|playbook|case study|story|"
-                   r"discount\w*|services?|faster|days?|show|demo|conference|events?|applications|coverage|quality|mission|\b20[12]\d\b|glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
+                   r"coming soon|open role|discount\w*|services?|faster|days?|show|demo|conference|events?|applications|coverage|quality|mission|\b20[12]\d\b|glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
                    r"slot|casino|gacor|mahjong|togel|poker)\b|[?!]", re.I)
 GENERIC_WORDS = set("""a an and the for of with to in on by our your all new next gen generation
 counter anti drone drones c-uas cuas uas uav uavs suas unmanned aerial aircraft system systems radar radars detection detect detector detectors
@@ -113,7 +113,7 @@ defence defense advanced precision tracking tracker airborne military national a
 protection protect solution solutions technology technologies rf radio frequency sensor sensors remote id identification enhanced mitigation
 neutralisation neutralization neutralizer jamming jammer jammers platform platforms critical infrastructure security secure through gain decision
 advantage small capability capabilities airport airports prison prisons maritime portable handheld tactical mobile fixed vehicle vehicle-mounted
-integrated layered multi-sensor multi sensor software intelligence intelligent c2 c4i fleet management powered ai-powered command control 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
+integrated layered multi-sensor multi sensor software intelligence intelligent deep strike force readiness persistent overview c2 c4i fleet management powered ai-powered command control 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
 weapon weapons smart gps camera cameras video mapping lidar inspection thermal survey surveying professional industrial enterprise commercial
 consumer mini compact foldable beginner kids toy remote-control control controlled quadcopter quadcopters multirotor vtol fixed-wing hybrid
 heavy lift heavy-lift delivery cargo agriculture agricultural spraying sprayer police public safety first responder responders isr long range
@@ -128,7 +128,7 @@ CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
 
 def product_name(name, url, maker, mode, kind, subs_ok=False):
     """A product-like name for a discovered page, or None."""
-    n = re.sub(r"\s+", " ", (name or "")).strip(" -|·")
+    n = re.sub(r"\s+", " ", re.sub(r"[\u3164\u2800\u200b-\u200d\ufeff]", " ", name or "")).strip(" -|·")
     w = n.split()
     if len(w) >= 2 and len(w) % 2 == 0 and " ".join(w[:len(w)//2]).lower() == " ".join(w[len(w)//2:]).lower():
         n = " ".join(w[:len(w)//2])
@@ -143,6 +143,11 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
            or (len(n.split()) > 6 and not re.search(r"\d", n)) or len(n) < 3
            or (len(n.split()) >= 3 and n.upper() == n and not re.search(r"\d", n))
            or all(re.sub(r"[^\w-]", "", t.lower()) in GENERIC_WORDS or not re.sub(r"[^\w-]", "", t) for t in n.split()))
+    words = [t for t in re.split(r"[-_]", slug) if t]
+    if bad and not codes and kind in ("s", "f") and 1 <= len(words) <= 3 and not all(w.lower() in GENERIC_WORDS for w in words) \
+            and not NEWSY.search(" ".join(words)) and not BAD_PATH.search("/" + slug + "/"):
+        n, bad = " ".join(w.upper() if len(w) <= 3 or re.search(r"\d", w) else w.capitalize() for w in words), False
+        return n if mode == "cuas" or MODEL.search(n) else None
     if bad:
         if not codes:
             return None
@@ -153,7 +158,7 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
         return None
     if MODEL.search(n):
         return n
-    if mode == "cuas" and kind == "s" and subs_ok and len(n.split()) <= 5:
+    if mode == "cuas" and kind == "s" and (subs_ok or len(n.split()) <= 3):
         return n
     return None
 
@@ -638,6 +643,7 @@ def read_maker(src, mode, prev):
             keep(it)
 
     # 4. newest product pages not yet listed
+    pending = []
     order = sorted(pl.items(), key=lambda kv: (bool(PRODUCT_PATH.search(urlparse(kv[0]).path)) or bool(re.search(r"\d", urlparse(kv[0]).path.rsplit("/", 1)[-1])), kv[1] or ""), reverse=True)
     added = 0
     for u, lm in order:
@@ -647,7 +653,7 @@ def read_maker(src, mode, prev):
             continue
         it = read_page(u, lm)
         dbg["read"] = dbg.get("read", 0) + 1
-        if not it or not it["n"] or it.get("art"):
+        if not it or not it["n"] or (it.get("art") and re.search(r"/20\d\d/|/\d{4}-\d\d|/(post|article|blog|news)", u)):
             dbg["rej"].append(("nopage/article", u[-50:]))
             continue
         subs_ok = bool(set(match_subs(it["n"])) & (COUNTER | DETECT))
@@ -671,12 +677,22 @@ def read_maker(src, mode, prev):
                 continue
             if kind != "f" and FPV_ITEM.search(it["n"]):
                 continue
-        it = finish(it)
-        if it:
-            keep(it); added += 1
+        it2 = finish(dict(it))
+        if it2:
+            keep(it2); added += 1
+        elif mode == "cuas" and kind == "s":
+            pending.append(it)
         else:
             dbg["rej"].append(("class", nm))
 
+    if pending:  # a specialist's product with no type words: give it the maker's usual types
+        from collections import Counter
+        top = [k for k, _ in Counter(x for it in items for x in it.get("sub", [])).most_common(2)]
+        for it in pending[:15]:
+            if top:
+                it2 = finish(dict(it), top)
+                if it2:
+                    keep(it2)
     for it in items:
         o = old.get(it["u"]) or {}
         if (not it.get("img") or LOGO.search(it["img"])) and o.get("img") and o.get("ims"):
