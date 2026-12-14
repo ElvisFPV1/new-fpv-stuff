@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T11:13:14Z",
+"updated": "2026-12-14T11:21:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Exia Labs’ C-UAS decision support platform joins NATO DIANA programme",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/exia-labs-c-uas-decision-support-platform-joins-nato-diana-programme/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797247047
+},
 {
 "t": "Defensor and Nordan AI form partnership on C-UAS and electronic warfare",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/defensor-and-nordan-ai-form-partnership-on-c-uas-and-electronic-warfare/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796721606
-},
-{
-"t": "U.S. Selects Seven Companies to Develop MQ-9 Reaper Replacement Drone",
-"u": "https://militarnyi.com/en/news/u-s-to-develop-mq-9-reaper-replacement/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796717420
 }
 ],
 "nodate": [
