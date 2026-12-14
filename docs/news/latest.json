@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T03:41:13Z",
+"updated": "2026-12-14T03:52:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Franck Li posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/7-custom-fpv-drone-manufacturers-and-solution-providers-to-know",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797220073
+},
 {
 "t": "ha yang posted a blog post",
 "u": "https://diydrones.com/profiles/blogs/the-race-to-build-the-ultimate-drone-interceptor-who-is-leading-t",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796664816
-},
-{
-"t": "W.A. Island Declared Mouse Free With Help From Drones",
-"u": "https://dronelife.com/2026/12/07/w-a-island-declared-mouse-free-with-help-from-drones/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796664570
 }
 ],
 "nodate": [
