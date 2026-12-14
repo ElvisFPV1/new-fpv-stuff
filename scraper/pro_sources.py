@@ -36,7 +36,7 @@ CUAS = [
     ("rheinmetallca", "Rheinmetall Canada", "https://www.rheinmetall.ca", "Canada", "b", ["Skymaster|c2"]),
     ("skycope", "Skycope Technologies", "https://www.skycope.com", "Canada", "s", []),
     # Denmark
-    ("mydefence", "MyDefence", "https://mydefence.dk", "Denmark", "s",
+    ("mydefence", "MyDefence", "https://mydefence.com", "Denmark", "s",
      ["WINGMAN|rf", "WATCHDOG|rf", "PITBULL|jammer", "WOLFPACK|rf,c2", "IRIS|c2"]),
     ("oddsystems", "Odd Systems", "https://oddsystems.co", "Denmark", "s", []),
     ("terma", "Terma", "https://www.terma.com", "Denmark", "b", []),
@@ -155,7 +155,12 @@ CUAS = [
     ("gmv", "GMV", "https://www.gmv.com", "Spain", "b", []),
     ("indra", "Indra", "https://www.indracompany.com", "Spain", "b", ["CROW|c2"]),
     # United Kingdom
-    ("sruav", "SteelRock UAV", "https://www.sruav.co.uk", "United Kingdom", "s", []),
+    ("sruav", "SteelRock Technologies", "https://www.sruav.co.uk", "United Kingdom", "s",
+     ["NightFighter Mini|jammer|https://www.sruav.co.uk/nightfighter-mini", "NightFighter S|jammer|https://www.sruav.co.uk/nightfighter-s",
+      "NightFighter X|jammer|https://www.sruav.co.uk/nightfighter-x", "NightFighter Delta R|jammer|https://www.sruav.co.uk/nightfighter-delta-r",
+      "NightFighter Foxtrot|jammer|https://www.sruav.co.uk/nightfighter-foxtrot", "NightFighter Echo|jammer|https://www.sruav.co.uk/nightfighter-echo",
+      "NightFighter Lima|laser|https://www.sruav.co.uk/nightfighter-lima", "NightFighter Odin|jammer|https://www.sruav.co.uk/nightfighter-odin",
+      "SecondSight|rf|https://www.sruav.co.uk/secondsight", "SR-1|interceptor|https://www.sruav.co.uk/sr-1"]),
     ("altitudeangel", "Altitude Angel", "https://www.altitudeangel.com", "United Kingdom", "s", []),
     ("aveillant", "Aveillant (Thales)", "https://www.aveillant.com", "United Kingdom", "s", ["Gamekeeper|radar"]),
     ("bae", "BAE Systems", "https://www.baesystems.com", "United Kingdom", "b", ["APKWS|missiles"]),
@@ -172,7 +177,6 @@ CUAS = [
     ("qinetiq", "QinetiQ", "https://www.qinetiq.com", "United Kingdom", "b", ["DragonFire|laser", "Obsidian|radar"]),
     ("rinicom", "Rinicom", "https://www.rinicom.com", "United Kingdom", "s", ["SKY-PATROL|c2,jammer"]),
     ("roke", "Roke", "https://www.roke.co.uk", "United Kingdom", "b", []),
-    ("steelrock", "SteelRock Technologies", "https://steelrocktech.com", "United Kingdom", "s", ["Nightfighter|jammer"]),
     # Switzerland
     ("droptec", "Droptec", "https://droptec.ch", "Switzerland", "s", ["Dropster|nets"]),
     ("rheinmetallad", "Rheinmetall Air Defence", "https://www.rheinmetall.com", "Switzerland", "b", ["Skyranger 30|guns", "Skynex|guns"]),
@@ -221,7 +225,7 @@ CUAS = [
     # Ukraine
     ("bluebirdtech", "BlueBird Tech", "https://bluebird.tech", "Ukraine", "s", []),
     ("generalcherry", "General Cherry", "https://generalcherry.com", "Ukraine", "s", []),
-    ("kvertus", "Kvertus", "https://kvertus.com", "Ukraine", "s", []),
+    ("kvertus", "Kvertus", "https://kvertus.ua/en/", "Ukraine", "s", []),
     ("piranha", "Piranha Tech", "https://piranha-tech.com", "Ukraine", "s", []),
     ("skyfall", "SkyFall", "https://skyfall.ua", "Ukraine", "s", []),
     ("zvook", "Zvook", "https://zvook.org", "Ukraine", "s", []),
@@ -258,7 +262,8 @@ CUAS = [
     ("flir", "Teledyne FLIR Defense", "https://www.flir.com", "United States", "b", ["Cerberus XL|c2,radar,visual"]),
     ("whitefox", "WhiteFox Defense", "https://www.whitefoxdefense.com", "United States", "s", ["DroneFox|rf,cyber"]),
     # Remote ID receivers
-    ("dronetag", "Dronetag", "https://dronetag.com", "Czechia", "s", []),
+    ("dronetag", "Dronetag", "https://dronetag.com", "Czechia", "s",
+     ["Dronetag Scout|remoteid|https://www.dronetag.com/products/scout", "Dronetag RIDER|remoteid|https://www.dronetag.com/products/rider"]),
     ("droneremoteid", "DroneRemoteID", "https://droneremoteid.com", "United States", "s", []),
     ("uavionix", "uAvionix", "https://uavionix.com", "United States", "b", []),
     ("pierce", "Pierce Aerospace", "https://www.pierceaerospace.net", "United States", "s", []),

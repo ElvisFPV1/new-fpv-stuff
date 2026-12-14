@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#eceef1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
-<title>NEW FPV STUFF</title>
+<title>DRONES, CUAS AND NEWS</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=Silkscreen&display=swap" rel="stylesheet">
@@ -30,7 +30,7 @@ a{color:inherit}
 
 /* masthead */
 .mast{padding-top:max(28px,env(safe-area-inset-top));padding-bottom:22px;display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:start}
-h1{margin:0;font:400 clamp(38px,8.4vw,92px)/.95 var(--pix);letter-spacing:-.01em}
+h1{margin:0;font:400 clamp(30px,5.4vw,66px)/1 var(--pix);letter-spacing:-.01em}
 .nav{display:flex;gap:2px;padding-top:6px}
 .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-weight:600;text-decoration:none;color:var(--mute);border-bottom:3px solid transparent}
 .nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
@@ -182,7 +182,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 </head>
 <body>
 <header class="wrap mast">
-  <h1>NEW FPV STUFF</h1>
+  <h1>DRONES, CUAS AND NEWS</h1>
   <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">FPV</a><a href="#drones" id="nav-cam"><span class="l">Camera drones</span><span class="s">Drones</span></a><a href="#cuas" id="nav-cuas">C-UAS</a><a href="#news" id="nav-news">News</a><a href="#about" id="nav-about">About</a></nav>
   <p class="lede" id="lede">New FPV gear from shops and manufacturers, newest first, on one page. Prices are in NOK before shipping, VAT and customs. Tap a product to buy it at the store.</p>
   <p class="osd" id="osd" aria-label="Status"><span><b id="osd-st">--/--</b> <span id="osd-w">stores</span> read</span><span><b id="osd-n">---</b> items</span><span>updated <b id="ago">--</b></span></p>
@@ -225,7 +225,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
   <p>Drones from the makers' own sites (and camera drones found in the FPV shops). The category row sorts them by use: consumer and hobby, inspection and industrial, mapping and surveying, cinema and broadcast, public safety and security, agriculture, and delivery and heavy lift. Under each use you can pick a size by take-off weight: mini (under 250 g), small (0.25–2 kg), medium (2–9 kg), large (9–25 kg) and heavy (over 25 kg). The country menu in the toolbar shows makers from the countries you tick. Use and size are read from the maker's page, so they are a guide, not a spec sheet.</p>
   <h2>C-UAS</h2>
   <p>Counter-drone products are split into <b>Detection</b> (radar, acoustic, RF, visual EO/IR and Remote ID receivers) and <b>Countermeasures</b> (jammers, interceptor drones, shotguns and anti-drone shot, laser, microwave, 40 mm, guns and cannons, missiles and rockets, nets and capture, and takeover and spoofing). Systems that do both, and command-and-control software, are also under <b>Command &amp; control</b>. Pick a category and then a type in the row below it. Jammers can also be filtered and sorted by frequency band.</p>
-  <p>Most of these makers don't sell online and don't publish prices, so most cards say "Price on request" and link to the maker's product page. New products are found in the makers' sitemaps and product pages; a product that couldn't be matched to its own page links to the maker's home page. Russian makers are listed as Orcs in the country menu.</p>
+  <p>Most of these makers don't sell online and don't publish prices, so most cards say "Price on request" and link to the maker's product page. New products are found in the makers' sitemaps and product pages; a product that couldn't be matched to its own page links to the maker's home page. When a maker's page has no picture of a product, the picture comes from an image search, so now and then it may show a similar product. Russian makers are listed as Orcs in the country menu.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
   <h3>FPV shops and makers</h3>
@@ -378,11 +378,11 @@ function fpvCam(n){const s=n.toLowerCase(),u=/agras/.test(s)?'agri':/inspire/.te
   return {c2:u,cs:[u],sz:/mini|neo|flip|nano|x8 mini|atom/.test(s)?'mini':/matrice 4|mavic|air \d|evo|anafi|zino/.test(s)?'small':/inspire/.test(s)?'medium':/matrice/.test(s)?'large':/agras/.test(s)?'xl':null}}
 function fpvCuas(n,c){return c==='jammer'?{c2:'counter',cs:['counter'],sub:['jammer']}:{c2:'detect',cs:['detect'],sub:[/radar|радар/i.test(n)?'radar':'rf']}}
 const MODES={
- fpv:{ls:'nfs',when:'30',ph:'Search motors, O4, ELRS…',who:'stores',all:'All stores',none:'Price on store page',title:'NEW FPV STUFF',
+ fpv:{ls:'nfs',when:'30',ph:'Search motors, O4, ELRS…',who:'stores',all:'All stores',none:'Price on store page',title:'FPV – DRONES, CUAS AND NEWS',
   lede:'New FPV gear from shops and manufacturers, newest first, on one page. Prices are in NOK before shipping, VAT and customs. Tap a product to buy it at the store.'},
- cam:{ls:'nfs-cam',when:'100000',ph:'Search Mavic, thermal, VTOL…',who:'makers',all:'All makers',none:'Price on request',title:'Camera drones – NEW FPV STUFF',
+ cam:{ls:'nfs-cam',when:'100000',ph:'Search Mavic, thermal, VTOL…',who:'makers',all:'All makers',none:'Price on request',title:'Camera drones – DRONES, CUAS AND NEWS',
   lede:'Camera drones from the makers and shops, newest first: consumer, inspection, mapping, cinema, public safety, farming and heavy lift. Prices in NOK where the drone is sold online. Tap a drone to open the maker’s page.'},
- cuas:{ls:'nfs-cuas',when:'100000',ph:'Search radar, jammer, DroneGun…',who:'makers',all:'All makers',none:'Price on request',title:'C-UAS – NEW FPV STUFF',
+ cuas:{ls:'nfs-cuas',when:'100000',ph:'Search radar, jammer, DroneGun…',who:'makers',all:'All makers',none:'Price on request',title:'C-UAS – DRONES, CUAS AND NEWS',
   lede:'Counter-drone products from makers around the world. Detection: radar, acoustic, RF, visual and Remote ID. Countermeasures: jammers, interceptor drones, shotguns, lasers, microwave, 40 mm and more. Most makers don’t publish prices.'}};
 let MODE='fpv',UPDS='';const ST={};
 const regName=r=>MODE==='fpv'?({ua:'Ukrainian',no:'Norway',other:'Other',ru:'Orcs'})[r]||r:cnName(r);
@@ -562,7 +562,7 @@ function showNews(want){
     return nwGet(d).then(p=>{if(run!==NWRUN)return;NWSHOWN=d;NWBUSY=false;NWQ=posts.slice(i+1).map(x=>x.date);
       $('nw-body').innerHTML=`<div id="nw-list">${nwEdition(p,true)}</div><button type="button" class="more" id="nw-more"${NWQ.length?'':' hidden'}>Vis forrige utgave</button>
       <p class="nw-note">Oppsummert og oversatt fra kildene som er lenket under hver sak. Bildene tilhører kildene og fotografene som er oppgitt. Gamle utgaver blir liggende, så du kan scrolle bakover og ta igjen det du har gått glipp av.</p>`;
-      $('nw-more').onclick=nwMore;nwApply();nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – NEW FPV STUFF';nwFill()})})
+      $('nw-more').onclick=nwMore;nwApply();nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – DRONES, CUAS AND NEWS';nwFill()})})
   .catch(()=>{$('nw-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
 let nwT=0;addEventListener('scroll',()=>{if(!nwT)nwT=setTimeout(()=>{nwT=0;nwFill()},150)},{passive:true});
 function route(){const h=location.hash,ab=h==='#about',nw=h==='#news'||h.startsWith('#news/'),feed=!ab&&!nw,m=h==='#cuas'?'cuas':h==='#drones'?'cam':'fpv';
@@ -572,7 +572,7 @@ function route(){const h=location.hash,ab=h==='#about',nw=h==='#news'||h.startsW
   [['fpv','nav-feed'],['cam','nav-cam'],['cuas','nav-cuas']].forEach(([k,id])=>$(id).setAttribute('aria-current',feed&&m===k?'page':'false'));
   if(feed){$('lede').textContent=MODES[m].lede;document.title=MODES[m].title;
     if(m!==MODE){if(ST[m]){saveMode();loadMode(m);chips();apply();window.scrollTo(0,0)}else MODE=m}}
-  else if(!nw){document.title='NEW FPV STUFF';$('lede').textContent='New FPV gear, camera drones and counter-drone (C-UAS) products from shops and makers, newest first, on one page. Prices are in NOK before shipping, VAT and customs.'}
+  else if(!nw){document.title='DRONES, CUAS AND NEWS';$('lede').textContent='New FPV gear, camera drones and counter-drone (C-UAS) products from shops and makers, newest first, on one page. Prices are in NOK before shipping, VAT and customs.'}
   if(nw){showNews(h.slice(6));window.scrollTo(0,0)}else if(ab)window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
 let UPD=0,busy=false;

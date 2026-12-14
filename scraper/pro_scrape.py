@@ -31,8 +31,9 @@ ROOT = S.ROOT
 OUT = {"cuas": os.path.join(ROOT, "docs", "cuas.json"), "cam": os.path.join(ROOT, "docs", "commercial.json")}
 OSLO = S.OSLO
 EVERY_MIN = 55          # minutes between real runs
-GLOBAL_LIMIT = 9 * 60   # seconds for the whole run
-SITE_LIMIT = 75         # seconds per maker
+GLOBAL_LIMIT = 14 * 60  # seconds for the whole run
+SITE_LIMIT = 150        # seconds per maker
+BROWSER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pro_browser.json")
 REUSE_DAYS = 3
 
 # ---------------------------------------------------------------- http
@@ -68,7 +69,7 @@ CUAS_SUBS = [  # key, regex (title + description + url)
     ("missiles", r"missile|rocket|\bapkws\b|surface-to-air|ракет"),
     ("nets", r"\bnet ?(gun|cannon|capture|launcher)|netgun|capture net|\bnets?\b.*capture|parachute|сетк|сітк"),
     ("cyber", r"takeover|take-over|take over|cyber|protocol (manipulation|exploit)|spoof|safe landing|hijack|mitigat\w* by control"),
-    ("c2", r"command (and|&) control|\bc2\b|\bc4i\b|c-uas (platform|software|system)|integrated (system|solution|platform)|sensor fusion|multi[- ]sensor|layered|software platform|airspace (security|management) (platform|software)"),
+    ("c2", r"command[- ](and|&)[- ]control|\bc2\b|\bc4i\b|battle management|c-uas (software|c2)"),
 ]
 CUAS_SUBS = [(k, re.compile(r, re.I)) for k, r in CUAS_SUBS]
 DETECT = {"radar", "acoustic", "rf", "visual", "remoteid"}
@@ -91,12 +92,12 @@ ACCESSORY = re.compile(r"\b(gimbals?|payloads?|zoom|repeater|digital radio|groun
 FPV_ITEM = re.compile(r"\bfpv\b|whoop|freestyle|\bbnf\b|\bpnp\b|\brtf\b|tinyhawk|mobula|meteor|nazgul|avata|cinewhoop|toothpick|racing", re.I)
 CINELIFT = re.compile(r"cine ?lift|x8\b|octo|heavy ?lift|thicc|siccario|qav-?pro|money ?shot|banggod|\bhl\b|red komodo", re.I)
 
-BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents\w*|incidents|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
-                      r"download-center|params|academy|press-releases?\w*|news-archive|integrations?\w*|attachments|accessories|technical-documentation|buy|specs|"
+BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents[\w-]*|incidents|panier|boutique|mon-compte|my-account|wishlist|contact-us|referral\w*|[\w-]*-referral|webinars?|guides?|brochures?|markets?|sectors?|industries|use-cases?|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
+                      r"download-center|open-role|open-roles|params|academy|press-releases?\w*|news-archive|integrations?[\w-]*|attachments|accessories|technical-documentation|buy|specs|"
                       r"knowledge\w*|learn|training|updates|announcements|the-counter-drone-zone|real-shots|comparison|compare|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
                       r"support|downloads?|faq|case-stud(y|ies)|whitepapers?|login|cart|checkout|account|search|feed|wp-content|wp-json|team|leadership|partners?|history|sustainability|"
                       r"library|resources|insights|articles?|stories|story|video|videos|gallery|podcast|newsletter|sitemap|policy|policies|cdn-cgi|page/\d|publications?|awards?)(/|$)", re.I)
-PRODUCT_PATH = re.compile(r"/(products?|produkte?|produits?|prodotti|productos|solutions?|systems?|portfolio|catalog(ue)?|katalog|equipment|platforms?|drones?|uas|uavs?|"
+PRODUCT_PATH = re.compile(r"/([a-z0-9]+-)*(products?|produkte?|produits?|prodotti|productos|solutions?|systems?|portfolio|catalog(ue)?|katalog|equipment|platforms?|drones?|uas|uavs?|"
                           r"c-?uas|counter-?(uas|drone|uav)s?|anti-?drones?|capabilities|offerings?|shop|store|item|series|technology|technologies|defen[cs]e|security|"
                           r"product-category|produkcziya|produktsiya|vyroby|vyrobky|catalog)/[^?#]+", re.I)
 LANG_SEG = re.compile(r"^/(de|fr|es|it|ru|uk|ua|zh|cn|zh-cn|zh-hans|zh-hant|ja|jp|ko|kr|ar|tr|pl|pt|pt-br|nl|sv|fi|da|no|nb|cs|cz|he|lt|lv|et|el|hu|ro|sk|sl|th|vi|id|ms|hi|fa)(-[a-z]{2})?(/|$)", re.I)
@@ -104,7 +105,8 @@ CAM_ONLY_BAD = re.compile(r"/(solutions?|industr(y|ies)|applications?|use-cases?
 MODEL = re.compile(r"\d|\b[A-Z]{2,}|™|®|\b[A-Z][a-z]+[A-Z]|[A-Z]-[A-Z]")
 NEWSY = re.compile(r"\b(launch(es|ed)?|announc\w*|joins?|partner(s|ship)?|opens?|supports?|deploy(s|ed)|kills?|attacks?|strikes?|halts?|demonstrat\w*|successful|wins?|awarded|contracts?|selected|unveil\w*|showcase|exhibit\w*|"
                    r"webinar|press|how to|what is|why|guide|tips|compar\w*|vs\.?|regulations?|registration|certification|academy|summit|expo|insights?|real shots|e-?book|playbook|case study|story|"
-                   r"discount\w*|services?|faster|days?|show|demo|conference|events?|applications|coverage|quality|mission|\b20[12]\d\b|glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
+                   r"coming soon|open role|about|thank you|how we|leveraging|specifications?|archives?|work at|youtube|test|privacy|polic(y|ies)|program(me)?|safeguard|disclosure|"
+                   r"buy|careers?|rentals?|research|suite|faq|videos?|downloads?|where to buy|help( center)?|data act|library|resell\w*|distribution|featured|category|drones? (in|for)|discount\w*|services?|faster|days?|show|demo|conference|events?|applications|coverage|quality|mission|\b20[12]\d\b|glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
                    r"slot|casino|gacor|mahjong|togel|poker)\b|[?!]", re.I)
 GENERIC_WORDS = set("""a an and the for of with to in on by our your all new next gen generation
 counter anti drone drones c-uas cuas uas uav uavs suas unmanned aerial aircraft system systems radar radars detection detect detector detectors
@@ -112,7 +114,15 @@ defence defense advanced precision tracking tracker airborne military national a
 protection protect solution solutions technology technologies rf radio frequency sensor sensors remote id identification enhanced mitigation
 neutralisation neutralization neutralizer jamming jammer jammers platform platforms critical infrastructure security secure through gain decision
 advantage small capability capabilities airport airports prison prisons maritime portable handheld tactical mobile fixed vehicle vehicle-mounted
-integrated layered multi-sensor multi sensor software intelligence intelligent c2 c4i fleet management powered ai-powered command control 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
+integrated layered multi-sensor multi sensor software intelligence intelligent dismounted capabilities cuxs about coastline aerial threat perimeter kontakt defeat how we deliver
+specifications autonomy classification vehicles vessels marketplace media library thank you hardware golden leveraging daas aerospace vip passive
+road pipeline monitoring wildfire prevention response assets careers targeting precision fire data link extension power line radio make
+lidar photogrammetry construction reconnaissance survey surveys dam mine mines quarries mining information policy vulnerability disclosure official website website
+law enforcement energy prison prisons compounds border borders ports port universities university stadiums stadium
+utilities oil gas corporations corporate executives executive government governments infrastructures special forces public venues venue
+home archives archive panier boutique compte mon my wishlist contact us portfolio accueil download downloads brochure brochures markets market
+resources bio page flight portal slider vertical account guides guide reports report referral webinars compliance monitor your airspace traffic
+management violations database city trailer fixed site portable kit kits sectors sector industry industries deep strike force readiness persistent overview c2 c4i fleet management powered ai-powered command control 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
 weapon weapons smart gps camera cameras video mapping lidar inspection thermal survey surveying professional industrial enterprise commercial
 consumer mini compact foldable beginner kids toy remote-control control controlled quadcopter quadcopters multirotor vtol fixed-wing hybrid
 heavy lift heavy-lift delivery cargo agriculture agricultural spraying sprayer police public safety first responder responders isr long range
@@ -127,32 +137,43 @@ CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
 
 def product_name(name, url, maker, mode, kind, subs_ok=False):
     """A product-like name for a discovered page, or None."""
-    n = re.sub(r"\s+", " ", (name or "")).strip(" -|·")
+    n = re.sub(r"\s+", " ", re.sub(r"[\u3164\u2800\u200b-\u200d\ufeff]", " ", name or "")).strip(" -|·")
     w = n.split()
     if len(w) >= 2 and len(w) % 2 == 0 and " ".join(w[:len(w)//2]).lower() == " ".join(w[len(w)//2:]).lower():
         n = " ".join(w[:len(w)//2])
     if re.fullmatch(r"(?:\S ){3,}\S", n):  # "L e m u r s", "P D 4 B - M"
         n = n.replace(" ", "")
     n = re.split(r"(?<=\w)\.\s|:\s|\s[–—|]\s", n)[0].strip()
+    first = re.split(r"[\s(]", maker)[0]
+    if len(first) >= 3:
+        n = re.sub(r"\s*[-|–]\s*" + re.escape(first) + r"\b.*$", "", n, flags=re.I).strip() or n
+    if "_" in n or re.search(r"removebg|\.(jpe?g|png|webp)$|^\d+\s?kg$|\d{3,4}x\d{3,4}", n, re.I) or re.fullmatch(r"[a-z0-9]+([.-][a-z0-9]+)+", n):
+        return None
     slug = urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
     slug = re.sub(r"\.(html?|php|aspx?)$", "", slug)
     codes = [t.upper() for t in re.split(r"[-_]", slug) if re.match(r"^([a-z]{1,4}\d|\d+[a-z])", t, re.I) and len(t) <= 10]
-    bad = (not n or GENERIC_TITLE.match(n) or len(n.split()) > 8 or NEWSY.search(n) or START_BAD.search(n) or CJK.search(n)
+    bad = (not n or GENERIC_TITLE.match(n) or len(n.split()) > 8 or NEWSY.search(n) or NEWSY.search(re.sub(r"([a-z])([A-Z])", r"\1 \2", n)) or START_BAD.search(n) or CJK.search(n)
            or NORM(n) == NORM(maker) or NORM(n) in NORM(maker) or (PLURAL_CAT.search(n) and not re.search(r"\d", n))
            or (len(n.split()) > 6 and not re.search(r"\d", n)) or len(n) < 3
            or (len(n.split()) >= 3 and n.upper() == n and not re.search(r"\d", n))
-           or all(re.sub(r"[^\w-]", "", t.lower()) in GENERIC_WORDS or not re.sub(r"[^\w-]", "", t) for t in n.split()))
+           or all(re.sub(r"[^\w-]", "", t.lower()) in GENERIC_WORDS or not re.sub(r"[^\w-]", "", t) for t in re.sub(r"([a-z])([A-Z])", r"\1 \2", n).split()))
+    words = [t for t in re.split(r"[-_]", slug) if t]
+    if bad and not codes and kind in ("s", "f") and 1 <= len(words) <= 3 and not all(w.lower() in GENERIC_WORDS for w in words) \
+            and len("".join(words)) >= 3 and re.search(r"[a-z]{2}", slug, re.I) and len(slug) <= 30 \
+            and not NEWSY.search(" ".join(words)) and not BAD_PATH.search("/" + slug + "/"):
+        n, bad = " ".join(w.upper() if len(w) <= 3 or re.search(r"\d", w) else w.capitalize() for w in words), False
+        return n if mode == "cuas" or MODEL.search(n) else None
     if bad:
         if not codes:
             return None
         n = " ".join(codes)
     if codes and not any(NORM(c) in NORM(n) for c in codes):
         n = codes[0] + (" " + n if len(n.split()) <= 4 and not bad else "")
-    if len(n) < 3:
+    if len(n) < 3 or re.fullmatch(r"[\d\W]+", n) or any(len(t) > 18 and not re.search(r"[a-z][A-Z]", t) for t in n.split()):
         return None
     if MODEL.search(n):
         return n
-    if mode == "cuas" and kind == "s" and subs_ok and len(n.split()) <= 5:
+    if mode == "cuas" and kind == "s" and (subs_ok or len(n.split()) <= 3):
         return n
     return None
 
@@ -167,20 +188,29 @@ def match_subs(text):
     return [k for k, rx in CUAS_SUBS if rx.search(text)]
 
 
+RID_RX = re.compile(r"receiv|scanner|detect|sensor|monitor|listen|identif\w* (of )?drones", re.I)
+RID_TX = re.compile(r"beacon|transmitter|broadcast module|for (any|your) drone|snap-?on|mini 4g|\bmodule\b|tracker for", re.I)
+
+
 def cuas_classify(name, desc, url, seed_cats=None):
     if seed_cats:
         subs = list(seed_cats)
+        for x in match_subs(f"{name} {url.replace('-', ' ')}") + match_subs(desc)[:3]:  # what the page itself says
+            if x not in subs and x != "c2" and not (x == "remoteid" and "remoteid" not in seed_cats):
+                subs.append(x)
     else:
         t = f"{name} || {url.replace('-', ' ').replace('_', ' ')}"
         subs = match_subs(t)                      # name and url first
         if not subs:
             subs = match_subs(desc)[:3]           # then the description
+    if "remoteid" in subs and not (seed_cats and "remoteid" in seed_cats) and (RID_TX.search(name) or not RID_RX.search(f"{name} {desc}")):
+        subs.remove("remoteid")  # Remote ID senders are not counter-drone products
     cs = []
     if any(s in DETECT for s in subs):
         cs.append("detect")
     if any(s in COUNTER for s in subs):
         cs.append("counter")
-    if "c2" in subs or len(cs) == 2:
+    if "c2" in subs:
         cs.append("c2")
     sub = [s for s in subs if s != "c2"]
     return cs, sub
@@ -319,6 +349,42 @@ def home_links(base, url):
     return out
 
 
+HUB = re.compile(r"/(products?|solutions?|systems?|counter|c-?uas|cuas|anti-?drones?|drones?|defen[cs]e|portfolio|catalog\w*|technolog\w*|capabilit\w*|uas|uav|equipment|platforms?|shop|store|effectors?|sensors?|detection|mitigation|produ\w*|offer\w*)", re.I)
+
+
+def crawl_links(base, url, mode, kind, deadline):
+    """Links on the home page and on up to 10 product/solution overview pages."""
+    host = urlparse(base).netloc.replace("www.", "")
+    out = {}
+    def harvest(u, html_text):
+        found = []
+        for a in BeautifulSoup(html_text, "lxml").find_all("a", href=True):
+            h = urljoin(u, a["href"]).split("#")[0].split("?")[0]
+            if urlparse(h).netloc.replace("www.", "") == host:
+                out.setdefault(h, ""); found.append(h)
+        return found
+    hubs, ok = [], False
+    for u in dict.fromkeys([url, base + "/"]):
+        try:
+            hubs += harvest(u, fetch(u)); ok = True
+        except Exception:
+            pass
+    if not ok:
+        raise RuntimeError("home page not readable")
+    slug_rx = SLUG_CUAS if mode == "cuas" else SLUG_CAM
+    hubs = [h for h in dict.fromkeys(hubs) if 0 < urlparse(h).path.rstrip("/").count("/") <= 3 and HUB.search(urlparse(h).path)
+            and not BAD_PATH.search(urlparse(h).path + "/") and (kind != "b" or slug_rx.search(urlparse(h).path))]
+    hubs.sort(key=lambda h: (LANG_SEG.search(urlparse(h).path) is not None, urlparse(h).path.count("/")))
+    for h in hubs[:10]:
+        if time.time() > deadline:
+            break
+        try:
+            harvest(h, fetch(h))
+        except Exception:
+            pass
+    return out
+
+
 SLUG_CUAS = re.compile(r"counter|c-?uas|cuas|anti-?drone|drone|uas\b|uav|jamm|intercept|laser|hpm|microwave|radar|rf-|remote-?id|detect|defeat|shield|dome|sentry|guard", re.I)
 SLUG_CAM = re.compile(r"drone|uav|uas\b|copter|vtol|multirotor|multicopter|aircraft|mapping|lidar", re.I)
 
@@ -405,18 +471,88 @@ CUR_OF = {"China": "USD", "United States": "USD", "United Kingdom": "GBP", "Germ
           "Canada": "CAD", "Australia": "AUD", "Norway": "NOK", "Japan": "JPY", "India": "INR", "Russia": "RUB", "Ukraine": "UAH"}
 
 
+# ---------------------------------------------------------------- pictures and pages from a search engine
+LOGO = re.compile(r"logo|favicon|placeholder|default[-_]?(image|og|share)|og[-_]default|social[-_]share", re.I)
+
+
+def image_find(q):
+    """First image result (Bing thumbnail, which any page may show) for products the maker's page has no picture for."""
+    try:
+        t = fetch("https://www.bing.com/images/search?q=" + requests.utils.quote(q) + "&form=HDRSC2&first=1&setlang=en", timeout=12)
+    except Exception:
+        return ""
+    import html as H
+    for m in re.finditer(r'\bm="(\{[^"]+\})"', t):
+        try:
+            j = json.loads(H.unescape(m.group(1)))
+        except Exception:
+            continue
+        if j.get("turl"):
+            return j["turl"].split("&")[0] + "&w=500&h=400"
+    m = re.search(r'src2?="(https://tse\d\.mm\.bing\.net/th[^"]+)"', t)
+    return m.group(1).replace("&amp;", "&") if m else ""
+
+
+def web_find(base, q):
+    """A product page on the maker's own site, from a web search."""
+    host = urlparse(base).netloc.replace("www.", "")
+    from urllib.parse import unquote, parse_qs
+    import base64
+    urls = []
+    try:
+        t = fetch("https://html.duckduckgo.com/html/?q=" + requests.utils.quote(f"site:{host} {q}"), timeout=12)
+        urls += [unquote(m.group(1)) for m in re.finditer(r'uddg=([^&"]+)', t)]
+    except Exception:
+        pass
+    if not urls:
+        try:
+            t = fetch("https://www.bing.com/search?q=" + requests.utils.quote(f"site:{host} {q}") + "&setlang=en", timeout=12)
+            for m in re.finditer(r'<h2[^>]*><a[^>]+href="(https?://[^"]+)"', t):
+                u = m.group(1).replace("&amp;", "&")
+                if "bing.com/ck/" in u:
+                    try:
+                        enc = parse_qs(urlparse(u).query).get("u", [""])[0][2:]
+                        u = base64.urlsafe_b64decode(enc + "=" * (-len(enc) % 4)).decode()
+                    except Exception:
+                        continue
+                urls.append(u)
+        except Exception:
+            pass
+    for u in urls:
+        if urlparse(u).netloc.replace("www.", "") == host and urlparse(u).path.strip("/") and not BAD_PATH.search(urlparse(u).path + "/"):
+            return u.split("#")[0]
+    return None
+
+
+DEBUG = {}
+try:
+    BROWSER_PAGES = json.load(open(BROWSER, encoding="utf-8"))
+except Exception:
+    BROWSER_PAGES = {}
+
+
 # ---------------------------------------------------------------- one maker
 def read_maker(src, mode, prev):
     key, name, url, country, kind, seeds = src
     t_end = time.time() + SITE_LIMIT
     base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    if kind != "x":  # the site may have moved to another domain (mydefence.dk -> mydefence.com)
+        try:
+            r = (creq.get(url, headers=S.HEADERS, impersonate="chrome", timeout=15, allow_redirects=True) if creq else requests.get(url, headers=S.HEADERS, timeout=15))
+            fu = urlparse(str(r.url))
+            if r.status_code == 200 and fu.netloc and fu.netloc.replace("www.", "") != urlparse(url).netloc.replace("www.", ""):
+                base, url = f"{fu.scheme}://{fu.netloc}", str(r.url)
+        except Exception:
+            pass
     today = datetime.datetime.now(OSLO).date().isoformat()
     items, err, how = [], None, ""
     old = {it["u"]: it for it in prev}
-    lim = 10 if kind in ("s", "f") else 6
+    lim = (30 if mode == "cuas" else 20) if kind in ("s", "f") else 12
+
+    dbg = DEBUG.setdefault(key, {"rej": []})
 
     def keep(it):
-        if it["u"] and it["n"] and it["u"] not in {x["u"] for x in items}:
+        if it["u"] and it["n"] and it["u"] not in {x["u"] for x in items} and NORM(it["n"]) not in {NORM(x["n"]) for x in items}:
             items.append(it)
 
     def finish(it, seed_cats=None, seed_size=None):
@@ -433,7 +569,14 @@ def read_maker(src, mode, prev):
         it["cn"] = country
         return it
 
+    bp = {pg["u"]: pg for pg in BROWSER_PAGES.get(key, [])}
+
     def read_page(u, lastmod=""):
+        if u in bp:
+            g = bp[u]
+            nm = g.get("h") if 3 <= len(g.get("h") or "") <= 70 and not GENERIC_TITLE.match(g.get("h") or "") else (re.split(r"\s+[|–—·:]\s+|\s+-\s+", g.get("o") or g.get("t") or "")[0])
+            return {"n": nm, "u": u, "pr": None, "c": CUR_OF.get(country, "USD"), "img": g.get("i") or "", "d": None, "x": g.get("d") or "",
+                    "rd": today, "lm": "", "art": g.get("ty") == "article"}
         o = old.get(u)
         if o and o.get("rd") and (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(o["rd"])).days < REUSE_DAYS:
             return dict(o)
@@ -474,17 +617,31 @@ def read_maker(src, mode, prev):
             cands = sitemap_urls(base, t_end - 20); how = how or "sitemap"
         except Exception as e:
             err = str(e)
-        if not cands or not any(product_like(u, base, kind, mode) for u in cands):
-            try:
-                cands.update(home_links(base, url)); how = how or "links"
-            except Exception as e:
-                err = f"{err or ''} {e}".strip()
+        try:
+            for u, lm in crawl_links(base, url, mode, kind, t_end - 40).items():
+                cands.setdefault(u, lm)
+            how = how or "links"; err = None if cands else err
+        except Exception as e:
+            err = f"{err or ''} {e}".strip()
+    for pg in BROWSER_PAGES.get(key, []):  # pages read with a real browser (sites that block GitHub)
+        cands.setdefault(pg["u"], "")
     pl = {u: lm for u, lm in cands.items() if product_like(u, base, kind, mode)}
+    if kind in ("s", "f") and len(cands) <= 120:  # small site: every page may be a product (the name and text checks decide)
+        host = urlparse(base).netloc.replace("www.", "")
+        for u, lm in cands.items():
+            pth = urlparse(u).path.rstrip("/")
+            if (urlparse(u).netloc.replace("www.", "") == host and pth and pth.count("/") <= 3 and not BAD_PATH.search(pth + "/")
+                    and not re.search(r"\.(pdf|jpe?g|png|gif|zip|xml|mp4|svg)$", pth, re.I) and len(pth.rsplit("/", 1)[-1].split("-")) <= 6
+                    and not (mode == "cam" and CAM_ONLY_BAD.search(pth + "/"))):
+                pl.setdefault(u, lm)
     paths = {urlparse(u).path.rstrip("/") for u in pl}
-    pl = {u: lm for u, lm in pl.items() if not any(urlparse(u).path.rstrip("/").startswith(q + "/") for q in paths if q.count("/") >= 2)}
+    leaf = {q for q in paths if q.count("/") >= 2 and re.search(r"\d", q.rsplit("/", 1)[-1])}  # e.g. /products/r20 -> skip /products/r20/specs
+    pl = {u: lm for u, lm in pl.items() if not any(urlparse(u).path.rstrip("/").startswith(q + "/") for q in leaf)}
     en = {u: lm for u, lm in pl.items() if not LANG_SEG.search(urlparse(u).path)}
     if en:
         pl = en
+
+    dbg.update(cands=len(cands), pl=len(pl), sample=[urlparse(u).path for u in list(pl)[:12]])
 
     # 3. seeds
     for sd in seeds:
@@ -495,6 +652,8 @@ def read_maker(src, mode, prev):
         pool = list(pl) + [c for c in cands if c not in pl and not BAD_PATH.search(urlparse(c).path + "/") and not LANG_SEG.search(urlparse(c).path)
                             and len(urlparse(c).path.rstrip("/").rsplit("/", 1)[-1].split("-")) <= 6]
         u = surl or resolve_seed(sname, pool) or None
+        if not u and time.time() < t_end:
+            u = web_find(base, f"{name} {sname}")
         it = read_page(u) if u else None
         if it is None:
             it = {"n": sname, "u": u or url, "pr": None, "c": CUR_OF.get(country, "USD"), "img": "", "d": None, "x": "", "rd": None}
@@ -507,7 +666,8 @@ def read_maker(src, mode, prev):
             keep(it)
 
     # 4. newest product pages not yet listed
-    order = sorted(pl.items(), key=lambda kv: kv[1] or "", reverse=True)
+    pending = []
+    order = sorted(pl.items(), key=lambda kv: (bool(PRODUCT_PATH.search(urlparse(kv[0]).path)) or bool(re.search(r"\d", urlparse(kv[0]).path.rsplit("/", 1)[-1])), kv[1] or ""), reverse=True)
     added = 0
     for u, lm in order:
         if added >= lim or time.time() > t_end:
@@ -515,11 +675,14 @@ def read_maker(src, mode, prev):
         if u in {x["u"] for x in items}:
             continue
         it = read_page(u, lm)
-        if not it or not it["n"] or it.get("art"):
+        dbg["read"] = dbg.get("read", 0) + 1
+        if not it or not it["n"] or (it.get("art") and re.search(r"/20\d\d/|/\d{4}-\d\d|/(post|article|blog|news)", u)):
+            dbg["rej"].append(("nopage/article", u[-50:]))
             continue
         subs_ok = bool(set(match_subs(it["n"])) & (COUNTER | DETECT))
         nm = product_name(it["n"], u, name, mode, kind, subs_ok)
         if not nm:
+            dbg["rej"].append(("name", it["n"][:50]))
             continue
         it["n"] = nm
         if NORM(nm) in {NORM(x["n"]) for x in items}:
@@ -527,20 +690,41 @@ def read_maker(src, mode, prev):
         text = f"{it['n']} {it.get('x', '')} {u}"
         if mode == "cuas":
             if kind == "b" and not CUAS_TOPIC.search(text):
-                continue
+                dbg["rej"].append(("topic", nm)); continue
             if kind != "b" and not (CUAS_TOPIC.search(text) or DRONE_WORD.search(text)):
-                continue
+                dbg["rej"].append(("topic", nm)); continue
         else:
-            if ACCESSORY.search(it["n"]) or not DRONE_WORD.search(text):
-                continue
+            if ACCESSORY.search(it["n"]) or not DRONE_WORD.search(text) or (re.search(r"camera|lidar|sensor|module|scanner|\bixm\b|\bilx\b|\bqube\b|ground station|gcs", it["n"], re.I) and not re.search(r"drone|uav|copter", it["n"], re.I)):
+                dbg["rej"].append(("cam-acc", nm)); continue
             if kind == "f" and not CINELIFT.search(text):
                 continue
             if kind != "f" and FPV_ITEM.search(it["n"]):
                 continue
-        it = finish(it)
-        if it:
-            keep(it); added += 1
+        it2 = finish(dict(it))
+        if it2:
+            keep(it2); added += 1
+        elif mode == "cuas" and kind == "s":
+            pending.append(it)
+        else:
+            dbg["rej"].append(("class", nm))
 
+    if pending:  # a specialist's product with no type words: give it the maker's usual types
+        from collections import Counter
+        top = [k for k, _ in Counter(x for it in items for x in it.get("sub", []) if x != "remoteid").most_common(2)]
+        for it in pending[:15]:
+            if top and MODEL.search(it["n"]) and not re.search(r"\b(uav|uas|helicopter|engine|aircraft|airframe|drone)s?\b", it["n"], re.I):
+                it2 = finish(dict(it), top)
+                if it2:
+                    keep(it2)
+    for it in items:
+        o = old.get(it["u"]) or {}
+        if (not it.get("img") or LOGO.search(it["img"])) and o.get("img") and o.get("ims"):
+            it["img"], it["ims"] = o["img"], 1
+    for it in items:
+        if (not it.get("img") or LOGO.search(it["img"])) and time.time() < t_end + 30:
+            im = image_find(f"{name} {it['n']}" + (" drone" if mode == "cam" else ""))
+            if im:
+                it["img"], it["ims"] = im, 1
     if not items and not err:
         err = "no products found"
     for it in items:
@@ -633,6 +817,8 @@ def main():
     run_mode("cuas", only, rates, t0 + GLOBAL_LIMIT * 0.55)
     run_mode("cam", only, rates, time.time() + max(120, GLOBAL_LIMIT - (time.time() - t0)))
     print(f"done in {int(time.time() - t0)} s")
+    if os.environ.get("PRO_DEBUG"):
+        json.dump(DEBUG, open(os.path.join(ROOT, "docs", "pro-debug.json"), "w"), ensure_ascii=False, indent=0)
     sys.stdout.flush()
     os._exit(0)  # don't wait for slow page reads still running in the background
 
