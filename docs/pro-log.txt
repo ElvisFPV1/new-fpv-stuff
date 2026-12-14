@@ -1,14 +1,14 @@
 cuas advent             0 sitemap  no products found
 cuas department13       1 sitemap  
 cuas droneshield        9 sitemap  
-cuas eos                2          
+cuas eos                2 sitemap  
 cuas millibeam          0 sitemap  no products found
 cuas silentium          1 links    
 cuas fnherstal          1 sitemap  
 cuas skeydrone          0 sitemap  no products found
 cuas bradar             0 links    no sitemap
 cuas iacit              1 links    
-cuas accipiter          0          no sitemap home page not readable
+cuas accipiter          0 sitemap  no products found
 cuas airmatrix          0 links    no sitemap
 cuas calian             0 sitemap  no products found
 cuas rheinmetallca      1 links    
@@ -16,7 +16,7 @@ cuas skycope            0 links    no sitemap
 cuas mydefence          5 links    
 cuas oddsystems         0          no sitemap home page not readable
 cuas terma              0 links    no sitemap
-cuas weibel             2          
+cuas weibel             2 sitemap  
 cuas edge               1          
 cuas resourceind        0 links    no sitemap
 cuas sign4l             0          no sitemap home page not readable
@@ -32,7 +32,7 @@ cuas atreyd             0 sitemap  no products found
 cuas cerbair            2 sitemap  
 cuas cilas              1 sitemap  
 cuas csgroup            1 sitemap  
-cuas exavision          0          no sitemap home page not readable
+cuas exavision          0 sitemap  no products found
 cuas harmattan          0 sitemap  no products found
 cuas knds               1 sitemap  
 cuas hgh                1 sitemap  
@@ -44,21 +44,21 @@ cuas adani              0          no sitemap home page not readable
 cuas bel                0          no sitemap home page not readable
 cuas bbbs               4 sitemap  
 cuas drdo               0          no sitemap home page not readable
-cuas grene              1          
-cuas paras              0          no sitemap home page not readable
+cuas grene              1 sitemap  
+cuas paras              0 links    no sitemap
 cuas rrp                0 links    no sitemap
-cuas zen                0          no sitemap home page not readable
+cuas zen                0 sitemap  no products found
 cuas apolloshield       5 sitemap  
 cuas arielphotonics     0 sitemap  no products found
-cuas convexum           0          no sitemap home page not readable
+cuas convexum           0 sitemap  no products found
 cuas dfend              1 sitemap  
 cuas elbit              3 sitemap  
 cuas iai                1 links    
-cuas vorpal             1          
+cuas vorpal             1 sitemap  
 cuas mctech             0          no sitemap home page not readable
-cuas rafael             2 links    
+cuas rafael             2          
 cuas regulus            1 links    
-cuas sentrycs           0          no sitemap home page not readable
+cuas sentrycs           0 sitemap  no products found
 cuas skapion            0 links    no sitemap
 cuas skylock            0 sitemap  no products found
 cuas smartshooter       2 sitemap  
@@ -77,10 +77,10 @@ cuas cetc               0 links    no sitemap
 cuas dahua              0 sitemap  no products found
 cuas hikvision          0          no sitemap home page not readable
 cuas novoquad           0          no sitemap home page not readable
-cuas digitaleagle       0          no sitemap home page not readable
+cuas digitaleagle       5 sitemap  
 cuas lizheng            0 links    no sitemap
 cuas norinco            0 links    no sitemap
-cuas poly               1          
+cuas poly               1 links    
 cuas skyfend            0 links    no sitemap
 cuas fanshuang          0          no sitemap home page not readable
 cuas origin             1 sitemap  
@@ -91,7 +91,7 @@ cuas 42solutions        0 sitemap  home page not readable
 cuas aecskyline         0          no sitemap home page not readable
 cuas destinus           0 links    no sitemap
 cuas microflown         0 links    no sitemap
-cuas robinradar         3 sitemap  
+cuas robinradar         2 sitemap  
 cuas tno                0 sitemap  no products found
 cuas kongsberg          2 sitemap  
 cuas nammo              1 sitemap  
@@ -108,7 +108,7 @@ cuas sami               0          no sitemap home page not readable
 cuas yugoimport         0 links    no sitemap
 cuas stengg             2 links    
 cuas trd                1          
-cuas datcon             0          no sitemap home page not readable
+cuas datcon             0 sitemap  no products found
 cuas art                0 sitemap  no products found
 cuas eme                1          
 cuas gmv                0 sitemap  no products found
@@ -127,8 +127,8 @@ cuas kirintec           0 sitemap  no products found
 cuas marss              3 sitemap  
 cuas metis              1 sitemap  
 cuas openworks          2          
-cuas qinetiq            2 sitemap  
-cuas rinicom            1          
+cuas qinetiq            2 links    
+cuas rinicom            1 sitemap  
 cuas roke               0          no sitemap home page not readable
 cuas steelrock          1          
 cuas droptec            1 sitemap  
@@ -143,7 +143,7 @@ cuas denel              0          no sitemap home page not readable
 cuas reutech            0 sitemap  no products found
 cuas hanwha             0 links    no sitemap
 cuas kai                0          no sitemap home page not readable
-cuas lignex1            0          no sitemap home page not readable
+cuas lignex1            0 sitemap  no products found
 cuas samjung            0          no sitemap home page not readable
 cuas ncsist             0 sitemap  no products found
 cuas tronfuture         1          
@@ -167,7 +167,7 @@ cuas rohde              1 sitemap
 cuas secunet            0 links    no sitemap
 cuas telespazio         0 sitemap  no products found
 cuas tytan              0 sitemap  no products found
-cuas unival             1 sitemap  
+cuas unival             1 sitemap  no products found
 cuas bluebirdtech       0 sitemap  no products found
 cuas generalcherry      0 sitemap  no products found
 cuas kvertus            0          no sitemap home page not readable
@@ -187,13 +187,13 @@ cuas citadel            0          no sitemap home page not readable
 cuas dedrone            4 sitemap  
 cuas detect             1 sitemap  
 cuas dzyne              1 links    
-cuas echodyne           5 sitemap  
+cuas echodyne           3 sitemap  
 cuas epirus             1 sitemap  
 cuas fortem             3 sitemap  
 cuas hiddenlevel        1 sitemap  
 cuas l3harris           1 sitemap  
 cuas lockheed           1 sitemap  
-cuas matrixspace        1 sitemap  
+cuas matrixspace        1 sitemap  no products found
 cuas northrop           2 sitemap  
 cuas parsons            0 sitemap  no products found
 cuas peraton            0          no sitemap home page not readable
@@ -201,7 +201,7 @@ cuas rebellion          0 sitemap  no products found
 cuas rtx                2 sitemap  
 cuas snc                0 sitemap  no products found
 cuas skysafe            0 sitemap  no products found
-cuas src                3 sitemap  
+cuas src                2 sitemap  
 cuas flir               1          
 cuas whitefox           1 sitemap  
 cuas dronetag           1 sitemap  
@@ -209,7 +209,7 @@ cuas droneremoteid      0          no sitemap home page not readable
 cuas uavionix           0 woo      no sitemap home page not readable
 cuas pierce             0 sitemap  no products found
 cuas anra               0 links    no sitemap
-cuas: 181 items, 100/211 makers
+cuas: 182 items, 99/211 makers
 cam dji               13          
 cam autel              5 sitemap  
 cam skydio             4 sitemap  
@@ -230,12 +230,12 @@ cam inspiredflight     2 sitemap
 cam flir               2          
 cam teal               1          
 cam brinc              2 sitemap  
-cam flyability         5 sitemap  
-cam draganfly          2          
+cam flyability         2 sitemap  
+cam draganfly          2 sitemap  
 cam ascent             2 woo      
 cam harrisaerial       1 woo      
 cam acecore            2 sitemap  
-cam airobotics         1          
+cam airobotics         1 sitemap  
 cam percepto           1 sitemap  
 cam azurdrones         1 links    
 cam sunflower          0 sitemap  no products found
@@ -253,17 +253,17 @@ cam feima              0 links    no sitemap
 cam ideaforge          2 links    
 cam garuda             0 sitemap  no products found
 cam aereo              0 sitemap  no products found
-cam asteria            2          
+cam asteria            4 sitemap  
 cam doosan             1 links    
 cam preneu             0          no sitemap home page not readable
 cam nearthlab          0 sitemap  no products found
 cam acsl               1 sitemap  
-cam prodrone           4 sitemap  
+cam prodrone           6 sitemap  
 cam terradrone         0 sitemap  no products found
 cam liberaware         1 sitemap  
 cam blueinnovation     0 sitemap  no products found
 cam robotaviation      0 sitemap  no products found
-cam nordicunmanned    10 sitemap  
+cam nordicunmanned     5 sitemap  
 cam griff              1 sitemap  
 cam uave               1          
 cam malloy             1          
@@ -272,12 +272,12 @@ cam germandrones       1 links
 cam multirotor         0          no sitemap home page not readable
 cam globeflight        0 links    no sitemap
 cam skyeton            1 sitemap  
-cam ukrspec            7 sitemap  
+cam ukrspec            4 sitemap  
 cam ageagle            3 sitemap  
-cam wingtra            2          
+cam wingtra            5 sitemap  
 cam quantum            2 sitemap  
 cam delair             2 sitemap  
-cam yellowscan         1 sitemap  
+cam yellowscan         1 sitemap  no products found
 cam routescene         0 sitemap  no products found
 cam microdrones        1 links    
 cam trimble            0 sitemap  no products found
@@ -286,29 +286,29 @@ cam event38            3 woo
 cam sentera            0 sitemap  no products found
 cam micasense          0 sitemap  no products found
 cam slantrange         0          no sitemap home page not readable
-cam castral            1          
-cam fixar              3 sitemap  
+cam castral            2 links    
+cam fixar              2 sitemap  
 cam atlasdyn           7 sitemap  
-cam threod             1 links    
-cam carbonix           2          
+cam threod             1 links    no sitemap
+cam carbonix           2 sitemap  
 cam swoop              1 sitemap  
-cam emesent            4 sitemap  
+cam emesent            1 sitemap  
 cam droniq             0 sitemap  home page not readable
 cam geoscan            2          
 cam shotover           1 sitemap  
 cam xm2                0 links    no sitemap
 cam gryphon            0          no sitemap home page not readable
-cam aeronavics         1          
+cam aeronavics         1 sitemap  
 cam vulcan             0          no sitemap home page not readable
 cam steadidrone        0          no sitemap home page not readable
 cam iflightcine        0          no sitemap home page not readable
 cam geprccine          0          no sitemap home page not readable
 cam betafpvcine        0 shopify  no products found
-cam lumenier           3 sitemap  
+cam lumenier           1 sitemap  
 cam shendrones         1 sitemap  
 cam catalyst           0          no sitemap home page not readable
 cam rotorriotcine      0 shopify  no products found
 cam flywoo             0 sitemap  no products found
-cam xag                3 sitemap  
-cam: 172 items, 64/100 makers
-done in 230 s
+cam xag                2 sitemap  
+cam: 162 items, 62/100 makers
+done in 240 s
