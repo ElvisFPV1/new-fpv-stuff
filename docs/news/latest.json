@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T18:21:13Z",
+"updated": "2026-12-14T18:31:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "US and Moroccan armed forces trial autonomous aircraft for casualty evacuation",
+"u": "https://www.unmannedairspace.info/uncategorized/us-and-moroccan-armed-forces-trial-autonomous-aircraft-for-casualty-evacuation/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797272942
+},
 {
 "t": "Ukraine Equips Upgraded Bebradrone 100 Strike UAV With Starlink Mini for 100 km Deep-Strike Missions",
 "u": "https://united24media.com/defense-tech/ukraine-equips-upgraded-bebradrone-100-strike-uav-with-starlink-mini-for-100-km-deep-strike-missions-25215",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1796741559
-},
-{
-"t": "Airbus Tests H145 Unmanned Helicopter, Which Will Serve as the Basis for the U145 and MQ-72C Drones",
-"u": "https://militarnyi.com/en/news/airbus-tests-h145-unmanned-helicopter-which-will-serve-as-the-basis-for-the-u145-and-mq-72c-drones/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796740537
 }
 ],
 "nodate": [
