@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T14:51:32Z",
+"updated": "2026-12-14T15:01:59Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian reconnaissance drone \"Babka\" received navigation without GPS and increased flight range to 60 km",
+"u": "https://dev.ua/en/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797260040
+},
 {
 "t": "JIATF 401 awards D-Fend $200 million C-UAS contract",
 "u": "https://cuashub.com/en/content/jiatf-401-awards-d-fend-200-million-c-uas-contract/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796734251
-},
-{
-"t": "DJI Pocket 4P Teleconverter Leaks At Zhuhai With A 30x Zoom Claim",
-"u": "https://dronexl.co/2026/12/08/dji-osmo-pocket-4p-teleconverter-leak-zhuhai-30x-zoom/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796733000
 }
 ],
 "nodate": [
