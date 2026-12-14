@@ -1,0 +1,566 @@
+#!/usr/bin/env python3
+"""C-UAS and camera-drone catalogue for the site (added 14 Dec 2026).
+
+Reads every maker in pro_sources.py and writes docs/cuas.json and docs/commercial.json
+in the same shape as docs/products.json. Most of these makers have no web shop, so:
+  1. a shop (Shopify / WooCommerce) is read with prices when the maker has one,
+  2. otherwise product pages are found in the maker's sitemap (or home-page links),
+     and each page's title, picture and description are read,
+  3. seed products from pro_sources.py are always included (matched to a product page).
+Pages already read are reused for 3 days, so a normal run only reads the sitemaps.
+Runs at most once an hour (it is called from every 10-minute run of update.yml);
+pass --force to run anyway, or source keys to test a few makers.
+"""
+import json, os, re, sys, time, datetime, threading
+from urllib.parse import urljoin, urlparse
+from concurrent.futures import ThreadPoolExecutor, wait
+
+from bs4 import BeautifulSoup
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import scrape as S  # noqa: E402  (parse_amount, clean, img_of, FALLBACK_RATES)
+from pro_sources import CUAS, COMMERCIAL  # noqa: E402
+
+try:
+    from curl_cffi import requests as creq
+except Exception:  # pragma: no cover
+    creq = None
+import requests
+
+ROOT = S.ROOT
+OUT = {"cuas": os.path.join(ROOT, "docs", "cuas.json"), "cam": os.path.join(ROOT, "docs", "commercial.json")}
+OSLO = S.OSLO
+EVERY_MIN = 55          # minutes between real runs
+GLOBAL_LIMIT = 9 * 60   # seconds for the whole run
+SITE_LIMIT = 75         # seconds per maker
+REUSE_DAYS = 3
+
+# ---------------------------------------------------------------- http
+def fetch(url, want_json=False, timeout=15):
+    if creq is not None:
+        r = creq.get(url, headers=S.HEADERS, impersonate="chrome", timeout=timeout, allow_redirects=True)
+    else:
+        r = requests.get(url, headers=S.HEADERS, timeout=timeout)
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code}")
+    if want_json:
+        return r.json()
+    ct = (r.headers.get("content-type") or "").lower()
+    if "pdf" in ct or "image/" in ct:
+        raise RuntimeError("not a page")
+    return r.text
+
+
+# ---------------------------------------------------------------- words
+CUAS_SUBS = [  # key, regex (title + description + url)
+    ("remoteid", r"remote ?id\b|rid receiver|broadcast id|asd-stan|f3411"),
+    ("acoustic", r"acoustic|microphone|sound sensor|audio sensor|акустич"),
+    ("radar", r"radar|радар|\bmimo\b|doppler"),
+    ("rf", r"\brf\b|radio ?frequency|spectrum|direction[- ]find|passive (rf )?detection|signal (detection|intelligence)|sigint|comint|rf sensor|rf detect|радіочаст|радиочаст|детектор|detector"),
+    ("visual", r"electro[- ]?optic|\beo/?ir\b|\beo\b|infrared|thermal|camera|optronic|optical (detection|tracking)|lidar|тепловиз"),
+    ("jammer", r"jamm|jamming|disrupt|inhibitor|\bew\b|electronic (warfare|attack|countermeasure)|\bdefeat (system|device)|глуш|подавит|придушувач|\bр[еэ]б\b|dronegun|drone gun|anti-drone (gun|rifle)|rifle"),
+    ("interceptor", r"interceptor|intercept drone|hunter drone|drone ?hunter|kinetic drone|anti-drone drone|loitering intercept|перехоплюв|перехватчик"),
+    ("shotgun", r"shotgun|shot ?shell|12 ?(ga|gauge)|cartridge|anti-drone (ammo|ammunition|round)|drone (ammo|ammunition|round)|дроб"),
+    ("laser", r"laser|high[- ]energy (laser|weapon)|directed energy|\bhel\b|лазер"),
+    ("microwave", r"microwave|\bhpm\b|\bhpem\b|electromagnetic pulse|мікрохв|микроволн"),
+    ("40mm", r"\b40 ?mm\b|\b40x(46|51|53)\b"),
+    ("guns", r"cannon|\b(30|35|25|20|12[.,]7) ?mm\b|gun turret|weapon station|\brws\b|machine gun|air ?burst|smart sight|fire control|turret"),
+    ("missiles", r"missile|rocket|\bapkws\b|surface-to-air|ракет"),
+    ("nets", r"\bnet ?(gun|cannon|capture|launcher)|netgun|capture net|\bnets?\b.*capture|parachute|сетк|сітк"),
+    ("cyber", r"takeover|take-over|take over|cyber|protocol (manipulation|exploit)|spoof|safe landing|hijack|mitigat\w* by control"),
+    ("c2", r"command (and|&) control|\bc2\b|\bc4i\b|c-uas (platform|software|system)|integrated (system|solution|platform)|sensor fusion|multi[- ]sensor|layered|software platform|airspace (security|management) (platform|software)"),
+]
+CUAS_SUBS = [(k, re.compile(r, re.I)) for k, r in CUAS_SUBS]
+DETECT = {"radar", "acoustic", "rf", "visual", "remoteid"}
+COUNTER = {"jammer", "interceptor", "shotgun", "laser", "microwave", "40mm", "guns", "missiles", "nets", "cyber"}
+CUAS_TOPIC = re.compile(r"counter[- ]?(s?uas|uav|drone|rpas)|c[- ]?s?uas|anti[- ]?(drone|uav)|drone (detection|defen[cs]e|mitigation|jamm|protection|neutrali|threat|security)|"
+                        r"(uas|uav|drone)s? (detect|defeat|neutrali|mitigat|jamm|intercept)|detect\w* (of )?(small )?(drones|uas|uav)|airspace security|"
+                        r"remote ?id|протидр|антидрон|протидії бпла|противодейств\w* бпла|подавител|перехоплюв", re.I)
+DRONE_WORD = re.compile(r"drone|\buas\b|\buav|unmanned|rpas|multicopter|multirotor|quadcopter|copter|vtol|fixed[- ]wing|aircraft|дрон|бпла|бпла|коптер", re.I)
+
+CAM_USES = [
+    ("agri", r"agricultur|spray|crop|farm|spreading|agras|plant protection|orchard"),
+    ("cargo", r"delivery|cargo|logistic|heavy[- ]?lift|payload capacity of \d{2}|flycart|winch|transport"),
+    ("cinema", r"cinema|cinemat|film|broadcast|hollywood|\bred (komodo|v-raptor)|alexa|cine ?lift|movie|\bx8\b"),
+    ("mapping", r"mapping|survey|photogrammetr|lidar|\bgis\b|orthomosaic|\brtk\b|\bppk\b|geospatial|corridor|fixed[- ]wing|vtol"),
+    ("security", r"public safety|police|first responder|law enforcement|security|surveillance|defen[cs]e|military|tactical|\bisr\b|reconnaissance|search and rescue|\bsar\b|border|patrol"),
+    ("inspection", r"inspection|industrial|enterprise|infrastructure|confined space|indoor|\bdock\b|drone[- ]in[- ]a[- ]box|asset|utility|utilities|wind turbine|oil (and|&) gas|mining|power line|thermal"),
+]
+CAM_USES = [(k, re.compile(r, re.I)) for k, r in CAM_USES]
+ACCESSORY = re.compile(r"\b(batter(y|ies)|propellers?|props?|charg(er|ing)|case|bag|backpack|cables?|strap|nd ?filters?|filter set|landing (gear|pad)|guard|spare|parts?|mount|holder|sticker|skin|hub|adapter|sd card|memory card|lanyard|care refresh|insurance|warranty|gift card|remote controller|controller|goggles?|t-?shirt|hat|cap|hoodie|manual|antenna|motor|arm|shell|cover|screen protector|power bank|tripod|car charger)\b", re.I)
+FPV_ITEM = re.compile(r"\bfpv\b|whoop|freestyle|\bbnf\b|\bpnp\b|\brtf\b|tinyhawk|mobula|meteor|nazgul|avata|cinewhoop|toothpick|racing", re.I)
+CINELIFT = re.compile(r"cine ?lift|x8\b|octo|heavy ?lift|thicc|siccario|qav-?pro|money ?shot|banggod|\bhl\b|red komodo", re.I)
+
+BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
+                      r"support|downloads?|faq|case-stud(y|ies)|whitepapers?|login|cart|checkout|account|search|feed|wp-content|wp-json|team|leadership|partners?|history|sustainability|"
+                      r"library|resources|insights|articles?|stories|story|video|videos|gallery|podcast|newsletter|sitemap|policy|policies|cdn-cgi|page/\d|publications?|awards?)(/|$)", re.I)
+PRODUCT_PATH = re.compile(r"/(products?|produkte?|produits?|prodotti|productos|solutions?|systems?|portfolio|catalog(ue)?|katalog|equipment|platforms?|drones?|uas|uavs?|"
+                          r"c-?uas|counter-?(uas|drone|uav)s?|anti-?drones?|capabilities|offerings?|shop|store|item|series|technology|technologies|defen[cs]e|security|"
+                          r"product-category|produkcziya|produktsiya|vyroby|vyrobky|catalog)/[^?#]+", re.I)
+LANG_SEG = re.compile(r"^/(de|fr|es|it|ru|uk|ua|zh|cn|zh-cn|zh-hans|zh-hant|ja|jp|ko|kr|ar|tr|pl|pt|pt-br|nl|sv|fi|da|no|nb|cs|cz|he|lt|lv|et|el|hu|ro|sk|sl|th|vi|id|ms|hi|fa)(-[a-z]{2})?(/|$)", re.I)
+GENERIC_TITLE = re.compile(r"^(home|homepage|products?|solutions?|systems?|shop|store|catalog(ue)?|all products|technology|technologies|c-?uas|counter[- ]uas|counter[- ]drone|anti[- ]drone|"
+                           r"defen[cs]e|security|capabilities|portfolio|drones?|uas|uav|page not found|404|not found|services?|industries|applications?|overview|introduction|index|untitled)$", re.I)
+SKIP_SM = re.compile(r"post|blog|news|tag|categor|author|event|media|press|career|job|attachment|image|video|faq|glossary|webinar|landing|case|resource|story|insight|article|wpml|lang-", re.I)
+PREFER_SM = re.compile(r"product|solution|system|page|portfolio|catalog|shop|item|drone|uas", re.I)
+
+
+def match_subs(text):
+    return [k for k, rx in CUAS_SUBS if rx.search(text)]
+
+
+def cuas_classify(name, desc, url, seed_cats=None):
+    if seed_cats:
+        subs = list(seed_cats)
+    else:
+        t = f"{name} || {url.replace('-', ' ').replace('_', ' ')}"
+        subs = match_subs(t)                      # name and url first
+        if not subs:
+            subs = match_subs(desc)[:3]           # then the description
+    cs = []
+    if any(s in DETECT for s in subs):
+        cs.append("detect")
+    if any(s in COUNTER for s in subs):
+        cs.append("counter")
+    if "c2" in subs or len(cs) == 2:
+        cs.append("c2")
+    sub = [s for s in subs if s != "c2"]
+    return cs, sub
+
+
+def cam_classify(name, desc, seed=None):
+    if seed:
+        return seed
+    t1 = name
+    uses = [k for k, rx in CAM_USES if rx.search(t1)] or [k for k, rx in CAM_USES if rx.search(desc)][:2]
+    return uses or ["consumer"]
+
+
+WEIGHT = re.compile(r"(?:weigh\w*|take-?off weight|\bmtow\b|max\.? takeoff|mass)\D{0,25}?(\d+(?:[.,]\d+)?)\s?(kg|g)\b", re.I)
+
+
+def cam_size(name, desc, uses):
+    t = f"{name} {desc}"
+    if re.search(r"(under|below|less than|sub)[- ]?250 ?g|\b2[0-4]\d ?g\b|<\s?250 ?g|249 ?g", t, re.I):
+        return "mini"
+    m = WEIGHT.search(t)
+    if m:
+        v = float(m.group(1).replace(",", "."))
+        kg = v / 1000 if m.group(2).lower() == "g" else v
+        if 0.03 < kg < 2000:
+            return "mini" if kg < 0.25 else "small" if kg < 2 else "medium" if kg < 9 else "large" if kg < 25 else "xl"
+    if re.search(r"\b(mini|nano|neo|flip|pocket|x1\b)", name, re.I):
+        return "mini"
+    if "agri" in uses or "cargo" in uses:
+        return "xl"
+    return None
+
+
+# ---------------------------------------------------------------- pages
+def page_info(url, html_text):
+    soup = BeautifulSoup(html_text, "lxml")
+    def meta(*names):
+        for n in names:
+            t = soup.find("meta", attrs={"property": n}) or soup.find("meta", attrs={"name": n})
+            if t and t.get("content"):
+                return S.clean(t["content"])
+        return ""
+    title = meta("og:title", "twitter:title") or S.clean(soup.title.get_text() if soup.title else "")
+    h1 = soup.find("h1")
+    h1 = S.clean(h1.get_text(" ")) if h1 else ""
+    site = meta("og:site_name")
+    desc = meta("og:description", "description", "twitter:description")
+    if len(desc) < 60:
+        ps = [S.clean(p.get_text(" ")) for p in soup.find_all("p")[:12]]
+        desc = (desc + " " + " ".join(p for p in ps if len(p) > 60)[:600]).strip()
+    img = meta("og:image", "og:image:url", "twitter:image", "twitter:image:src")
+    if img:
+        img = urljoin(url, img)
+    else:
+        main = soup.find("main") or soup
+        im = main.find("img")
+        img = S.img_of(im, url) if im else ""
+    date = meta("article:published_time", "product:published_time", "og:updated_time", "article:modified_time")
+    price, cur = None, None
+    for s in soup.find_all("script", type="application/ld+json")[:6]:
+        try:
+            d = json.loads(s.string or s.get_text() or "")
+        except Exception:
+            continue
+        for x in (d if isinstance(d, list) else d.get("@graph", [d]) if isinstance(d, dict) else []):
+            if isinstance(x, dict) and x.get("@type") == "Product":
+                o = x.get("offers") or {}
+                o = o[0] if isinstance(o, list) and o else o
+                if isinstance(o, dict) and (o.get("price") or o.get("lowPrice")):
+                    price = S.parse_amount(o.get("price") or o.get("lowPrice"), o.get("priceCurrency") or "USD")
+                    cur = o.get("priceCurrency")
+    # name: h1 when it is short, else the title without the site name
+    parts = [p.strip() for p in re.split(r"\s+[|–—·:]\s+|\s+-\s+", title) if p.strip()]
+    sn = (site or "").lower()
+    parts = [p for p in parts if p.lower() != sn and not (sn and p.lower() in sn)] or parts
+    name = h1 if 3 <= len(h1) <= 70 and not GENERIC_TITLE.match(h1) else (parts[0] if parts else h1)
+    return {"name": name[:120], "desc": desc[:400], "img": img, "date": date[:25] if date else "", "price": price, "cur": cur}
+
+
+# ---------------------------------------------------------------- discovery
+LOC = re.compile(r"<url>(.*?)</url>", re.S | re.I)
+SMAP = re.compile(r"<sitemap>(.*?)</sitemap>", re.S | re.I)
+TAG = lambda t, s: (re.search(rf"<{t}>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</{t}>", s, re.S | re.I) or [None, ""])[1].strip()
+
+
+def sitemap_urls(base, deadline):
+    roots = []
+    try:
+        rob = fetch(base + "/robots.txt", timeout=10)
+        roots = [l.split(":", 1)[1].strip() for l in rob.splitlines() if l.lower().startswith("sitemap:")]
+    except Exception:
+        pass
+    roots = roots[:3] or [base + "/sitemap.xml", base + "/sitemap_index.xml", base + "/wp-sitemap.xml"]
+    out, seen, queue, n = {}, set(), list(roots), 0
+    while queue and n < 7 and time.time() < deadline:
+        sm = queue.pop(0)
+        if sm in seen:
+            continue
+        seen.add(sm); n += 1
+        try:
+            xml = fetch(sm, timeout=15)
+        except Exception:
+            continue
+        if "<urlset" not in xml and "<sitemapindex" not in xml:
+            continue
+        kids = [(TAG("loc", b), TAG("lastmod", b)) for b in SMAP.findall(xml)]
+        if kids:
+            kids = [k for k in kids if k[0] and not SKIP_SM.search(k[0].rsplit("/", 1)[-1])]
+            kids.sort(key=lambda k: (not PREFER_SM.search(k[0].rsplit("/", 1)[-1]), LANG_SEG.search(urlparse(k[0]).path) is not None))
+            queue.extend(k[0] for k in kids[:6])
+        for b in LOC.findall(xml):
+            loc = TAG("loc", b)
+            if loc:
+                out[loc] = TAG("lastmod", b)[:10]
+        if len(out) > 20000:
+            break
+    if roots and not out:
+        raise RuntimeError("no sitemap")
+    return out
+
+
+def home_links(base, url):
+    out = {}
+    for u in {url, base + "/"}:
+        try:
+            soup = BeautifulSoup(fetch(u), "lxml")
+        except Exception:
+            continue
+        for a in soup.find_all("a", href=True):
+            h = urljoin(u, a["href"]).split("#")[0].split("?")[0]
+            if urlparse(h).netloc.replace("www.", "") == urlparse(base).netloc.replace("www.", ""):
+                out.setdefault(h, "")
+    if not out:
+        raise RuntimeError("home page not readable")
+    return out
+
+
+SLUG_CUAS = re.compile(r"counter|c-?uas|cuas|anti-?drone|drone|uas\b|uav|jamm|intercept|laser|hpm|microwave|radar|rf-|remote-?id|detect|defeat|shield|dome|sentry|guard", re.I)
+SLUG_CAM = re.compile(r"drone|uav|uas\b|copter|vtol|multirotor|multicopter|aircraft|mapping|lidar", re.I)
+
+
+def product_like(u, base, kind, mode):
+    p = urlparse(u)
+    if p.netloc.replace("www.", "") != urlparse(base).netloc.replace("www.", ""):
+        return False
+    path = p.path.rstrip("/")
+    if not path or path.count("/") > 5 or BAD_PATH.search(path + "/") or re.search(r"\.(pdf|jpe?g|png|gif|zip|xml|mp4|svg)$", path, re.I):
+        return False
+    slug = path.rsplit("/", 1)[-1]
+    if len(slug) < 3:
+        return False
+    if kind == "b":
+        return bool((SLUG_CUAS if mode == "cuas" else SLUG_CAM).search(path))
+    return bool(PRODUCT_PATH.search(path) or (mode == "cuas" and SLUG_CUAS.search(slug)) or (mode == "cam" and SLUG_CAM.search(slug)))
+
+
+NORM = lambda s: re.sub(r"[^a-z0-9]", "", s.lower().replace("ö", "o").replace("ü", "u").replace("ş", "s").replace("ı", "i"))
+
+
+def resolve_seed(name, cands):
+    words = [NORM(w) for w in re.split(r"[\s/]+", name) if NORM(w)]
+    words = [w for w in words if w not in ("the", "system", "dji")] or words
+    hits = []
+    for u in cands:
+        slug = NORM(urlparse(u).path.rstrip("/").rsplit("/", 1)[-1])
+        if all(w in slug for w in words):
+            hits.append(u)
+    if not hits:  # whole path
+        for u in cands:
+            path = NORM(urlparse(u).path)
+            if all(w in path for w in words):
+                hits.append(u)
+    hits.sort(key=lambda u: (LANG_SEG.search(urlparse(u).path) is not None, len(u)))
+    return hits[0] if hits else None
+
+
+# ---------------------------------------------------------------- shops
+def shop_items(base, mode, kind, cur_hint):
+    """Shopify / WooCommerce: real products with prices."""
+    out = []
+    try:
+        j = fetch(base + "/products.json?limit=250", want_json=True)
+        prods = sorted(j.get("products", []), key=lambda p: p.get("created_at") or "", reverse=True)
+        for p in prods:
+            v = (p.get("variants") or [{}])[0]
+            imgs = p.get("images") or []
+            img = imgs[0]["src"] + ("&" if "?" in imgs[0]["src"] else "?") + "width=500" if imgs else ""
+            desc = BeautifulSoup(p.get("body_html") or "", "lxml").get_text(" ")[:400]
+            out.append({"n": S.clean(p["title"]), "u": f"{base}/products/{p['handle']}", "pr": S.parse_amount(v.get("price"), cur_hint),
+                        "c": cur_hint, "img": img, "d": p.get("created_at") or p.get("published_at"), "x": S.clean(desc),
+                        "pt": (p.get("product_type") or "") + " " + " ".join(p.get("tags") or [])})
+        if out:
+            return out, "shopify"
+    except Exception:
+        pass
+    try:
+        j = fetch(base + "/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=100", want_json=True)
+        if isinstance(j, list):
+            for p in j:
+                pr = p.get("prices") or {}
+                mu = pr.get("currency_minor_unit"); mu = 2 if mu in (None, "") else int(mu)
+                val = pr.get("price")
+                imgs = p.get("images") or []
+                out.append({"n": S.clean(BeautifulSoup(p.get("name", ""), "lxml").get_text()), "u": p.get("permalink"),
+                            "pr": float(val) / 10 ** mu if val not in (None, "") else None, "c": pr.get("currency_code") or cur_hint,
+                            "img": (imgs[0].get("thumbnail") or imgs[0].get("src")) if imgs else "",
+                            "d": None, "x": S.clean(BeautifulSoup(p.get("short_description") or "", "lxml").get_text(" "))[:400],
+                            "pt": " ".join(c.get("name", "") for c in p.get("categories") or [])})
+            if out:
+                return out, "woo"
+    except Exception:
+        pass
+    return [], None
+
+
+CUR_OF = {"China": "USD", "United States": "USD", "United Kingdom": "GBP", "Germany": "EUR", "France": "EUR", "Netherlands": "EUR", "Switzerland": "CHF",
+          "Canada": "CAD", "Australia": "AUD", "Norway": "NOK", "Japan": "JPY", "India": "INR", "Russia": "RUB", "Ukraine": "UAH"}
+
+
+# ---------------------------------------------------------------- one maker
+def read_maker(src, mode, prev):
+    key, name, url, country, kind, seeds = src
+    t_end = time.time() + SITE_LIMIT
+    base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    today = datetime.datetime.now(OSLO).date().isoformat()
+    items, err, how = [], None, ""
+    old = {it["u"]: it for it in prev}
+    lim = 10 if kind in ("s", "f") else 6
+
+    def keep(it):
+        if it["u"] and it["n"] and it["u"] not in {x["u"] for x in items}:
+            items.append(it)
+
+    def finish(it, seed_cats=None, seed_size=None):
+        nm, desc, u = it["n"], it.get("x", ""), it["u"]
+        if mode == "cuas":
+            cs, sub = cuas_classify(nm, desc, u, seed_cats)
+            if not cs:
+                return None
+            it.update(c2=cs[0], cs=cs, sub=sub)
+        else:
+            uses = cam_classify(nm, desc, seed_cats)
+            it.update(c2=uses[0], cs=uses, sz=seed_size or cam_size(nm, desc, uses))
+        it["s"] = "x-" + key if mode == "cuas" else "d-" + key
+        it["cn"] = country
+        return it
+
+    def read_page(u, lastmod=""):
+        o = old.get(u)
+        if o and o.get("rd") and (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(o["rd"])).days < REUSE_DAYS:
+            return dict(o)
+        if time.time() > t_end:
+            return dict(o) if o else None
+        try:
+            info = page_info(u, fetch(u))
+        except Exception:
+            return dict(o) if o else None
+        return {"n": info["name"], "u": u, "pr": info["price"], "c": info["cur"] or CUR_OF.get(country, "USD"), "img": info["img"],
+                "d": info["date"] or None, "x": info["desc"], "rd": today, "lm": lastmod}
+
+    # 1. shop
+    shop, how = ([], None) if kind == "x" else shop_items(base, mode, kind, CUR_OF.get(country, "USD"))
+    for p in shop:
+        t = f"{p['n']} {p.get('pt', '')}"
+        if mode == "cam":
+            if ACCESSORY.search(p["n"]) or (kind == "f" and not CINELIFT.search(p["n"])) or (kind != "f" and FPV_ITEM.search(p["n"])):
+                continue
+            if not (DRONE_WORD.search(t) or re.search(r"\b(evo|anafi|zino|atom|x8|hover|mavic|skydio)\b", p["n"], re.I)):
+                continue
+            if p["pr"] is not None and p["pr"] < 40:
+                continue
+        else:
+            if not (CUAS_TOPIC.search(t + " " + p.get("x", "")) or match_subs(p["n"])):
+                continue
+        p.pop("pt", None)
+        it = finish(dict(p, f=None))
+        if it:
+            keep(it)
+        if len(items) >= (25 if mode == "cam" else 15):
+            break
+
+    # 2. product pages from the sitemap / home page
+    cands = {}
+    if kind != "x" and time.time() < t_end:
+        try:
+            cands = sitemap_urls(base, t_end - 20); how = how or "sitemap"
+        except Exception as e:
+            err = str(e)
+        if not cands or not any(product_like(u, base, kind, mode) for u in cands):
+            try:
+                cands.update(home_links(base, url)); how = how or "links"
+            except Exception as e:
+                err = f"{err or ''} {e}".strip()
+    pl = {u: lm for u, lm in cands.items() if product_like(u, base, kind, mode)}
+    en = {u: lm for u, lm in pl.items() if not LANG_SEG.search(urlparse(u).path)}
+    if len(en) >= 3:
+        pl = en
+
+    # 3. seeds
+    for sd in seeds:
+        parts = sd.split("|")
+        sname, cats = parts[0], parts[1].split(",")
+        ssize = parts[2] if mode == "cam" and len(parts) > 2 and not parts[2].startswith("http") else None
+        surl = next((p for p in parts[2:] if p.startswith("http")), None)
+        u = surl or resolve_seed(sname, list(pl) or list(cands)) or None
+        it = read_page(u) if u else None
+        if it is None:
+            it = {"n": sname, "u": u or url, "pr": None, "c": CUR_OF.get(country, "USD"), "img": "", "d": None, "x": "", "rd": None}
+        it["n"] = sname if (len(it["n"]) > 60 or not NORM(sname)[:4] in NORM(it["n"]) or GENERIC_TITLE.match(it["n"])) else it["n"]
+        if not u:
+            it["u"] = url.rstrip("/") + "/#" + re.sub(r"[^a-z0-9]+", "-", sname.lower()).strip("-")
+            it["home"] = True
+        it = finish(it, cats, ssize)
+        if it:
+            keep(it)
+
+    # 4. newest product pages not yet listed
+    order = sorted(pl.items(), key=lambda kv: kv[1] or "", reverse=True)
+    added = 0
+    for u, lm in order:
+        if added >= lim or time.time() > t_end:
+            break
+        if u in {x["u"] for x in items}:
+            continue
+        it = read_page(u, lm)
+        if not it or not it["n"] or GENERIC_TITLE.match(it["n"]) or len(it["n"]) < 3:
+            continue
+        text = f"{it['n']} {it.get('x', '')} {u}"
+        if mode == "cuas":
+            if kind == "b" and not CUAS_TOPIC.search(text):
+                continue
+            if kind != "b" and not (CUAS_TOPIC.search(text) or DRONE_WORD.search(text)):
+                continue
+        else:
+            if ACCESSORY.search(it["n"]) or not DRONE_WORD.search(text):
+                continue
+            if kind == "f" and not CINELIFT.search(text):
+                continue
+            if kind != "f" and FPV_ITEM.search(it["n"]):
+                continue
+        it = finish(it)
+        if it:
+            keep(it); added += 1
+
+    if not items and not err:
+        err = "no products found"
+    for it in items:
+        it["f"] = (old.get(it["u"]) or {}).get("f") or today
+    return items, (err if not items else None), how
+
+
+# ---------------------------------------------------------------- main
+def run_mode(mode, only, rates, deadline):
+    srcs = CUAS if mode == "cuas" else COMMERCIAL
+    pref = "x-" if mode == "cuas" else "d-"
+    try:
+        old = json.load(open(OUT[mode], encoding="utf-8"))
+    except Exception:
+        old = {}
+    prev_by = {}
+    for it in old.get("items", []):
+        prev_by.setdefault(it["s"], []).append(it)
+    today = datetime.datetime.now(OSLO).date().isoformat()
+    since = old.get("since") or today
+    todo = [s for s in srcs if not only or s[0] in only]
+    results = {}
+    ex = ThreadPoolExecutor(max_workers=28)
+    futs = {ex.submit(read_maker, s, mode, prev_by.get(pref + s[0], [])): s for s in todo}
+    done, _ = wait(futs, timeout=max(30, deadline - time.time()))
+    for f, s in futs.items():
+        if f in done and not f.exception():
+            results[s[0]] = f.result()
+        else:
+            results[s[0]] = ([], "timeout" if f not in done else str(f.exception())[:200], "")
+    ex.shutdown(wait=False, cancel_futures=True)
+    items, report = [], []
+    for s in srcs:
+        k = s[0]
+        if k in results:
+            res, err, how = results[k]
+        else:
+            res, err, how = [], "not run", ""
+        if not res and prev_by.get(pref + k):  # keep what we had
+            res = prev_by[pref + k]
+        print(f"{mode} {k:16s} {len(res):3d} {how or '':8s} {err or ''}")
+        report.append({"k": pref + k, "name": s[1], "url": s[2], "cn": s[3], "ok": bool(res) and not err, "count": len(res), "error": err})
+        for it in res:
+            c = (it.get("c") or "USD").upper()
+            it["nok"] = round(it["pr"] * rates[c]) if it.get("pr") and c in rates else None
+            items.append(it)
+    seen, uniq = set(), []
+    for it in items:
+        if it["u"] not in seen:
+            seen.add(it["u"]); uniq.append(it)
+    for it in uniq:  # launch date: store/page date, else first seen
+        d = it.get("d")
+        if d and re.match(r"\d{4}-\d\d-\d\d", d):
+            it["d"] = d[:10] + "T12:00:00Z" if len(d) == 10 else d
+            it["dq"] = "store"
+        else:
+            it["d"] = None
+    data = {"since": since, "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
+            "updatedUtc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "rates": {k: round(v, 4) for k, v in rates.items()}, "sources": report, "items": uniq}
+    ok = [r for r in report if r["ok"]]
+    print(f"{mode}: {len(uniq)} items, {len(ok)}/{len(report)} makers")
+    if len(uniq) < 20 and not only:
+        print(mode, "too few items - keeping the previous file")
+        return
+    with open(OUT[mode], "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
+
+
+def main():
+    args = sys.argv[1:]
+    force = "--force" in args
+    only = {a for a in args if not a.startswith("--")}
+    if not force and not only:
+        try:
+            last = json.load(open(OUT["cuas"], encoding="utf-8")).get("updatedUtc", "")
+            age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.strptime(last, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)).total_seconds() / 60
+            if age < EVERY_MIN:
+                print(f"C-UAS / camera drones read {int(age)} min ago - next read after {EVERY_MIN} min.")
+                return
+        except Exception:
+            pass
+    rates = dict(S.FALLBACK_RATES)
+    rates.update({"CHF": 12.5, "JPY": 0.07, "INR": 0.12})
+    try:
+        rates.update(json.load(open(os.path.join(ROOT, "docs", "products.json"), encoding="utf-8")).get("rates", {}))
+    except Exception:
+        pass
+    t0 = time.time()
+    run_mode("cuas", only, rates, t0 + GLOBAL_LIMIT * 0.55)
+    run_mode("cam", only, rates, time.time() + max(120, GLOBAL_LIMIT - (time.time() - t0)))
+    print(f"done in {int(time.time() - t0)} s")
+    sys.stdout.flush()
+    os._exit(0)  # don't wait for slow page reads still running in the background
+
+
+if __name__ == "__main__":
+    main()
