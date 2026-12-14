@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T09:51:34Z",
+"updated": "2026-12-14T10:01:49Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Unnamed Country Shows Interest in Chinese Wing Loong-X Anti-Submarine Drones",
+"u": "https://militarnyi.com/en/news/unnamed-country-interested-in-wing-loong-x/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797242248
+},
+{
+"t": "BeephoniX brings acoustic C-UAS to NATO defence accelerator",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/beephonix-brings-acoustic-c-uas-to-nato-defence-accelerator/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797241724
+},
 {
 "t": "Aston Martin F1 Drops Drone Maker Ondas Within a Month, Won't Say Why",
 "u": "https://dronexl.co/2026/12/14/aston-martin-drops-ondas-sponsorship/",
@@ -1913,20 +1927,6 @@
 "s": "UAS Vision",
 "c": "Krigen i Ukraina",
 "ts": 1796712309
-},
-{
-"t": "Kratos and NCSIST Achieve Successful First Mighty Hornet IV Mission in Taiwan",
-"u": "https://www.uasvision.com/2026/12/08/kratos-and-ncsist-achieve-successful-first-mighty-hornet-iv-mission-in-taiwan/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796712040
-},
-{
-"t": "Autonomous Soaring Flight: from Theory to Reality – DARPA",
-"u": "https://www.uasvision.com/2026/12/08/autonomous-soaring-flight-from-theory-to-reality-darpa/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796711424
 }
 ],
 "nodate": [
