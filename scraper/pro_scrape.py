@@ -92,7 +92,7 @@ ACCESSORY = re.compile(r"\b(gimbals?|payloads?|zoom|repeater|digital radio|groun
 FPV_ITEM = re.compile(r"\bfpv\b|whoop|freestyle|\bbnf\b|\bpnp\b|\brtf\b|tinyhawk|mobula|meteor|nazgul|avata|cinewhoop|toothpick|racing", re.I)
 CINELIFT = re.compile(r"cine ?lift|x8\b|octo|heavy ?lift|thicc|siccario|qav-?pro|money ?shot|banggod|\bhl\b|red komodo", re.I)
 
-BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents[\w-]*|incidents|panier|boutique|mon-compte|my-account|wishlist|contact-us|referral\w*|[\w-]*-referral|webinars?|guides?|brochures?|markets?|sectors?|industries|use-cases?|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
+BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents[\w-]*|incidents|events-and-exhibitions|exhibitions?|product-variations?|panier|boutique|mon-compte|my-account|wishlist|contact-us|referral\w*|[\w-]*-referral|webinars?|guides?|brochures?|markets?|sectors?|industries|use-cases?|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
                       r"download-center|open-role|open-roles|params|academy|press-releases?\w*|news-archive|integrations?[\w-]*|attachments|accessories|technical-documentation|buy|specs|"
                       r"knowledge\w*|learn|training|updates|announcements|the-counter-drone-zone|real-shots|comparison|compare|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
                       r"support|downloads?|faq|case-stud(y|ies)|whitepapers?|login|cart|checkout|account|search|feed|wp-content|wp-json|team|leadership|partners?|history|sustainability|"
@@ -114,7 +114,7 @@ defence defense advanced precision tracking tracker airborne military national a
 protection protect solution solutions technology technologies rf radio frequency sensor sensors remote id identification enhanced mitigation
 neutralisation neutralization neutralizer jamming jammer jammers platform platforms critical infrastructure security secure through gain decision
 advantage small capability capabilities airport airports prison prisons maritime portable handheld tactical mobile fixed vehicle vehicle-mounted
-integrated layered multi-sensor multi sensor software intelligence intelligent dismounted capabilities cuxs about coastline aerial threat perimeter kontakt defeat how we deliver
+integrated layered multi-sensor multi sensor software intelligence intelligent offshore dismounted capabilities cuxs about coastline aerial threat perimeter kontakt defeat how we deliver
 specifications autonomy classification vehicles vessels marketplace media library thank you hardware golden leveraging daas aerospace vip passive
 road pipeline monitoring wildfire prevention response assets careers targeting precision fire data link extension power line radio make
 lidar photogrammetry construction reconnaissance survey surveys dam mine mines quarries mining information policy vulnerability disclosure official website website
@@ -525,6 +525,66 @@ def web_find(base, q):
 
 
 DEBUG = {}
+OVR_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pro_overrides.json")
+
+
+def _nu(u):
+    p = urlparse(u or "")
+    return (p.netloc.replace("www.", "") + p.path).rstrip("/").lower() + ("#" + p.fragment if p.fragment else "")
+
+
+def apply_overrides(mode, items, sources, old_items=()):
+    """Hand corrections from pro_overrides.json: drop, fix and add products."""
+    try:
+        ov = json.load(open(OVR_FILE, encoding="utf-8"))
+    except Exception:
+        return items
+    pref = "x-" if mode == "cuas" else "d-"
+    old = {it["u"]: it for it in old_items}
+    ex = [_nu(x) for x in ov.get("exclude", [])]
+    items = [it for it in items if not any(_nu(it["u"]).startswith(e) for e in ex)]
+    fixes = {_nu(k): v for k, v in ov.get("fix", {}).items()}
+    cn = {s["k"]: s.get("cn") for s in sources}
+    today = datetime.datetime.now(OSLO).date().isoformat()
+    def types(it, sub):
+        if mode == "cuas":
+            cs = (["detect"] if any(x in DETECT for x in sub) else []) + (["counter"] if any(x in COUNTER for x in sub) else []) + (["c2"] if "c2" in sub else [])
+            it.update(sub=[x for x in sub if x != "c2"], cs=cs, c2=cs[0] if cs else "c2")
+        else:
+            it.update(cs=sub, c2=sub[0])
+    def picture(it, q):
+        o = old.get(it["u"]) or {}
+        if o.get("imq") == q and o.get("img"):
+            it["img"], it["imq"], it["ims"] = o["img"], q, 1
+            return
+        im = image_find(q)
+        if im:
+            it["img"], it["imq"], it["ims"] = im, q, 1
+    for it in items:
+        f = fixes.get(_nu(it["u"]))
+        if not f:
+            continue
+        for k in ("n", "img", "x", "sz"):
+            if f.get(k):
+                it[k] = f[k]
+        if f.get("sub") or f.get("cs"):
+            types(it, f.get("sub") or f.get("cs"))
+        if f.get("img_q"):
+            picture(it, f["img_q"])
+    have = {_nu(it["u"]) for it in items}
+    for a in ov.get("add", []):
+        if a.get("mode", "cuas") != mode or _nu(a["u"]) in have:
+            continue
+        o = old.get(a["u"]) or {}
+        it = {"n": a["n"], "u": a["u"], "pr": a.get("pr"), "c": a.get("c", "USD"), "nok": a.get("nok"), "img": a.get("img") or o.get("img", ""),
+              "d": None, "x": a.get("x", ""), "s": pref + a["maker"], "cn": cn.get(pref + a["maker"]) or a.get("cn", ""), "f": o.get("f") or today}
+        types(it, a.get("sub") or a.get("cs") or ["consumer"])
+        if a.get("sz"):
+            it["sz"] = a["sz"]
+        if not it["img"] and a.get("img_q"):
+            picture(it, a["img_q"])
+        items.append(it)
+    return items
 try:
     BROWSER_PAGES = json.load(open(BROWSER, encoding="utf-8"))
 except Exception:
@@ -775,6 +835,7 @@ def run_mode(mode, only, rates, deadline):
     for it in items:
         if it["u"] not in seen:
             seen.add(it["u"]); uniq.append(it)
+    uniq = apply_overrides(mode, uniq, report, old.get("items", []))
     for it in uniq:  # launch date: store/page date, else first seen
         d = it.get("d")
         if d and re.match(r"\d{4}-\d\d-\d\d", d):
@@ -794,16 +855,32 @@ def run_mode(mode, only, rates, deadline):
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
 
 
+def main_overrides():
+    """Apply pro_overrides.json to the current lists (no maker sites are read)."""
+    for mode in ("cuas", "cam"):
+        try:
+            d = json.load(open(OUT[mode], encoding="utf-8"))
+        except Exception:
+            continue
+        d["items"] = apply_overrides(mode, d["items"], d["sources"], d["items"])
+        json.dump(d, open(OUT[mode], "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        print(mode, len(d["items"]), "after hand corrections")
+
+
 def main():
     args = sys.argv[1:]
     force = "--force" in args
     only = {a for a in args if not a.startswith("--")}
+    if "--overrides" in args:
+        main_overrides()
+        return
     if not force and not only:
         try:
             last = json.load(open(OUT["cuas"], encoding="utf-8")).get("updatedUtc", "")
             age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.strptime(last, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)).total_seconds() / 60
             if age < EVERY_MIN:
-                print(f"C-UAS / camera drones read {int(age)} min ago - next read after {EVERY_MIN} min.")
+                print(f"C-UAS / camera drones read {int(age)} min ago - next read after {EVERY_MIN} min. Applying hand corrections only.")
+                main_overrides()
                 return
         except Exception:
             pass

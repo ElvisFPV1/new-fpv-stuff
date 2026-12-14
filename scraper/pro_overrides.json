@@ -1,0 +1,67 @@
+{
+  "_help": "Hand corrections for the C-UAS and Camera drones tabs. exclude: url prefixes to drop. fix: url -> fields to change (n, sub, cs, img, img_q = image search words). add: products to add (maker = key in pro_sources.py).",
+  "exclude": [
+    "https://www.sqhead.com/offshore-oil-gas",
+    "https://www.sqhead.com/events-and-exhibitions",
+    "https://millibeam.com/product-variation/",
+    "https://www.hiddenlevel.com/droneops",
+    "https://origin-robotics.com/beak",
+    "https://blighter.com/about-blighter-surveillance-systems",
+    "https://www.hiddenlevel.com/solutions/critical-infrastructure",
+    "https://www.hiddenlevel.com/golden-dome"
+  ],
+  "fix": {
+    "https://www.kongsberg.com/what-we-do/ocean-space/surveillance-monitoring/dr/dr100-c-uas/": {
+      "n": "DR 100 for C-UAS",
+      "img_q": "Kongsberg DR 100 drone detection radar"
+    }
+  },
+  "add": [
+    {
+      "mode": "cuas",
+      "maker": "millibeam",
+      "n": "RAKURAI",
+      "u": "https://millibeam.com/rakurai",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://cdn.prod.website-files.com/64be0b729cb78686fc4b0aee/6a705ec110410501f5d2ffbe_handheld-CUAS.png",
+      "x": "Handheld counter-UAS jammer under 1 kg: denies command, navigation and video links on ISM, GNSS and Wi-Fi bands, 0.4-6 GHz."
+    },
+    {
+      "mode": "cuas",
+      "maker": "hiddenlevel",
+      "n": "BREAKER",
+      "u": "https://www.hiddenlevel.com/products/hardware#breaker",
+      "sub": [
+        "rf",
+        "radar"
+      ],
+      "img_q": "Hidden Level BREAKER sensor",
+      "x": "Passive RF sensor for critical infrastructure security, works alongside existing telecom equipment."
+    },
+    {
+      "mode": "cuas",
+      "maker": "hiddenlevel",
+      "n": "SURGE",
+      "u": "https://www.hiddenlevel.com/products/hardware#surge",
+      "sub": [
+        "radar",
+        "rf"
+      ],
+      "img": "https://cdn.prod.website-files.com/66fb792788c588b422dd6257/67221d9764044956c8d12cfe_Surge%20(5).webp",
+      "x": "Rugged tactical passive radar and direction-finding sensor for land and sea vehicles."
+    },
+    {
+      "mode": "cuas",
+      "maker": "hiddenlevel",
+      "n": "BYOTx",
+      "u": "https://www.hiddenlevel.com/products/hardware#byotx",
+      "sub": [
+        "radar"
+      ],
+      "img": "https://cdn.prod.website-files.com/66fb792788c588b422dd6257/68add6ecd5c33be0c6ce7f68_BYOTX.avif",
+      "x": "SDR transmitter for multi-static radar, UAS detection beyond 10 km."
+    }
+  ]
+}

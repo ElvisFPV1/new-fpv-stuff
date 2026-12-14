@@ -224,7 +224,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
   <h2>Camera drones</h2>
   <p>Drones from the makers' own sites (and camera drones found in the FPV shops). The category row sorts them by use: consumer and hobby, inspection and industrial, mapping and surveying, cinema and broadcast, public safety and security, agriculture, and delivery and heavy lift. Under each use you can pick a size by take-off weight: mini (under 250 g), small (0.25–2 kg), medium (2–9 kg), large (9–25 kg) and heavy (over 25 kg). The country menu in the toolbar shows makers from the countries you tick. Use and size are read from the maker's page, so they are a guide, not a spec sheet.</p>
   <h2>C-UAS</h2>
-  <p>Counter-drone products are split into <b>Detection</b> (radar, acoustic, RF, visual EO/IR and Remote ID receivers) and <b>Countermeasures</b> (jammers, interceptor drones, shotguns and anti-drone shot, laser, microwave, 40 mm, guns and cannons, missiles and rockets, nets and capture, and takeover and spoofing). Systems that do both, and command-and-control software, are also under <b>Command &amp; control</b>. Pick a category and then a type in the row below it. Jammers can also be filtered and sorted by frequency band.</p>
+  <p>Counter-drone products are split into <b>Detection</b> (radar, acoustic, RF, visual EO/IR and Remote ID receivers; RF is split again into analog video scanners, the small detectors that look for FPV video signals, and other RF sensors) and <b>Countermeasures</b> (jammers, interceptor drones, shotguns and anti-drone shot, laser, microwave, 40 mm, guns and cannons, missiles and rockets, nets and capture, and takeover and spoofing). Systems that do both, and command-and-control software, are also under <b>Command &amp; control</b>. Pick a category and then a type in the row below it. Jammers can also be filtered and sorted by frequency band.</p>
   <p>Most of these makers don't sell online and don't publish prices, so most cards say "Price on request" and link to the maker's product page. New products are found in the makers' sitemaps and product pages; a product that couldn't be matched to its own page links to the maker's home page. When a maker's page has no picture of a product, the picture comes from an image search, so now and then it may show a similar product. Russian makers are listed as Orcs in the country menu.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
@@ -366,7 +366,11 @@ const CATNAME=Object.fromEntries([...CUAS_CATS,...CAM_CATS]);
 const SIZE={mini:['Mini, under 250 g',1],small:['Small, 0.25–2 kg',2],medium:['Medium, 2–9 kg',3],large:['Large, 9–25 kg',4],xl:['Heavy, over 25 kg',5]};
 const subF={id:'sub',label:'Type',get:o=>(o.sub||[]).filter(x=>SUB[x]&&SUB[x][1]===cat),name:k=>SUB[k]?.[0]||k,ord:k=>SUB[k]?.[2]||99};
 const sizeF={id:'size',label:'Size',get:o=>o.sz?[o.sz]:[],name:k=>SIZE[k]?.[0]||k,ord:k=>SIZE[k]?.[1]||9};
-const CUAS_FACETS={detect:[subF],counter:[subF,bandF]};
+// RF detectors split in two: cheap analog FPV video scanners, and everything else
+const AVS=/video|відео|видео|analog|аналог|5[.,]8 ?g|1[.,]2 ?g|\bfpv\b|chuika|чуйка|obri[iy]|обрій|wideband|широкосмуг|indicator|індикатор|индикатор|tester|тестер|scanner|сканер|\bvrx\b|frequency (meter|counter)|частотомер/i;
+const rfType=o=>AVS.test(o.n+' '+(o.n0||'')+' '+(o.x||''))||(!String(o.s).startsWith('x-')&&o.nok!=null&&o.nok<15000)?'avs':'other';
+const rfF={id:'rft',label:'RF type',get:o=>sel.sub==='rf'&&(o.sub||[]).includes('rf')?[rfType(o)]:[],name:k=>({avs:'Analog video scanners',other:'Other RF'})[k]||k,ord:k=>k==='avs'?1:2};
+const CUAS_FACETS={detect:[subF,rfF],counter:[subF,bandF]};
 const CAM_FACETS=Object.fromEntries([['',[sizeF]],...CAM_CATS.map(c=>[c[0],[sizeF]])]);
 const cnName=c=>c==='Russia'?'Orcs':c;
 const catHas=(o,c)=>(o.cs||[o.c2]).includes(c);
@@ -408,7 +412,7 @@ function card(o){
   const today=o.t0!=null&&NOW-o.t0<DAY;
   const when=o.t0!=null?`<span class="${today?'today':''}" title="${o.tq==='seen'?'First seen by this site':o.tq==='image'?'Picture uploaded by the store':'Published by the store'}">${o.tq==='seen'?'Spotted':'Launched'} ${rel(o.t0)}</span>`:'';
   const n=o.also.length+1;
-  const specs=MODE==='cuas'?[...(o.sub||[]).map(x=>SUB[x]?.[0]),!(o.sub||[]).length&&catHas(o,'c2')?'Command & control':'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw?fmtPw(o.pw):''].filter(Boolean)
+  const specs=MODE==='cuas'?[...(o.sub||[]).map(x=>x==='rf'&&rfType(o)==='avs'?'RF, analog video scanner':SUB[x]?.[0]),!(o.sub||[]).length&&catHas(o,'c2')?'Command & control':'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw?fmtPw(o.pw):''].filter(Boolean)
    :MODE==='cam'?[...(o.cs||[]).map(x=>CATNAME[x]),o.sz?SIZE[o.sz]?.[0]:''].filter(Boolean)
    :SPEC.has(o.c2)?[o.c2==='rx'&&protoOf(o)!=='other'?protoF.name(protoOf(o)):'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw&&o.c2!=='vrx'?fmtPw(o.pw):''].filter(Boolean):[];
   const also=o.also.length?`<p class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}</a>${a.nok!=null?' '+kr(a.nok):''}`).join(', ')}</p>`:'';
@@ -482,7 +486,7 @@ function chips(){if(cat&&!ALL.some(o=>catHas(o,cat)&&inBase(o)))cat='';
   bandChips();$('chips').innerHTML=list.map(([k,l,c])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}<small>${c}</small></button>`).join('');
   const on=$('chips').querySelector('[aria-pressed=true]');if(on&&cat)$('chips').scrollLeft=on.offsetLeft-$('chips').offsetLeft-16;
 }
-$('bands').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;if(b.dataset.b)sel[f]=b.dataset.b;else delete sel[f];bandChips();apply()});
+$('bands').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;if(f==='sub')delete sel.rft;if(b.dataset.b)sel[f]=b.dataset.b;else delete sel[f];bandChips();apply()});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;sel={};chips();apply();b.scrollIntoView({block:'nearest',inline:'center'})});
 let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
 $('store').addEventListener('change',()=>{chips();apply()});$('sort').addEventListener('change',()=>apply());$('when').addEventListener('change',()=>{chips();apply()});
