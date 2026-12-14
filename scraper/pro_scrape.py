@@ -92,12 +92,12 @@ ACCESSORY = re.compile(r"\b(gimbals?|payloads?|zoom|repeater|digital radio|groun
 FPV_ITEM = re.compile(r"\bfpv\b|whoop|freestyle|\bbnf\b|\bpnp\b|\brtf\b|tinyhawk|mobula|meteor|nazgul|avata|cinewhoop|toothpick|racing", re.I)
 CINELIFT = re.compile(r"cine ?lift|x8\b|octo|heavy ?lift|thicc|siccario|qav-?pro|money ?shot|banggod|\bhl\b|red komodo", re.I)
 
-BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents\w*|incidents|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
+BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents[\w-]*|incidents|panier|boutique|mon-compte|my-account|wishlist|contact-us|referral\w*|[\w-]*-referral|webinars?|guides?|brochures?|markets?|sectors?|industries|use-cases?|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
                       r"download-center|open-role|open-roles|params|academy|press-releases?\w*|news-archive|integrations?\w*|attachments|accessories|technical-documentation|buy|specs|"
                       r"knowledge\w*|learn|training|updates|announcements|the-counter-drone-zone|real-shots|comparison|compare|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
                       r"support|downloads?|faq|case-stud(y|ies)|whitepapers?|login|cart|checkout|account|search|feed|wp-content|wp-json|team|leadership|partners?|history|sustainability|"
                       r"library|resources|insights|articles?|stories|story|video|videos|gallery|podcast|newsletter|sitemap|policy|policies|cdn-cgi|page/\d|publications?|awards?)(/|$)", re.I)
-PRODUCT_PATH = re.compile(r"/(products?|produkte?|produits?|prodotti|productos|solutions?|systems?|portfolio|catalog(ue)?|katalog|equipment|platforms?|drones?|uas|uavs?|"
+PRODUCT_PATH = re.compile(r"/([a-z0-9]+-)*(products?|produkte?|produits?|prodotti|productos|solutions?|systems?|portfolio|catalog(ue)?|katalog|equipment|platforms?|drones?|uas|uavs?|"
                           r"c-?uas|counter-?(uas|drone|uav)s?|anti-?drones?|capabilities|offerings?|shop|store|item|series|technology|technologies|defen[cs]e|security|"
                           r"product-category|produkcziya|produktsiya|vyroby|vyrobky|catalog)/[^?#]+", re.I)
 LANG_SEG = re.compile(r"^/(de|fr|es|it|ru|uk|ua|zh|cn|zh-cn|zh-hans|zh-hant|ja|jp|ko|kr|ar|tr|pl|pt|pt-br|nl|sv|fi|da|no|nb|cs|cz|he|lt|lv|et|el|hu|ro|sk|sl|th|vi|id|ms|hi|fa)(-[a-z]{2})?(/|$)", re.I)
@@ -113,7 +113,11 @@ defence defense advanced precision tracking tracker airborne military national a
 protection protect solution solutions technology technologies rf radio frequency sensor sensors remote id identification enhanced mitigation
 neutralisation neutralization neutralizer jamming jammer jammers platform platforms critical infrastructure security secure through gain decision
 advantage small capability capabilities airport airports prison prisons maritime portable handheld tactical mobile fixed vehicle vehicle-mounted
-integrated layered multi-sensor multi sensor software intelligence intelligent deep strike force readiness persistent overview c2 c4i fleet management powered ai-powered command control 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
+integrated layered multi-sensor multi sensor software intelligence intelligent law enforcement energy prison prisons compounds border borders ports port universities university stadiums stadium
+utilities oil gas corporations corporate executives executive government governments infrastructures special forces public venues venue
+home archives archive panier boutique compte mon my wishlist contact us portfolio accueil download downloads brochure brochures markets market
+resources bio page flight portal slider vertical account guides guide reports report referral webinars compliance monitor your airspace traffic
+management violations database city trailer fixed site portable kit kits sectors sector industry industries deep strike force readiness persistent overview c2 c4i fleet management powered ai-powered command control 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
 weapon weapons smart gps camera cameras video mapping lidar inspection thermal survey surveying professional industrial enterprise commercial
 consumer mini compact foldable beginner kids toy remote-control control controlled quadcopter quadcopters multirotor vtol fixed-wing hybrid
 heavy lift heavy-lift delivery cargo agriculture agricultural spraying sprayer police public safety first responder responders isr long range
@@ -145,6 +149,7 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
            or all(re.sub(r"[^\w-]", "", t.lower()) in GENERIC_WORDS or not re.sub(r"[^\w-]", "", t) for t in n.split()))
     words = [t for t in re.split(r"[-_]", slug) if t]
     if bad and not codes and kind in ("s", "f") and 1 <= len(words) <= 3 and not all(w.lower() in GENERIC_WORDS for w in words) \
+            and len("".join(words)) >= 3 and re.search(r"[a-z]{2}", slug, re.I) and len(slug) <= 30 \
             and not NEWSY.search(" ".join(words)) and not BAD_PATH.search("/" + slug + "/"):
         n, bad = " ".join(w.upper() if len(w) <= 3 or re.search(r"\d", w) else w.capitalize() for w in words), False
         return n if mode == "cuas" or MODEL.search(n) else None
@@ -154,7 +159,7 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
         n = " ".join(codes)
     if codes and not any(NORM(c) in NORM(n) for c in codes):
         n = codes[0] + (" " + n if len(n.split()) <= 4 and not bad else "")
-    if len(n) < 3:
+    if len(n) < 3 or re.fullmatch(r"[\d\W]+", n) or any(len(t) > 18 and not re.search(r"[a-z][A-Z]", t) for t in n.split()):
         return None
     if MODEL.search(n):
         return n
@@ -521,6 +526,14 @@ def read_maker(src, mode, prev):
     key, name, url, country, kind, seeds = src
     t_end = time.time() + SITE_LIMIT
     base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    if kind != "x":  # the site may have moved to another domain (mydefence.dk -> mydefence.com)
+        try:
+            r = (creq.get(url, headers=S.HEADERS, impersonate="chrome", timeout=15, allow_redirects=True) if creq else requests.get(url, headers=S.HEADERS, timeout=15))
+            fu = urlparse(str(r.url))
+            if r.status_code == 200 and fu.netloc and fu.netloc.replace("www.", "") != urlparse(url).netloc.replace("www.", ""):
+                base, url = f"{fu.scheme}://{fu.netloc}", str(r.url)
+        except Exception:
+            pass
     today = datetime.datetime.now(OSLO).date().isoformat()
     items, err, how = [], None, ""
     old = {it["u"]: it for it in prev}
@@ -529,7 +542,7 @@ def read_maker(src, mode, prev):
     dbg = DEBUG.setdefault(key, {"rej": []})
 
     def keep(it):
-        if it["u"] and it["n"] and it["u"] not in {x["u"] for x in items}:
+        if it["u"] and it["n"] and it["u"] not in {x["u"] for x in items} and NORM(it["n"]) not in {NORM(x["n"]) for x in items}:
             items.append(it)
 
     def finish(it, seed_cats=None, seed_size=None):
@@ -687,9 +700,9 @@ def read_maker(src, mode, prev):
 
     if pending:  # a specialist's product with no type words: give it the maker's usual types
         from collections import Counter
-        top = [k for k, _ in Counter(x for it in items for x in it.get("sub", [])).most_common(2)]
+        top = [k for k, _ in Counter(x for it in items for x in it.get("sub", []) if x != "remoteid").most_common(2)]
         for it in pending[:15]:
-            if top:
+            if top and MODEL.search(it["n"]) and not re.search(r"\b(uav|uas|helicopter|engine|aircraft|airframe|drone)s?\b", it["n"], re.I):
                 it2 = finish(dict(it), top)
                 if it2:
                     keep(it2)

@@ -36,7 +36,7 @@ CUAS = [
     ("rheinmetallca", "Rheinmetall Canada", "https://www.rheinmetall.ca", "Canada", "b", ["Skymaster|c2"]),
     ("skycope", "Skycope Technologies", "https://www.skycope.com", "Canada", "s", []),
     # Denmark
-    ("mydefence", "MyDefence", "https://mydefence.dk", "Denmark", "s",
+    ("mydefence", "MyDefence", "https://mydefence.com", "Denmark", "s",
      ["WINGMAN|rf", "WATCHDOG|rf", "PITBULL|jammer", "WOLFPACK|rf,c2", "IRIS|c2"]),
     ("oddsystems", "Odd Systems", "https://oddsystems.co", "Denmark", "s", []),
     ("terma", "Terma", "https://www.terma.com", "Denmark", "b", []),
@@ -225,7 +225,7 @@ CUAS = [
     # Ukraine
     ("bluebirdtech", "BlueBird Tech", "https://bluebird.tech", "Ukraine", "s", []),
     ("generalcherry", "General Cherry", "https://generalcherry.com", "Ukraine", "s", []),
-    ("kvertus", "Kvertus", "https://kvertus.com", "Ukraine", "s", []),
+    ("kvertus", "Kvertus", "https://kvertus.ua/en/", "Ukraine", "s", []),
     ("piranha", "Piranha Tech", "https://piranha-tech.com", "Ukraine", "s", []),
     ("skyfall", "SkyFall", "https://skyfall.ua", "Ukraine", "s", []),
     ("zvook", "Zvook", "https://zvook.org", "Ukraine", "s", []),
