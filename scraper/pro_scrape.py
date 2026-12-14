@@ -105,7 +105,8 @@ CAM_ONLY_BAD = re.compile(r"/(solutions?|industr(y|ies)|applications?|use-cases?
 MODEL = re.compile(r"\d|\b[A-Z]{2,}|™|®|\b[A-Z][a-z]+[A-Z]|[A-Z]-[A-Z]")
 NEWSY = re.compile(r"\b(launch(es|ed)?|announc\w*|joins?|partner(s|ship)?|opens?|supports?|deploy(s|ed)|kills?|attacks?|strikes?|halts?|demonstrat\w*|successful|wins?|awarded|contracts?|selected|unveil\w*|showcase|exhibit\w*|"
                    r"webinar|press|how to|what is|why|guide|tips|compar\w*|vs\.?|regulations?|registration|certification|academy|summit|expo|insights?|real shots|e-?book|playbook|case study|story|"
-                   r"coming soon|open role|discount\w*|services?|faster|days?|show|demo|conference|events?|applications|coverage|quality|mission|\b20[12]\d\b|glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
+                   r"coming soon|open role|about|thank you|how we|leveraging|specifications?|archives?|work at|youtube|test|privacy|polic(y|ies)|program(me)?|safeguard|disclosure|"
+                   r"where to buy|help( center)?|data act|library|resell\w*|distribution|featured|category|drones? (in|for)|discount\w*|services?|faster|days?|show|demo|conference|events?|applications|coverage|quality|mission|\b20[12]\d\b|glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
                    r"slot|casino|gacor|mahjong|togel|poker)\b|[?!]", re.I)
 GENERIC_WORDS = set("""a an and the for of with to in on by our your all new next gen generation
 counter anti drone drones c-uas cuas uas uav uavs suas unmanned aerial aircraft system systems radar radars detection detect detector detectors
@@ -113,7 +114,11 @@ defence defense advanced precision tracking tracker airborne military national a
 protection protect solution solutions technology technologies rf radio frequency sensor sensors remote id identification enhanced mitigation
 neutralisation neutralization neutralizer jamming jammer jammers platform platforms critical infrastructure security secure through gain decision
 advantage small capability capabilities airport airports prison prisons maritime portable handheld tactical mobile fixed vehicle vehicle-mounted
-integrated layered multi-sensor multi sensor software intelligence intelligent law enforcement energy prison prisons compounds border borders ports port universities university stadiums stadium
+integrated layered multi-sensor multi sensor software intelligence intelligent dismounted capabilities cuxs about coastline aerial threat perimeter kontakt defeat how we deliver
+specifications autonomy classification vehicles vessels marketplace media library thank you hardware golden leveraging daas aerospace vip passive
+road pipeline monitoring wildfire prevention response assets careers targeting precision fire data link extension power line radio make
+lidar photogrammetry construction quarries mining information policy vulnerability disclosure official website website
+law enforcement energy prison prisons compounds border borders ports port universities university stadiums stadium
 utilities oil gas corporations corporate executives executive government governments infrastructures special forces public venues venue
 home archives archive panier boutique compte mon my wishlist contact us portfolio accueil download downloads brochure brochures markets market
 resources bio page flight portal slider vertical account guides guide reports report referral webinars compliance monitor your airspace traffic
@@ -139,6 +144,11 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
     if re.fullmatch(r"(?:\S ){3,}\S", n):  # "L e m u r s", "P D 4 B - M"
         n = n.replace(" ", "")
     n = re.split(r"(?<=\w)\.\s|:\s|\s[–—|]\s", n)[0].strip()
+    first = re.split(r"[\s(]", maker)[0]
+    if len(first) >= 3:
+        n = re.sub(r"\s*[-|–]\s*" + re.escape(first) + r"\b.*$", "", n, flags=re.I).strip() or n
+    if "_" in n or re.search(r"removebg|\.(jpe?g|png|webp)$|^\d+\s?kg$", n, re.I):
+        return None
     slug = urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
     slug = re.sub(r"\.(html?|php|aspx?)$", "", slug)
     codes = [t.upper() for t in re.split(r"[-_]", slug) if re.match(r"^([a-z]{1,4}\d|\d+[a-z])", t, re.I) and len(t) <= 10]
@@ -146,7 +156,7 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
            or NORM(n) == NORM(maker) or NORM(n) in NORM(maker) or (PLURAL_CAT.search(n) and not re.search(r"\d", n))
            or (len(n.split()) > 6 and not re.search(r"\d", n)) or len(n) < 3
            or (len(n.split()) >= 3 and n.upper() == n and not re.search(r"\d", n))
-           or all(re.sub(r"[^\w-]", "", t.lower()) in GENERIC_WORDS or not re.sub(r"[^\w-]", "", t) for t in n.split()))
+           or all(re.sub(r"[^\w-]", "", t.lower()) in GENERIC_WORDS or not re.sub(r"[^\w-]", "", t) for t in re.sub(r"([a-z])([A-Z])", r"\1 \2", n).split()))
     words = [t for t in re.split(r"[-_]", slug) if t]
     if bad and not codes and kind in ("s", "f") and 1 <= len(words) <= 3 and not all(w.lower() in GENERIC_WORDS for w in words) \
             and len("".join(words)) >= 3 and re.search(r"[a-z]{2}", slug, re.I) and len(slug) <= 30 \
@@ -684,8 +694,8 @@ def read_maker(src, mode, prev):
             if kind != "b" and not (CUAS_TOPIC.search(text) or DRONE_WORD.search(text)):
                 dbg["rej"].append(("topic", nm)); continue
         else:
-            if ACCESSORY.search(it["n"]) or not DRONE_WORD.search(text):
-                continue
+            if ACCESSORY.search(it["n"]) or not DRONE_WORD.search(text) or (re.search(r"camera|lidar|sensor|module|scanner|\bixm\b|\bilx\b|\bqube\b|ground station|gcs", it["n"], re.I) and not re.search(r"drone|uav|copter", it["n"], re.I)):
+                dbg["rej"].append(("cam-acc", nm)); continue
             if kind == "f" and not CINELIFT.search(text):
                 continue
             if kind != "f" and FPV_ITEM.search(it["n"]):
