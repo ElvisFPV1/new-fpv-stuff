@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T09:01:50Z",
+"updated": "2026-12-14T09:21:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Korea plans UTM and policy improvements after an increase in drone deliveries",
+"u": "https://www.unmannedairspace.info/uncategorized/korea-plans-utm-and-policy-improvements-after-an-increase-in-drone-deliveries/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797239964
+},
 {
 "t": "Ukrainian Veteran Pliemiash Wins UGV Competition in London by Controlling a Drone with His Chin",
 "u": "https://militarnyi.com/en/news/ukrainian-wins-ugv-competition-with-chin/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Krigen i Ukraina",
 "ts": 1796710558
-},
-{
-"t": "CAA Statutory Charges Consultation 2027 – 2028",
-"u": "https://www.suasnews.com/2026/12/caa-statutory-charges-consultation-2027-2028-2/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796707516
 }
 ],
 "nodate": [
