@@ -63,7 +63,7 @@ CUAS_SUBS = [  # key, regex (title + description + url)
     ("shotgun", r"shotgun|shot ?shell|12 ?(ga|gauge)|cartridge|anti-drone (ammo|ammunition|round)|drone (ammo|ammunition|round)|дроб"),
     ("laser", r"laser|high[- ]energy (laser|weapon)|directed energy|\bhel\b|лазер"),
     ("microwave", r"microwave|\bhpm\b|\bhpem\b|electromagnetic pulse|мікрохв|микроволн"),
-    ("40mm", r"\b40 ?mm\b|\b40x(46|51|53)\b"),
+    ("40mm", r"\b40 ?mm\b|\b40 ?x ?(46|51|53)\b|\b130/40"),
     ("guns", r"cannon|\b(30|35|25|20|12[.,]7) ?mm\b|gun turret|weapon station|\brws\b|machine gun|air ?burst|smart sight|fire control|turret"),
     ("missiles", r"missile|rocket|\bapkws\b|surface-to-air|ракет"),
     ("nets", r"\bnet ?(gun|cannon|capture|launcher)|netgun|capture net|\bnets?\b.*capture|parachute|сетк|сітк"),
@@ -219,7 +219,7 @@ def page_info(url, html_text):
         im = main.find("img")
         img = S.img_of(im, url) if im else ""
     ogtype = meta("og:type").lower()
-    date = meta("article:published_time", "product:published_time", "og:updated_time", "article:modified_time")
+    date = meta("article:published_time", "product:published_time")
     price, cur = None, None
     for s in soup.find_all("script", type="application/ld+json")[:6]:
         try:

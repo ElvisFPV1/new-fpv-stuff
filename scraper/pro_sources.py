@@ -62,6 +62,7 @@ CUAS = [
     ("csgroup", "CS Group", "https://www.csgroup.eu", "France", "b", ["BOREADES|c2,jammer"]),
     ("exavision", "Exavision", "https://www.exavision.com", "France", "b", []),
     ("harmattan", "Harmattan AI", "https://harmattan.ai", "France", "s", []),
+    ("knds", "KNDS", "https://knds.com", "France", "b", ["40mm L70 HE PD|40mm,guns|https://knds.com/en/products/ammunition/40mm-l70-he-pd"]),
     ("hgh", "HGH Infrared Systems", "https://www.hgh-infrared.com", "France", "b", ["SPYNEL|visual"]),
     ("mbda", "MBDA", "https://www.mbda-systems.com", "France", "b", ["Sky Warden|c2", "Mistral|missiles"]),
     ("mc2", "MC2 Technologies", "https://www.mc2-technologies.com", "France", "s", []),
@@ -95,6 +96,8 @@ CUAS = [
     # Italy
     ("elt", "Elettronica (ELT Group)", "https://www.elt-roma.com", "Italy", "b", ["ADRIAN|c2,jammer"]),
     ("leonardo", "Leonardo", "https://www.leonardo.com", "Italy", "b", ["Falcon Shield|c2,rf,jammer"]),
+    ("benelli", "Benelli (Beretta Defense Technologies)", "https://www.benelli.it", "Italy", "b", ["M4 A.I. Drone Guardian|shotgun"]),
+    ("fiocchi", "Fiocchi", "https://www.fiocchi.com", "Italy", "b", ["Anti-Drone 12 Gauge|shotgun"]),
     ("login", "LOG.IN", "https://www.login-srl.com", "Italy", "s", []),
     ("rheinmetallit", "Rheinmetall Italia", "https://www.rheinmetall.com", "Italy", "x", []),
     # Japan
@@ -128,7 +131,7 @@ CUAS = [
     ("tno", "TNO", "https://www.tno.nl", "Netherlands", "b", []),
     # Norway
     ("kongsberg", "Kongsberg Defence & Aerospace", "https://www.kongsberg.com", "Norway", "b", ["PROTECTOR RS6|guns"]),
-    ("nammo", "Nammo", "https://www.nammo.com", "Norway", "b", []),
+    ("nammo", "Nammo", "https://www.nammo.com", "Norway", "b", ["40mm Programmable Airburst|40mm"]),
     ("squarehead", "Squarehead Technology", "https://www.sqhead.com", "Norway", "s", ["Discovair|acoustic"]),
     # Poland
     ("aps", "Advanced Protection Systems", "https://apsystems.tech", "Poland", "s", ["SKYctrl|c2,radar,jammer", "FIELDctrl|radar"]),
@@ -143,7 +146,7 @@ CUAS = [
     # Saudi Arabia, Serbia, Singapore, Slovenia
     ("sami", "SAMI", "https://www.sami.com.sa", "Saudi Arabia", "b", []),
     ("yugoimport", "Yugoimport SDPR", "https://www.yugoimport.com", "Serbia", "b", []),
-    ("stengg", "ST Engineering", "https://www.stengg.com", "Singapore", "b", []),
+    ("stengg", "ST Engineering", "https://www.stengg.com", "Singapore", "b", ["40mm C-UAS|40mm"]),
     ("trd", "TRD Systems", "https://trdsystems.com", "Singapore", "s", ["Orion-H|jammer"]),
     ("datcon", "DAT-CON", "https://www.dat-con.com", "Slovenia", "b", []),
     # Spain
@@ -175,6 +178,7 @@ CUAS = [
     ("rheinmetallad", "Rheinmetall Air Defence", "https://www.rheinmetall.com", "Switzerland", "b", ["Skyranger 30|guns", "Skynex|guns"]),
     ("securiton", "Securiton", "https://www.securiton.ch", "Switzerland", "b", []),
     # Sweden
+    ("norma", "Norma Precision", "https://www.norma-ammunition.com", "Sweden", "b", ["AD-LER|shotgun"]),
     ("aimpoint", "Aimpoint", "https://www.aimpoint.com", "Sweden", "b", []),
     ("carmenta", "Carmenta", "https://carmenta.com", "Sweden", "b", []),
     ("nordicad", "Nordic Air Defence", "https://nordicairdefence.com", "Sweden", "s", ["Kreuger 100|interceptor"]),
@@ -195,7 +199,7 @@ CUAS = [
     ("retia", "Retia", "https://www.retia.eu", "Czechia", "b", ["ReGUARD|radar"]),
     ("gina", "GINA Software", "https://ginasoftware.com", "Czechia", "b", []),
     # Turkey
-    ("aselsan", "ASELSAN", "https://www.aselsan.com", "Turkey", "b", ["IHTAR|c2,radar,jammer", "GOKBERK|laser"]),
+    ("aselsan", "ASELSAN", "https://www.aselsan.com", "Turkey", "b", ["IHTAR|c2,radar,jammer", "GOKBERK|laser", "SAHIN 130/40GL|40mm"]),
     ("harparge", "Harp Arge", "https://harparge.com.tr", "Turkey", "s", []),
     ("meteksan", "Meteksan Defence", "https://www.meteksan.com", "Turkey", "b", ["Retinar FAR-AD|radar"]),
     ("roketsan", "Roketsan", "https://www.roketsan.com.tr", "Turkey", "b", ["ALKA|laser"]),
