@@ -572,7 +572,7 @@ function route(){const h=location.hash,ab=h==='#about',nw=h==='#news'||h.startsW
   [['fpv','nav-feed'],['cam','nav-cam'],['cuas','nav-cuas']].forEach(([k,id])=>$(id).setAttribute('aria-current',feed&&m===k?'page':'false'));
   if(feed){$('lede').textContent=MODES[m].lede;document.title=MODES[m].title;
     if(m!==MODE){if(ST[m]){saveMode();loadMode(m);chips();apply();window.scrollTo(0,0)}else MODE=m}}
-  else if(!nw)document.title='NEW FPV STUFF';
+  else if(!nw){document.title='NEW FPV STUFF';$('lede').textContent='New FPV gear, camera drones and counter-drone (C-UAS) products from shops and makers, newest first, on one page. Prices are in NOK before shipping, VAT and customs.'}
   if(nw){showNews(h.slice(6));window.scrollTo(0,0)}else if(ab)window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
 let UPD=0,busy=false;
