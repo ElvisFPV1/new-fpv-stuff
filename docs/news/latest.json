@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T18:45:42Z",
+"updated": "2026-12-14T19:01:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "MSI Defense announces sale of EAGLS X C-UAS system to Kosovo",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/msi-defense-announces-sale-of-eagls-x-c-uas-system-to-kosovo/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797274409
+},
 {
 "t": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
 "u": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796744760
-},
-{
-"t": "BVLOS Rule Deadline Passes as Industry Calls for Regulatory Certainty",
-"u": "https://dronelife.com/2026/12/08/bvlos-rule-deadline-part-108-regulatory-review/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796743422
 }
 ],
 "nodate": [
