@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T19:11:15Z",
+"updated": "2026-12-14T20:01:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 33
+"n": 34
 },
 {
 "name": "Breaking Defense",
@@ -193,11 +193,25 @@
 "ts": 1797274409
 },
 {
+"t": "Caddx Nexus X5 Tops BetaFPV's P1 in Bardwell Test, Needs Fixes to Fly",
+"u": "https://dronexl.co/2026/12/14/caddx-nexus-x5-aio-walksnail-ascent-whoop-bardwell-test/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797274380
+},
+{
 "t": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
 "u": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1797273733
+},
+{
+"t": "This Drone Flies in Any Weather: DJI Matrice 5T Hands-On",
+"u": "https://dronexl.co/2026/12/14/dji-matrice-5t-flies-in-any-weather-hands-on/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797273480
 },
 {
 "t": "US and Moroccan armed forces trial autonomous aircraft for casualty evacuation",
@@ -1913,20 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796746092
-},
-{
-"t": "Ukraine’s Robotic Army Is Growing Fast—and 203,000 Missions Prove It",
-"u": "https://united24media.com/defense-tech/ukraines-robotic-army-is-growing-fast-and-203000-missions-prove-it-25055",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1796745923
-},
-{
-"t": "U.S. Mapping Standards Are Changing: Is Your Drone Data Ready?",
-"u": "https://dronelife.com/2026/12/08/us-mapping-standards-drone-data-nsrs/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796745062
 }
 ],
 "nodate": [
