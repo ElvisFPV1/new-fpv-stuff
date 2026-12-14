@@ -112,7 +112,7 @@ defence defense advanced precision tracking tracker airborne military national a
 protection protect solution solutions technology technologies rf radio frequency sensor sensors remote id identification enhanced mitigation
 neutralisation neutralization neutralizer jamming jammer jammers platform platforms critical infrastructure security secure through gain decision
 advantage small capability capabilities airport airports prison prisons maritime portable handheld tactical mobile fixed vehicle vehicle-mounted
-integrated layered multi-sensor multi sensor software intelligence intelligent fleet management powered ai-powered command control 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
+integrated layered multi-sensor multi sensor software intelligence intelligent c2 c4i fleet management powered ai-powered command control 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
 weapon weapons smart gps camera cameras video mapping lidar inspection thermal survey surveying professional industrial enterprise commercial
 consumer mini compact foldable beginner kids toy remote-control control controlled quadcopter quadcopters multirotor vtol fixed-wing hybrid
 heavy lift heavy-lift delivery cargo agriculture agricultural spraying sprayer police public safety first responder responders isr long range
