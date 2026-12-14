@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T14:01:52Z",
+"updated": "2026-12-14T14:51:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "JIATF 401 awards D-Fend $200 million C-UAS contract",
+"u": "https://cuashub.com/en/content/jiatf-401-awards-d-fend-200-million-c-uas-contract/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1797257756
+},
+{
 "t": "Around 300,000 People Work in Ukraine’s Defense Industry, Which Can Produce Over 10 Million Drones a Year – MoD",
 "u": "https://militarnyi.com/en/news/ukraine-can-make-10-million-drones-a-year/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797256781
+},
+{
+"t": "DARIT among three counter-drone companies selected for NATO program",
+"u": "https://cuashub.com/en/content/darit-among-three-counter-drone-companies-selected-for-nato-programme/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1797255846
 },
 {
 "t": "DJI's New Home Battery Hits Canada With US-Style Outlets, Not The US",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796733000
-},
-{
-"t": "First Head-On Interception: AI-Powered UAV from the Merops & Hornet Creators Shoots Down Geran-5",
-"u": "https://militarnyi.com/en/news/first-head-on-interception-of-geran-5/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796732731
-},
-{
-"t": "Shield AI Lights X-BAT's Engine in Kansas; Free Flight Slips to 2027",
-"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-tethered-flight-2027/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796731860
 }
 ],
 "nodate": [
