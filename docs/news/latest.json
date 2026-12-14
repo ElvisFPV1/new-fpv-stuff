@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T15:01:59Z",
+"updated": "2026-12-14T15:31:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Avilus 9Z Bussard: 14-hour fixed-wing reconnaissance without reliance on GNSS",
+"u": "https://www.suasnews.com/2026/12/avilus-9z-bussard-14-hour-fixed-wing-reconnaissance-without-reliance-on-gnss/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797261106
+},
 {
 "t": "Ukrainian reconnaissance drone \"Babka\" received navigation without GPS and increased flight range to 60 km",
 "u": "https://dev.ua/en/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Europa",
 "ts": 1796734550
-},
-{
-"t": "Legal Notice regarding STARK Equity",
-"u": "https://www.suasnews.com/2026/12/legal-notice-regarding-stark-equity/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796734251
 }
 ],
 "nodate": [
