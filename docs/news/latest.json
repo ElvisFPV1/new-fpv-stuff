@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T06:31:46Z",
+"updated": "2026-12-14T06:51:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Elbit Systems Sells UK Drone Engine Plant After Years of Anti-Israel Protests",
+"u": "https://www.uasvision.com/2026/12/14/elbit-systems-sells-uk-drone-engine-plant-after-years-of-anti-israel-protests/",
+"s": "UAS Vision",
+"c": "Europa",
+"ts": 1797230448
+},
+{
+"t": "Palladyne AI’s SwarmOS Lets 300 Drones Autonomously Collaborate to Find and Track Moving Targets",
+"u": "https://www.uasvision.com/2026/12/14/palladyne-ais-swarmos-lets-300-drones-autonomously-collaborate-to-find-and-track-moving-targets/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797229840
+},
 {
 "t": "Frøya-aksjonen: 2 150 droneflyvninger etter oljeutslippet",
 "u": "https://droneavisa.no/tiepoint-froya-droneoperasjon/",
@@ -1913,20 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796678365
-},
-{
-"t": "Wing, DoorDash to start drone deliveries to 50 new communities in ten US cities",
-"u": "https://www.unmannedairspace.info/uncategorized/wing-doordash-to-start-drone-deliveries-to-50-new-communities-in-ten-us-cities/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796668424
-},
-{
-"t": "Stellarion Unveils Dominor Strike Drone with a Range of Up to 500 km",
-"u": "https://militarnyi.com/en/news/stellarion-dominor-strike-drone-range-500km/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796668054
 }
 ],
 "nodate": [
