@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T10:01:49Z",
+"updated": "2026-12-14T10:31:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "PANDRONE AI project moves to experimental test phase",
+"u": "https://www.unmannedairspace.info/uncategorized/pandrone-ai-project-moves-to-experimental-test-phase/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797243809
+},
 {
 "t": "Unnamed Country Shows Interest in Chinese Wing Loong-X Anti-Submarine Drones",
 "u": "https://militarnyi.com/en/news/unnamed-country-interested-in-wing-loong-x/",
@@ -1920,13 +1927,6 @@
 "s": "First Quadcopter",
 "c": "Hobby og FPV",
 "ts": 1796712832
-},
-{
-"t": "France Deports Two Russian ‘tourists’ Over Drone Flight Near Paris Defence HQ",
-"u": "https://www.uasvision.com/2026/12/08/france-deports-two-russian-tourists-over-drone-flight-near-paris-defence-hq/",
-"s": "UAS Vision",
-"c": "Krigen i Ukraina",
-"ts": 1796712309
 }
 ],
 "nodate": [
