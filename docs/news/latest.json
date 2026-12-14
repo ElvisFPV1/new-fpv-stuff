@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T16:44:41Z",
+"updated": "2026-12-14T17:21:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 34
+"n": 33
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Skydio Hires a Senior Technical Support Specialist in Bangalore",
+"u": "https://dronexl.co/2026/12/14/skydio-hires-a-senior-technical-support-specialist-in-bangalore/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797267600
+},
 {
 "t": "Uncrewed Views 2026 Year in Review: Regulation, Domestic Manufacturing, Workforce and New Drone Uses",
 "u": "https://www.commercialuavnews.com/uncrewed-views-2026-year-in-review-drone-industry-themes",
@@ -1920,13 +1927,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796739060
-},
-{
-"t": "Army tests AI targeting system to down drones in CENTCOM",
-"u": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
-"s": "Breaking Defense",
-"c": "Resten av verden",
-"ts": 1796737500
 }
 ],
 "nodate": [
