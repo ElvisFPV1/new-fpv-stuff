@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T16:31:53Z",
+"updated": "2026-12-14T16:44:41Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 20
+"n": 21
 },
 {
 "name": "Unmanned Systems Technology",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Uncrewed Views 2026 Year in Review: Regulation, Domestic Manufacturing, Workforce and New Drone Uses",
+"u": "https://www.commercialuavnews.com/uncrewed-views-2026-year-in-review-drone-industry-themes",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1797265933
+},
 {
 "t": "QinetiQ takes laser weapon expertise to international defence summit",
 "u": "https://www.suasnews.com/2026/12/qinetiq-takes-laser-weapon-expertise-to-international-defence-summit/",
@@ -1920,13 +1927,6 @@
 "s": "Breaking Defense",
 "c": "Resten av verden",
 "ts": 1796737500
-},
-{
-"t": "Shield AI Fires Up X-BAT in Kansas; Untethered Flight Set for 2027",
-"u": "https://dronexl.co/2026/12/08/shield-ai-x-bat-engine-kansas-first-flight-2027/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796736660
 }
 ],
 "nodate": [
