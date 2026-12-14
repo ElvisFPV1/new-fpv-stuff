@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T15:31:37Z",
+"updated": "2026-12-14T16:31:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 33
+"n": 34
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "QinetiQ takes laser weapon expertise to international defence summit",
+"u": "https://www.suasnews.com/2026/12/qinetiq-takes-laser-weapon-expertise-to-international-defence-summit/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797262214
+},
+{
+"t": "Apache drone ‘loyal wingmen’ to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+"u": "https://www.suasnews.com/2026/12/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1797261779
+},
 {
 "t": "Avilus 9Z Bussard: 14-hour fixed-wing reconnaissance without reliance on GNSS",
 "u": "https://www.suasnews.com/2026/12/avilus-9z-bussard-14-hour-fixed-wing-reconnaissance-without-reliance-on-gnss/",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796736660
-},
-{
-"t": "British Navy to Test Talon Jet Drone for Operations Alongside F-35B Fighters",
-"u": "https://militarnyi.com/en/news/british-navy-to-test-talon-with-f-35b/",
-"s": "Militarnyi",
-"c": "Europa",
-"ts": 1796735952
-},
-{
-"t": "Quantum Systems and LightWare LiDAR: autonomous flight, anywhere",
-"u": "https://www.suasnews.com/2026/12/quantum-systems-and-lightware-lidar-autonomous-flight-anywhere/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796734550
 }
 ],
 "nodate": [
