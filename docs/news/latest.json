@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T09:21:18Z",
+"updated": "2026-12-14T09:51:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Aston Martin F1 Drops Drone Maker Ondas Within a Month, Won't Say Why",
+"u": "https://dronexl.co/2026/12/14/aston-martin-drops-ondas-sponsorship/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797240060
+},
 {
 "t": "Korea plans UTM and policy improvements after an increase in drone deliveries",
 "u": "https://www.unmannedairspace.info/uncategorized/korea-plans-utm-and-policy-improvements-after-an-increase-in-drone-deliveries/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796711424
-},
-{
-"t": "HENSOLDT Backs Ukraine-Tested SIGINT Startup Sky Spy",
-"u": "https://www.uasvision.com/2026/12/08/hensoldt-backs-ukraine-tested-sigint-startup-sky-spy/",
-"s": "UAS Vision",
-"c": "Krigen i Ukraina",
-"ts": 1796710558
 }
 ],
 "nodate": [
@@ -1941,6 +1941,7 @@
 "https://en.defence-ua.com/industries/china_plans_to_produce_up_to_100000_jet_powered_shahed_copies_a_year_right_next_to_volvo_and_toyota_car_body_production-20698.html",
 "https://en.defence-ua.com/industries/denmark_will_buy_drones_instead_of_new_tanks_but_without_drone_units_or_operators_its_lessons_from_ukraine_stay_on_paper-20705.html",
 "https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
+"https://en.defence-ua.com/industries/vietnam_unveils_tn_03_a_12_meter_mini_submarine_for_combat_divers_instead_of_building_a_long_range_naval_drone-20748.html",
 "https://en.defence-ua.com/news/bae_systems_new_dual_mode_apkws_rocket_promises_more_effective_drone_interceptions-20703.html",
 "https://en.defence-ua.com/news/did_saudi_arabia_receive_ukrainian_fp_2_strike_drones_to_attack_houthis-20684.html",
 "https://en.defence-ua.com/news/drones_strike_major_russian_synthetic_rubber_plant_in_voronezh_triggering_massive_fire-20744.html",
