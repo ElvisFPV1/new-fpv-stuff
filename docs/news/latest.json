@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T08:41:53Z",
+"updated": "2026-12-14T09:01:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian Veteran Pliemiash Wins UGV Competition in London by Controlling a Drone with His Chin",
+"u": "https://militarnyi.com/en/news/ukrainian-wins-ugv-competition-with-chin/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797238867
+},
 {
 "t": "Ukrainian Forces Strike Voronezhsintezkauchuk Chemical Plant and Taganrog Industrial Zone with Drones",
 "u": "https://militarnyi.com/en/news/strike-on-voronezhsintezkauchuk-chemplant/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796707516
-},
-{
-"t": "DroneShield Expands RfRecon for Dismounted, Vehicle and Expeditionary Operations",
-"u": "https://www.suasnews.com/2026/12/droneshield-expands-rfrecon-for-dismounted-vehicle-and-expeditionary-operations/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796707233
 }
 ],
 "nodate": [
