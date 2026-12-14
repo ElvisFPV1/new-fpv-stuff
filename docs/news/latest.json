@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T18:31:30Z",
+"updated": "2026-12-14T18:45:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 32
+"n": 33
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
+"u": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1797273733
+},
 {
 "t": "US and Moroccan armed forces trial autonomous aircraft for casualty evacuation",
 "u": "https://www.unmannedairspace.info/uncategorized/us-and-moroccan-armed-forces-trial-autonomous-aircraft-for-casualty-evacuation/",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796743422
-},
-{
-"t": "British Navy Develops Uncrewed Project MAKO Countermine System in Six Months",
-"u": "https://militarnyi.com/en/news/british-uncrewed-project-mako-countermine/",
-"s": "Militarnyi",
-"c": "Europa",
-"ts": 1796741559
 }
 ],
 "nodate": [
