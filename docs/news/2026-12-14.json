@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-14",
+  "title": "Ukrainsk missildrone-fabrikk i Tyskland utsatt for phishing og overvåking – og Russland setter opp fem nye Rubikon-enheter mot droner",
+  "intro": "Mandagsutgaven samler helgens viktigste dronesaker. Dronemagasinet går over til betalingsmodell fra i dag, produsenten av den ukrainske missildronen Bars melder om dataangrep og overvåking ved den nye fabrikken i Tyskland, og Det europeiske forsvarsbyrået har testet militære droner i sivilt luftrom på tvers av grenser. Vi ser også på missilutskytere på stranden i Palm Beach, et nettbasert droneforsvar fra Israel, amerikanske marinesoldater som 3D-printer droner på tid – og avslutter med Russlands nye avskjæringsenheter, et tapt Ka-52-helikopter og tysk-ukrainske Furia-avskjærere.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Dronemagasinet blir Dronemagasinet+ fra i dag",
+          "paras": [
+            "Norges egen dronenyhetsside, Dronemagasinet, endrer modell fra og med mandag 14. desember. Nettstedet blir da Dronemagasinet+, en betalt tjeneste. Ifølge magasinet selv ligger det over 2000 artikler i arkivet.",
+            "Medlemmer av bransjeorganisasjonen UAS Norway får tilgang gratis. For mange norske droneoperatører og selskaper betyr det at det kan lønne seg å sjekke om arbeidsgiveren allerede er medlem.",
+            "Dronemagasinet har de siste årene vært en sentral kilde for saker om norske droneregler, Forsvarets planer for droner og norske selskaper som Nordic Unmanned og Radionor. Mange av sakene i denne spalten har hentet stoff derfra."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Ukrainsk missildrone-produsent rammet av phishing og overvåking i Tyskland",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bars-missile-drone-eurosatory.webp",
+          "imageCredit": "Bars-produsenten, via DroneXL",
+          "imageAlt": "Missildronen Bars utstilt på forsvarsmessen Eurosatory",
+          "paras": [
+            "Produsenten av den ukrainske missildronen Bars sier at den nye fabrikken i Tyskland ble angrepet allerede den første driftsuka. I et intervju med Euronews, publisert lørdag, forteller en representant for selskapet at serveren ble rammet av et dataangrep med phishing-e-poster.",
+            "Senere oppdaget selskapet en person som fotograferte og filmet et av anleggene og bilene som sto der. Saken ble meldt til politiet, som pågrep personen. Selskapet har ikke opplyst hvor i Tyskland fabrikken ligger, og er offentlig kjent bare gjennom produktnavnet.",
+            "Representanten mener at det tyske eksportkontoret BAFA ga tillatelse på rundt en uke, mens normal behandlingstid er et halvt år eller mer. Det tyske forsvaret skal nå teste Bars for egne lagre. Dronen markedsføres som et rimelig lokkemål eller som følge for Tysklands Taurus-kryssermissiler.",
+            "Ifølge Euronews, som viser til et intervju med NV Ukraine i september, skal Bars ha vært brukt i ukrainske dypangrep mot russiske oljeraffinerier. Verken rekkevidde, fart eller stridshode er oppgitt. Selskapets hovedfabrikk i Ukraina ble ifølge representanten brent ned av russiske missiler året før – noe som forklarer hvorfor produksjonen flyttes vestover."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/13/bars-missile-drone-maker-germany-phishing-surveillance/"
+            }
+          ]
+        },
+        {
+          "title": "EDA har testet militære droner i sivilt luftrom over landegrenser",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/EDA-750x450.jpeg",
+          "imageCredit": "European Defence Agency, via Unmanned Airspace",
+          "imageAlt": "Militær drone brukt i EDAs testflyginger",
+          "paras": [
+            "Det europeiske forsvarsbyrået (EDA) har fullført tre testflyginger med en tysk militær fjernstyrt drone. Målet er å utvikle prosedyrer for at militære droner kan krysse landegrenser i luftrom som styres av sivil flygeledelse.",
+            "Arbeidet ble koordinert av EDA sammen med Tyskland og Nederland, med støtte fra forskningssentrene DLR og NLR. Den siste flygingen fant sted 1. desember og testet hvordan sivile og militære flygeledere skal reagere dersom dronen mister forbindelsen til piloten.",
+            "Prosjektet bygger på tidligere flyginger med Frankrike og Spania i 2021 og Tyskland og Nederland i 2025. Neste trinn blir større: To militære droner, én belgisk og én tysk, skal fly gjennom luftrommet til Belgia, Danmark, Tyskland og Nederland."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/civilmilitary-integration/eda-completes-military-drone-trials-for-integration-into-european-civil-airspace/"
+            }
+          ]
+        },
+        {
+          "title": "Tyskland betaler for Quantum Systems-avskjærere til Moldova",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/quantum-moldova.jpg?fit=1120%2C383&ssl=1",
+          "imageCredit": "Quantum Systems, via sUAS News",
+          "imageAlt": "Quantum Systems og Moldova",
+          "paras": [
+            "Moldova skal kjøpe avskjæringssystemer mot droner fra det tyske selskapet Quantum Systems. Innkjøpet finansieres av den tyske regjeringen og kommer etter gjentatte droneinntrengninger i moldovsk luftrom.",
+            "Systemene skal kunne integreres i eksisterende sikkerhetsstrukturer og luftovervåking. Co-CEO Sven Kruck sier at fokuset er på systemer som fungerer i felt og kan skaleres til Europas sikkerhetsbehov. Quantum Systems ønsker også at løsningene skal kunne samvirke på tvers av landegrenser.",
+            "Verken kontraktsverdi, antall eller systemnavn er oppgitt."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/quantum-systems-supplies-counter-uas-solutions-to-moldova/"
+            }
+          ]
+        },
+        {
+          "title": "Ansatte skal ha sluttet i Aston Martin F1 etter dronesponsor",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ondas-aston-martin-f1-nose.webp",
+          "imageCredit": "Ondas (pressebilde via ACCESS Newswire), via DroneXL",
+          "imageAlt": "Ondas-logo på nesen av en Aston Martin Formel 1-bil",
+          "paras": [
+            "The Guardian meldte søndag at flere ansatte i Formel 1-teamet Aston Martin Aramco har sluttet etter å ha fått beskjed om å lage markedsføringsmateriell for Ondas, et amerikansk selskap innen droner og droneforsvar med store israelske forsvarskontrakter. Opplysningene bygger på én anonym kilde, og antallet som har sluttet er ikke kjent.",
+            "Ondas inngikk en flerårig partneravtale med teamet 18. november, med varighet til 2029, og logoen var på bilene under Las Vegas Grand Prix. I august vant Ondas et anbud fra det israelske forsvarsdepartementet, uten at verdien er offentliggjort.",
+            "Aston Martin, Aramco, Formel 1 og FIA har alle avslått å kommentere saken. Fra 2027-sesongen skal Ondas-logoen også på kjøredressene."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/13/aston-martin-f1-staff-ondas-israeli-drone-sponsorship/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Missilutskytere på stranden ved Palm Beach i julen",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-avenger-air-defense-stinger-launch.webp",
+          "imageCredit": "U.S. Army Reserve / Staff Sgt. Kenneth Rodriguez (Wikimedia Commons, public domain), via DroneXL",
+          "imageAlt": "Avenger luftvernsystem skyter ut et Stinger-missil",
+          "paras": [
+            "Den amerikanske hæren har plassert to bakke-til-luft-missilutskytere på stranden ved Par 3-golfbanen i Palm Beach, rundt fem kilometer sør for Mar-a-Lago. Bystyret godkjente dette enstemmig, og utskyterne kan stå til 3. januar. Avtalen forbyr skarpskyting, testskyting og demonstrasjoner.",
+            "Samtidig skal NORAD-jagerfly håndheve flyrestriksjonene over West Palm Beach gjennom høytiden. NORAD sier de har rykket ut mot mer enn 70 luftfartøy som har brutt slike restriksjoner siden januar 2025. Droner er forbudt innenfor én nautisk mil fra Mar-a-Lago fram til oktober 2027.",
+            "Ordfører Danielle Moore mener Palm Beach nå er «det tryggeste stedet på hele planeten»."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/13/palm-beach-army-missile-launchers-norad-tfr-january-3/"
+            }
+          ]
+        },
+        {
+          "title": "ParaZero: Nettfangende avskjæringsdrone traff i alle forsøk",
+          "image": "https://www.unmannedsystemstechnology.com/wp-content/uploads/2026/12/Autonomous-Net-Based-Counter-Drone-System-Achieves-100-Interception-Rate-in-Live-Trials-.png",
+          "imageCredit": "ParaZero, via Unmanned Systems Technology",
+          "imageAlt": "ParaZeros TillOnAIR-system mot droner",
+          "paras": [
+            "Israelske ParaZero har gjennomført en serie demonstrasjoner i Israel av sitt nye system TillOnAIR, som skal håndtere hele kjeden fra deteksjon til nedkjempelse av droner på egen hånd. Selskapet oppgir 100 prosent treff under simulerte kampforhold, med over 100 tilskuere til stede, blant dem utenlandske militærattacheer.",
+            "Det spesielle er at selve avskjæringsdronen verken har GPS, målsøker, kamera eller beacon-mottaker om bord. Den styres fra bakken, skyter ut et ikke-eksplosivt nett og kommer tilbake hel. Før neste oppdrag trenger den bare en ny nettkapsel.",
+            "Hele systemet veier rundt 15 kilo og tar omtrent 20 minutter å sette opp. Flere demonstrasjoner for utenlandske delegasjoner er planlagt i desember, og selskapet vil inn i Europa og USA i 2027. Systemet er et annet produkt enn DefendAir-nettene ParaZero har fått ordre på tidligere i år."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Systems Technology",
+              "url": "https://www.unmannedsystemstechnology.com/2026/12/autonomous-net-based-counter-drone-system-achieves-100-interception-rate-in-live-trials/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Marinesoldater 3D-printet, bygde og fløy en drone på tid",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/marines-3d-printed-drone-flight-steel-knight-26.webp",
+          "imageCredit": "U.S. Marine Corps / Sgt. Mary Torres, via DroneXL",
+          "imageAlt": "Marinesoldat flyr en 3D-printet drone på Camp Pendleton",
+          "paras": [
+            "Amerikanske marinesoldater på Camp Pendleton i California 3D-printet, monterte og fløy en liten drone på tid 9. desember, under øvelsen Steel Knight 26. Det var sersjant Eduardo MontanoLopez, spesialist på små droner, som bygde og fløy den for 1st Maintenance Battalion.",
+            "Marinekorpset publiserte video og 17 bilder to dager senere, men verken dronetypen eller tiden byggingen tok er oppgitt. En morsom detalj: motorene på arbeidsbenken er stemplet «MADE IN USA».",
+            "Dette er nå politikk: En ordre fra marinekorpset datert 8. mai 2026 ber sjefer bruke 3D-printing så mye som mulig for små droner i gruppe 1 og 2. Tidligere i år viste 2nd Maintenance Battalion fram HANX, korpsets første 3D-printede drone som oppfyller NDAA-kravene. For FPV-miljøet er dette en påminnelse om hvor langt print-selv-rammer har kommet: Det som startet i hobbyverksteder er nå standard prosedyre i militære enheter."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/13/marines-3d-print-fly-drone-steel-knight-26-camp-pendleton/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Russland oppretter fem nye Bars-Rubikon-enheter mot ukrainske droner",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/08/BpLA-Hornet-z-Starlink-Mini-v-prytsili-rosijskogo-drona-perehoplyuvacha.Foto-z-vidkrytyh-dzherel.jpg.jpg",
+          "imageCredit": "Stillbilde fra video fra Rubikon-senteret (åpne kilder), via Militarnyi",
+          "imageAlt": "Ukrainsk drone i siktet til en russisk avskjæringsdrone",
+          "paras": [
+            "Russlands viseforsvarsminister Aleksej Krivorutsjko sa i et intervju med statskanalen Zvezda at droneenheten Rubikon skal utvides for å møte ukrainske droner bak frontlinjen. Fem nye enheter er ventet: Bars-Rubikon-Sevastopol, -Omsk, -Jamal, -Volga og -Rubezj.",
+            "Ifølge Krivorutsjko er det allerede besluttet å opprette de frivillige enhetene i Sevastopol og Omsk, og han utelukker ikke flere. Oppgaven blir først og fremst å avskjære droner og beskytte industrianlegg. Enheter med fronterfaring vokter allerede anlegg i baklandet.",
+            "Begrunnelsen er kostnad: Billige avskjæringsdroner skal ta seg av dronene, mens dyre luftvernmissiler spares til raskere og mer avanserte mål. Det er samme logikk som Ukraina bruker mot Shahed-dronene. Militarnyi har tidligere meldt at ukrainsk luftvern tvang nesten hele Rubikon-enheten til å flytte til en annen frontsektor."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/russia-five-bars-rubicon-against-drones/"
+            }
+          ]
+        },
+        {
+          "title": "Russisk Ka-52-mannskap drept under forsøk på å stanse droneangrep",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/07/Rosijskyj-gelikopter-Ka-52-1.jpg",
+          "imageCredit": "Voevoda Veshchayet, via Militarnyi",
+          "imageAlt": "Russisk Ka-52 angrepshelikopter",
+          "paras": [
+            "Den russiske krigsbloggeren Kirill Fedorov bekreftet 13. desember at fører og navigatør i et Ka-52 angrepshelikopter ble drept mens de forsøkte å slå tilbake et ukrainsk droneangrep. Hendelsen skal ha skjedd tre dager tidligere.",
+            "Den russiske Telegram-kanalen «VKS – Heroes of Our Time» meldte allerede 11. desember om tapet av en Ka-52 med mannskap, og Militarnyi mener det trolig er samme hendelse. Helikoptre brukes stadig oftere til å jakte droner – en oppgave som viser seg å være farlig."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/russians-confirm-loss-of-ka-52-helicopter/"
+            }
+          ]
+        },
+        {
+          "title": "Tysk-ukrainske Furia-avskjærere levert til spesialstyrker",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Dron-perehoplyuvach-Furia-1.jpg",
+          "imageCredit": "UUS, via Militarnyi",
+          "imageAlt": "Avskjæringsdronen Furia",
+          "paras": [
+            "Det tysk-ukrainske selskapet United Unmanned Systems (UUS) har levert en sending Furia-avskjæringsdroner til en ukrainsk spesialoperasjonsenhet. Tysklands ambassadør i Ukraina, Boris Ruge, var til stede ved overleveringen. Antallet og hvilken enhet som fikk dem er ikke oppgitt, men selskapet har tidligere sagt at dette er første parti av minst 1000 droner.",
+            "Ifølge produsenten flyr Furia over 300 km/t, har 15 minutters flytid, inntil 30 km rekkevidde, 25 km kontrollrekkevidde og kan bære opptil 500 gram. Den er laget for å ta ned Shahed- og Gerbera-droner, kan ha dag- eller termisk kamera og kan kobles til radar.",
+            "Leveransen kommer i tillegg til Tysklands finansiering av titusener av Quantum Systems-avskjærere produsert i Ukraina, og STRILA-ordren på 25 000 enheter til Nasjonalgarden fra september."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukraine-receives-furia-interceptors/"
+            }
+          ]
+        },
+        {
+          "title": "Mangal: Ukrainsk nettkanon mot FPV-droner klar for masseproduksjon",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/11/NRK-z-KAZ-Mangal-Foto-Militarnyj-1.jpg",
+          "imageCredit": "Militarnyi",
+          "imageAlt": "Ubemannet bakkekjøretøy med det aktive beskyttelsessystemet Mangal",
+          "paras": [
+            "For deg som vil gå i dybden: Det ukrainske selskapet Phantom Defense forbereder masseproduksjon av Mangal, et aktivt beskyttelsessystem som skyter nett mot innkommende FPV-droner. Systemet er videreutviklet fra nettkasterne KARAKURT, og Militarnyi beskrev det i detalj i november.",
+            "Hver autonome enhet dekker en sektor på rundt 90 grader, så flere moduler kan monteres for å gi beskyttelse hele veien rundt. Hver enhet har en mikrodatamaskin, en kontrollenhet, dag- og termiske kameraer og nettkastere.",
+            "En FPV-drone oppdages på rundt 40 meter mot trær eller kompleks bakgrunn, og over 60 meter mot himmel. Reaksjonstiden er opptil 0,2 sekunder. Hvert skudd koster rundt 2000 hryvnja, inkludert et nett på 6 x 6 meter og en pyroteknisk patron. Under utviklingen ble det gjort omtrent 1000 testskudd.",
+            "Systemet går minst 12 timer på egen strøm – i noen tester opptil 36 timer – og kan kobles til eksternt batteri. Ti systemer er sendt til ukrainske enheter for testing i kamp, og ifølge utvikleren har de slått tilbake to FPV-angrep. Mangal er testet på en Stryker (i ett forsøk med åtte moduler), på bakkeroboter og på båter, og en versjon 2.0 er under utvikling."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukrainian-mangal-active-protection-system/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var helgens viktigste dronesaker. Neste utgave kommer i morgen tidlig."
+}
