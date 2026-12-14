@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T07:02:35Z",
+"updated": "2026-12-14T08:11:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -138,8 +138,8 @@
 },
 {
 "name": "DIY Drones",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Militarnyi",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Drones Strike Nikolskoye Oil Pumping Station on Russia’s Druzhba Pipeline in Tambov Region",
+"u": "https://militarnyi.com/en/news/drones-strike-nikolskoye-oil-station/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797235844
+},
+{
+"t": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
+"u": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797235320
+},
 {
 "t": "Grupo Oesía Integrates Micromag’s Radar Low-Observability with UAV Navigation for UAS Stealth Missions",
 "u": "https://www.uasvision.com/2026/12/14/grupo-oesia-integrates-micromags-radar-low-observability-with-uav-navigation-for-uas-stealth-missions/",
@@ -1913,20 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796705402
-},
-{
-"t": "DroneXL Jobs Launches With 4,461 Drone Roles; 1,170 Need a Clearance",
-"u": "https://dronexl.co/2026/12/07/dronexl-jobs-launch-drone-job-board/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796689080
-},
-{
-"t": "X-BAT VTOL “Fighter” Drone Nears First Flight",
-"u": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796678952
 }
 ],
 "nodate": [
