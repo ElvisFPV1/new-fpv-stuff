@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T17:21:31Z",
+"updated": "2026-12-14T18:02:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 33
+"n": 32
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Michigan’s Drone Manufacturing Boom: Is Federal Policy Paying Off?",
+"u": "https://dronelife.com/2026/12/14/michigan-drone-manufacturing-growth/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797270396
+},
 {
 "t": "Skydio Hires a Senior Technical Support Specialist in Bangalore",
 "u": "https://dronexl.co/2026/12/14/skydio-hires-a-senior-technical-support-specialist-in-bangalore/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Hobby og FPV",
 "ts": 1796739350
-},
-{
-"t": "How to Plan a Real Estate Drone Flight Before You Arrive on Site",
-"u": "https://www.commercialuavnews.com/how-to-plan-a-real-estate-drone-flight",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1796739060
 }
 ],
 "nodate": [
