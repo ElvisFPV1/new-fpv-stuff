@@ -589,7 +589,7 @@ function prepare(D,first){
   NOW=Date.now();if(ST[MODE])saveMode();
   const dF=D.fpv;dF.sources.sort(byName);
   const parts={fpv:[],cuas:[],cam:[]};
-  dF.items.forEach(it=>{const c=catOf(it.n);if(c==='jammer'||c==='detector')parts.cuas.push({...it,...fpvCuas(it.n,c)});else if(c==='drone'&&CAMRX.test(it.n)&&!/avata|\bfpv\b|o[34] air unit|goggles/i.test(it.n))parts.cam.push({...it,...fpvCam(it.n)});else parts.fpv.push(it)});
+  dF.items.forEach(it=>{const c=catOf(it.n);if(c==='jammer'||c==='detector')parts.cuas.push({...it,...fpvCuas(it.n,c)});else if(c==='drone'&&CAMRX.test(it.n.split(/\s(?:for|для|під|под|to)\s/i)[0])&&!/drop|mount|holder|carrier|bracket|payload|скид|кріплен|крепл/i.test(it.n)&&!/avata|\bfpv\b|o[34] air unit|goggles/i.test(it.n))parts.cam.push({...it,...fpvCam(it.n)});else parts.fpv.push(it)});
   const sets={fpv:{...dF,items:parts.fpv}};
   for(const m of ['cuas','cam']){const d=D[m]||{sources:[],items:[],since:dF.since},used={};parts[m].forEach(it=>used[it.s]=(used[it.s]||0)+1);
     const shops=dF.sources.filter(x=>used[x.k]).map(x=>({...x,region:shopCn(x),count:used[x.k],shop:1}));parts[m].forEach(it=>it.cn=shopCn(dF.sources.find(x=>x.k===it.s)||{}));
