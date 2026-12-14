@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T11:21:13Z",
+"updated": "2026-12-14T11:31:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Marines Evacuate ATO Veteran from Occupied Oleshky Across the Dnipro River Using a Heavy Shot Drone",
+"u": "https://militarnyi.com/en/news/drone-evacuates-ato-veteran-from-oleshky/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797247734
+},
 {
 "t": "Exia Labs’ C-UAS decision support platform joins NATO DIANA programme",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/exia-labs-c-uas-decision-support-platform-joins-nato-diana-programme/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Norden",
 "ts": 1796722791
-},
-{
-"t": "DroneShield extends RfRecon’s capabilities for personnel, vehicle and fixed site applications",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-extends-rfrecons-capabilities-for-personnel-vehicle-and-fixed-site-applications/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796721606
 }
 ],
 "nodate": [
