@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T19:01:45Z",
+"updated": "2026-12-14T19:11:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Joby starts test flights between two vertiports in Dubai",
+"u": "https://www.unmannedairspace.info/uncategorized/joby-starts-test-flights-between-two-vertiports-in-dubai/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797275458
+},
 {
 "t": "MSI Defense announces sale of EAGLS X C-UAS system to Kosovo",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/msi-defense-announces-sale-of-eagls-x-c-uas-system-to-kosovo/",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796745062
-},
-{
-"t": "Robotic arm as an extension of the body. A participant in Neuralink trials showed how he controls the manipulator with the power of thought",
-"u": "https://dev.ua/en/news/talk-to-the-hand-1796743948",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796744760
 }
 ],
 "nodate": [
