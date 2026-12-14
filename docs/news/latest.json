@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T08:23:38Z",
+"updated": "2026-12-14T08:41:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian Forces Strike Voronezhsintezkauchuk Chemical Plant and Taganrog Industrial Zone with Drones",
+"u": "https://militarnyi.com/en/news/strike-on-voronezhsintezkauchuk-chemplant/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797237124
+},
 {
 "t": "Aerial Medical Evacuation: 43rd Mechanized Brigade Conducts Third Successful Casualty Extraction Using a Heavy Shot UAV",
 "u": "https://militarnyi.com/en/news/third-successful-evacuation-by-a-heavy-uav/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796707233
-},
-{
-"t": "The Engine Room Comes Home",
-"u": "https://www.suasnews.com/2026/12/the-engine-room-comes-home/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796706533
 }
 ],
 "nodate": [
