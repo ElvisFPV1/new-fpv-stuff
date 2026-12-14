@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T03:52:05Z",
+"updated": "2026-12-14T04:01:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,18 +179,18 @@
 ],
 "items": [
 {
+"t": "ha yang posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/ai-tracking-module-manufacturers-for-fpv-drones-features-capabili",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797220835
+},
+{
 "t": "Franck Li posted a blog post",
 "u": "https://diydrones.com/profiles/blogs/7-custom-fpv-drone-manufacturers-and-solution-providers-to-know",
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797220073
-},
-{
-"t": "ha yang posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/the-race-to-build-the-ultimate-drone-interceptor-who-is-leading-t",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797219064
 },
 {
 "t": "How to Waterproof FPV Drones with Conformal Coating",
