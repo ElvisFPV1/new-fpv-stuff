@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T13:21:32Z",
+"updated": "2026-12-14T14:01:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,11 +179,39 @@
 ],
 "items": [
 {
+"t": "Around 300,000 People Work in Ukraine’s Defense Industry, Which Can Produce Over 10 Million Drones a Year – MoD",
+"u": "https://militarnyi.com/en/news/ukraine-can-make-10-million-drones-a-year/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797256781
+},
+{
+"t": "DJI's New Home Battery Hits Canada With US-Style Outlets, Not The US",
+"u": "https://dronexl.co/2026/12/14/dji-power-auro-2000-elite-canada-launch-not-us/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797254580
+},
+{
 "t": "Korean Air and Archer team up on next-gen UAS",
 "u": "https://www.unmannedairspace.info/urban-air-mobility/korean-air-and-archer-team-up-on-next-gen-uas/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797254103
+},
+{
+"t": "Fairfax County Drones Find 3 Critically Missing People in 3 Days",
+"u": "https://dronexl.co/2026/12/14/fairfax-county-police-dfr-drones-find-three-missing-people/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797253680
+},
+{
+"t": "Colombia Drone Ambush Kills 6 Soldiers; Army Points to the ELN",
+"u": "https://dronexl.co/2026/12/14/colombia-eln-drone-attack-abrego-six-soldiers-killed/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797252960
 },
 {
 "t": "Ukraine’s defence industry can produce over 10 million drones a year — Ministry of Defence",
@@ -193,11 +221,32 @@
 "ts": 1797252609
 },
 {
+"t": "China Video Shows 610 Interceptor Drones Against a 400-Drone Swarm",
+"u": "https://dronexl.co/2026/12/14/china-cec-1010-drone-swarm-vs-swarm-counter-drone-drill-zhuhai/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797252300
+},
+{
 "t": "Starting at 85,900 UAH and Controlled via Starlink: Ukraine Codifies the Ptashka-17 Starlink Strike FPV Drone",
 "u": "https://militarnyi.com/en/news/ukraine-codifies-ptashka-17-starlink-fpv/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797251727
+},
+{
+"t": "Arizona Drone Pilot Cited for Surveilling Neighbor Who Broke No Law",
+"u": "https://dronexl.co/2026/12/14/arizona-drone-neighbor-backyard-harassment-cited-yavapai/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797251220
+},
+{
+"t": "Axon Is Building a Taser Drone Its Ethics Board Advised Against",
+"u": "https://dronexl.co/2026/12/14/axon-taser-drone-thor-wired-face-recognition/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797250800
 },
 {
 "t": "STARK announces AI-enabled integrated counter-drone system",
@@ -214,11 +263,32 @@
 "ts": 1797249420
 },
 {
+"t": "Army Gives D-Fend Up to $200M for Drone Takeover, Then Orders Sensors",
+"u": "https://dronexl.co/2026/12/14/jiatf-401-d-fend-200-million-counter-drone-idiq/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797248760
+},
+{
+"t": "South Korea Logs 6,550 Drone Deliveries as US BVLOS Rule Stalls",
+"u": "https://dronexl.co/2026/12/14/south-korea-6550-drone-deliveries-2026-utm-remote-id/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797248280
+},
+{
 "t": "Marines Evacuate ATO Veteran from Occupied Oleshky Across the Dnipro River Using a Heavy Shot Drone",
 "u": "https://militarnyi.com/en/news/drone-evacuates-ato-veteran-from-oleshky/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797247734
+},
+{
+"t": "Iran Claims It Destroyed a US Drone Command Center in Kuwait",
+"u": "https://dronexl.co/2026/12/14/irgc-claims-kuwait-ali-al-salem-drone-command-center/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797247200
 },
 {
 "t": "Exia Labs’ C-UAS decision support platform joins NATO DIANA programme",
@@ -233,6 +303,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797246537
+},
+{
+"t": "Aston Martin F1 Drops Drone Maker Ondas Within a Month, Won't Say Why",
+"u": "https://dronexl.co/2026/12/14/aston-martin-drops-ondas-sponsorship/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797246000
 },
 {
 "t": "Bluetti Elite 200 Mini: 2kWh Portable Power Station in Just 18.8 kg",
@@ -268,13 +345,6 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797241724
-},
-{
-"t": "Aston Martin F1 Drops Drone Maker Ondas Within a Month, Won't Say Why",
-"u": "https://dronexl.co/2026/12/14/aston-martin-drops-ondas-sponsorship/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797240060
 },
 {
 "t": "Korea plans UTM and policy improvements after an increase in drone deliveries",
@@ -1857,76 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796731860
-},
-{
-"t": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones In A Week",
-"u": "https://dronexl.co/2026/12/08/helsing-west-virginia-factory-115-hx-2-strike-drones-first-week/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1796731020
-},
-{
-"t": "Tekne to supply EW and C-UAS systems to help protect Gulf infrastructure",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/tekne-to-supply-ew-and-c-uas-systems-to-help-protect-gulf-infrastructure/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796729831
-},
-{
-"t": "L3Harris Wins Up to $500M Army Deal for Domestic Shield Drone Defense",
-"u": "https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796729820
-},
-{
-"t": "Germany Develops Portable BRAVO Radar for Drone Detection",
-"u": "https://militarnyi.com/en/news/germany-bravo-radar-for-drone-detection/",
-"s": "Militarnyi",
-"c": "Europa",
-"ts": 1796729490
-},
-{
-"t": "Red Cat Sued by Investors Over Military Pipeline Behind Its $150M Goal",
-"u": "https://dronexl.co/2026/12/08/red-cat-securities-class-action-military-sales-pipeline/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796729160
-},
-{
-"t": "DataShapes AI and General Cherry build on collaborations to develop C-UAS tech",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/datashapes-ai-and-general-cherry-build-on-collaborations-to-develop-c-uas-tech/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796728422
-},
-{
-"t": "PANSA and the Polish Drone Alliance collaborate to support UAS testing and implementation",
-"u": "https://www.unmannedairspace.info/uncategorized/pansa-and-the-polish-drone-alliance-collaborate-to-support-uas-testing-and-implementation/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1796727361
-},
-{
-"t": "Saab teams up with Ukraine’s NOCTIS to counter mass drone attacks",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saab-teams-up-with-ukraines-noctis-to-counter-mass-drone-attacks/",
-"s": "Unmanned Airspace",
-"c": "Krigen i Ukraina",
-"ts": 1796727036
-},
-{
-"t": "AI-powered interceptor drone shoots down Russian Geran-5 jet on oncoming course for the first time",
-"u": "https://dev.ua/en/news/zbyly-heran-5-1796725393",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796726700
-},
-{
-"t": "Ukraine Achieves World First as AI-Powered Drone Takes Down Russia’s Jet-Powered Geran-5",
-"u": "https://united24media.com/defense-tech/ukraine-achieves-world-first-as-ai-powered-drone-takes-down-russias-jet-powered-geran-5-25041",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1796726277
 }
 ],
 "nodate": [
