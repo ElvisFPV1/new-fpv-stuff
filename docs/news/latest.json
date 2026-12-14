@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T10:31:46Z",
+"updated": "2026-12-14T11:01:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Bluetti Elite 200 Mini: 2kWh Portable Power Station in Just 18.8 kg",
+"u": "https://www.firstquadcopter.com/accessories/power-stations/bluetti-elite-200-mini/",
+"s": "First Quadcopter",
+"c": "Hobby og FPV",
+"ts": 1797245711
+},
+{
+"t": "JIATF 401 selects D-Fend Solutions’ C-UAS sensors",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-selects-d-fend-solutions-c-uas-sensors/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797245214
+},
 {
 "t": "PANDRONE AI project moves to experimental test phase",
 "u": "https://www.unmannedairspace.info/uncategorized/pandrone-ai-project-moves-to-experimental-test-phase/",
@@ -1913,20 +1927,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796716193
-},
-{
-"t": "One Platform, Many Robots: Two Canadian Technology Companies Debut a Robotic Utility Vehicle at CES 2027",
-"u": "https://www.suasnews.com/2026/12/one-platform-many-robots-two-canadian-technology-companies-debut-a-robotic-utility-vehicle-at-ces-2027/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796714400
-},
-{
-"t": "FIMI X8T V2027: The Evolution From Entry-Level to Enterprise Drone",
-"u": "https://www.firstquadcopter.com/news/fimi-x8t-v2027/",
-"s": "First Quadcopter",
-"c": "Hobby og FPV",
-"ts": 1796712832
 }
 ],
 "nodate": [
