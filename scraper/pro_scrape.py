@@ -92,7 +92,8 @@ FPV_ITEM = re.compile(r"\bfpv\b|whoop|freestyle|\bbnf\b|\bpnp\b|\brtf\b|tinyhawk
 CINELIFT = re.compile(r"cine ?lift|x8\b|octo|heavy ?lift|thicc|siccario|qav-?pro|money ?shot|banggod|\bhl\b|red komodo", re.I)
 
 BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents\w*|incidents|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
-                      r"download-center|params|academy|knowledge\w*|learn|training|updates|announcements|the-counter-drone-zone|real-shots|comparison|compare|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
+                      r"download-center|params|academy|press-releases?\w*|news-archive|integrations?\w*|attachments|accessories|technical-documentation|buy|specs|"
+                      r"knowledge\w*|learn|training|updates|announcements|the-counter-drone-zone|real-shots|comparison|compare|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
                       r"support|downloads?|faq|case-stud(y|ies)|whitepapers?|login|cart|checkout|account|search|feed|wp-content|wp-json|team|leadership|partners?|history|sustainability|"
                       r"library|resources|insights|articles?|stories|story|video|videos|gallery|podcast|newsletter|sitemap|policy|policies|cdn-cgi|page/\d|publications?|awards?)(/|$)", re.I)
 PRODUCT_PATH = re.compile(r"/(products?|produkte?|produits?|prodotti|productos|solutions?|systems?|portfolio|catalog(ue)?|katalog|equipment|platforms?|drones?|uas|uavs?|"
@@ -103,7 +104,20 @@ CAM_ONLY_BAD = re.compile(r"/(solutions?|industr(y|ies)|applications?|use-cases?
 MODEL = re.compile(r"\d|\b[A-Z]{2,}|™|®|\b[A-Z][a-z]+[A-Z]|[A-Z]-[A-Z]")
 NEWSY = re.compile(r"\b(launch(es|ed)?|announc\w*|joins?|partner(s|ship)?|opens?|supports?|deploy(s|ed)|kills?|attacks?|strikes?|halts?|demonstrat\w*|successful|wins?|awarded|contracts?|selected|unveil\w*|showcase|exhibit\w*|"
                    r"webinar|press|how to|what is|why|guide|tips|compar\w*|vs\.?|regulations?|registration|certification|academy|summit|expo|insights?|real shots|e-?book|playbook|case study|story|"
+                   r"glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
                    r"slot|casino|gacor|mahjong|togel|poker)\b|[?!]", re.I)
+GENERIC_WORDS = set("""a an and the for of with to in on by our your all new next gen generation
+counter anti drone drones c-uas cuas uas uav uavs suas unmanned aerial aircraft system systems radar radars detection detect detector detectors
+defence defense advanced precision tracking tracker airborne military national airspace bases base restricted formidable coastal surveillance
+protection protect solution solutions technology technologies rf radio frequency sensor sensors remote id identification enhanced mitigation
+neutralisation neutralization neutralizer jamming jammer jammers platform platforms critical infrastructure security secure through gain decision
+advantage small capability capabilities airport airports prison prisons maritime portable handheld tactical mobile fixed vehicle vehicle-mounted
+integrated layered multi-sensor multi sensor software intelligence ai autonomous mitigation effector effectors interceptor interceptors laser
+weapon weapons smart gps camera cameras video mapping lidar inspection thermal survey surveying professional industrial enterprise commercial
+consumer mini compact foldable beginner kids toy remote-control control controlled quadcopter quadcopters multirotor vtol fixed-wing hybrid
+heavy lift heavy-lift delivery cargo agriculture agricultural spraying sprayer police public safety first responder responders isr long range
+long-range endurance hd 4k 8k series family product products range kit kits station stations dock docking box hangar""".split())
+
 PLURAL_CAT = re.compile(r"\b(drones|solutions|services|systems for|products|applications|industries|uavs|radars|sensors|jammers|technologies|inhibitors|platforms|series)\b", re.I)
 START_BAD = re.compile(r"^(the |our |your |how |why |what |when |get |discover|explore|meet |introducing|order |shop |buy |learn|protect|stop |keep |detect,|beyond |rising |smart and|looking|share |"
                        r"customi[sz]e|launch|fully|great things|more than|built |american|us-compliant|blue uas|drone (detection|services|delivery|mapping|solutions|as a)|"
@@ -119,17 +133,20 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
         n = " ".join(w[:len(w)//2])
     if re.fullmatch(r"(?:\w ){3,}\w", n):  # "L e m u r s"
         n = n.replace(" ", "")
+    n = re.split(r"(?<=\w)\.\s|:\s|\s[–—|]\s", n)[0].strip()
     slug = urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
     slug = re.sub(r"\.(html?|php|aspx?)$", "", slug)
-    codes = [t.upper() for t in re.split(r"[-_]", slug) if re.search(r"\d", t) and re.search(r"[a-z]", t, re.I) and len(t) <= 10]
+    codes = [t.upper() for t in re.split(r"[-_]", slug) if re.match(r"^([a-z]{1,4}\d|\d+[a-z])", t, re.I) and len(t) <= 10]
     bad = (not n or GENERIC_TITLE.match(n) or len(n.split()) > 8 or NEWSY.search(n) or START_BAD.search(n) or CJK.search(n)
-           or NORM(n) == NORM(maker) or NORM(n) in NORM(maker) or (PLURAL_CAT.search(n) and not re.search(r"\d", n)))
+           or NORM(n) == NORM(maker) or NORM(n) in NORM(maker) or (PLURAL_CAT.search(n) and not re.search(r"\d", n))
+           or (len(n.split()) > 6 and not re.search(r"\d", n))
+           or all(re.sub(r"[^\w-]", "", t.lower()) in GENERIC_WORDS or not re.sub(r"[^\w-]", "", t) for t in n.split()))
     if bad:
         if not codes:
             return None
         n = " ".join(codes)
-    if codes and not any(NORM(c) in NORM(n) for c in codes) and not MODEL.search(n):
-        n = codes[0] + " " + n
+    if codes and not any(NORM(c) in NORM(n) for c in codes):
+        n = codes[0] + (" " + n if len(n.split()) <= 4 and not bad else "")
     if MODEL.search(n):
         return n
     if mode == "cuas" and kind == "s" and subs_ok and len(n.split()) <= 5:
@@ -460,6 +477,8 @@ def read_maker(src, mode, prev):
             except Exception as e:
                 err = f"{err or ''} {e}".strip()
     pl = {u: lm for u, lm in cands.items() if product_like(u, base, kind, mode)}
+    paths = {urlparse(u).path.rstrip("/") for u in pl}
+    pl = {u: lm for u, lm in pl.items() if not any(urlparse(u).path.rstrip("/").startswith(q + "/") for q in paths if q.count("/") >= 2)}
     en = {u: lm for u, lm in pl.items() if not LANG_SEG.search(urlparse(u).path)}
     if en:
         pl = en
