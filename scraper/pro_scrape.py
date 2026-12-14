@@ -91,13 +91,52 @@ ACCESSORY = re.compile(r"\b(batter(y|ies)|propellers?|props?|charg(er|ing)|case|
 FPV_ITEM = re.compile(r"\bfpv\b|whoop|freestyle|\bbnf\b|\bpnp\b|\brtf\b|tinyhawk|mobula|meteor|nazgul|avata|cinewhoop|toothpick|racing", re.I)
 CINELIFT = re.compile(r"cine ?lift|x8\b|octo|heavy ?lift|thicc|siccario|qav-?pro|money ?shot|banggod|\bhl\b|red komodo", re.I)
 
-BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
+BAD_PATH = re.compile(r"/(blog|blogs|news|newsroom|news-events|news-and-events|uas-incidents\w*|incidents|glossary|customer-stories|casestudies|factsheets|white-?papers?|contracts|campaigns|"
+                      r"download-center|params|academy|knowledge\w*|learn|training|updates|announcements|the-counter-drone-zone|real-shots|comparison|compare|press|media|events?|webinars?|careers?|jobs?|about|about-us|company|contact|privacy|terms|cookie|legal|imprint|impressum|tag|tags|category|categories|author|investors?|"
                       r"support|downloads?|faq|case-stud(y|ies)|whitepapers?|login|cart|checkout|account|search|feed|wp-content|wp-json|team|leadership|partners?|history|sustainability|"
                       r"library|resources|insights|articles?|stories|story|video|videos|gallery|podcast|newsletter|sitemap|policy|policies|cdn-cgi|page/\d|publications?|awards?)(/|$)", re.I)
 PRODUCT_PATH = re.compile(r"/(products?|produkte?|produits?|prodotti|productos|solutions?|systems?|portfolio|catalog(ue)?|katalog|equipment|platforms?|drones?|uas|uavs?|"
                           r"c-?uas|counter-?(uas|drone|uav)s?|anti-?drones?|capabilities|offerings?|shop|store|item|series|technology|technologies|defen[cs]e|security|"
                           r"product-category|produkcziya|produktsiya|vyroby|vyrobky|catalog)/[^?#]+", re.I)
 LANG_SEG = re.compile(r"^/(de|fr|es|it|ru|uk|ua|zh|cn|zh-cn|zh-hans|zh-hant|ja|jp|ko|kr|ar|tr|pl|pt|pt-br|nl|sv|fi|da|no|nb|cs|cz|he|lt|lv|et|el|hu|ro|sk|sl|th|vi|id|ms|hi|fa)(-[a-z]{2})?(/|$)", re.I)
+CAM_ONLY_BAD = re.compile(r"/(solutions?|industr(y|ies)|applications?|use-cases?|sectors?|markets?|daas|services?)(/|$)", re.I)
+MODEL = re.compile(r"\d|\b[A-Z]{2,}|™|®|\b[A-Z][a-z]+[A-Z]|[A-Z]-[A-Z]")
+NEWSY = re.compile(r"\b(launch(es|ed)?|announc\w*|joins?|partner(s|ship)?|opens?|supports?|deploy(s|ed)|kills?|attacks?|strikes?|halts?|demonstrat\w*|successful|wins?|awarded|contracts?|selected|unveil\w*|showcase|exhibit\w*|"
+                   r"webinar|press|how to|what is|why|guide|tips|compar\w*|vs\.?|regulations?|registration|certification|academy|summit|expo|insights?|real shots|e-?book|playbook|case study|story|"
+                   r"slot|casino|gacor|mahjong|togel|poker)\b|[?!]", re.I)
+PLURAL_CAT = re.compile(r"\b(drones|solutions|services|systems for|products|applications|industries|uavs|radars|sensors|jammers|technologies|inhibitors|platforms|series)\b", re.I)
+START_BAD = re.compile(r"^(the |our |your |how |why |what |when |get |discover|explore|meet |introducing|order |shop |buy |learn|protect|stop |keep |detect,|beyond |rising |smart and|looking|share |"
+                       r"customi[sz]e|launch|fully|great things|more than|built |american|us-compliant|blue uas|drone (detection|services|delivery|mapping|solutions|as a)|"
+                       r"(counter|anti)-?\s?(uas|drone|uav)s? (for|solutions|systems for)|coastal|critical|airport|prison|military|police|maritime|border|vip )", re.I)
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+
+
+def product_name(name, url, maker, mode, kind, subs_ok=False):
+    """A product-like name for a discovered page, or None."""
+    n = re.sub(r"\s+", " ", (name or "")).strip(" -|·")
+    w = n.split()
+    if len(w) >= 2 and len(w) % 2 == 0 and " ".join(w[:len(w)//2]).lower() == " ".join(w[len(w)//2:]).lower():
+        n = " ".join(w[:len(w)//2])
+    if re.fullmatch(r"(?:\w ){3,}\w", n):  # "L e m u r s"
+        n = n.replace(" ", "")
+    slug = urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
+    slug = re.sub(r"\.(html?|php|aspx?)$", "", slug)
+    codes = [t.upper() for t in re.split(r"[-_]", slug) if re.search(r"\d", t) and re.search(r"[a-z]", t, re.I) and len(t) <= 10]
+    bad = (not n or GENERIC_TITLE.match(n) or len(n.split()) > 8 or NEWSY.search(n) or START_BAD.search(n) or CJK.search(n)
+           or NORM(n) == NORM(maker) or NORM(n) in NORM(maker) or (PLURAL_CAT.search(n) and not re.search(r"\d", n)))
+    if bad:
+        if not codes:
+            return None
+        n = " ".join(codes)
+    if codes and not any(NORM(c) in NORM(n) for c in codes) and not MODEL.search(n):
+        n = codes[0] + " " + n
+    if MODEL.search(n):
+        return n
+    if mode == "cuas" and kind == "s" and subs_ok and len(n.split()) <= 5:
+        return n
+    return None
+
+
 GENERIC_TITLE = re.compile(r"^(home|homepage|products?|solutions?|systems?|shop|store|catalog(ue)?|all products|technology|technologies|c-?uas|counter[- ]uas|counter[- ]drone|anti[- ]drone|"
                            r"defen[cs]e|security|capabilities|portfolio|drones?|uas|uav|page not found|404|not found|services?|industries|applications?|overview|introduction|index|untitled)$", re.I)
 SKIP_SM = re.compile(r"post|blog|news|tag|categor|author|event|media|press|career|job|attachment|image|video|faq|glossary|webinar|landing|case|resource|story|insight|article|wpml|lang-", re.I)
@@ -179,6 +218,7 @@ def page_info(url, html_text):
         main = soup.find("main") or soup
         im = main.find("img")
         img = S.img_of(im, url) if im else ""
+    ogtype = meta("og:type").lower()
     date = meta("article:published_time", "product:published_time", "og:updated_time", "article:modified_time")
     price, cur = None, None
     for s in soup.find_all("script", type="application/ld+json")[:6]:
@@ -198,7 +238,7 @@ def page_info(url, html_text):
     sn = (site or "").lower()
     parts = [p for p in parts if p.lower() != sn and not (sn and p.lower() in sn)] or parts
     name = h1 if 3 <= len(h1) <= 70 and not GENERIC_TITLE.match(h1) else (parts[0] if parts else h1)
-    return {"name": name[:120], "desc": desc[:400], "img": img, "date": date[:25] if date else "", "price": price, "cur": cur}
+    return {"name": name[:120], "desc": desc[:400], "img": img, "date": date[:25] if date else "", "price": price, "cur": cur, "article": ogtype == "article"}
 
 
 # ---------------------------------------------------------------- discovery
@@ -273,6 +313,10 @@ def product_like(u, base, kind, mode):
     slug = path.rsplit("/", 1)[-1]
     if len(slug) < 3:
         return False
+    if mode == "cam" and CAM_ONLY_BAD.search(path + "/"):
+        return False
+    if len([t for t in re.split(r"[-_]", slug) if t]) > 6:  # long slugs are articles
+        return False
     if kind == "b":
         return bool((SLUG_CUAS if mode == "cuas" else SLUG_CAM).search(path))
     return bool(PRODUCT_PATH.search(path) or (mode == "cuas" and SLUG_CUAS.search(slug)) or (mode == "cam" and SLUG_CAM.search(slug)))
@@ -283,7 +327,7 @@ NORM = lambda s: re.sub(r"[^a-z0-9]", "", s.lower().replace("ö", "o").replace("
 
 def resolve_seed(name, cands):
     words = [NORM(w) for w in re.split(r"[\s/]+", name) if NORM(w)]
-    words = [w for w in words if w not in ("the", "system", "dji")] or words
+    words = [w for w in words if w not in ("the", "system", "dji") and (len(w) >= 2 or w.isdigit())] or words
     hits = []
     for u in cands:
         slug = NORM(urlparse(u).path.rstrip("/").rsplit("/", 1)[-1])
@@ -380,7 +424,7 @@ def read_maker(src, mode, prev):
         except Exception:
             return dict(o) if o else None
         return {"n": info["name"], "u": u, "pr": info["price"], "c": info["cur"] or CUR_OF.get(country, "USD"), "img": info["img"],
-                "d": info["date"] or None, "x": info["desc"], "rd": today, "lm": lastmod}
+                "d": info["date"] or None, "x": info["desc"], "rd": today, "lm": lastmod, "art": info["article"]}
 
     # 1. shop
     shop, how = ([], None) if kind == "x" else shop_items(base, mode, kind, CUR_OF.get(country, "USD"))
@@ -394,7 +438,7 @@ def read_maker(src, mode, prev):
             if p["pr"] is not None and p["pr"] < 40:
                 continue
         else:
-            if not (CUAS_TOPIC.search(t + " " + p.get("x", "")) or match_subs(p["n"])):
+            if not (CUAS_TOPIC.search(f"{p['n']} {p.get('x', '')}") or (set(match_subs(p["n"])) & (COUNTER - {"guns"})) or re.search(r"detect|direction find|детектор", p["n"], re.I)):
                 continue
         p.pop("pt", None)
         it = finish(dict(p, f=None))
@@ -417,7 +461,7 @@ def read_maker(src, mode, prev):
                 err = f"{err or ''} {e}".strip()
     pl = {u: lm for u, lm in cands.items() if product_like(u, base, kind, mode)}
     en = {u: lm for u, lm in pl.items() if not LANG_SEG.search(urlparse(u).path)}
-    if len(en) >= 3:
+    if en:
         pl = en
 
     # 3. seeds
@@ -426,11 +470,13 @@ def read_maker(src, mode, prev):
         sname, cats = parts[0], parts[1].split(",")
         ssize = parts[2] if mode == "cam" and len(parts) > 2 and not parts[2].startswith("http") else None
         surl = next((p for p in parts[2:] if p.startswith("http")), None)
-        u = surl or resolve_seed(sname, list(pl) or list(cands)) or None
+        pool = list(pl) + [c for c in cands if c not in pl and not BAD_PATH.search(urlparse(c).path + "/") and not LANG_SEG.search(urlparse(c).path)
+                            and len(urlparse(c).path.rstrip("/").rsplit("/", 1)[-1].split("-")) <= 6]
+        u = surl or resolve_seed(sname, pool) or None
         it = read_page(u) if u else None
         if it is None:
             it = {"n": sname, "u": u or url, "pr": None, "c": CUR_OF.get(country, "USD"), "img": "", "d": None, "x": "", "rd": None}
-        it["n"] = sname if (len(it["n"]) > 60 or not NORM(sname)[:4] in NORM(it["n"]) or GENERIC_TITLE.match(it["n"])) else it["n"]
+        it["n"] = sname
         if not u:
             it["u"] = url.rstrip("/") + "/#" + re.sub(r"[^a-z0-9]+", "-", sname.lower()).strip("-")
             it["home"] = True
@@ -447,7 +493,14 @@ def read_maker(src, mode, prev):
         if u in {x["u"] for x in items}:
             continue
         it = read_page(u, lm)
-        if not it or not it["n"] or GENERIC_TITLE.match(it["n"]) or len(it["n"]) < 3:
+        if not it or not it["n"] or it.get("art"):
+            continue
+        subs_ok = bool(set(match_subs(it["n"])) & (COUNTER | DETECT))
+        nm = product_name(it["n"], u, name, mode, kind, subs_ok)
+        if not nm:
+            continue
+        it["n"] = nm
+        if NORM(nm) in {NORM(x["n"]) for x in items}:
             continue
         text = f"{it['n']} {it.get('x', '')} {u}"
         if mode == "cuas":
