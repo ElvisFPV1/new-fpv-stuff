@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T18:02:27Z",
+"updated": "2026-12-14T18:11:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Protecting the Power Grid: The Cybersecurity Challenge of Drone Inspection Data",
+"u": "https://dronelife.com/2026/12/14/drone-inspection-data-power-grid-cybersecurity/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797271314
+},
 {
 "t": "Michigan’s Drone Manufacturing Boom: Is Federal Policy Paying Off?",
 "u": "https://dronelife.com/2026/12/14/michigan-drone-manufacturing-growth/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796739600
-},
-{
-"t": "ePropelled Expands UAV Electronics Portfolio with New Motor Controllers and 4-in-1 ESC",
-"u": "https://www.suasnews.com/2026/12/epropelled-expands-uav-electronics-portfolio-with-new-motor-controllers-and-4-in-1-esc/",
-"s": "sUAS News",
-"c": "Hobby og FPV",
-"ts": 1796739350
 }
 ],
 "nodate": [
