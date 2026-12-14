@@ -504,6 +504,7 @@ def web_find(base, q):
     return None
 
 
+DEBUG = {}
 try:
     BROWSER_PAGES = json.load(open(BROWSER, encoding="utf-8"))
 except Exception:
@@ -519,6 +520,8 @@ def read_maker(src, mode, prev):
     items, err, how = [], None, ""
     old = {it["u"]: it for it in prev}
     lim = (30 if mode == "cuas" else 20) if kind in ("s", "f") else 12
+
+    dbg = DEBUG.setdefault(key, {"rej": []})
 
     def keep(it):
         if it["u"] and it["n"] and it["u"] not in {x["u"] for x in items}:
@@ -604,10 +607,13 @@ def read_maker(src, mode, prev):
                     and not (mode == "cam" and CAM_ONLY_BAD.search(pth + "/"))):
                 pl.setdefault(u, lm)
     paths = {urlparse(u).path.rstrip("/") for u in pl}
-    pl = {u: lm for u, lm in pl.items() if not any(urlparse(u).path.rstrip("/").startswith(q + "/") for q in paths if q.count("/") >= 2)}
+    leaf = {q for q in paths if q.count("/") >= 2 and re.search(r"\d", q.rsplit("/", 1)[-1])}  # e.g. /products/r20 -> skip /products/r20/specs
+    pl = {u: lm for u, lm in pl.items() if not any(urlparse(u).path.rstrip("/").startswith(q + "/") for q in leaf)}
     en = {u: lm for u, lm in pl.items() if not LANG_SEG.search(urlparse(u).path)}
     if en:
         pl = en
+
+    dbg.update(cands=len(cands), pl=len(pl), sample=[urlparse(u).path for u in list(pl)[:12]])
 
     # 3. seeds
     for sd in seeds:
@@ -640,11 +646,14 @@ def read_maker(src, mode, prev):
         if u in {x["u"] for x in items}:
             continue
         it = read_page(u, lm)
+        dbg["read"] = dbg.get("read", 0) + 1
         if not it or not it["n"] or it.get("art"):
+            dbg["rej"].append(("nopage/article", u[-50:]))
             continue
         subs_ok = bool(set(match_subs(it["n"])) & (COUNTER | DETECT))
         nm = product_name(it["n"], u, name, mode, kind, subs_ok)
         if not nm:
+            dbg["rej"].append(("name", it["n"][:50]))
             continue
         it["n"] = nm
         if NORM(nm) in {NORM(x["n"]) for x in items}:
@@ -652,9 +661,9 @@ def read_maker(src, mode, prev):
         text = f"{it['n']} {it.get('x', '')} {u}"
         if mode == "cuas":
             if kind == "b" and not CUAS_TOPIC.search(text):
-                continue
+                dbg["rej"].append(("topic", nm)); continue
             if kind != "b" and not (CUAS_TOPIC.search(text) or DRONE_WORD.search(text)):
-                continue
+                dbg["rej"].append(("topic", nm)); continue
         else:
             if ACCESSORY.search(it["n"]) or not DRONE_WORD.search(text):
                 continue
@@ -665,6 +674,8 @@ def read_maker(src, mode, prev):
         it = finish(it)
         if it:
             keep(it); added += 1
+        else:
+            dbg["rej"].append(("class", nm))
 
     for it in items:
         o = old.get(it["u"]) or {}
@@ -767,6 +778,8 @@ def main():
     run_mode("cuas", only, rates, t0 + GLOBAL_LIMIT * 0.55)
     run_mode("cam", only, rates, time.time() + max(120, GLOBAL_LIMIT - (time.time() - t0)))
     print(f"done in {int(time.time() - t0)} s")
+    if os.environ.get("PRO_DEBUG"):
+        json.dump(DEBUG, open(os.path.join(ROOT, "docs", "pro-debug.json"), "w"), ensure_ascii=False, indent=0)
     sys.stdout.flush()
     os._exit(0)  # don't wait for slow page reads still running in the background
 

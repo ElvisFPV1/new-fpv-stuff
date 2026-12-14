@@ -13,8 +13,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install requests beautifulsoup4 lxml curl_cffi
-      - run: python scraper/pro_scrape.py --force 2>&1 | tee docs/pro-log.txt
+      - run: PRO_DEBUG=1 python scraper/pro_scrape.py --force 2>&1 | tee docs/pro-log.txt
       - run: |
           git config user.name "new-fpv-stuff-bot"; git config user.email "actions@users.noreply.github.com"
-          git add docs/cuas.json docs/commercial.json docs/pro-log.txt || true
+          git add docs/cuas.json docs/commercial.json docs/pro-log.txt docs/pro-debug.json || true
           git commit -m "pro test output [skip ci]" && git push
