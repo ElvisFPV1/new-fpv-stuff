@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T06:51:30Z",
+"updated": "2026-12-14T07:02:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -138,8 +138,8 @@
 },
 {
 "name": "DIY Drones",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Militarnyi",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Grupo Oesía Integrates Micromag’s Radar Low-Observability with UAV Navigation for UAS Stealth Missions",
+"u": "https://www.uasvision.com/2026/12/14/grupo-oesia-integrates-micromags-radar-low-observability-with-uav-navigation-for-uas-stealth-missions/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797230704
+},
 {
 "t": "Elbit Systems Sells UK Drone Engine Plant After Years of Anti-Israel Protests",
 "u": "https://www.uasvision.com/2026/12/14/elbit-systems-sells-uk-drone-engine-plant-after-years-of-anti-israel-protests/",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796678952
-},
-{
-"t": "X-BAT VTOL ‘Fighter’ Drone Achieves Engine Light-Off",
-"u": "https://www.twz.com/air/x-bat-vtol-fighter-drone-achieves-engine-light-off",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796678365
 }
 ],
 "nodate": [
