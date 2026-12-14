@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T12:41:49Z",
+"updated": "2026-12-14T13:01:59Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine’s defence industry can produce over 10 million drones a year — Ministry of Defence",
+"u": "https://thedefender.media/en/2026/12/ukraine-drone-production-capacity/",
+"s": "The Defender",
+"c": "Krigen i Ukraina",
+"ts": 1797252609
+},
 {
 "t": "Starting at 85,900 UAH and Controlled via Starlink: Ukraine Codifies the Ptashka-17 Starlink Strike FPV Drone",
 "u": "https://militarnyi.com/en/news/ukraine-codifies-ptashka-17-starlink-fpv/",
@@ -1920,13 +1927,6 @@
 "s": "CUAS Hub",
 "c": "Krigen i Ukraina",
 "ts": 1796725606
-},
-{
-"t": "Swedish Saab and Ukrainian NOCTIS integrate ZIRKA interceptor drone into air defense systems",
-"u": "https://dev.ua/en/news/spivpratsia-saab-ta-noctis-1796724679",
-"s": "dev.ua",
-"c": "Norden",
-"ts": 1796725260
 }
 ],
 "nodate": [
