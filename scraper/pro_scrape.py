@@ -87,7 +87,7 @@ CAM_USES = [
     ("inspection", r"inspection|industrial|enterprise|infrastructure|confined space|indoor|\bdock\b|drone[- ]in[- ]a[- ]box|asset|utility|utilities|wind turbine|oil (and|&) gas|mining|power line|thermal"),
 ]
 CAM_USES = [(k, re.compile(r, re.I)) for k, r in CAM_USES]
-ACCESSORY = re.compile(r"\b(batter(y|ies)|propellers?|props?|charg(er|ing)|case|bag|backpack|cables?|strap|nd ?filters?|filter set|landing (gear|pad)|guard|spare|parts?|mount|holder|sticker|skin|hub|adapter|sd card|memory card|lanyard|care refresh|insurance|warranty|gift card|remote controller|controller|goggles?|t-?shirt|hat|cap|hoodie|manual|antenna|motor|arm|shell|cover|screen protector|power bank|tripod|car charger)\b", re.I)
+ACCESSORY = re.compile(r"\b(gimbals?|payloads?|zoom|repeater|digital radio|ground ?control ?station|gcs|launch(ing)? system|launcher|kit|pdb|power distribution|led|software|batter(y|ies)|propellers?|props?|charg(er|ing)|case|bag|backpack|cables?|strap|nd ?filters?|filter set|landing (gear|pad)|guard|spare|parts?|mount|holder|sticker|skin|hub|adapter|sd card|memory card|lanyard|care refresh|insurance|warranty|gift card|remote controller|controller|goggles?|t-?shirt|hat|cap|hoodie|manual|antenna|motor|arm|shell|cover|screen protector|power bank|tripod|car charger)\b", re.I)
 FPV_ITEM = re.compile(r"\bfpv\b|whoop|freestyle|\bbnf\b|\bpnp\b|\brtf\b|tinyhawk|mobula|meteor|nazgul|avata|cinewhoop|toothpick|racing", re.I)
 CINELIFT = re.compile(r"cine ?lift|x8\b|octo|heavy ?lift|thicc|siccario|qav-?pro|money ?shot|banggod|\bhl\b|red komodo", re.I)
 
@@ -104,7 +104,7 @@ CAM_ONLY_BAD = re.compile(r"/(solutions?|industr(y|ies)|applications?|use-cases?
 MODEL = re.compile(r"\d|\b[A-Z]{2,}|™|®|\b[A-Z][a-z]+[A-Z]|[A-Z]-[A-Z]")
 NEWSY = re.compile(r"\b(launch(es|ed)?|announc\w*|joins?|partner(s|ship)?|opens?|supports?|deploy(s|ed)|kills?|attacks?|strikes?|halts?|demonstrat\w*|successful|wins?|awarded|contracts?|selected|unveil\w*|showcase|exhibit\w*|"
                    r"webinar|press|how to|what is|why|guide|tips|compar\w*|vs\.?|regulations?|registration|certification|academy|summit|expo|insights?|real shots|e-?book|playbook|case study|story|"
-                   r"glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
+                   r"days?|show|demo|conference|events?|applications|coverage|quality|mission|\b20[12]\d\b|glossary|award\w*|footage|introduc\w*|updates?|integrat\w*|features|subscriptions?|flight ready|pick your|threats|evolving|"
                    r"slot|casino|gacor|mahjong|togel|poker)\b|[?!]", re.I)
 GENERIC_WORDS = set("""a an and the for of with to in on by our your all new next gen generation
 counter anti drone drones c-uas cuas uas uav uavs suas unmanned aerial aircraft system systems radar radars detection detect detector detectors
@@ -112,7 +112,7 @@ defence defense advanced precision tracking tracker airborne military national a
 protection protect solution solutions technology technologies rf radio frequency sensor sensors remote id identification enhanced mitigation
 neutralisation neutralization neutralizer jamming jammer jammers platform platforms critical infrastructure security secure through gain decision
 advantage small capability capabilities airport airports prison prisons maritime portable handheld tactical mobile fixed vehicle vehicle-mounted
-integrated layered multi-sensor multi sensor software intelligence ai autonomous mitigation effector effectors interceptor interceptors laser
+integrated layered multi-sensor multi sensor software intelligence intelligent 3d counter-uas counter-drone counter-uav anti-drone anti-uav c-uas ai autonomous mitigation effector effectors interceptor interceptors laser
 weapon weapons smart gps camera cameras video mapping lidar inspection thermal survey surveying professional industrial enterprise commercial
 consumer mini compact foldable beginner kids toy remote-control control controlled quadcopter quadcopters multirotor vtol fixed-wing hybrid
 heavy lift heavy-lift delivery cargo agriculture agricultural spraying sprayer police public safety first responder responders isr long range
@@ -131,7 +131,7 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
     w = n.split()
     if len(w) >= 2 and len(w) % 2 == 0 and " ".join(w[:len(w)//2]).lower() == " ".join(w[len(w)//2:]).lower():
         n = " ".join(w[:len(w)//2])
-    if re.fullmatch(r"(?:\w ){3,}\w", n):  # "L e m u r s"
+    if re.fullmatch(r"(?:\S ){3,}\S", n):  # "L e m u r s", "P D 4 B - M"
         n = n.replace(" ", "")
     n = re.split(r"(?<=\w)\.\s|:\s|\s[–—|]\s", n)[0].strip()
     slug = urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
@@ -139,7 +139,8 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
     codes = [t.upper() for t in re.split(r"[-_]", slug) if re.match(r"^([a-z]{1,4}\d|\d+[a-z])", t, re.I) and len(t) <= 10]
     bad = (not n or GENERIC_TITLE.match(n) or len(n.split()) > 8 or NEWSY.search(n) or START_BAD.search(n) or CJK.search(n)
            or NORM(n) == NORM(maker) or NORM(n) in NORM(maker) or (PLURAL_CAT.search(n) and not re.search(r"\d", n))
-           or (len(n.split()) > 6 and not re.search(r"\d", n))
+           or (len(n.split()) > 6 and not re.search(r"\d", n)) or len(n) < 3
+           or (len(n.split()) >= 3 and n.upper() == n and not re.search(r"\d", n))
            or all(re.sub(r"[^\w-]", "", t.lower()) in GENERIC_WORDS or not re.sub(r"[^\w-]", "", t) for t in n.split()))
     if bad:
         if not codes:
