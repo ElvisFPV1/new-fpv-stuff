@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T13:01:59Z",
+"updated": "2026-12-14T13:21:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Korean Air and Archer team up on next-gen UAS",
+"u": "https://www.unmannedairspace.info/urban-air-mobility/korean-air-and-archer-team-up-on-next-gen-uas/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797254103
+},
 {
 "t": "Ukraine’s defence industry can produce over 10 million drones a year — Ministry of Defence",
 "u": "https://thedefender.media/en/2026/12/ukraine-drone-production-capacity/",
@@ -1920,13 +1927,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1796726277
-},
-{
-"t": "Ukraine’s NOCTIS and Saab sign agreement to develop autonomous C-UAS systems",
-"u": "https://cuashub.com/en/content/ukraines-noctis-and-saab-sign-agreement-to-develop-autonomous-c-uas-systems/",
-"s": "CUAS Hub",
-"c": "Krigen i Ukraina",
-"ts": 1796725606
 }
 ],
 "nodate": [
