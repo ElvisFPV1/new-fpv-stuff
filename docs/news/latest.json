@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T11:01:55Z",
+"updated": "2026-12-14T11:13:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Defensor and Nordan AI form partnership on C-UAS and electronic warfare",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/defensor-and-nordan-ai-form-partnership-on-c-uas-and-electronic-warfare/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797246537
+},
 {
 "t": "Bluetti Elite 200 Mini: 2kWh Portable Power Station in Just 18.8 kg",
 "u": "https://www.firstquadcopter.com/accessories/power-stations/bluetti-elite-200-mini/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796717420
-},
-{
-"t": "XTEND’s new AI device aims to simplify robotic operations",
-"u": "https://dronedj.com/2026/12/07/xtend-xos-command-ai-remote/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796716193
 }
 ],
 "nodate": [
