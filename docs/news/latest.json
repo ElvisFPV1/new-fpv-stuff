@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T16:02:22Z",
+"updated": "2026-12-15T16:14:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Winfly unveils STR 17 interceptor carrier with an operational altitude of up to 3 km",
+"u": "https://thedefender.media/en/2026/12/winfly-str17-interceptor-carrier/",
+"s": "The Defender",
+"c": "Krigen i Ukraina",
+"ts": 1797350428
+},
 {
 "t": "Commerce Opens Drone Tariff Relief Program to Encourage U.S. Manufacturing",
 "u": "https://dronelife.com/2026/12/15/drone-tariff-relief-us-manufacturing/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796821191
-},
-{
-"t": "Airbus Tiger helicopter used in operational counter-drone missions in the Middle East",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/airbus-tiger-helicopter-used-in-operational-counter-drone-missions-in-the-middle-east/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796820384
 }
 ],
 "nodate": [
