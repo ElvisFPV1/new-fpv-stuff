@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T08:22:25Z",
+"updated": "2026-12-15T08:50:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Russia Reportedly Develops “Pelargonia” Geran-5 Drone Variant With Heavier Warhead",
+"u": "https://united24media.com/defense-tech/russia-reportedly-develops-pelargonia-geran-5-drone-variant-with-heavier-warhead-25224",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797323868
+},
+{
+"t": "Dronemagasinet blir Dronemagasinet+ – fortsatt gratis for medlemmene",
+"u": "https://www.dronemag.no/dronemagasinet-blir-dronemagasinet-fortsatt-gratis-for-medlemmene/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1797323681
+},
 {
 "t": "German-Ukrainian Company Produces 10,000 Linza 3.0 Drones for Ukraine’s Armed Forces Ahead of Schedule",
 "u": "https://militarnyi.com/en/news/linza-drones-for-ukraine-ahead-of-schedule/",
@@ -1913,20 +1927,6 @@
 "s": "Droneavisa",
 "c": "Norge",
 "ts": 1796797800
-},
-{
-"t": "Ukraine’s Battery Breakthrough Could Keep Drones Flying in Freezing Cold",
-"u": "https://www.uasvision.com/2026/12/09/ukraines-battery-breakthrough-could-keep-drones-flying-in-freezing-cold/",
-"s": "UAS Vision",
-"c": "Krigen i Ukraina",
-"ts": 1796796937
-},
-{
-"t": "BNDES Visits Eve Air Mobility and Attends eVTOL Flight Demonstration",
-"u": "https://www.suasnews.com/2026/12/bndes-visits-eve-air-mobility-and-attends-evtol-flight-demonstration/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796796289
 }
 ],
 "nodate": [
@@ -1970,6 +1970,7 @@
 "https://en.defence-ua.com/weapon_and_tech/ukraine_uses_ai_powered_interceptor_drone_to_shoot_down_jet_powered_geran_5_drone_for_the_first_time_video-20685.html",
 "https://en.defence-ua.com/weapon_and_tech/what_could_be_new_version_of_aim_9x_missile_used_in_ukraine_to_shoot_down_russian_missiles_drones_what_makes_it_special-20596.html",
 "https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
+"https://united24media.com/defense-tech/germanys-new-eur67b-space-weapons-plan-includes-lasers-jamming-and-robotic-satellites-24934",
 "https://united24media.com/defense-tech/polish-skyctrl-radars-get-upgrades-based-on-ukraines-experience-tracking-russian-drones-24509",
 "https://united24media.com/defense-tech/russias-mysterious-new-jet-powered-drone-izdeliye-k5-spotted-on-ukraines-frontline-24768",
 "https://united24media.com/defense-tech/two-ukrainian-defense-tech-giants-join-forces-to-build-a-global-leader-in-drone-autonomy-and-onboard-cameras-24871",
