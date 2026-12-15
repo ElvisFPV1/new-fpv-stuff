@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T16:34:36Z",
+"updated": "2026-12-15T16:42:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Terra Drone develops Japan-made transmitter for interceptor drones",
+"u": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797352598
+},
 {
 "t": "Winfly unveils STR 17 interceptor carrier with an operational altitude of up to 3 km",
 "u": "https://thedefender.media/en/2026/12/winfly-str17-interceptor-carrier/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796822220
-},
-{
-"t": "Ukraine Plans to Outpace Russia in FPV Drone Production and Deliveries in 2027 and Increase Long-Range UAV Production",
-"u": "https://militarnyi.com/en/news/ukraine-plans-to-outpace-russia-in-fpv-drone-production-and-deliveries-in-2027-and-increase-long-range-uav-production/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796821191
 }
 ],
 "nodate": [
