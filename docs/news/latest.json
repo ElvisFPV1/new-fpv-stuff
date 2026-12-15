@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T15:33:30Z",
+"updated": "2026-12-15T15:44:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Pentagon Objections Could Push Final BVLOS Drone Rule Into 2027",
+"u": "https://dronelife.com/2026/12/15/pentagon-objections-could-push-final-bvlos-drone-rule-into-2027/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797348488
+},
 {
 "t": "Assembly Dronenthusiast posted a blog post",
 "u": "https://diydrones.com/profiles/blogs/overseas-partners-tour-agricultural-drone-manufacturer-eft",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796819761
-},
-{
-"t": "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles",
-"u": "https://www.suasnews.com/2026/12/denmark-fields-blaze-autonomous-interceptor-on-mobile-counter-drone-vehicles/",
-"s": "sUAS News",
-"c": "Norden",
-"ts": 1796819727
 }
 ],
 "nodate": [
