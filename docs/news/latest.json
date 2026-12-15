@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T09:01:55Z",
+"updated": "2026-12-15T09:49:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Six Killed in Explosive Drone Attack on Colombian Military",
+"u": "https://militarnyi.com/en/news/six-colombian-troops-killed-in-drone-attack/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797327159
+},
 {
 "t": "ANRA supports NASA to simulate future airspace operations",
 "u": "https://www.unmannedairspace.info/uncategorized/anra-supports-nasa-to-simulate-future-airspace-operations/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796798443
-},
-{
-"t": "Quantum Systems Awarded NATO Framework Contract for Twister UAS",
-"u": "https://www.uasvision.com/2026/12/09/quantum-systems-awarded-nato-framework-contract-for-twister-uas/",
-"s": "UAS Vision",
-"c": "Europa",
-"ts": 1796797806
 }
 ],
 "nodate": [
