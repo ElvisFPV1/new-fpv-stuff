@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T09:49:16Z",
+"updated": "2026-12-15T11:11:41Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "DroneShield supports US Air Forces Central counter-drone effort",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-supports-us-air-forces-central-counter-drone-effort/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797332912
+},
 {
 "t": "Six Killed in Explosive Drone Attack on Colombian Military",
 "u": "https://militarnyi.com/en/news/six-colombian-troops-killed-in-drone-attack/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796798753
-},
-{
-"t": "Insitu Gets $80M ScanEagle Upgrades Contract for Middle East",
-"u": "https://www.uasvision.com/2026/12/09/insitu-gets-80m-scaneagle-upgrades-contract-for-middle-east/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796798443
 }
 ],
 "nodate": [
