@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T17:18:25Z",
+"updated": "2026-12-15T17:25:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 33
+"n": 32
 },
 {
 "name": "Breaking Defense",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "FlytBase and Lighthouse tackle a major BVLOS approval hurdle",
+"u": "https://dronedj.com/2026/12/15/flytbase-lighthouse-bvlos-drone-200/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797355280
+},
+{
 "t": "Echodyne brings radar data to Airwise’s Nexus airspace awareness and C-UAS system",
 "u": "https://www.unmannedairspace.info/uncategorized/echodyne-brings-radar-data-to-airwises-nexus-airspace-awareness-and-c-uas-system/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797354808
+},
+{
+"t": "Zone 5 Technologies Hires Manufacturing Engineer in Paso Robles",
+"u": "https://dronexl.co/2026/12/15/zone-5-technologies-hires-manufacturing-engineer-in-paso-robles/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797354000
 },
 {
 "t": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
@@ -1913,20 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796824127
-},
-{
-"t": "China Pitches Strike Drones Built Like Cars, Up to 100,000 a Year",
-"u": "https://dronexl.co/2026/12/09/china-cs-200-cs-500-drones-100000-a-year-gj-12-zhuhai/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796823240
-},
-{
-"t": "Vertical Aerospace secures joint UK-EU certification basis for Valo eVTOL",
-"u": "https://www.unmannedairspace.info/urban-air-mobility/vertical-aerospace-secures-joint-uk-eu-certification-basis-for-valo-evtol/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1796822435
 }
 ],
 "nodate": [
