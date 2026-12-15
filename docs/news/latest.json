@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T11:11:41Z",
+"updated": "2026-12-15T11:22:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797332912
+},
+{
+"t": "These Are Not the Lasers You Are Looking For…",
+"u": "https://www.suasnews.com/2026/12/these-are-not-the-lasers-you-are-looking-for/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797329444
 },
 {
 "t": "Six Killed in Explosive Drone Attack on Colombian Military",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796799286
-},
-{
-"t": "Leidos to Boost Pentagon’s GPS-Denied Navigation by Mapping Earth’s Magnetic Field",
-"u": "https://www.uasvision.com/2026/12/09/leidos-to-boost-pentagons-gps-denied-navigation-by-mapping-earths-magnetic-field/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796798753
 }
 ],
 "nodate": [
