@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T22:28:35Z",
+"updated": "2026-12-15T22:54:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 34
+"n": 35
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+"u": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1797375196
+},
 {
 "t": "Mobile enheter med avskjæringsdroner operative i Danmark",
 "u": "https://www.dronemag.no/mobile-enheter-med-avskjaeringsdroner-operative-i-danmark/",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Europa",
 "ts": 1796835472
-},
-{
-"t": "ePropelled Launches UK-Built ESCs and Motor Controller",
-"u": "https://dronelife.com/2026/12/09/epropelled-launches-uk-built-escs-and-motor-controller/",
-"s": "DroneLife",
-"c": "Europa",
-"ts": 1796834988
 }
 ],
 "nodate": [
