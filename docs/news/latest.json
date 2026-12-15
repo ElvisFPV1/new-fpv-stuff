@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T11:22:58Z",
+"updated": "2026-12-15T11:59:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Italy announces transition to SORA 2.5",
+"u": "https://www.unmannedairspace.info/uncategorized/italy-announces-transition-to-sora-2-5/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797334522
+},
 {
 "t": "DroneShield supports US Air Forces Central counter-drone effort",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-supports-us-air-forces-central-counter-drone-effort/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796799715
-},
-{
-"t": "Event 38 Delivers E455 VTOL UAS to U.S. Coast Guard Research and Development Center",
-"u": "https://www.suasnews.com/2026/12/event-38-delivers-e455-vtol-uas-to-u-s-coast-guard-research-and-development-center/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796799286
 }
 ],
 "nodate": [
