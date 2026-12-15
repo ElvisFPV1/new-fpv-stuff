@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T16:42:25Z",
+"updated": "2026-12-15T17:01:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
+"u": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
+"s": "Defense News",
+"c": "Resten av verden",
+"ts": 1797353033
+},
 {
 "t": "Terra Drone develops Japan-made transmitter for interceptor drones",
 "u": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/",
@@ -1920,13 +1927,6 @@
 "s": "Breaking Defense",
 "c": "Resten av verden",
 "ts": 1796822400
-},
-{
-"t": "BAE and L3Harris Race to Make 70mm Drone Killers Fire-and-Forget",
-"u": "https://dronexl.co/2026/12/09/bae-apkws-dual-mode-l3harris-rf-seeker-70mm-counter-drone/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796822220
 }
 ],
 "nodate": [
