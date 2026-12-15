@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T16:18:43Z",
+"updated": "2026-12-15T16:34:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -389,6 +389,13 @@
 "ts": 1797321639
 },
 {
+"t": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
+"u": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797318120
+},
+{
 "t": "CAMCOPTER S-100 Part of European CBRN Capability Selected for Collaborative Procurement",
 "u": "https://www.uasvision.com/2026/12/15/camcopter-s-100-part-of-european-cbrn-capability-selected-for-collaborative-procurement/",
 "s": "UAS Vision",
@@ -772,13 +779,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797235844
-},
-{
-"t": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
-"u": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1797235320
 },
 {
 "t": "Grupo Oesía Integrates Micromag’s Radar Low-Observability with UAV Navigation for UAS Stealth Missions",
