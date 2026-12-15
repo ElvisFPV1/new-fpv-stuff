@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T06:33:30Z",
+"updated": "2026-12-15T07:01:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "CAMCOPTER S-100 Part of European CBRN Capability Selected for Collaborative Procurement",
+"u": "https://www.uasvision.com/2026/12/15/camcopter-s-100-part-of-european-cbrn-capability-selected-for-collaborative-procurement/",
+"s": "UAS Vision",
+"c": "Europa",
+"ts": 1797317403
+},
+{
+"t": "Lockheed Martin Demonstrates AI-Enabled Drone Swarms for Future Battlefields",
+"u": "https://www.uasvision.com/2026/12/15/lockheed-martin-demonstrates-ai-enabled-drone-swarms-for-future-battlefields/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797317149
+},
 {
 "t": "Slik lager Pyroteknikk droneshow med 200 droner",
 "u": "https://droneavisa.no/pyroteknikk-droneshow-200-droner/",
@@ -1913,20 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796765409
-},
-{
-"t": "Massive Fire Breaks Out at Oil Depot in Russia’s Krasnodar Krai Following Drone Strike",
-"u": "https://militarnyi.com/en/news/massive-fire-oil-depot-russia-krasnodar-krai-drone-strike/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796762815
-},
-{
-"t": "More Drones, Fewer Tanks: Denmark Shifting Its Rearmament Priorities Based on Lessons from War in Ukraine",
-"u": "https://militarnyi.com/en/news/more-drones-fewer-tanks-denmark-rearmament-priorities-lessons-ukraine/",
-"s": "Militarnyi",
-"c": "Norden",
-"ts": 1796762155
 }
 ],
 "nodate": [
