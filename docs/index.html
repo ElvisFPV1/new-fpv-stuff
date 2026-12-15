@@ -183,7 +183,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 <body>
 <header class="wrap mast">
   <h1>DRONES, CUAS AND NEWS</h1>
-  <nav class="nav" aria-label="Views"><a href="#" id="nav-feed" aria-current="page">FPV</a><a href="#drones" id="nav-cam"><span class="l">Camera drones</span><span class="s">Drones</span></a><a href="#cuas" id="nav-cuas">C-UAS</a><a href="#news" id="nav-news">News</a><a href="#about" id="nav-about">About</a></nav>
+  <nav class="nav" aria-label="Views"><a href="#fpv" id="nav-feed">FPV</a><a href="#drones" id="nav-cam"><span class="l">Camera drones</span><span class="s">Drones</span></a><a href="#cuas" id="nav-cuas">C-UAS</a><a href="#news" id="nav-news" aria-current="page">News</a><a href="#about" id="nav-about">About</a></nav>
   <p class="lede" id="lede">New FPV gear from shops and manufacturers, newest first, on one page. Prices are in NOK before shipping, VAT and customs. Tap a product to buy it at the store.</p>
   <p class="osd" id="osd" aria-label="Status"><span><b id="osd-st">--/--</b> <span id="osd-w">stores</span> read</span><span><b id="osd-n">---</b> items</span><span>updated <b id="ago">--</b></span></p>
   <p class="status" id="meta">Loading the product list…</p>
@@ -569,7 +569,7 @@ function showNews(want){
       $('nw-more').onclick=nwMore;nwApply();nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – DRONES, CUAS AND NEWS';nwFill()})})
   .catch(()=>{$('nw-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
 let nwT=0;addEventListener('scroll',()=>{if(!nwT)nwT=setTimeout(()=>{nwT=0;nwFill()},150)},{passive:true});
-function route(){const h=location.hash,ab=h==='#about',nw=h==='#news'||h.startsWith('#news/'),feed=!ab&&!nw,m=h==='#cuas'?'cuas':h==='#drones'?'cam':'fpv';
+function route(){const h=location.hash,ab=h==='#about',nw=h===''||h==='#'||h==='#news'||h.startsWith('#news/'),feed=!ab&&!nw,m=h==='#cuas'?'cuas':h==='#drones'?'cam':'fpv';
   $('about').hidden=!ab;$('news').hidden=!nw;$('feed').hidden=ab||nw;$('barwrap').hidden=ab||nw;$('ledger').hidden=ab||nw;
   $('lede').hidden=nw;$('osd').hidden=nw;$('meta').hidden=nw;
   $('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-news').setAttribute('aria-current',nw?'page':'false');
