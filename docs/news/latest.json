@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T12:22:18Z",
+"updated": "2026-12-15T13:31:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Babka Reconnaissance Drone Gets GPS-Denied Navigation System and Extended Range of Up to 60 km",
+"u": "https://militarnyi.com/en/news/babka-gps-denied-navigation-bigger-range/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797341460
+},
 {
 "t": "Terra Drone introduces transmitter for interceptor drones",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/terra-drone-introduces-transmitter-for-interceptor-drones/",
@@ -1920,13 +1927,6 @@
 "s": "Dronemagasinet",
 "c": "Norge",
 "ts": 1796803222
-},
-{
-"t": "Heimevernssjefer vil korte veien fra idé til operativ bruk",
-"u": "https://www.dronemag.no/heimevernssjefer-vil-korte-veien-fra-ide-til-operativ-bruk/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1796802650
 }
 ],
 "nodate": [
