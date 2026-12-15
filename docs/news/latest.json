@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T14:16:54Z",
+"updated": "2026-12-15T14:25:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -186,11 +186,39 @@
 "ts": 1797343947
 },
 {
+"t": "Dronetag Says Hackers Stole Owner Records, Reached Military Documents",
+"u": "https://dronexl.co/2026/12/15/dronetag-cyberattack-data-theft-military-documents-signing-keys/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797342060
+},
+{
 "t": "Babka Reconnaissance Drone Gets GPS-Denied Navigation System and Extended Range of Up to 60 km",
 "u": "https://militarnyi.com/en/news/babka-gps-denied-navigation-bigger-range/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797341460
+},
+{
+"t": "Sheep Followed a DJI Mini 4 Pro to Food, but Not Into a Pen",
+"u": "https://dronexl.co/2026/12/15/sheep-follow-drone-food-swansea-study-dji-mini-4-pro/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797340860
+},
+{
+"t": "Taiwan's $972M Drone Tender Bans Chinese Parts Down to the Brand Name",
+"u": "https://dronexl.co/2026/12/15/taiwan-drone-tender-972-million-no-chinese-parts/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797339000
+},
+{
+"t": "DOJ Says Trump's Arch Is Needed for 'Drone and Countersniper Fire'",
+"u": "https://dronexl.co/2026/12/15/trump-arch-drone-counter-sniper-doj-dc-circuit-stay/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797337860
 },
 {
 "t": "Terra Drone introduces transmitter for interceptor drones",
@@ -200,6 +228,13 @@
 "ts": 1797336891
 },
 {
+"t": "Hermeus Wins Record $1.15B DIU Deal With No Service Buyer Named Yet",
+"u": "https://dronexl.co/2026/12/15/hermeus-diu-1-15-billion-quarterhorse-strike/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797336600
+},
+{
 "t": "German-Ukrainian Defense Venture Rolls Out 10,000 Drones in Ten Months—and Is Already Scaling Up",
 "u": "https://united24media.com/defense-tech/german-ukrainian-defense-venture-rolls-out-10000-drones-in-ten-months-and-is-already-scaling-up-25236",
 "s": "United24 Media",
@@ -207,11 +242,25 @@
 "ts": 1797336517
 },
 {
+"t": "General Atomics Bets $600M on Reopening the Reaper Line It Shut",
+"u": "https://dronexl.co/2026/12/15/general-atomics-600-million-restart-mq-9-reaper-production/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797335760
+},
+{
 "t": "Italy announces transition to SORA 2.5",
 "u": "https://www.unmannedairspace.info/uncategorized/italy-announces-transition-to-sora-2-5/",
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797334522
+},
+{
+"t": "Feds: Messages in Reddit Drug Case Cite a Drone Drop at a County Jail",
+"u": "https://dronexl.co/2026/12/15/seatown-sudz-reddit-drone-drop-kent-jail-brenchley/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797334320
 },
 {
 "t": "DroneShield supports US Air Forces Central counter-drone effort",
@@ -1878,55 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Norden",
 "ts": 1796818658
-},
-{
-"t": "ARX ​​Robotics will deliver the first batch of GEREON ground robotic systems to the Polish Armed Forces",
-"u": "https://dev.ua/en/news/arx-robotics-postavyt-polshchi-drony-1796816835",
-"s": "dev.ua",
-"c": "Europa",
-"ts": 1796817120
-},
-{
-"t": "San Mateo County Tables $44M Axon Drone Deal Over Who Sees the Data",
-"u": "https://dronexl.co/2026/12/09/san-mateo-county-tables-axon-skydio-drone-first-responder-deal/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796816220
-},
-{
-"t": "AeroVironment Books $1.2B in a Quarter as Red Cat Faces Investor Suit",
-"u": "https://dronexl.co/2026/12/09/aerovironment-q2-fiscal-2027-record-backlog-red-cat-sued/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796815080
-},
-{
-"t": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
-"u": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
-"s": "Breaking Defense",
-"c": "Norden",
-"ts": 1796814000
-},
-{
-"t": "Russian-linked group threatens Estonian drone manufacturer Threod Systems after failed attack — intelligence agencies call it IPSO",
-"u": "https://dev.ua/en/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796811660
-},
-{
-"t": "Ukrainian IT expert launches Drone Radar — a map of aerial targets over Ukraine. Ballistics are shown only after confirmation from multiple sources",
-"u": "https://dev.ua/en/news/droneradar-1796802467",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796810100
-},
-{
-"t": "Drone ground control station right in the browser: Ukrainian developer launches Mini GCS web application",
-"u": "https://dev.ua/en/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796805720
 }
 ],
 "nodate": [
