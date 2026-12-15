@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T17:25:09Z",
+"updated": "2026-12-15T19:01:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 32
+"n": 34
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+"u": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+"s": "The War Zone",
+"c": "Krigen i Ukraina",
+"ts": 1797360994
+},
 {
 "t": "FlytBase and Lighthouse tackle a major BVLOS approval hurdle",
 "u": "https://dronedj.com/2026/12/15/flytbase-lighthouse-bvlos-drone-200/",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796825520
-},
-{
-"t": "EagleNXT appoints Steve Mathias interim Chief Operating Officer",
-"u": "https://www.unmannedairspace.info/latest-news-and-information/eaglenxt-appoints-steve-mathias-interim-chief-operating-officer/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796824127
 }
 ],
 "nodate": [
