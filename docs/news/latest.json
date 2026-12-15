@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T07:01:45Z",
+"updated": "2026-12-15T08:02:59Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "FFI: Autonomi er nøkkel for dronesvermer",
+"u": "https://www.dronemag.no/ffi-autonomi-er-nokkel-for-dronesvermer/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1797321639
+},
 {
 "t": "CAMCOPTER S-100 Part of European CBRN Capability Selected for Collaborative Procurement",
 "u": "https://www.uasvision.com/2026/12/15/camcopter-s-100-part-of-european-cbrn-capability-selected-for-collaborative-procurement/",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Krigen i Ukraina",
 "ts": 1796766548
-},
-{
-"t": "Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part",
-"u": "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796765409
 }
 ],
 "nodate": [
