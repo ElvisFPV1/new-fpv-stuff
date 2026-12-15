@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T19:52:14Z",
+"updated": "2026-12-15T20:22:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "USA to Resume Production of MQ-9A Reaper Drones Amid Losses in Iran",
+"u": "https://militarnyi.com/en/news/usa-resume-production-mq-9a-reaper-drones-amid-losses-in-iran/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797365575
+},
 {
 "t": "Hegseth Unveils “Elite 8” Autonomous and Counter-UAS Pathways Under Drone Dominance",
 "u": "https://www.suasnews.com/2026/12/hegseth-unveils-elite-8-autonomous-and-counter-uas-pathways-under-drone-dominance/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796833017
-},
-{
-"t": "Denmark deploys ORIGIN BLAZE interceptors on mobile counter-drone vehicles",
-"u": "https://cuashub.com/en/content/denmark-deploys-origin-blaze-interceptors-on-mobile-counter-drone-vehicles/",
-"s": "CUAS Hub",
-"c": "Norden",
-"ts": 1796832455
 }
 ],
 "nodate": [
