@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T20:26:57Z",
+"updated": "2026-12-15T22:28:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Mobile enheter med avskjæringsdroner operative i Danmark",
+"u": "https://www.dronemag.no/mobile-enheter-med-avskjaeringsdroner-operative-i-danmark/",
+"s": "Dronemagasinet",
+"c": "Norden",
+"ts": 1797373628
+},
+{
+"t": "No More Ads for Patreon Members: New Patreon Benefit",
+"u": "https://oscarliang.com/no-more-ads-for-patreon-members/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797373305
+},
 {
 "t": "USA to Resume Production of MQ-9A Reaper Drones Amid Losses in Iran",
 "u": "https://militarnyi.com/en/news/usa-resume-production-mq-9a-reaper-drones-amid-losses-in-iran/",
@@ -1913,20 +1927,6 @@
 "s": "DroneLife",
 "c": "Europa",
 "ts": 1796834988
-},
-{
-"t": "GEREON Unmanned Ground Vehicles Tested in Ukraine to Enter Service With Polish Army",
-"u": "https://militarnyi.com/en/news/gereon-unmanned-ground-vehicles-tested-in-ukraine-to-enter-service-with-polish-army/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796834859
-},
-{
-"t": "Japan Launches Prototype Heavy Support USV",
-"u": "https://militarnyi.com/en/news/japan-launches-prototype-heavy-support-usv/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796833017
 }
 ],
 "nodate": [
