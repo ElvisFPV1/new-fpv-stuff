@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T14:25:08Z",
+"updated": "2026-12-15T15:00:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -14,12 +14,12 @@
 {
 "name": "CUAS Hub",
 "ok": true,
-"n": 19
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "Ukraine’s Battle-Tested Lynx+ Ground Robot Takes on the Arctic—and Passes Finland’s Military Trials",
+"u": "https://united24media.com/defense-tech/ukraines-battle-tested-lynx-ground-robot-takes-on-the-arctic-and-passes-finlands-military-trials-25244",
+"s": "United24 Media",
+"c": "Norden",
+"ts": 1797346066
+},
+{
 "t": "Engineering Around the Smallest Details: Mechanical Design Challenges in UAV Development",
 "u": "https://www.commercialuavnews.com/mechanical-design-challenges-in-uav-development",
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1797343947
+},
+{
+"t": "C-UAS testing and development struggle to keep pace with drone threats",
+"u": "https://cuashub.com/en/content/c-uas-testing-and-development-struggle-to-keep-pace-with-drone-threats/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1797343208
 },
 {
 "t": "Dronetag Says Hackers Stole Owner Records, Reached Military Documents",
@@ -268,6 +282,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797332912
+},
+{
+"t": "Tiger attack helicopters show potential for counter-drone missions",
+"u": "https://cuashub.com/en/content/tiger-attack-helicopters-show-potential-for-counter-drone-missions/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1797331818
 },
 {
 "t": "These Are Not the Lasers You Are Looking For…",
@@ -1906,27 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796819483
-},
-{
-"t": "Advanced Navigation opens UK PNT centre and targets European tech to speed up counter-drone and armour navigation",
-"u": "https://www.suasnews.com/2026/12/advanced-navigation-opens-uk-pnt-centre-and-targets-european-tech-to-speed-up-counter-drone-and-armour-navigation/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796819125
-},
-{
-"t": "Bryan, Texas Approves 911 Drones That Can't Patrol or Use Force",
-"u": "https://dronexl.co/2026/12/09/bryan-texas-skydio-911-drones-axon-irvine-porch-pirates/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796818920
-},
-{
-"t": "Denmark deploys ORIGIN’s BLAZE interceptor on mobile counter-drone vehicles",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/denmark-deploys-origins-blaze-interceptor-on-mobile-counter-drone-vehicles/",
-"s": "Unmanned Airspace",
-"c": "Norden",
-"ts": 1796818658
 }
 ],
 "nodate": [
