@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-15",
+  "title": "Ukraina kan lage over ti millioner droner i året – og D-Fend får motdronekontrakt verdt opptil 200 millioner dollar",
+  "intro": "Dagens utgave handler mye om å stoppe droner: Berlin-selskapet STARK viser et helt motdronesystem styrt av KI, og amerikanske D-Fend får en stor rammeavtale for å ta over fiendtlige droner via radiolinken. I Colombia ble seks soldater drept i et droneangrep. For FPV-folket har Joshua Bardwell testet Walksnails nye whoop-kort, og VIFLY har oppdatert WhoopStor 3-laderen. Fra Ukraina kommer ferske tall om droneindustrien, to nye Starlink-styrte angrepsdroner, GPS-fri navigasjon og droner som evakuerer sårede soldater.",
+  "sections": [
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "STARK lanserer motdronesystem der KI velger det billigste våpenet",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/stark-minerva-counter-drone-system-20261211.webp",
+          "imageCredit": "STARK, via DroneXL",
+          "imageAlt": "STARKs integrerte motdronesystem",
+          "paras": [
+            "Det tyske droneselskapet STARK fra Berlin har presentert et komplett, integrert system for å bekjempe droner. Hjernen i systemet er kommandoprogramvaren Minerva, som samler data fra alle sensorene, rangerer truslene og deretter velger det rimeligste virkemiddelet som fortsatt kan løse oppgaven.",
+            "Verktøykassen er bred. Den omfatter STARKs egen VTOL-avskjæringsdrone, en jetdrevet høyhastighetsavskjærer, en laser fra partneren INLEAP Photonics og nye raketter i kaliber 40 og 70 millimeter. Systemet bygger på en modulær, åpen arkitektur, slik at radarer, elektrooptiske sensorer og radiospaningssystemer fra andre produsenter kan kobles inn.",
+            "Tanken om å bruke det billigste effektive våpenet først er nettopp det mange europeiske forsvar etterlyser: Ingen vil bruke en missil til millioner av kroner mot en drone som koster en brøkdel. Teksten er en pressemelding fra STARK, og selskapet har ikke oppgitt kunder eller priser."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/14/stark-minerva-integrated-counter-drone-system/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "D-Fend får motdroneavtale med tak på 200 millioner dollar",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/d-fend-enforceair-2-us-army-soldier-hohenfels.webp",
+          "imageCredit": "U.S. Army / Spc. Hunter Carpenter (DVIDS), via DroneXL",
+          "imageAlt": "Amerikansk soldat med D-Fend EnforceAir-system",
+          "paras": [
+            "Det amerikanske forsvarets felles innsatsstyrke mot små droner, JIATF 401, har tildelt D-Fend Solutions en rammeavtale (IDIQ) med en øvre verdi på 200 millioner dollar. Avtalen ble tildelt 11. desember.",
+            "D-Fend er kjent for systemet EnforceAir, som ikke skyter ned droner, men tar over kontrollinken og lander dem trygt. Med avtalen kommer teknologien inn i Pentagons markedsplass for motdroneutstyr til programmet Domestic Shield, som skal beskytte mål i USA.",
+            "Den første bestillingen er langt mindre: 2,7 millioner dollar for D-Fend-sensorer til den amerikanske hærens Western Hemisphere Command – rundt 1,4 prosent av taket. D-Fend eies nå av Motorola Solutions, som fullførte oppkjøpet i august. De ti Domestic Shield-avtalene som ble kunngjort i september, har en samlet ramme på 4,15 milliarder dollar."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/14/jiatf-401-d-fend-200-million-counter-drone-idiq/" },
+            { "name": "CUAS Hub", "url": "https://cuashub.com/en/content/jiatf-401-awards-d-fend-200-million-c-uas-contract/" },
+            { "name": "Unmanned Airspace", "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-selects-d-fend-solutions-c-uas-sensors/" }
+          ]
+        },
+        {
+          "title": "DroneShield har levert motdroneutstyr til US Air Forces Central",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/droneshield-afcent-suas-exercise-20261214.webp",
+          "imageCredit": "U.S. Air Force / Airman Will Sherwood, via DroneXL",
+          "imageAlt": "Amerikansk flyvåpenpersonell setter en liten drone ut av spill under øvelse",
+          "paras": [
+            "Australske DroneShield melder at selskapet har fullført en leveranse av motdroneutstyr til US Air Forces Central (AFCENT), flyvåpenkommandoen som dekker Midtøsten. Pressemeldingen sier ikke hva som ble levert, hvor mye eller hva det kostet.",
+            "Leveransen kommer etter et år med motdroneøvelser for AFCENT, blant annet sammen med 20th Fighter Wing og i treningen Blue Sands 26.1."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/14/droneshield-delivers-counter-uas-us-air-forces-central" }
+          ]
+        },
+        {
+          "title": "Exia Labs med i NATOs DIANA-program med beslutningsstøtte mot droner",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/wire-card-exia-labs-20261210.webp",
+          "imageCredit": "DroneXL Wire / Exia Labs, via DroneXL",
+          "imageAlt": "Exia Labs-logo",
+          "paras": [
+            "Exia Labs fra Bellevue i delstaten Washington er tatt opp i NATOs innovasjonsakselerator DIANA for 2027. Selskapets plattform Blue Aegis hjelper operatører å bestemme hva de skal gjøre når droner dukker opp, ved å foreslå handlingsalternativer.",
+            "Under øvelsen Operation Jailbreak Falcon Fury med JIATF 401 ble Blue Aegis koblet sammen med radarer fra Echodyne, MatrixSpace og ELTA North America. Selskapet opplyser også at programvaren ikke faller inn under de strenge ITAR-reglene for våpeneksport, noe som gjør det enklere å selge den til allierte."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/14/exia-labs-blue-aegis-nato-diana-selection" },
+            { "name": "Unmanned Airspace", "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/exia-labs-c-uas-decision-support-platform-joins-nato-diana-programme/" }
+          ]
+        },
+        {
+          "title": "Seks colombianske soldater drept i droneangrep",
+          "paras": [
+            "Sent lørdag kveld slapp droner fem håndgranater over en hæravdeling i landlige Ábrego i Norte de Santander i Colombia, før angriperne åpnet ild med rifler. Seks soldater ble drept og fire såret. Hærens foreløpige informasjon peker mot geriljagruppen ELN.",
+            "I et separat droneangrep mot en base i Santa Rosa del Sur ble ytterligere fem soldater såret. Ifølge AFP har droneangrepene i landet økt med 140 prosent siden president Abelardo De la Espriella tiltrådte 7. august. Forsvarsminister Jorge Mora arbeider nå med en nasjonal motdronepolitikk, men verken beløp eller tidsplan er kjent."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/14/colombia-eln-drone-attack-abrego-six-soldiers-killed/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Bardwell testet Walksnail Nexus X5: lovende whoop-kort, men ikke klart rett fra esken",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/caddx-nexus-x5-aio-whoop-board-in-hand.webp",
+          "imageCredit": "Joshua Bardwell / YouTube, via DroneXL",
+          "imageAlt": "Walksnail Nexus X5 AIO-kort holdt i hånden",
+          "paras": [
+            "Caddx Walksnail Nexus X5 er et alt-i-ett-kort for whooper med flygekontroller, 1S-ESC, Ascent-videosender og ExpressLRS-mottaker. Det veide 8,25 gram på Joshua Bardwells vekt, og han anslår prisen til rundt 100 dollar. ESC-en tåler 12 A kontinuerlig og 18 A i topp.",
+            "Det positive: videosenderen yter 500 mW, mot 200 mW på BetaFPVs konkurrerende P1-kort, og latensen målte han til 38–45 millisekunder i lufta (Walksnail oppgir rundt 35 ms). Det negative: Motorene ville ikke snurre med fabrikkinnstillingene. Bardwell måtte justere oppstartseffekten i esc-configurator.com før kortet fløy.",
+            "Batterikabelen er tynn og bør byttes til en silikonkabel, og ELRS 4.x-firmware finnes bare via en lenke i Caddx sitt produktark. Bardwells ferdige whoop endte på 22,68 gram med propeller, nesten fem gram tyngre enn en tilsvarende P1-bygg. Offisiell pris og leveringsdato i USA er ikke kjent."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/14/caddx-nexus-x5-aio-walksnail-ascent-whoop-bardwell-test/" }
+          ]
+        },
+        {
+          "title": "Ny firmware gir VIFLY WhoopStor 3 et tydeligere display",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/vifly-whoopstor-v3-charger-firmware-update-v1.20-new-UI-interface-compare-old.jpg",
+          "imageCredit": "Oscar Liang, via oscarliang.com",
+          "imageAlt": "VIFLY WhoopStor 3-lader med nytt og gammelt grensesnitt side om side",
+          "paras": [
+            "VIFLY har sluppet firmware V1.20 til 1S-laderen WhoopStor 3, som lader opptil seks batterier samtidig. Oppdateringen gir et nytt grensesnitt med høy kontrast: rødt betyr at batteriet lades eller utlades, og en lysegrønn «OK» betyr at det er ferdig. Funksjonene er de samme som i V1.17.",
+            "Oppdateringsprogrammet finnes nå både for Windows og Mac på VIFLYs nedlastingsside. Pass på å velge versjonen for WhoopStor 3, ikke V2. Koble fra batteriene, hold inne venstre knapp mens du kobler til USB-C, og flashingen tar noen sekunder. Windows kan advare om at programfilen ikke er signert; Oscar Liang anbefaler å virussjekke den først."
+          ],
+          "links": [
+            { "name": "Oscar Liang", "url": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Ukrainsk forsvarsindustri: 300 000 ansatte og kapasitet til over ti millioner droner i året",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Ukrayinska-bronetehnika-vygotovyla-Novatory-dlya-NGU.jpg",
+          "imageCredit": "Ukrainian Armor, via Militarnyi",
+          "imageAlt": "Ukrainsk pansret kjøretøy av typen Novator",
+          "paras": [
+            "Under Copenhagen Security Summit 2026 opplyste Ukrainas viseforsvarsminister Hanna Hvozdiar at rundt 300 000 mennesker nå jobber i landets forsvarsindustri. Ukrainske droneprodusenter har i dag kapasitet til å lage mer enn ti millioner droner i året.",
+            "Sektoren består av flere hundre statlige og private bedrifter. Prioriteringene fremover er å skalere opp produksjonen, få ned kostnadene per våpen, automatisere og ta i bruk ny teknologi. Industrien startet som frivillig småproduksjon og tilbakemeldinger fra fronten styrer fortsatt utviklingen."
+          ],
+          "links": [
+            { "name": "Militarnyi", "url": "https://militarnyi.com/en/news/ukraine-can-make-10-million-drones-a-year/" },
+            { "name": "United24 Media", "url": "https://united24media.com/war-in-ukraine/ukraines-defense-industry-can-now-produce-over-10-million-drones-a-year-and-employs-300000-people-25206" },
+            { "name": "The Defender", "url": "https://thedefender.media/en/2026/12/ukraine-drone-production-capacity/" }
+          ]
+        },
+        {
+          "title": "Ptashka-17 Starlink: 17-tommers FPV-drone med satellittstyring godkjent for bruk",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Ptashka-17-Starlink-2-1-1.jpeg",
+          "imageCredit": "Ptashka Drones, via Militarnyi",
+          "imageAlt": "Ptashka-17 Starlink FPV-drone",
+          "paras": [
+            "Ptashka Drones har fått sin angrepsdrone Ptashka-17 Starlink kodifisert, altså formelt godkjent for bruk i de ukrainske styrkene. Dronen har en 17-tommers karbonramme, tar 1,5 kilo nyttelast, har opptil 70 kilometer rekkevidde og minst 50 minutters flytid. Marsjfarten er 85 km/t og toppfarten 140 km/t.",
+            "Både video, telemetri og styrekommandoer går via Starlink i stedet for vanlig radiolink eller fiberkabel. Kunden kan velge mellom et Full HD dag/natt-kamera eller et kombinert dagkamera med termisk modul på 640×512 piksler. Prisen starter på 85 900 hryvnia, og produsenten hevder det er den billigste Starlink-dronen i Ukraina med tilsvarende ytelse."
+          ],
+          "links": [
+            { "name": "Militarnyi", "url": "https://militarnyi.com/en/news/ukraine-codifies-ptashka-17-starlink-fpv/" }
+          ]
+        },
+        {
+          "title": "Bebradrone 100 får Starlink Mini og 100 kilometer rekkevidde",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Bebradron-100-3-1-1.jpg",
+          "imageCredit": "BlueBird Tech, via Militarnyi",
+          "imageAlt": "Angrepsdronen Bebradrone 100",
+          "paras": [
+            "BlueBird Tech har oppgradert fastvingedronen Bebradrone 100 med Starlink Mini, som nå bærer både styring og digital video. Rekkevidden er 100 kilometer, bekreftet i testing, og dronen kan bære opptil fire kilo. Den skytes ut fra en pneumatisk katapult, holder 95 km/t i marsjfart og kan nå 150 km/t.",
+            "Flykroppen er forlenget til 2,6 meter, og vingespennet er 1,85 meter. Prisen er 89 200 hryvnia, rundt 2000 dollar, eksklusiv moms og inkludert Starlink Mini. Ifølge produsenten er serieproduksjonen i gang, og satellittlinken er vanskeligere å oppdage og jamme enn vanlig radio. Kampresultater er ikke offentliggjort."
+          ],
+          "links": [
+            { "name": "Militarnyi", "url": "https://militarnyi.com/en/news/bebradrone-upgraded-100-km-range-starlink/" },
+            { "name": "United24 Media", "url": "https://united24media.com/defense-tech/ukraine-equips-upgraded-bebradrone-100-strike-uav-with-starlink-mini-for-100-km-deep-strike-missions-25215" },
+            { "name": "dev.ua", "url": "https://dev.ua/en/news/bebradron-100-1797249030" }
+          ]
+        },
+        {
+          "title": "Rekognoseringsdronen Babka navigerer uten GPS",
+          "image": "https://dev.ua/storage/images/12/12/88/86/derived/301a8761123125e6d96fb79eba78c8c7.webp",
+          "imageCredit": "dev.ua",
+          "imageAlt": "Rekognoseringsdronen Babka",
+          "paras": [
+            "TAF Industries har integrert kommunikasjons- og navigasjonsløsninger fra Sine Engineering i rekognoseringsdronen Babka. Sine Navigation System bruker radiofyr på bakken og Sine.link-modemer, og fungerer helt uten satellittsignal.",
+            "Dermed øker flyradiusen fra 40 til 60 kilometer, og posisjonsnøyaktigheten forbedres fra 500 til 100 meter. Prisen er rundt 3000 dollar per drone, noe TAF mener gjør den til en av de billigste på markedet."
+          ],
+          "links": [
+            { "name": "dev.ua", "url": "https://dev.ua/en/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275" }
+          ]
+        },
+        {
+          "title": "Tunge droner flyr sårede og sivile ut fra frontlinjen",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/vognyanyj-rij-evak-dron-heavy-shot-1.jpg",
+          "imageCredit": "Vohnianyi Rii-enheten i 43. mekaniserte brigade, via Militarnyi",
+          "imageAlt": "Heavy Shot-heksakopter brukt til evakuering",
+          "paras": [
+            "Artillerienheten Vohnianyi Rii i 43. mekaniserte brigade har gjennomført sin tredje evakuering av en såret soldat med en tung drone av typen Heavy Shot Ayudag-6, et heksakopter fra Gurzuf Defence. Den første slike evakueringen skjedde 19. oktober, og hele ti avdelinger har nå tatt metoden i bruk.",
+            "Samme dronetype ble også brukt av 34. marineinfanteribrigade «Borysfen» til å fly en ATO-veteran ved navn Denys fra okkuperte Oleshky over Dnipro til Kherson. Han hadde levd under okkupasjon i mer enn fire år. Ifølge marinesoldatene er det første gang noen er evakuert på denne måten fra den okkuperte venstre bredden til en by under ukrainsk kontroll."
+          ],
+          "links": [
+            { "name": "Militarnyi (43. brigade)", "url": "https://militarnyi.com/en/news/third-successful-evacuation-by-a-heavy-uav/" },
+            { "name": "Militarnyi (Oleshky)", "url": "https://militarnyi.com/en/news/drone-evacuates-ato-veteran-from-oleshky/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig."
+}
