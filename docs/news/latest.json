@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T08:02:59Z",
+"updated": "2026-12-15T08:14:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 19
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "German-Ukrainian company Quantum Frontline Industries has produced the first 10,000 \"Linza 3.0\" drones for the Defense Forces and is preparing a new contract for 2027",
+"u": "https://dev.ua/en/news/german-ukrainian-company-quantum-frontline-industries-has-produced-the-first-10000-linza-30-drones-for-the-defense-forces-and-is-preparing-a-new-contract-for-2027",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797322260
+},
 {
 "t": "FFI: Autonomi er nøkkel for dronesvermer",
 "u": "https://www.dronemag.no/ffi-autonomi-er-nokkel-for-dronesvermer/",
@@ -1920,13 +1927,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1796774408
-},
-{
-"t": "China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare",
-"u": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare",
-"s": "The War Zone",
-"c": "Krigen i Ukraina",
-"ts": 1796766548
 }
 ],
 "nodate": [
