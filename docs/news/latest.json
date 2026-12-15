@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T08:50:08Z",
+"updated": "2026-12-15T09:01:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 19
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "ANRA supports NASA to simulate future airspace operations",
+"u": "https://www.unmannedairspace.info/uncategorized/anra-supports-nasa-to-simulate-future-airspace-operations/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797324303
+},
 {
 "t": "Russia Reportedly Develops “Pelargonia” Geran-5 Drone Variant With Heavier Warhead",
 "u": "https://united24media.com/defense-tech/russia-reportedly-develops-pelargonia-geran-5-drone-variant-with-heavier-warhead-25224",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Europa",
 "ts": 1796797806
-},
-{
-"t": "DJI Neo 3: dette vet vi før lansering",
-"u": "https://droneavisa.no/dji-neo-3/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1796797800
 }
 ],
 "nodate": [
