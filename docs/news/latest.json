@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T00:01:54Z",
+"updated": "2026-12-15T01:02:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -184,6 +184,13 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797290280
+},
+{
+"t": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
+"u": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797290266
 },
 {
 "t": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796747460
-},
-{
-"t": "USA Preparing for Flight Tests of the X-BAT Unmanned Vertical Takeoff and Landing Fighter Jet",
-"u": "https://militarnyi.com/en/news/usa-flight-tests-x-bat-unmanned-fighter-jet/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796747059
 }
 ],
 "nodate": [
