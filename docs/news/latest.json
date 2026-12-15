@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T19:01:16Z",
+"updated": "2026-12-15T19:14:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian UGV Lynx+ Successfully Passes Trials in Finland’s Arctic Conditions",
+"u": "https://militarnyi.com/en/news/ukrainian-ugv-lynx-passes-trials-finland-arctic-conditions/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1797361561
+},
 {
 "t": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
 "u": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
@@ -1920,13 +1927,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796827234
-},
-{
-"t": "Ukraine plans to overtake Russia in the production of FPV drones and increase the number of long-range UAVs several times in 2027 — Khmara",
-"u": "https://dev.ua/en/news/narostyty-vyrobnytstvo-droniv-1796824656",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796825520
 }
 ],
 "nodate": [
