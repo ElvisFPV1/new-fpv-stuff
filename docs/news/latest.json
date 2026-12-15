@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T15:44:52Z",
+"updated": "2026-12-15T16:02:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Commerce Opens Drone Tariff Relief Program to Encourage U.S. Manufacturing",
+"u": "https://dronelife.com/2026/12/15/drone-tariff-relief-us-manufacturing/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797350053
+},
+{
+"t": "Hegseth announces 8 Drone Dominance pathways and product lines",
+"u": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1797349470
+},
 {
 "t": "Pentagon Objections Could Push Final BVLOS Drone Rule Into 2027",
 "u": "https://dronelife.com/2026/12/15/pentagon-objections-could-push-final-bvlos-drone-rule-into-2027/",
@@ -1913,20 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796820384
-},
-{
-"t": "Elbit Sells Protest-Hit UK Drone Engine Plant; Buyer Vows Israel Exit",
-"u": "https://dronexl.co/2026/12/09/elbit-sells-uav-engines-shenstone-breal-group/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1796820180
-},
-{
-"t": "Zhuhai Air Show reflects China’s increasing capabilities in mobile, anti-swarm C-UAS",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/zhuhai-air-show-reflects-chinas-increasing-capabilities-in-mobile-anti-swarm-c-uas/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796819761
 }
 ],
 "nodate": [
