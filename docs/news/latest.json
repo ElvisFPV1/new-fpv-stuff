@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T17:01:42Z",
+"updated": "2026-12-15T17:14:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Echodyne brings radar data to Airwise’s Nexus airspace awareness and C-UAS system",
+"u": "https://www.unmannedairspace.info/uncategorized/echodyne-brings-radar-data-to-airwises-nexus-airspace-awareness-and-c-uas-system/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797354808
+},
 {
 "t": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
 "u": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1796822435
-},
-{
-"t": "Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary",
-"u": "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary/",
-"s": "Breaking Defense",
-"c": "Resten av verden",
-"ts": 1796822400
 }
 ],
 "nodate": [
