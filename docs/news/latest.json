@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T13:31:35Z",
+"updated": "2026-12-15T14:16:54Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Engineering Around the Smallest Details: Mechanical Design Challenges in UAV Development",
+"u": "https://www.commercialuavnews.com/mechanical-design-challenges-in-uav-development",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1797343947
+},
 {
 "t": "Babka Reconnaissance Drone Gets GPS-Denied Navigation System and Extended Range of Up to 60 km",
 "u": "https://militarnyi.com/en/news/babka-gps-denied-navigation-bigger-range/",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1796805720
-},
-{
-"t": "Fra testarena til innkjøp – slik vurderer Forsvaret droner for dual-use",
-"u": "https://www.dronemag.no/fra-testarena-til-innkjop-slik-vurderer-forsvaret-droner-for-dual-use/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1796803222
 }
 ],
 "nodate": [
