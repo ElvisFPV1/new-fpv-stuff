@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T11:59:29Z",
+"updated": "2026-12-15T12:11:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "German-Ukrainian Defense Venture Rolls Out 10,000 Drones in Ten Months—and Is Already Scaling Up",
+"u": "https://united24media.com/defense-tech/german-ukrainian-defense-venture-rolls-out-10000-drones-in-ten-months-and-is-already-scaling-up-25236",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797336517
+},
 {
 "t": "Italy announces transition to SORA 2.5",
 "u": "https://www.unmannedairspace.info/uncategorized/italy-announces-transition-to-sora-2-5/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796800654
-},
-{
-"t": "K-State Salina’s partnership with the Kansas Highway Patrol protects crowds at Kansas State Fair",
-"u": "https://www.suasnews.com/2026/12/k-state-salinas-partnership-with-the-kansas-highway-patrol-protects-crowds-at-kansas-state-fair/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796799715
 }
 ],
 "nodate": [
