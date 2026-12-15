@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T01:02:43Z",
+"updated": "2026-12-15T05:52:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "ANRA Technologies Works With NASA to Advance the Future of Electric Air Taxi Operations",
+"u": "https://www.suasnews.com/2026/12/anra-technologies-works-with-nasa-to-advance-the-future-of-electric-air-taxi-operations/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797313123
+},
+{
+"t": "DroneShield Delivers Counter-UAS Capability to U.S. Air Forces Central",
+"u": "https://www.suasnews.com/2026/12/droneshield-delivers-counter-uas-capability-to-u-s-air-forces-central/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797311933
+},
 {
 "t": "Skydio R10 at $6,000 vs. a $958 Lit Avata 2: What the Extra Money Buys",
 "u": "https://dronexl.co/2026/12/14/skydio-r10-webinar-dji-avata-2-light-kit-indoor-dfr/",
@@ -305,7 +319,7 @@
 "ts": 1797260040
 },
 {
-"t": "JIATF 401 awards D-Fend $200 million C-UAS contract",
+"t": "JIATF-401 awards D-Fend $200 million C-UAS contract",
 "u": "https://cuashub.com/en/content/jiatf-401-awards-d-fend-200-million-c-uas-contract/",
 "s": "CUAS Hub",
 "c": "Europa",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796761200
-},
-{
-"t": "New Federal Drone Rule Puts Foreign Batteries in the Crosshairs",
-"u": "https://dronelife.com/2026/12/08/federal-drone-battery-restrictions/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796760930
-},
-{
-"t": "Federal Drone Parts List Names Motors It Says Carry No Cyber Risk",
-"u": "https://dronexl.co/2026/12/08/fasc-asda-associated-elements-drone-parts-motors-batteries/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796747460
 }
 ],
 "nodate": [
