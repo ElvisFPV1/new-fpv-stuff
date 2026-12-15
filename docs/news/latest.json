@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T15:00:45Z",
+"updated": "2026-12-15T15:33:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Assembly Dronenthusiast posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/overseas-partners-tour-agricultural-drone-manufacturer-eft",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797348295
+},
 {
 "t": "Ukraine’s Battle-Tested Lynx+ Ground Robot Takes on the Arctic—and Passes Finland’s Military Trials",
 "u": "https://united24media.com/defense-tech/ukraines-battle-tested-lynx-ground-robot-takes-on-the-arctic-and-passes-finlands-military-trials-25244",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Norden",
 "ts": 1796819727
-},
-{
-"t": "Pixels on Target, Not resolution: Sizing a Thermal Payload for small UAVs",
-"u": "https://www.suasnews.com/2026/12/pixels-on-target-not-resolution-sizing-a-thermal-payload-for-small-uavs/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796819483
 }
 ],
 "nodate": [
