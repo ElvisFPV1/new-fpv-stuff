@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:34:38Z",
+"updated": "2026-12-16T13:52:54Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Expands Its Counter-Drone Arsenal With New 360-Degree Vehicle Protection System, Udav KA-7",
+"u": "https://united24media.com/defense-tech/ukraine-expands-its-counter-drone-arsenal-with-new-360-degree-vehicle-protection-system-udav-ka-7-25286",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797428319
+},
 {
 "t": "GANS selects Archer’s ZEE AI for air traffic management pilot in Abu Dhabi",
 "u": "https://www.unmannedairspace.info/uncategorized/gans-selects-archers-zee-ai-for-air-traffic-management-pilot-in-abu-dhabi/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796890167
-},
-{
-"t": "Insitu lands $80 million deal to upgrade ScanEagle drones for Middle East defense customer",
-"u": "https://dronedj.com/2026/12/09/archer-insitu-scaneagle-defense-drone/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796888844
 }
 ],
 "nodate": [
