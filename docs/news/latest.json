@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T22:54:18Z",
+"updated": "2026-12-16T00:33:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "WINFLY Says Its STR 17 Can Park Interceptors at 3 km on Starlink",
+"u": "https://dronexl.co/2026/12/15/winfly-str-17-interceptor-carrier-starlink/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797375840
+},
 {
 "t": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
 "u": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796835747
-},
-{
-"t": "GOLDBECK SOLAR Secures UK Approval for Drone-in-a-Box Solar Inspections",
-"u": "https://dronelife.com/2026/12/09/goldbeck-solar-secures-uk-approval-for-drone-in-a-box-solar-inspections/",
-"s": "DroneLife",
-"c": "Europa",
-"ts": 1796835472
 }
 ],
 "nodate": [
