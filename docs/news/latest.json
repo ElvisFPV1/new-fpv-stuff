@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T19:01:29Z",
+"updated": "2026-12-16T19:43:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -93,8 +93,8 @@
 },
 {
 "name": "Oscar Liang",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Dronethusiast",
@@ -184,6 +184,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797447653
+},
+{
+"t": "BRINC Announces RoboSwap Nest for Responder Drone, Removing the Need to Charge your DFR Drone",
+"u": "https://www.suasnews.com/2026/12/brinc-announces-roboswap-nest-for-responder-drone-removing-the-need-to-charge-your-dfr-drone/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797446035
 },
 {
 "t": "WINFLY introduces STR 17 heavy quadcopter with 3 km working altitude and Starlink control",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796909880
-},
-{
-"t": "Auterion Raises $150M As 100,000 Drones Ship With Its Software",
-"u": "https://dronexl.co/2026/12/10/auterion-150m-series-c-1-75b-valuation-100000-drones/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796909040
 }
 ],
 "nodate": [
