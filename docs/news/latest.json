@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:51:10Z",
+"updated": "2026-12-16T17:03:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Hidden Level secures contract for drone monitoring at Alabama manufacturing campus",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/hidden-level-secures-contract-for-drone-monitoring-at-alabama-manufacturing-campus/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797440490
+},
 {
 "t": "Global Ordnance Holdings Acquires AG3 Labs",
 "u": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796905858
-},
-{
-"t": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
-"u": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
-"s": "Defense News",
-"c": "Europa",
-"ts": 1796905653
 }
 ],
 "nodate": [
