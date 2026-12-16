@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T17:03:45Z",
+"updated": "2026-12-16T17:08:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797440490
+},
+{
+"t": "Pentagon announces $4.9 billion for C-UAS under expanded Drone Dominance initiative",
+"u": "https://cuashub.com/en/content/pentagon-announces-4-9-billion-for-c-uas-under-expanded-drone-dominance-initiative/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1797440383
 },
 {
 "t": "Global Ordnance Holdings Acquires AG3 Labs",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796906640
-},
-{
-"t": "When a Routine Drone Flight Becomes an Airspace Violation",
-"u": "https://www.suasnews.com/2026/12/when-a-routine-drone-flight-becomes-anairspace-violation/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796905858
 }
 ],
 "nodate": [
