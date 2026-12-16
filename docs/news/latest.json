@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T06:49:16Z",
+"updated": "2026-12-16T07:05:01Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "US Air Force Collaborative Combat Aircraft Test Multi-Domain Airpower",
+"u": "https://www.uasvision.com/2026/12/16/us-air-force-collaborative-combat-aircraft-test-multi-domain-airpower-yfq-44/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797404105
+},
+{
+"t": "Helsing Wins First U.S. Order for American-Built HX-2 Drones for Special Operators",
+"u": "https://www.uasvision.com/2026/12/16/helsing-wins-first-u-s-order-for-american-built-hx-2-drones-for-special-operators/",
+"s": "UAS Vision",
+"c": "Europa",
+"ts": 1797403612
+},
 {
 "t": "Korean Air Advances UAV Programmes and Autonomy",
 "u": "https://www.uasvision.com/2026/12/16/korean-air-advances-uav-programmes-and-autonomy/",
@@ -1913,20 +1927,6 @@
 "s": "sUAS News",
 "c": "Europa",
 "ts": 1796842586
-},
-{
-"t": "Mercury Receives Large Orders to Produce Next-Generation GPS Guidance Modules for U.S. Army Precision Munitions",
-"u": "https://www.suasnews.com/2026/12/mercury-receives-large-orders-to-produce-next-generation-gps-guidance-modules-for-u-s-army-precision-munitions/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796842143
-},
-{
-"t": "uAvionix Launches pingModule, Its Smallest and Lightest ADS-B Receiver Ever, Built for High-Volume Drone OEMs",
-"u": "https://www.suasnews.com/2026/12/uavionix-launches-pingmodule-its-smallest-and-lightest-ads-b-receiver-ever-built-for-high-volume-drone-oems/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796841914
 }
 ],
 "nodate": [
