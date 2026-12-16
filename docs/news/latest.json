@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T07:05:01Z",
+"updated": "2026-12-16T08:14:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Thousands of HX-2 Strike Drones Deployed to German Brigade in Lithuania",
+"u": "https://militarnyi.com/en/news/hx-2-drones-in-german-brigade-in-lithuania/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1797408659
+},
 {
 "t": "US Air Force Collaborative Combat Aircraft Test Multi-Domain Airpower",
 "u": "https://www.uasvision.com/2026/12/16/us-air-force-collaborative-combat-aircraft-test-multi-domain-airpower-yfq-44/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796842759
-},
-{
-"t": "GOLDBECK SOLAR secures UK approval for autonomous maintenance drones",
-"u": "https://www.suasnews.com/2026/12/goldbeck-solar-secures-uk-approval-for-autonomous-maintenance-drones/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796842586
 }
 ],
 "nodate": [
