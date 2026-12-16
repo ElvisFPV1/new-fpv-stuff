@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T15:34:38Z",
+"updated": "2026-12-16T16:03:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Finland to Deploy a Drone-Hunting Network Along Its Border with Russia",
+"u": "https://militarnyi.com/en/news/finland-counter-drone-system-against-russia/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1797436682
+},
 {
 "t": "Flying Over Water: The Overlooked Risk in Commercial Drone Operations",
 "u": "https://dronelife.com/2026/12/16/drone-water-recovery-commercial-operations/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796904470
-},
-{
-"t": "SESAR project explores dynamic altitude layers to increase drone airspace capacity",
-"u": "https://www.unmannedairspace.info/uncategorized/sesar-project-explores-dynamic-altitude-layers-to-increase-drone-airspace-capacity/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796904272
 }
 ],
 "nodate": [
