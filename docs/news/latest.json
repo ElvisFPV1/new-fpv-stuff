@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T19:43:14Z",
+"updated": "2026-12-16T20:13:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 35
+"n": 36
 },
 {
 "name": "Breaking Defense",
@@ -93,8 +93,8 @@
 },
 {
 "name": "Oscar Liang",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Dronethusiast",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+"u": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+"s": "Defense News",
+"c": "Resten av verden",
+"ts": 1797451817
+},
 {
 "t": "Domestic Drones Instead of Imports: Greece Opens Its First Unmanned Systems Factory",
 "u": "https://militarnyi.com/en/news/domestic-drones-instead-of-imports-greece-opens-its-first-unmanned-systems-factory/",
@@ -1920,13 +1927,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1796910763
-},
-{
-"t": "Project COURAGEOUS² invites C-UAS suppliers to Seville port-protection trials",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/project-courageous%c2%b2-invites-c-uas-suppliers-to-seville-port-protection-trials/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796909880
 }
 ],
 "nodate": [
