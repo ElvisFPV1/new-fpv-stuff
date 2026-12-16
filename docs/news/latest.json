@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T10:15:13Z",
+"updated": "2026-12-16T10:34:49Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "LightPath receives USD 19.9 million follow-on order for C-UAS optical assemblies",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/lightpath-receives-usd-19-9-million-follow-on-order-for-c-uas-optical-assemblies/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797416639
+},
 {
 "t": "Ukraine’s Drone Industry Expands Further Into Europe as Skyfall Sets Its Sights on Denmark",
 "u": "https://united24media.com/defense-tech/ukraines-drone-industry-expands-further-into-europe-as-skyfall-sets-its-sights-on-denmark-25270",
@@ -1920,13 +1927,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1796864462
-},
-{
-"t": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
-"u": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796849935
 }
 ],
 "nodate": [
