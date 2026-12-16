@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T12:24:35Z",
+"updated": "2026-12-16T13:34:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "GANS selects Archer’s ZEE AI for air traffic management pilot in Abu Dhabi",
+"u": "https://www.unmannedairspace.info/uncategorized/gans-selects-archers-zee-ai-for-air-traffic-management-pilot-in-abu-dhabi/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797427915
+},
 {
 "t": "SRC demonstrates vehicle-ready Protean electronic warfare system for counter-UAS missions",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/src-demonstrates-vehicle-ready-protean-electronic-warfare-system-for-counter-uas-missions/",
@@ -1920,13 +1927,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1796888844
-},
-{
-"t": "X-BAT Vertical Takeoff Fighter Drone Nears First Flight",
-"u": "https://www.uasvision.com/2026/12/10/x-bat-vertical-takeoff-fighter-drone-nears-first-flight/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796885148
 }
 ],
 "nodate": [
