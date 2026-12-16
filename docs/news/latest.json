@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T11:52:56Z",
+"updated": "2026-12-16T12:24:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "SRC demonstrates vehicle-ready Protean electronic warfare system for counter-UAS missions",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/src-demonstrates-vehicle-ready-protean-electronic-warfare-system-for-counter-uas-missions/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797423771
+},
 {
 "t": "Vertical Aerospace completes critical design review for Valo eVTOL",
 "u": "https://www.unmannedairspace.info/uncategorized/vertical-aerospace-completes-critical-design-review-for-valo-evtol/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796885148
-},
-{
-"t": "China’s Shahed-Style Drones Ready for Mass Production",
-"u": "https://www.uasvision.com/2026/12/10/chinas-shahed-style-drones-ready-for-mass-production/",
-"s": "UAS Vision",
-"c": "Krigen i Ukraina",
-"ts": 1796884824
 }
 ],
 "nodate": [
