@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T09:45:40Z",
+"updated": "2026-12-16T10:15:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine’s Drone Industry Expands Further Into Europe as Skyfall Sets Its Sights on Denmark",
+"u": "https://united24media.com/defense-tech/ukraines-drone-industry-expands-further-into-europe-as-skyfall-sets-its-sights-on-denmark-25270",
+"s": "United24 Media",
+"c": "Norden",
+"ts": 1797415845
+},
 {
 "t": "Tesco and Wing set to trial retail deliveries in Chorley",
 "u": "https://www.unmannedairspace.info/uncategorized/tesco-and-wing-set-to-trial-retail-deliveries-in-chorley/",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796849935
-},
-{
-"t": "US Air Force needs multiple large combat drone designs for different missions, general says",
-"u": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
-"s": "Defense News",
-"c": "Resten av verden",
-"ts": 1796848016
 }
 ],
 "nodate": [
