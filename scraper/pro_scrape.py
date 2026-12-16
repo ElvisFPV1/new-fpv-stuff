@@ -543,6 +543,8 @@ def apply_overrides(mode, items, sources, old_items=()):
     old = {it["u"]: it for it in old_items}
     ex = [_nu(x) for x in ov.get("exclude", [])]
     items = [it for it in items if not any(_nu(it["u"]).startswith(e) for e in ex)]
+    drop = {_nu(x) for x in ov.get("drop", [])}  # exact pages only (prefix-safe)
+    items = [it for it in items if _nu(it["u"]) not in drop]
     fixes = {_nu(k): v for k, v in ov.get("fix", {}).items()}
     cn = {s["k"]: s.get("cn") for s in sources}
     today = datetime.datetime.now(OSLO).date().isoformat()
@@ -564,9 +566,12 @@ def apply_overrides(mode, items, sources, old_items=()):
         f = fixes.get(_nu(it["u"]))
         if not f:
             continue
-        for k in ("n", "img", "x", "sz"):
+        for k in ("n", "img", "x", "sz", "pr", "c", "nok"):
             if f.get(k):
                 it[k] = f[k]
+        if f.get("img"):  # a hand-picked picture is not an image-search guess
+            it.pop("ims", None)
+            it.pop("imq", None)
         if f.get("sub") or f.get("cs"):
             types(it, f.get("sub") or f.get("cs"))
         if f.get("img_q"):

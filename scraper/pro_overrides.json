@@ -1,5 +1,5 @@
 {
-  "_help": "Hand corrections for the C-UAS and Camera drones tabs. exclude: url prefixes to drop. fix: url -> fields to change (n, sub, cs, img, img_q = image search words). add: products to add (maker = key in pro_sources.py).",
+  "_help": "Hand corrections for the C-UAS and Camera drones tabs. exclude: url prefixes to drop. drop: exact urls to drop. fix: url -> fields to change (n, sub, cs, img, x, pr, c, nok, img_q = image search words). add: products to add (maker = key in pro_sources.py).",
   "exclude": [
     "https://www.sqhead.com/offshore-oil-gas",
     "https://www.sqhead.com/events-and-exhibitions",
@@ -8,12 +8,251 @@
     "https://origin-robotics.com/beak",
     "https://blighter.com/about-blighter-surveillance-systems",
     "https://www.hiddenlevel.com/solutions/critical-infrastructure",
-    "https://www.hiddenlevel.com/golden-dome"
+    "https://www.hiddenlevel.com/golden-dome",
+    "https://www.whitefoxdefense.com/lr-fox",
+    "https://www.mc2-technologies.com/home-2",
+    "https://metisaerospace.com/the-team",
+    "https://department13.com/#mesmer",
+    "https://d-fendsolutions.com/enforceair1-cuas-deployments",
+    "https://www.bigbangboom.com/products/vajra-shot"
   ],
   "fix": {
     "https://www.kongsberg.com/what-we-do/ocean-space/surveillance-monitoring/dr/dr100-c-uas/": {
       "n": "DR 100 for C-UAS",
       "img_q": "Kongsberg DR 100 drone detection radar"
+    },
+    "https://edgegroup.ae/solutions/skyshield-n": {
+      "n": "SKYSHIELD-N",
+      "img": "https://products-webfiles.edgegroup.ae/s3fs-public/styles/pdp/public/2026-09/SKYSHIELD-N_0.webp?itok=q3gUwboB"
+    },
+    "https://www.vorpal-corp.com/products/vigilair/": {
+      "img": "https://elvisfpv1.github.io/new-fpv-stuff/img/vorpal-vigilair.jpg"
+    },
+    "https://mydefence.com/en-us/wearable-solutions/wingman-drone-detector/": {
+      "img": "https://mydefence.com/wp-content/uploads/2024/11/WM103_black_w-battery_nologo-6.png"
+    },
+    "https://d-fendsolutions.com/enforceair2-next-gen-c-uas/": {
+      "img": "https://d-fendsolutions.com/wp-content/uploads/Backpack-3.2.png"
+    },
+    "https://www.hiddenlevel.com/products/hardware#breaker": {
+      "img": "https://cdn.prod.website-files.com/66fb792788c588b422dd6257/672026763596f0c8caeb65e0_Surge%20(2).svg"
+    },
+    "https://rantelon.ee/products/dts-cade/": {
+      "n": "DTS-CaDe Wearable Tactical Detector",
+      "img": "https://rantelon.ee/_astro/DTS-CaDe.BI49bMbP_Z2aLoLl.webp"
+    },
+    "https://rantelon.ee/products/pj-4058/": {
+      "n": "PJ-4058 Multi-Band Jamming Gun",
+      "img": "https://rantelon.ee/_astro/PJ-4058.D8jhpN8t_ZCC2W6.webp"
+    },
+    "https://rantelon.ee/products/pj-2458g-3/": {
+      "n": "PJ-2458G-3 Tactical Multi-Band Jamming Gun",
+      "img": "https://rantelon.ee/_astro/PJ-2458G-3-transparent.B0nSeUsK_1VCHON.webp"
+    },
+    "https://rantelon.ee/products/sico-7585/": {
+      "n": "SiCo-7585 Agile Frequency Converter",
+      "img": "https://rantelon.ee/_astro/SiCo-7585-w.BISLxDi3_ZJgorB.webp"
+    },
+    "https://rantelon.ee/products/dts-9058/": {
+      "n": "DTS-9058 Drone Direction Finder",
+      "img": "https://rantelon.ee/_astro/DTS-9058.URzeb1a2_x9H.webp"
+    },
+    "https://rantelon.ee/products/dts-rid/": {
+      "n": "DTS-RID Remote ID Receiver",
+      "img": "https://rantelon.ee/_astro/DTS-RID.CTRFN6uv_oRKGy.webp"
+    },
+    "https://www.srcinc.com/answers/silent-archer": {
+      "img": "https://www.srcinc.com/images/photos/silent-archer/silent-archer-conop.jpg"
+    },
+    "https://www.srcinc.com/products/counter-uas/counter-uas-technology.html": {
+      "img": "https://www.srcinc.com/images/thumbnails-lids-fos.jpg"
+    },
+    "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas": {
+      "img": "https://unival-group.com/uploads/media/680x/00/7440-all.jpg?v=1-0",
+      "sub": [
+        "radar",
+        "visual",
+        "jammer",
+        "c2"
+      ]
+    },
+    "https://www.whitefoxdefense.com/dronefox": {
+      "img": "https://cdn.prod.website-files.com/5fd77344f912e4afb9489627/65e6194250cb225b758004f1_Group%2010.png"
+    },
+    "https://sentrycs.com/our-technology/sentrycs-vehicle-mounted-kit/": {
+      "img": "https://sentrycs.com/wp-content/webp-express/webp-images/uploads/2024/07/Vehicle-mounted-kit-2024-681x1024.png.webp"
+    },
+    "https://www.metisaerospace.com/#skyperion": {
+      "img": "https://cdn.prod.website-files.com/6894797e8f5bfe4f60e90a52/6899eca54c8e7bae3e4c19cd_Counter%20Drone%20Detection%20Card.webp"
+    },
+    "https://www.dronetag.com/products/scout": {
+      "img": "https://cdn.prod.website-files.com/686fb753b775e79feb3fc227/694018ee349855bb6f26a509_Dronetag_Scout-Front%20(1).webp"
+    },
+    "https://www.dronetag.com/products/rider": {
+      "img": "https://cdn.prod.website-files.com/686fb753b775e79feb3fc227/693a3120018cef9d0a3f7dc9_RIDER_front_2_crop_02.avif"
+    },
+    "https://www.pierceaerospace.net/yr1": {
+      "img": "https://images.squarespace-cdn.com/content/v1/69ebebc1de9e63397d439f4d/db27f1c0-6cd7-45aa-81f1-eebc170b1cd9/DSC_1070.jpg?format=750w"
+    },
+    "https://www.pierceaerospace.net/r2s": {
+      "img": "https://images.squarespace-cdn.com/content/v1/69ebebc1de9e63397d439f4d/392f8e0a-5f21-47a6-8b76-279a69d56c98/IMG_8701%25282%2529.jpg?format=750w"
+    },
+    "https://www.pierceaerospace.net/r2t": {
+      "img": "https://images.squarespace-cdn.com/content/v1/69ebebc1de9e63397d439f4d/3de8ab13-71eb-45b7-a799-b0df8d20270f/2W5A5905-+Pierce+Aerospace%281%29.jpg?format=750w"
+    },
+    "https://dronedefence.co.uk/solutions/defeat/skyfence/": {
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://dronedefence.co.uk/solutions/defeat/paladyne-e2000hh/": {
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://dronedefence.co.uk/solutions/defeat/aerostrike/": {
+      "sub": [
+        "interceptor"
+      ]
+    },
+    "https://dronedefence.co.uk/solutions/enable/aeropass/": {
+      "sub": [
+        "remoteid"
+      ]
+    },
+    "https://www.mc2-technologies.com/en/raygos/": {
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/05/RAY-Detecteur-des-drones-essentiels.webp",
+      "sub": [
+        "rf",
+        "remoteid"
+      ]
+    },
+    "https://www.mc2-technologies.com/en/nerod-rf/": {
+      "img": "https://www.mc2-technologies.com/app/uploads/2024/09/nerod-rf-rifle-jammer-drone-lad.webp",
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://www.mc2-technologies.com/en/neptune/": {
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/04/NEPTUNE-V1-3-4-e1777303361236.webp",
+      "sub": [
+        "jammer"
+      ],
+      "x": "NEPTUNE is a GNSS jammer that denies satellite navigation to hostile drones."
+    },
+    "https://www.mc2-technologies.com/mercat/": {
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/04/24MERCAT_paysage.webp",
+      "sub": [
+        "rf"
+      ]
+    },
+    "https://www.mc2-technologies.com/en/matia/": {
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/04/MATIA-sur-pied-72p.webp",
+      "sub": [
+        "radar"
+      ]
+    },
+    "https://www.mc2-technologies.com/en/flyjam/": {
+      "img": "https://www.mc2-technologies.com/app/uploads/2024/06/flyjam-_-solution-compacte-1024x694.png",
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://www.mc2-technologies.com/nerod-hg/": {
+      "img": "https://www.mc2-technologies.com/app/uploads/2024/06/nerod-hg_compact-solution-brouillage-lutte-anti-drone-scaled.png",
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://www.mc2-technologies.com/majes-dfb6/": {
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/04/MJS-Salon-du-Bourget.webp",
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-scan-x": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c5217df2e1f96dbc26a838_scan-X.png",
+      "sub": [
+        "rf"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-scan-s": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c5222a27478970adc55710_scan-s.png",
+      "sub": [
+        "rf"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-sense": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c5214a9551b710ff0a72f5_vajra%20sence.png",
+      "sub": [
+        "rf"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-shield-x": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c5224e0802cd48172faa4b_shield-x.png",
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-shield-s": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c521e87343d1453895f323_shield%20-S.png",
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-sind": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/6aaccc79deefc345d48303e2_vajra%20sind%20(1).png",
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-spot-aesa-drone-detection-radar": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/6a44bbd5d98441425f83dac3_Frame%20470.png",
+      "sub": [
+        "radar"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-sight": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c520b5622beb0fcc969df3_sight.png",
+      "sub": [
+        "visual"
+      ]
+    },
+    "https://www.bigbangboom.com/products/vajra-slayer": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c5201f7b432fda7adfadfc_vajra%20slayer.png",
+      "sub": [
+        "interceptor"
+      ]
+    },
+    "https://bigbangboom.com/#vajra-sentinel": {
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c5220453733c7f23bfa4ae_c2%20sysytem.png",
+      "sub": [
+        "radar",
+        "rf",
+        "visual",
+        "jammer",
+        "c2"
+      ]
+    },
+    "https://www.apolloshield.com/products/rf-gun/": {
+      "sub": [
+        "jammer"
+      ]
+    },
+    "https://www.apolloshield.com/products/rf-sense-and-block/": {
+      "sub": [
+        "rf",
+        "jammer"
+      ]
+    },
+    "https://sensofusion.com/airfence/": {
+      "img": "https://sensofusion.com/assets/img/airfence-unit-wide.jpg"
+    },
+    "https://sensofusion.com/airfence-mini/": {
+      "img": "https://sensofusion.com/assets/img/airfence_mini_side_tp_bg.png"
+    },
+    "https://sensofusion.com/airfence-rx-tx/": {
+      "img": "https://sensofusion.com/assets/img/airfence-military-diagonal.png"
     }
   },
   "add": [
@@ -62,6 +301,359 @@
       ],
       "img": "https://cdn.prod.website-files.com/66fb792788c588b422dd6257/68add6ecd5c33be0c6ce7f68_BYOTX.avif",
       "x": "SDR transmitter for multi-static radar, UAS detection beyond 10 km."
+    },
+    {
+      "mode": "cuas",
+      "maker": "department13",
+      "n": "SCOUT",
+      "u": "https://department13.com/products/#scout",
+      "sub": [
+        "rf"
+      ],
+      "img": "https://department13.com/wp-content/uploads/2025/10/scout-product.jpg",
+      "x": "Passive RF sensor that detects and tracks drones and their controllers; results shown in the Atlas interface."
+    },
+    {
+      "mode": "cuas",
+      "maker": "department13",
+      "n": "ATLAS",
+      "u": "https://department13.com/products/#atlas",
+      "sub": [
+        "c2"
+      ],
+      "img": "https://department13.com/wp-content/uploads/2025/10/atlas-product.jpg",
+      "x": "Cloud-based drone management platform: live view of all drone activity, known vs unknown drones."
+    },
+    {
+      "mode": "cuas",
+      "maker": "department13",
+      "n": "DART",
+      "u": "https://department13.com/products/#dart",
+      "sub": [
+        "rf",
+        "cyber"
+      ],
+      "img": "https://department13.com/wp-content/uploads/2025/10/dart-product.jpg",
+      "x": "Vehicle-mounted RF counter-UAS: detects, tracks and takes over drones by protocol manipulation, without jamming."
+    },
+    {
+      "mode": "cuas",
+      "maker": "dfend",
+      "n": "EnforceAir2 Deployment Bundles",
+      "u": "https://d-fendsolutions.com/deployment-bundles/",
+      "sub": [
+        "cyber",
+        "rf"
+      ],
+      "img": "https://d-fendsolutions.com/wp-content/uploads/TWO-Cars-Dark-blue-circle_2025_No-text_V01a.png",
+      "x": "Vehicle, backpack and stationary kits for the EnforceAir2 RF-cyber takeover system."
+    },
+    {
+      "mode": "cuas",
+      "maker": "rantelon",
+      "n": "KJ-CaseL Mobile Suitcase Jammer",
+      "u": "https://rantelon.ee/products/kj-casel/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://rantelon.ee/_astro/KJ-CaseL.Bqwm4BkB_Z2jbpYA.webp",
+      "x": "Portable suitcase jammer that suppresses selected mobile, Wi-Fi and Bluetooth bands."
+    },
+    {
+      "mode": "cuas",
+      "maker": "rantelon",
+      "n": "SJ-MastL Fixed Mast-Mounted Jammer",
+      "u": "https://rantelon.ee/products/sj-mastl/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://rantelon.ee/_astro/SJ-MastL.B9KuLhNM_2rYr5R.webp",
+      "x": "High-power mast-mounted jammer for permanent infrastructure protection."
+    },
+    {
+      "mode": "cuas",
+      "maker": "rantelon",
+      "n": "SJ-SizeM Static Area Protection Jammer",
+      "u": "https://rantelon.ee/products/sj-sizem/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://rantelon.ee/_astro/SJ-SizeM.CLVIpJIp_JWOhK.webp",
+      "x": "Omnidirectional jammer for stationary and mobile area protection."
+    },
+    {
+      "mode": "cuas",
+      "maker": "rantelon",
+      "n": "GGJ-100-2 Portable GNSS Jammer",
+      "u": "https://rantelon.ee/products/ggj-100-2/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://rantelon.ee/_astro/GGJ-100-2.D1WcJA7w_p3h8T.webp",
+      "x": "Portable high-intensity GNSS (navigation) jammer."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall R1.8",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-detection#DroneWall_R1.8",
+      "sub": [
+        "radar"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/08/7438-RX32.jpg?v=1-0",
+      "x": "3D AESA FMCW drone detection radar, micro drones up to 1.8 km, fixed-wing up to 3.0 km, up to 200 tracks, IP66."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall R3",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-detection#DroneWall_R3",
+      "sub": [
+        "radar"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/09/7439-RX64.jpg?v=1-0",
+      "x": "3D AESA FMCW drone detection radar, micro drones up to 3.0 km, fixed-wing up to 4.0 km, up to 200 tracks, IP66."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall R4.5",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-detection#DroneWall_R4.5",
+      "sub": [
+        "radar"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/07/7437-RX128.jpg?v=1-0",
+      "x": "3D AESA FMCW drone detection radar, micro drones up to 4.5 km, fixed-wing up to 6.0 km, up to 200 tracks, IP66."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall R7",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-detection#DroneWall_R7",
+      "sub": [
+        "radar"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/06/7436-RX192.jpg?v=1-0",
+      "x": "3D AESA FMCW drone detection radar, micro drones up to 7.0 km, up to 200 tracks, IP66."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall V30 Day/Night Camera",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-classification#DroneWall_V30",
+      "sub": [
+        "visual"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/07/7417-Web-Kamera%20in%20Salbeigrau%20mit%20DW-Logo%202.jpg?v=2-0",
+      "x": "Day/night zoom camera for visual drone classification in the DroneWall system."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall T180 Thermal Camera",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-classification#DroneWall_T180",
+      "sub": [
+        "visual"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/05/7415-Web-Optisches%20Gera%CC%88t%20mit%20reflexionsfreier%20Frontlinse%203.jpg?v=3-0",
+      "x": "Thermal camera for drone classification at night and in poor visibility."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall PT60 Pan-Tilt Unit",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-classification#DroneWall_PT60",
+      "sub": [
+        "visual"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/09/7419-Web-Salbeigrau%20Pra%CC%88zisionsmodul%20auf%20wei%C3%9Fem%20Hintergrund%202.jpg?v=2-0",
+      "x": "Precision pan-tilt unit that slews the DroneWall cameras onto radar tracks."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall VP1",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-classification#DroneWall_VP1",
+      "sub": [
+        "visual"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/01/7421-Web-Salbeigraues%20Elektronikgeha%CC%88use%20mit%20vier%20Anschlu%CC%88ssen%202.jpg?v=2-0",
+      "x": "Video processing unit for AI video analytics of the DroneWall camera feeds."
+    },
+    {
+      "mode": "cuas",
+      "maker": "unival",
+      "n": "DroneWall Control & Vision",
+      "u": "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-classification#DroneWall_Control&Vision",
+      "sub": [
+        "c2"
+      ],
+      "img": "https://unival-group.com/uploads/media/680x/01/7411-Isolierter%20GIS-Monitor%20mit%20Satellitenkarte.jpg?v=1-0",
+      "x": "Command and control software combining radar, camera and countermeasure data on a map."
+    },
+    {
+      "mode": "cuas",
+      "maker": "mc2",
+      "n": "ILIAD",
+      "u": "https://www.mc2-technologies.com/en/iliad/",
+      "sub": [
+        "c2"
+      ],
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/06/ILD-LInterface-de-Lutte-Intelligence-Anti-Drone.webp",
+      "x": "Anti-drone combat interface (C2) that ties MC2 sensors and jammers together, paired with BLAST."
+    },
+    {
+      "mode": "cuas",
+      "maker": "mc2",
+      "n": "NEROD NG",
+      "u": "https://www.mc2-technologies.com/en/nerod-ng/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/04/NNG-Fusil-brouilleur-programmable.webp",
+      "x": "Next-generation programmable jamming rifle."
+    },
+    {
+      "mode": "cuas",
+      "maker": "mc2",
+      "n": "BLAST",
+      "u": "https://www.mc2-technologies.com/en/blast/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/05/BLAST-brouilleur-mobile-intelligent-multi-missions.webp",
+      "x": "Smart multi-mission mobile jammer with active, reactive and hybrid jamming; works with ILIAD."
+    },
+    {
+      "mode": "cuas",
+      "maker": "mc2",
+      "n": "BLAST MP",
+      "u": "https://www.mc2-technologies.com/en/blast-mp/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/04/V2-scaled-e1776774123491.jpg",
+      "x": "Medium-power digital jammer, pairs with NEROD."
+    },
+    {
+      "mode": "cuas",
+      "maker": "mc2",
+      "n": "ERIS RX",
+      "u": "https://www.mc2-technologies.com/en/eris-rx/",
+      "sub": [
+        "rf"
+      ],
+      "img": "https://www.mc2-technologies.com/app/uploads/2026/04/ERX-Detection-signaux-radios.webp",
+      "x": "Low-cost radio signal detector for drone links."
+    },
+    {
+      "mode": "cuas",
+      "maker": "apolloshield",
+      "n": "ApolloShield RF Jammer",
+      "u": "https://www.apolloshield.com/products/rf-jammer/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://www.apolloshield.com/img/products/apolloshield-rf-jammer.webp",
+      "x": "Fixed RF jammer that cuts drone control and video links."
+    },
+    {
+      "mode": "cuas",
+      "maker": "apolloshield",
+      "n": "ApolloShield Command Center",
+      "u": "https://www.apolloshield.com/products/command-center/",
+      "sub": [
+        "c2"
+      ],
+      "img": "https://www.apolloshield.com/img/products/apolloshield-command-center.webp",
+      "x": "Command and control software for ApolloShield sensors and jammers."
+    },
+    {
+      "mode": "cuas",
+      "maker": "apolloshield",
+      "n": "ApolloShield OEM RF Jammer",
+      "u": "https://www.apolloshield.com/products/oem-rf-jammer/",
+      "sub": [
+        "jammer"
+      ],
+      "img": "https://www.apolloshield.com/img/products/apolloshield-oem-rf-jammer.webp",
+      "x": "RF jammer module for integration into other systems."
+    },
+    {
+      "mode": "cuas",
+      "maker": "sensofusion",
+      "n": "KELA antenna",
+      "u": "https://sensofusion.com/extensions/#kela",
+      "sub": [
+        "rf"
+      ],
+      "img": "https://sensofusion.com/assets/img/high_gain_antenna.png",
+      "x": "High-gain direction-finding antenna for Airfence: longer RF detection range, also in cities.",
+      "pr": 40000,
+      "c": "EUR",
+      "nok": 433800
+    },
+    {
+      "mode": "cuas",
+      "maker": "sensofusion",
+      "n": "8-panel antenna for Airfence Mini",
+      "u": "https://sensofusion.com/extensions/#8-panel",
+      "sub": [
+        "rf"
+      ],
+      "img": "https://sensofusion.com/assets/img/eight_panel_antenna.png",
+      "x": "Direction-finding antenna that gives Airfence Mini a bearing from a vehicle.",
+      "pr": 20000,
+      "c": "EUR",
+      "nok": 216900
+    },
+    {
+      "mode": "cuas",
+      "maker": "sensofusion",
+      "n": "Airfence radar extension",
+      "u": "https://sensofusion.com/extensions/#radar",
+      "sub": [
+        "radar"
+      ],
+      "img": "https://sensofusion.com/assets/img/radar_with_camera.png",
+      "x": "Active radar layer for Airfence that keeps the track when a drone transmits too rarely."
+    },
+    {
+      "mode": "cuas",
+      "maker": "sensofusion",
+      "n": "Swift (airborne Airfence)",
+      "u": "https://sensofusion.com/aerospace/",
+      "sub": [
+        "rf"
+      ],
+      "img": "https://sensofusion.com/assets/img/swift-oh-nax-flight.jpg",
+      "x": "Airfence RF drone detection carried on a light amphibious aircraft; the Fennec satellite programme tests it from orbit."
+    },
+    {
+      "mode": "cuas",
+      "maker": "bbbs",
+      "n": "Vajra Strike",
+      "u": "https://www.bigbangboom.com/products/vajra-strike",
+      "sub": [
+        "laser"
+      ],
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c520cabd5edbac574dfc27_strike.png",
+      "x": "Directed-energy hard-kill anti-drone weapon, about 2 km range."
+    },
+    {
+      "mode": "cuas",
+      "maker": "bbbs",
+      "n": "Vajra C2",
+      "u": "https://www.bigbangboom.com/products/ai-powered-command-control-systems-c2",
+      "sub": [
+        "c2"
+      ],
+      "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c5220453733c7f23bfa4ae_c2%20sysytem.png",
+      "x": "AI command & control with sensor fusion, computer vision and friend-or-foe identification."
     }
+  ],
+  "drop": [
+    "https://www.bigbangboom.com/products",
+    "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-detection"
   ]
 }
