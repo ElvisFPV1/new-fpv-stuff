@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T17:08:17Z",
+"updated": "2026-12-16T17:14:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797440490
+},
+{
+"t": "Shield AI Is Hiring a Senior Engineer for AI Governance",
+"u": "https://dronexl.co/2026/12/16/shield-ai-is-hiring-a-senior-engineer-for-ai-governance/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797440400
 },
 {
 "t": "Pentagon announces $4.9 billion for C-UAS under expanded Drone Dominance initiative",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796907240
-},
-{
-"t": "Reno Police Flew a Skydio Drone Over a Gathering, Flight Logs Show",
-"u": "https://dronexl.co/2026/12/10/reno-police-skydio-drone-gathering-flight-logs-protest-policy/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796906640
 }
 ],
 "nodate": [
