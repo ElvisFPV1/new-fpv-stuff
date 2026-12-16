@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:24:21Z",
+"updated": "2026-12-16T16:35:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Where the Money Is Going: What December’s Drone Investments Tell Us About 2027",
+"u": "https://dronelife.com/2026/12/16/drone-industry-investment-outlook-2027/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797438318
+},
 {
 "t": "Google Patent Application Describes 3D Flight Maps Built From LiDAR Scans",
 "u": "https://dronelife.com/2026/12/16/google-patent-application-describes-3d-flight-maps-built-from-lidar-scans/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Europa",
 "ts": 1796905103
-},
-{
-"t": "Portland Would Stop Taking Drone Hub Filings for 120 Days",
-"u": "https://dronexl.co/2026/12/10/portland-120-day-drone-delivery-facility-moratorium-ordinance/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796904720
 }
 ],
 "nodate": [
