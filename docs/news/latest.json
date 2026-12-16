@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T14:13:22Z",
+"updated": "2026-12-16T14:52:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 21
+"n": 22
 },
 {
 "name": "Unmanned Systems Technology",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "NATO targets initial counter-drone capability on eastern flank in 2027",
+"u": "https://cuashub.com/en/content/nato-targets-initial-counter-drone-capability-on-eastern-flank-in-2027/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1797431952
+},
+{
 "t": "Advanced Navigation opens UK PNT centre and seeks European technology partnerships",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/advanced-navigation-opens-uk-pnt-centre-and-seeks-european-technology-partnerships/",
 "s": "Unmanned Airspace",
@@ -204,7 +211,7 @@
 "u": "https://dronexl.co/2026/12/16/tesco-wing-drone-delivery-chorley-planning-application/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1797428220
+"ts": 1797428040
 },
 {
 "t": "GANS selects Archer’s ZEE AI for air traffic management pilot in Abu Dhabi",
@@ -218,14 +225,14 @@
 "u": "https://dronexl.co/2026/12/16/hegseth-elite-8-drone-dominance-product-lines-counter-uas/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1797426360
+"ts": 1797426180
 },
 {
 "t": "RadioMaster MT8 Looks Appealing at $40 or Less, Says Bardwell",
 "u": "https://dronexl.co/2026/12/16/radiomaster-mt8-surface-radio-bardwell-40-dollar-test/",
 "s": "DroneXL",
 "c": "Hobby og FPV",
-"ts": 1797425520
+"ts": 1797425460
 },
 {
 "t": "SRC demonstrates vehicle-ready Protean electronic warfare system for counter-UAS missions",
@@ -239,14 +246,14 @@
 "u": "https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1797423540
+"ts": 1797423480
 },
 {
 "t": "Colombia Drone Attack Aimed at Police Injures 60 at a Town Festival",
 "u": "https://dronexl.co/2026/12/16/colombia-drone-attack-inza-cauca-festival-60-injured/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1797422100
+"ts": 1797422040
 },
 {
 "t": "Vertical Aerospace completes critical design review for Valo eVTOL",
@@ -260,7 +267,7 @@
 "u": "https://dronexl.co/2026/12/16/grand-forks-man-sentenced-destroying-sheriff-brinc-lemur-2-drone/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1797421380
+"ts": 1797421260
 },
 {
 "t": "Drones Target Two Tankers Off Basra; Who Launched Them Is Unclear",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796903827
-},
-{
-"t": "Russia Hints Terra Drone's Ukraine Exit Could Free Jailed Reporter",
-"u": "https://dronexl.co/2026/12/10/russia-terra-drone-ukraine-exit-japanese-journalist-yuki-imai/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1796903640
 }
 ],
 "nodate": [
