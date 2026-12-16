@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T20:17:10Z",
+"updated": "2026-12-16T21:00:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Air Defense, Drones and Training: Denmark to Provide Ukraine With €657 Million in Military Aid",
+"u": "https://militarnyi.com/en/news/air-defense-drones-and-training-denmark-to-provide-ukraine-with-657-million-in-military-aid/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1797454030
+},
 {
 "t": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
 "u": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Europa",
 "ts": 1796910876
-},
-{
-"t": "Meet PIKE and SWIFT—Ukraine’s New Strike Drones With Satellite Connectivity and Extended Range",
-"u": "https://united24media.com/defense-tech/meet-pike-and-stryzh-ukraines-new-strike-drones-with-satellite-connectivity-and-extended-range-25123",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1796910763
 }
 ],
 "nodate": [
