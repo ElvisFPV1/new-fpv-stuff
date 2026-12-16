@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T14:04:23Z",
+"updated": "2026-12-16T14:08:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -138,8 +138,8 @@
 },
 {
 "name": "DIY Drones",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Militarnyi",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "When a Drone Is the Wrong Tool for a Cleaning Job",
+"u": "https://www.commercialuavnews.com/when-drone-is-wrong-tool-for-cleaning-job",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1797429748
+},
 {
 "t": "Ukraine Expands Its Counter-Drone Arsenal With New 360-Degree Vehicle Protection System, Udav KA-7",
 "u": "https://united24media.com/defense-tech/ukraine-expands-its-counter-drone-arsenal-with-new-360-degree-vehicle-protection-system-udav-ka-7-25286",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796903523
-},
-{
-"t": "Russia Seeks Closure of Japan’s Terra Drone Project in Ukraine in Exchange for Journalist’s Release",
-"u": "https://militarnyi.com/en/news/end-of-terra-drone-for-journalist-release/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796902744
 }
 ],
 "nodate": [
