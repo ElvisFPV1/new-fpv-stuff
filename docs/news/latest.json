@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T06:43:56Z",
+"updated": "2026-12-16T06:49:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "Korean Air Advances UAV Programmes and Autonomy",
+"u": "https://www.uasvision.com/2026/12/16/korean-air-advances-uav-programmes-and-autonomy/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797402958
+},
+{
 "t": "Aston Martin F1 Team Ends Deal with Israeli Attack Drone Maker Ondas Inc",
 "u": "https://www.uasvision.com/2026/12/16/aston-martin-f1-team-ends-deal-with-israeli-attack-drone-maker-ondas-inc/",
 "s": "UAS Vision",
@@ -191,6 +198,13 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797401760
+},
+{
+"t": "Lockheed Martin Successfully Demonstrates Collaborative Swarm Autonomy at Grand Sky",
+"u": "https://www.suasnews.com/2026/12/lockheed-martin-successfully-demonstrates-collaborative-swarm-autonomy-at-grand-sky/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797401014
 },
 {
 "t": "WINFLY Says Its STR 17 Can Park Interceptors at 3 km on Starlink",
@@ -1913,20 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796841914
-},
-{
-"t": "Analog of Molniya-2: General Cherry Launches Khmarynka Strike UAV",
-"u": "https://militarnyi.com/en/news/analog-of-molniya-2-general-cherry-launches-khmarynka-strike-uav/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796839096
-},
-{
-"t": "Germany Revives Army Air Defense Force To Counter Drone Threat",
-"u": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
-"s": "The War Zone",
-"c": "Europa",
-"ts": 1796836106
 }
 ],
 "nodate": [
