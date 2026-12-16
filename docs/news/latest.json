@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T17:14:17Z",
+"updated": "2026-12-16T17:34:33Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -93,8 +93,8 @@
 },
 {
 "name": "Oscar Liang",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Dronethusiast",
@@ -198,6 +198,20 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1797440383
+},
+{
+"t": "Echodyne and Airwise Sign Strategic Collaboration Agreement for Airspace Awareness",
+"u": "https://www.suasnews.com/2026/12/echodyne-and-airwise-sign-strategic-collaboration-agreement-for-airspace-awareness/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797440354
+},
+{
+"t": "ePropelled Appoints Paul Ginsburg as Vice President of Customer Success to Lead New Rapid Prototyping and Customer Engineering Initiatives",
+"u": "https://www.suasnews.com/2026/12/epropelled-appoints-paul-ginsburg-as-vice-president-of-customer-success-to-lead-new-rapid-prototyping-and-customer-engineering-initiatives/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797439861
 },
 {
 "t": "Global Ordnance Holdings Acquires AG3 Labs",
@@ -1913,20 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796907410
-},
-{
-"t": "EDA completes military drone trials for integration into European civil airspace",
-"u": "https://www.unmannedairspace.info/civilmilitary-integration/eda-completes-military-drone-trials-for-integration-into-european-civil-airspace/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1796907264
-},
-{
-"t": "Colombia's President Says Drone Targeted His Helicopter, Killing 2",
-"u": "https://dronexl.co/2026/12/10/colombia-drone-attack-president-helicopter-pasto-two-dead/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796907240
 }
 ],
 "nodate": [
