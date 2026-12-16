@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T11:25:07Z",
+"updated": "2026-12-16T11:52:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Vertical Aerospace completes critical design review for Valo eVTOL",
+"u": "https://www.unmannedairspace.info/uncategorized/vertical-aerospace-completes-critical-design-review-for-valo-evtol/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797421427
+},
 {
 "t": "Allen Control Systems expands Dutch counter-UAS partnership with COBBS Industries",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/allen-control-systems-expands-dutch-counter-uas-partnership-with-cobbs-industries/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Krigen i Ukraina",
 "ts": 1796884824
-},
-{
-"t": "Lockheed Martin Continues Testing in IFPC 2nd Interceptor Program",
-"u": "https://www.uasvision.com/2026/12/10/lockheed-martin-continues-testing-in-ifpc-2nd-interceptor-program/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796884237
 }
 ],
 "nodate": [
