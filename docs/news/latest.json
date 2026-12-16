@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T01:04:35Z",
+"updated": "2026-12-16T06:32:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Aston Martin F1 Team Ends Deal with Israeli Attack Drone Maker Ondas Inc",
+"u": "https://www.uasvision.com/2026/12/16/aston-martin-f1-team-ends-deal-with-israeli-attack-drone-maker-ondas-inc/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797402047
+},
+{
+"t": "Ukrainian WINFLY has developed a heavy copter that can lift interceptor drones to a height of up to 3 km. What does this give",
+"u": "https://dev.ua/en/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797401760
+},
 {
 "t": "WINFLY Says Its STR 17 Can Park Interceptors at 3 km on Starlink",
 "u": "https://dronexl.co/2026/12/15/winfly-str-17-interceptor-carrier-starlink/",
@@ -1913,20 +1927,6 @@
 "s": "The War Zone",
 "c": "Europa",
 "ts": 1796836106
-},
-{
-"t": "Lighthouse Avionics adds VICTOR V3 passive detection system to the JIATF-201 C-UAS Marketplace",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/lighthouse-avionics-adds-victor-v3-passive-detection-system-to-us-c-uas-marketplace/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796835762
-},
-{
-"t": "China’s NORINCO Presents Anti-Drone Robotic Dog Armed With Shotgun",
-"u": "https://militarnyi.com/en/news/china-s-norinco-presents-anti-drone-robotic-dog-armed-with-shotgun/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796835747
 }
 ],
 "nodate": [
