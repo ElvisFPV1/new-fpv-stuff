@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T18:34:28Z",
+"updated": "2026-12-16T19:01:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 34
+"n": 35
 },
 {
 "name": "Breaking Defense",
@@ -93,8 +93,8 @@
 },
 {
 "name": "Oscar Liang",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Dronethusiast",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Domestic Drones Instead of Imports: Greece Opens Its First Unmanned Systems Factory",
+"u": "https://militarnyi.com/en/news/domestic-drones-instead-of-imports-greece-opens-its-first-unmanned-systems-factory/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797447653
+},
 {
 "t": "WINFLY introduces STR 17 heavy quadcopter with 3 km working altitude and Starlink control",
 "u": "https://www.suasnews.com/2026/12/winfly-introduces-str-17-heavy-quadcopter-with-3-km-working-altitude-and-starlink-control/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796909040
-},
-{
-"t": "Skydio Says R10 Drone Can Lose Power in Flight, in Rare Cases",
-"u": "https://dronexl.co/2026/12/10/skydio-r10-power-loss-motor-driver-software-fix/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796908440
 }
 ],
 "nodate": [
