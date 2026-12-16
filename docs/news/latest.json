@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:52:54Z",
+"updated": "2026-12-16T14:04:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -138,8 +138,8 @@
 },
 {
 "name": "DIY Drones",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Militarnyi",
@@ -186,11 +186,32 @@
 "ts": 1797428319
 },
 {
+"t": "Tesco's Drone Groceries Now Hinge on Chorley Council, Not the CAA",
+"u": "https://dronexl.co/2026/12/16/tesco-wing-drone-delivery-chorley-planning-application/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797428220
+},
+{
 "t": "GANS selects Archer’s ZEE AI for air traffic management pilot in Abu Dhabi",
 "u": "https://www.unmannedairspace.info/uncategorized/gans-selects-archers-zee-ai-for-air-traffic-management-pilot-in-abu-dhabi/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797427915
+},
+{
+"t": "Hegseth's 'Elite 8' Prices Counter-Drone Above All Three Strike Lines",
+"u": "https://dronexl.co/2026/12/16/hegseth-elite-8-drone-dominance-product-lines-counter-uas/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797426360
+},
+{
+"t": "RadioMaster MT8 Looks Appealing at $40 or Less, Says Bardwell",
+"u": "https://dronexl.co/2026/12/16/radiomaster-mt8-surface-radio-bardwell-40-dollar-test/",
+"s": "DroneXL",
+"c": "Hobby og FPV",
+"ts": 1797425520
 },
 {
 "t": "SRC demonstrates vehicle-ready Protean electronic warfare system for counter-UAS missions",
@@ -200,11 +221,39 @@
 "ts": 1797423771
 },
 {
+"t": "Pentagon Laser Shoot-Off Ends With $1M Studies for 4 of 7 Teams",
+"u": "https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797423540
+},
+{
+"t": "Colombia Drone Attack Aimed at Police Injures 60 at a Town Festival",
+"u": "https://dronexl.co/2026/12/16/colombia-drone-attack-inza-cauca-festival-60-injured/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797422100
+},
+{
 "t": "Vertical Aerospace completes critical design review for Valo eVTOL",
 "u": "https://www.unmannedairspace.info/uncategorized/vertical-aerospace-completes-critical-design-review-for-valo-evtol/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797421427
+},
+{
+"t": "Grand Forks Man Gets Prison, $17,139 Bill for Smashing BRINC Drone",
+"u": "https://dronexl.co/2026/12/16/grand-forks-man-sentenced-destroying-sheriff-brinc-lemur-2-drone/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797421380
+},
+{
+"t": "Drones Target Two Tankers Off Basra; Who Launched Them Is Unclear",
+"u": "https://dronexl.co/2026/12/16/drone-hits-tanker-pure-point-basra-oil-port-iraq/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797420360
 },
 {
 "t": "Allen Control Systems expands Dutch counter-UAS partnership with COBBS Industries",
@@ -1878,55 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796902744
-},
-{
-"t": "Why making C-UAS systems work together on the move is proving difficult",
-"u": "https://cuashub.com/en/content/why-making-c-uas-systems-work-together-on-the-move-is-proving-difficult/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1796902396
-},
-{
-"t": "UNWAVE expands its product line to include aircraft-type drones. What new products did the company show?",
-"u": "https://dev.ua/en/news/unwave-rozshyriuie-liniiku-produktsii-na-drony-litakovoho-typu-yaki-novynky-pokazala-kompaniia-1796900750",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796901360
-},
-{
-"t": "Oppo Teases a Pocket Camera With a 1-Inch Sensor and Two Lenses",
-"u": "https://dronexl.co/2026/12/10/oppo-pocket-camera-1-inch-dual-lens-17-stops-dji-osmo-pocket/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796901300
-},
-{
-"t": "BAE Systems receives second order for dual-mode APKWS counter-UAS rockets",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/bae-systems-receives-second-order-for-dual-mode-apkws-counter-uas-rockets/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796900163
-},
-{
-"t": "Askalon demonstrates 3D drone tracking using passive acoustic sensors",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/askalon-demonstrates-3d-drone-tracking-using-passive-acoustic-sensors/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796898380
-},
-{
-"t": "Woman Killed in Kamikaze Drone Attack Targeting Colombian President’s Helicopter",
-"u": "https://militarnyi.com/en/news/killed-by-drone-for-colombian-president/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796893720
-},
-{
-"t": "Drones Strike Industrial Zone in Russia’s Nevinnomyssk, Where Explosives Components Are Manufactured",
-"u": "https://militarnyi.com/en/news/drones-strike-industrial-zone-nevinnomyssk/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796890167
 }
 ],
 "nodate": [
