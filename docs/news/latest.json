@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T10:34:49Z",
+"updated": "2026-12-16T10:51:44Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,27 @@
 }
 ],
 "items": [
+{
+"t": "The Armed Forces of Ukraine are testing a smart sight that allows you to shoot directly from cover. An anti-drone AI module will soon be added to it",
+"u": "https://dev.ua/en/news/u-zsu-testuiut-smart-prytsil-shcho-dozvoliaie-striliaty-priamo-z-ukryttia-nezabarom-u-noho-dodadut-antydronovyi-shi-modul-1797417268",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797417780
+},
+{
+"t": "Franck Li posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/7-fiber-optic-drone-manufacturers-and-custom-uav-solution-provide",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797417686
+},
+{
+"t": "Ukrainian drone manufacturer Skyfall to expand production in Denmark",
+"u": "https://dev.ua/en/news/ukrainskyi-vyrobnyk-droniv-skyfall-rozhorne-vyrobnytstvo-v-danii-1797416244",
+"s": "dev.ua",
+"c": "Norden",
+"ts": 1797417180
+},
 {
 "t": "LightPath receives USD 19.9 million follow-on order for C-UAS optical assemblies",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/lightpath-receives-usd-19-9-million-follow-on-order-for-c-uas-optical-assemblies/",
@@ -1017,13 +1038,6 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797220835
-},
-{
-"t": "Franck Li posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/7-custom-fpv-drone-manufacturers-and-solution-providers-to-know",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797220073
 },
 {
 "t": "How to Waterproof FPV Drones with Conformal Coating",
@@ -1913,20 +1927,6 @@
 "s": "Droneavisa",
 "c": "Norge",
 "ts": 1796884200
-},
-{
-"t": "Shell Tests Autonomous Offshore Drones to Speed Post-Hurricane Restarts in the Gulf of Mexico",
-"u": "https://www.uasvision.com/2026/12/10/shell-tests-autonomous-offshore-drones-to-speed-post-hurricane-restarts-in-the-gulf-of-mexico/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796883345
-},
-{
-"t": "DJI Price Going Up Soon in December – Will Goggles 3 and O4 Air Units Get More Expensive?",
-"u": "https://oscarliang.com/dji-price-going-up-2026/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796864462
 }
 ],
 "nodate": [
