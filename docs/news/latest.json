@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T10:51:44Z",
+"updated": "2026-12-16T11:04:47Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Allen Control Systems expands Dutch counter-UAS partnership with COBBS Industries",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/allen-control-systems-expands-dutch-counter-uas-partnership-with-cobbs-industries/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797418316
+},
 {
 "t": "The Armed Forces of Ukraine are testing a smart sight that allows you to shoot directly from cover. An anti-drone AI module will soon be added to it",
 "u": "https://dev.ua/en/news/u-zsu-testuiut-smart-prytsil-shcho-dozvoliaie-striliaty-priamo-z-ukryttia-nezabarom-u-noho-dodadut-antydronovyi-shi-modul-1797417268",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796884237
-},
-{
-"t": "SORA 2.0 er ute fra nyttår – rundt 200 norske tillatelser bygger på den",
-"u": "https://droneavisa.no/sora-2-0-fjernes-nye-pdra-2027/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1796884200
 }
 ],
 "nodate": [
