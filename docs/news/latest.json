@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:35:29Z",
+"updated": "2026-12-16T16:51:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Global Ordnance Holdings Acquires AG3 Labs",
+"u": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797438587
+},
 {
 "t": "Where the Money Is Going: What December’s Drone Investments Tell Us About 2027",
 "u": "https://dronelife.com/2026/12/16/drone-industry-investment-outlook-2027/",
@@ -1920,13 +1927,6 @@
 "s": "Defense News",
 "c": "Europa",
 "ts": 1796905653
-},
-{
-"t": "The Structural Battery Company selected for NATO accelerator programme",
-"u": "https://www.suasnews.com/2026/12/the-structural-battery-company-selected-for-nato-accelerator-programme/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796905103
 }
 ],
 "nodate": [
