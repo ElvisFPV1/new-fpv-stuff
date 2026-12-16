@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T17:34:33Z",
+"updated": "2026-12-16T18:34:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 35
+"n": 34
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "WINFLY introduces STR 17 heavy quadcopter with 3 km working altitude and Starlink control",
+"u": "https://www.suasnews.com/2026/12/winfly-introduces-str-17-heavy-quadcopter-with-3-km-working-altitude-and-starlink-control/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797442593
+},
 {
 "t": "Hidden Level secures contract for drone monitoring at Alabama manufacturing campus",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/hidden-level-secures-contract-for-drone-monitoring-at-alabama-manufacturing-campus/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796908440
-},
-{
-"t": "Range of 170 and 350 km: Ukrainian Company UNWAVE Unveils Pike and Strizh Attack Drones",
-"u": "https://militarnyi.com/en/news/range-170-350-km-unwave-unveils-pike-and-strizh-attack-drones/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796907410
 }
 ],
 "nodate": [
