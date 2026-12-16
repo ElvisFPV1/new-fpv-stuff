@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T08:14:43Z",
+"updated": "2026-12-16T08:44:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Advancement",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian Drone Manufacturer Skyfall to Establish Production in Denmark",
+"u": "https://militarnyi.com/en/news/skyfall-to-establish-production-in-denmark/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1797410593
+},
 {
 "t": "Thousands of HX-2 Strike Drones Deployed to German Brigade in Lithuania",
 "u": "https://militarnyi.com/en/news/hx-2-drones-in-german-brigade-in-lithuania/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796842844
-},
-{
-"t": "Russian Geran-4 Kamikaze Drone Found in Northern Moldova",
-"u": "https://militarnyi.com/en/news/russian-geran-4-kamikaze-drone-found-in-moldova/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796842759
 }
 ],
 "nodate": [
