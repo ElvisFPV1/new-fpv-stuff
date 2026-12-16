@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T15:03:52Z",
+"updated": "2026-12-16T15:08:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ready for the Next 911 Call: BRINC Introduces Robotic Battery Swapping",
+"u": "https://dronelife.com/2026/12/16/drone-battery-swapping-brinc-roboswap/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797433329
+},
 {
 "t": "NATO targets initial counter-drone capability on eastern flank in 2027",
 "u": "https://cuashub.com/en/content/nato-targets-initial-counter-drone-capability-on-eastern-flank-in-2027/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796904180
-},
-{
-"t": "DAEDALUS Kicks Off: Unifly Helps Unlock Dynamic Altitude Layers for Drones",
-"u": "https://www.suasnews.com/2026/12/daedalus-kicks-off-unifly-helps-unlock-dynamic-altitude-layers-for-drones/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796903827
 }
 ],
 "nodate": [
