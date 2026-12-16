@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:03:18Z",
+"updated": "2026-12-16T16:06:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -186,6 +186,13 @@
 "ts": 1797436682
 },
 {
+"t": "BRINC Adds Robotic Battery Swapping to Responder DFR Stations",
+"u": "https://www.commercialuavnews.com/brinc-adds-robotic-battery-swapping-to-responder-dfr-stations",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1797435933
+},
+{
 "t": "Flying Over Water: The Overlooked Risk in Commercial Drone Operations",
 "u": "https://dronelife.com/2026/12/16/drone-water-recovery-commercial-operations/",
 "s": "DroneLife",
@@ -340,10 +347,10 @@
 "ts": 1797415845
 },
 {
-"t": "Tesco and Wing set to trial retail deliveries in Chorley",
+"t": "Tesco and Wing set to trial retail deliveries in Chorley in the UK",
 "u": "https://www.unmannedairspace.info/uncategorized/tesco-and-wing-set-to-trial-retail-deliveries-in-chorley/",
 "s": "Unmanned Airspace",
-"c": "Resten av verden",
+"c": "Europa",
 "ts": 1797413528
 },
 {
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Krigen i Ukraina",
 "ts": 1796904489
-},
-{
-"t": "UAV Navigation-Grupo Oesía Advances Radar Low-Observability and Resilient Navigation Capabilities for Stealth Missions with Unmanned Vehicles",
-"u": "https://www.suasnews.com/2026/12/uav-navigation-grupo-oesia-advances-radar-low-observability-and-resilient-navigation-capabilities-for-stealth-missions-with-unmanned-vehicles/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796904470
 }
 ],
 "nodate": [
