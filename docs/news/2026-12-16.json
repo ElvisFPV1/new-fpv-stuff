@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-16",
+  "title": "Danmark setter inn mobile droneavskjærere – og tysk-ukrainsk fabrikk har levert 10 000 Linza-droner",
+  "intro": "I dagens utgave forteller forskere fra NORCE og FFI hvordan sivile droner kan tas i bruk i krise og krig, og hvorfor autonomi er nøkkelen til dronesvermer. Danmark har fått pickuper som jakter på droner, og en ukrainsk bakkerobot har bestått vintertester i Finland. Remote ID-produsenten Dronetag er hacket, Auterion henter 150 millioner dollar, og Taiwan lyser ut en stor dronekontrakt uten én eneste kinesisk del. Fra krigen i Ukraina: 10 000 Linza-droner fra Tyskland, et Starlink-«moderskip» for avskjæringsdroner og Russlands nye Pelargonia-jetdrone.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "NORCE: Rekvisisjon kan gi Norge et droneheimevern",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/09125300/sid2026-0hot2427.jpg",
+          "imageCredit": "Hans Olav Torgersen, via Dronemagasinet",
+          "imageAlt": "Nils Håheim-Saers fra NORCE på scenen",
+          "paras": [
+            "Overingeniør Nils Håheim-Saers fra forskningsinstituttet NORCE holdt et foredrag med den spissformulerte tittelen «Droneheimevern – en trussel mot flysikkerheten eller fienden?» på konferansen Sikker integrering av droner 2026, som Luftfartstilsynet og Pilotforbundet arrangerte i november.",
+            "Hovedpoenget hans er at Norge ikke trenger å vente på nye ordninger: Sivil dronekompetanse og sivilt droneutstyr kan allerede tas i bruk gjennom den eksisterende rekvisisjonsordningen. Foredraget handlet om hvordan sivile droneoperatører kan bidra i fred, krise og krig – og hvilke spørsmål om ansvar og regelverk det reiser for norske operatører.",
+            "Temaet henger tett sammen med debatten om å bruke sivile dronepiloter og -selskaper som en reserve for Forsvaret og Heimevernet, en idé som har fått mye oppmerksomhet etter erfaringene fra Ukraina."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/norce-pekte-pa-rekvisisjon-som-vei-til-droneheimevern/"
+            }
+          ]
+        },
+        {
+          "title": "FFI: Autonomi er nøkkelen til dronesvermer",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/09125425/sid2026-0hot2387.jpg",
+          "imageCredit": "Hans Olav Torgersen, via Dronemagasinet",
+          "imageAlt": "FFI-forsker Rikke Amilde Seehuus holder foredrag",
+          "paras": [
+            "På samme konferanse snakket forsker Rikke Amilde Seehuus fra Forsvarets forskningsinstitutt (FFI) om autonomi og kunstig intelligens i ubemannede systemer.",
+            "Budskapet var at militære droner må bli mindre avhengige av én operatør, av en stabil videolenke og av GPS. Målet er at flere droner kan inngå i samme system, samtidig som mennesket fortsatt er med i beslutningskjeden.",
+            "Seehuus la vekt på arbeidsbelastningen for operatørene og på robusthet når samband eller satellittnavigasjon faller ut – nøyaktig de problemene som preger dronekrigen i Ukraina, der jamming er hverdagskost."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/ffi-autonomi-er-nokkel-for-dronesvermer/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Danmark har tatt i bruk mobile enheter med avskjæringsdroner",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/15134053/ranger2-2026.webp",
+          "imageCredit": "Peter Dalby/Forsvaret, via Dronemagasinet",
+          "imageAlt": "Ford Ranger med radar og avskjæringsdroner fra det danske forsvaret",
+          "paras": [
+            "Det danske forsvaret har nå flere kjøretøy i operativ tjeneste som er utstyrt med antidroneradar og avskjæringsdroner. Løsningen er bygget på en Ford Ranger-pickup med eget radarsystem, og har fått navnet Mobile Drone Interceptor, forkortet MODRIN.",
+            "Kjøretøyene brukes av vaktstyrkene ved militære anlegg rundt om i Danmark. Politiet kan også få hjelp fra enhetene til dronebekjempelse i sivilt luftrom.",
+            "Det er et konkret svar etter dronehendelsene over danske flyplasser og militære områder i fjor høst, og viser at Danmark satser på mobile løsninger som raskt kan flyttes dit trusselen er."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/mobile-enheter-med-avskjaeringsdroner-operative-i-danmark/"
+            }
+          ]
+        },
+        {
+          "title": "Ukrainsk bakkerobot besto arktiske tester i Finland",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Rys-2-1-1.jpg",
+          "imageCredit": "ROBONEERS, via Militarnyi",
+          "imageAlt": "Bakkeroboten Lynx+ i snø under tester i Finland",
+          "paras": [
+            "Den ukrainske bakkeroboten Lynx+ fra selskapet ROBONEERS har bestått testene under Arctic Strike 26 i Rovajärvi i finsk Lappland. 37 selskaper fra 22 land deltok, og representanter fra finsk militær og forskningsmiljøer i Sverige, Norge, Storbritannia og USA vurderte utstyret.",
+            "Lynx+ har en rekkevidde på opptil 80 kilometer og kan kjøre 40 kilometer én vei uten å lades. Den bærer 350 kilo, har automatisk lastslipp og en støtdempet kurv som kan frakte to personer ved evakuering. Roboten støtter Starlink, og finnene ga ros for videokvaliteten.",
+            "ROBONEERS sier roboten var den eneste bakkeroboten – og den eneste på hjul – som ble vist frem. Finland skal bruke resultatene til å sette krav til fremtidige innkjøp for nordlige forhold."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukrainian-ugv-lynx-passes-trials-finland-arctic-conditions/"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraines-battle-tested-lynx-ground-robot-takes-on-the-arctic-and-passes-finlands-military-trials-25244"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Remote ID-produsenten Dronetag hacket – militære dokumenter på avveie",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dronetag-remote-id-modules-cyberattack.webp",
+          "imageCredit": "Dronetag, via DroneXL",
+          "imageAlt": "Remote ID-moduler fra Dronetag",
+          "paras": [
+            "Det tsjekkiske selskapet Dronetag fra Praha, som lager populære Remote ID-moduler og -mottakere, har bekreftet at hackere stjal data i et dataangrep i november. Angrepet ble oppdaget 23. november etter at falske e-poster ble sendt fra selskapets eget e-postsystem.",
+            "Angriperne fikk tak i enhets- og eierregistre, forretningskontakter og -dokumenter, deler av kildekoden og noen personopplysninger om ansatte. De nådde også ikke-offentlige dokumenter, blant annet invitasjoner til militærøvelser og anskaffelsesdokumenter fra statlige sikkerhetsstyrker.",
+            "Dronetag tok skyplattformen ned 27. november, appen var tilbake i begrenset modus 30. november, og historikken ble gjenopprettet 11. desember. Kompromitterte signeringsnøkler er byttet ut. Selskapet oppgir over 25 000 kunder i mer enn 40 land, og at mottakerne brukes av over 350 nød- og beredskapsetater og forsvaret i mer enn 15 NATO-land. Løsepengegruppen Rhysida har listet Dronetag, men gruppens påstander om datamengden er ikke bekreftet. Dronetag-eiere bør være ekstra på vakt mot phishing."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/15/dronetag-cyberattack-data-theft-military-documents-signing-keys/"
+            }
+          ]
+        },
+        {
+          "title": "Auterion henter 150 millioner dollar",
+          "image": "https://www.uasvision.com/wp-content/uploads/2026/12/Auterion-crop.jpg",
+          "imageCredit": "UAS Vision",
+          "imageAlt": "Auterion-logo og droner",
+          "paras": [
+            "Programvare- og avionikkselskapet Auterion, grunnlagt av Lorenz Meier som står bak PX4 og MAVLink, har hentet 150 millioner dollar i en overtegnet Series C-runde ledet av Valor Equity Partners. Selskapet har base i Arlington i Virginia og i München.",
+            "Auterion lager ikke selve dronene, men programvaren og elektronikken som styrer dem. Ifølge selskapet ble 100 000 droner med Auterion-teknologi sendt til kamp i 2026, blant dem over 50 000 Shrike-angrepsdroner levert til Ukraina sammen med SkyFall. Pengene skal gå til økt produksjon i Manassas i Virginia og i Tyskland."
+          ],
+          "links": [
+            {
+              "name": "UAS Vision",
+              "url": "https://www.uasvision.com/2026/12/15/auterion-raises-150-m-series-c-funding/"
+            }
+          ]
+        },
+        {
+          "title": "Walisiske sauer fulgte en DJI Mini 4 Pro til maten – men ikke inn i kveen",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/sheep-follow-drone-feeding-trough-swansea.webp",
+          "imageCredit": "Swansea University / Pedrazzi et al., Ecology and Evolution (CC BY 4.0), via DroneXL",
+          "imageAlt": "Sauer ved et fôringstrau med en drone over",
+          "paras": [
+            "Forskere fra Swansea University og Bangor University har trent 20 Welsh Mountain-søyer til å følge en DJI Mini 4 Pro til mat. Dronen svevde fem meter over et av to fôringstrau som sto omtrent 66 meter fra hverandre.",
+            "I sju av åtte forsøk gikk flokken til riktig trau. Men da dronen skulle lede sauene videre i flere trinn, og særlig inn i en kve, ga flokken opp. Studien er publisert i Ecology and Evolution, og forsøkene ble gjort sommeren 2024. Robot-gjeterhunden er altså ikke helt her ennå."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/15/sheep-follow-drone-food-swansea-study-dji-mini-4-pro/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Taiwan lyser ut droneanbud for nesten én milliard dollar – null kinesiske deler",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/taiwan-ncsist-chien-hsiang-loitering-munition.webp",
+          "imageCredit": "Kenchen945 via Wikimedia Commons (CC BY-SA 4.0), via DroneXL",
+          "imageAlt": "Taiwans Chien Hsiang-loitering munition",
+          "paras": [
+            "Taiwans forsvarsdepartement har lagt ut et anbud på 32,19 milliarder taiwanske dollar, omtrent 972 millioner amerikanske dollar, for 2299 sett med militære droner. Kravet er strengt: Ingen komponenter kan være laget i Kina eller ha kinesisk merkenavn, og selskaper med kinesiske eiere kan ikke by.",
+            "Anbudet har fem kategorier som tildeles hver for seg: 680 sett FPV-droner, 414 bombedroner, 202 mellomstore og 293 små loitering munitions, samt 710 droner for kystovervåking. Første leveranse skal skje 60 dager etter kontraktsignering, og budåpning ventes 15. januar 2027.",
+            "Anbudet følger Taiwans store dronesatsing, som tar sikte på rundt 210 000 militære droner innen 2031."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/15/taiwan-drone-tender-972-million-no-chinese-parts/"
+            }
+          ]
+        },
+        {
+          "title": "Terra Drone lager japansk sender til avskjæringsdronen Terra B1",
+          "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Terra-Drone-B1-interceptor-drone.jpg?quality=82&strip=all&resize=1200,628",
+          "imageCredit": "DroneDJ",
+          "imageAlt": "Avskjæringsdronen Terra B1",
+          "paras": [
+            "Japanske Terra Drone har utviklet Terra Link One, en sender produsert i Japan, til avskjæringsdronen Terra B1. Målet er en helt innenlandsk forsyningskjede for flyskrog, batterier, bakkekontroll og kommunikasjon.",
+            "Selskapet viser til at produsenter fra ett enkelt land har over 90 prosent av det japanske dronemarkedet. Terra Drone leverte i år en Terra B1 og en japanskprodusert bakkestasjon til ATLA under det japanske forsvarsdepartementet, og jobber nå også med å flytte batterier og flykontrollere hjem."
+          ],
+          "links": [
+            {
+              "name": "DroneDJ",
+              "url": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/"
+            },
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/terra-drone-introduces-transmitter-for-interceptor-drones/"
+            },
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/terra-drone-strengthens-domestic-production-of-interceptor-drones-by-localizing-critical-communications-equipment/"
+            }
+          ]
+        },
+        {
+          "title": "Pentagon peker ut åtte droneområder – motdrone får mest",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/04/drone-dominace-mil.jpg?fit=800%2C342&ssl=1",
+          "imageCredit": "sUAS News",
+          "imageAlt": "Illustrasjon av militære droner",
+          "paras": [
+            "USAs forsvarsminister Pete Hegseth presenterte 15. desember det han kaller «The Elite 8» – åtte produktlinjer under satsingen Drone Dominance. Den største potten, 4,9 milliarder dollar, går til systemer mot ubemannede farkoster.",
+            "Deretter følger langtrekkende angrepsdroner (1,5 milliarder), undervannsdroner (1,4), droneskip (1,2), kortrekkende angrepsdroner (1 milliard), mellomdistanse fler-rolle-droner (700 millioner), bakkeroboter (660 millioner) og rimelige rekognoseringsdroner (360 millioner). Hegseth la vekt på kombinasjoner på tvers av domener, som å sende ut bakke- eller angrepsdroner fra droneskip."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/hegseth-unveils-elite-8-autonomous-and-counter-uas-pathways-under-drone-dominance/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Skydio R10 til 6000 dollar mot en Avata 2 med lyskit til 958 dollar",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/skydio-r10-floodlights-indoor-dfr.webp",
+          "imageCredit": "Skydio, via DroneXL",
+          "imageAlt": "Skydio R10 med lyskastere innendørs",
+          "paras": [
+            "Under en direktesending fra Skydio om innendørs bruk av politidroner med R10, kom en politimann fra New Jersey med et poeng: En DJI Avata 2 med et lyskit til 169 dollar gjør mye av den samme jobben. DroneXL regnet på det: Avata 2 Fly Smart Combo med tre batterier og lyskit havner på rundt 958 dollar, mot omtrent 6000 dollar for R10.",
+            "Avata 2 veier 377 gram, har 1/1,3-tommers sensor, 155 graders synsfelt og opptil 23 minutters flytid. R10 har på sin side NightSense-hindringsunngåelse med to stereokameraer, Perch Mode der dronen kan sitte og overvåke i opptil tre timer, høyttaler og mikrofon og et 1-tommers kamera på 12,5 megapiksler. For amerikanske etater er dessuten DJI i praksis utelukket når føderale midler er involvert."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/14/skydio-r10-webinar-dji-avata-2-light-kit-indoor-dfr/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Tysk-ukrainsk fabrikk har levert 10 000 Linza 3.0-droner før tiden",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/04/Drony-Linza-.jpg",
+          "imageCredit": "Ukrainas presidentkontor, via Militarnyi",
+          "imageAlt": "Linza-droner",
+          "paras": [
+            "Fellesforetaket Quantum Frontline Industries (QFI) har ferdigstilt alle 10 000 Linza 3.0-droner i sin første kontrakt for de ukrainske forsvarsstyrkene – før fristen. Produksjonen startet i februar 2026 i Tyskland og tok ti måneder.",
+            "QFI ble etablert i desember 2025 under programmet «Build with Ukraine». Tyske Quantum Systems står for fabrikken og produksjonen, mens ukrainske Frontline Robotics lisensierer designet og står for opplæring og oppfølging. I mai nådde fabrikken 35 droner om dagen.",
+            "For 2027 planlegger QFI å femdoble kapasiteten. En ny kontrakt omfatter både Linza 3.0 og rekognoseringsdronen Zoom 3.0 til Ukrainas nasjonalgarde, og ifølge selskapet har flere NATO-land vist interesse."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/linza-drones-for-ukraine-ahead-of-schedule/"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/german-ukrainian-defense-venture-rolls-out-10000-drones-in-ten-months-and-is-already-scaling-up-25236"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/german-ukrainian-company-quantum-frontline-industries-has-produced-the-first-10000-linza-30-drones-for-the-defense-forces-and-is-preparing-a-new-contract-for-2027"
+            }
+          ]
+        },
+        {
+          "title": "WINFLY STR 17: Starlink-styrt «moderskip» parkerer avskjæringsdroner i 3000 meters høyde",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/winfly-str-17-interceptor-carrier-in-flight.webp",
+          "imageCredit": "WINFLY, via DroneXL",
+          "imageAlt": "WINFLY STR 17 i luften",
+          "paras": [
+            "Ukrainske WINFLY har vist frem STR 17, et tungt quadkopter med 17-tommers propeller og karbonramme som skal frakte en avskjæringsdrone opp til rundt 3 kilometers høyde og holde den i beredskap der. I tester steg den til 3108 meter.",
+            "Med 3,5 kilo last bruker STR 17 rundt ni minutter på klatringen og kan vente i omtrent ti minutter før den må returnere. Med samme last er flytiden opptil 35 minutter og rekkevidden opptil 20 kilometer. Arbeidshøyden er 40 til 3000 meter, maksimalt 4000 meter, og maksimal avgangsvekt er 16,5 kilo.",
+            "Hovedlinken for styring og video er Starlink, med ELRS-radio og analog video som reserve. Dronen har dag-, termisk- og analogkamera. En logistikkversjon kan bære seks kilo i opptil 20 minutter og 15 kilometer. WINFLY oppgir ikke hvilken avskjærer som brukes, pris eller kunder. Ideen er at avskjæreren allerede er i høyden når en Shahed kommer."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/15/winfly-str-17-interceptor-carrier-starlink/"
+            },
+            {
+              "name": "The Defender",
+              "url": "https://thedefender.media/en/2026/12/winfly-str17-interceptor-carrier/"
+            }
+          ]
+        },
+        {
+          "title": "Russlands nye jetdrone «Pelargonia» skal ha angrepet brua ved Kherson",
+          "image": "https://www.twz.com/wp-content/uploads/2026/12/Geran-5K-Pelargonia.jpg",
+          "imageCredit": "via X, via The War Zone",
+          "imageAlt": "Geran-5K Pelargonia i luften",
+          "paras": [
+            "Russlands nye jetdrone Geran-5K, med kallenavnet «Pelargonia», kan ha blitt brukt mot den allerede ødelagte Antonivskyi-brua ved Kherson. Russiske Telegram-kanaler hevder den har et stridshode på 200 kilo, mer enn dobbelt så stort som vanlig Geran-5, men tallet er ikke bekreftet.",
+            "Pelargonia har større vinger enn tidligere Geran-5-varianter, noe som ifølge analyser fra Militarnyi kan gi bedre aerodynamikk, mer drivstoff og lengre rekkevidde. Den skal også ha et optisk kamera med maskinsyn for målsøking i sluttfasen. Geran-5 har en oppgitt rekkevidde på rundt 1000 kilometer med kinesisk turbojetmotor.",
+            "Zelenskyjs rådgiver for forsvarsteknologi, Serhij «Flash» Beskrestnov, understreker at all informasjon så langt kommer fra russiske kilder og ikke er verifisert."
+          ],
+          "links": [
+            {
+              "name": "The War Zone",
+              "url": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/russia-reportedly-develops-pelargonia-geran-5-drone-variant-with-heavier-warhead-25224"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig."
+}
