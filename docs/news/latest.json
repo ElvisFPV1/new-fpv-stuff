@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:06:42Z",
+"updated": "2026-12-16T16:24:21Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Google Patent Application Describes 3D Flight Maps Built From LiDAR Scans",
+"u": "https://dronelife.com/2026/12/16/google-patent-application-describes-3d-flight-maps-built-from-lidar-scans/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797437615
+},
 {
 "t": "Finland to Deploy a Drone-Hunting Network Along Its Border with Russia",
 "u": "https://militarnyi.com/en/news/finland-counter-drone-system-against-russia/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796904720
-},
-{
-"t": "“First successful head-on interception of a Geran-5 drone by AI-powered Perennial C-UAS interceptor”",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/first-successful-head-on-interception-of-a-geran-5-drone-by-ai-powered-perennial-c-uas-interceptor/",
-"s": "Unmanned Airspace",
-"c": "Krigen i Ukraina",
-"ts": 1796904489
 }
 ],
 "nodate": [
