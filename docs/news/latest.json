@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T15:08:27Z",
+"updated": "2026-12-16T15:34:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Flying Over Water: The Overlooked Risk in Commercial Drone Operations",
+"u": "https://dronelife.com/2026/12/16/drone-water-recovery-commercial-operations/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797434242
+},
 {
 "t": "Ready for the Next 911 Call: BRINC Introduces Robotic Battery Swapping",
 "u": "https://dronelife.com/2026/12/16/drone-battery-swapping-brinc-roboswap/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796904272
-},
-{
-"t": "Assisted Visual Line of Sight (AVLOS) – Proposal to permit use of an observer under certain conditions – (CD 2625US)",
-"u": "https://www.suasnews.com/2026/12/assisted-visual-line-of-sight-avlos-proposal-to-permit-use-of-an-observer-under-certain-conditions-cd-2625us/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796904180
 }
 ],
 "nodate": [
