@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T14:08:52Z",
+"updated": "2026-12-16T14:13:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Advanced Navigation opens UK PNT centre and seeks European technology partnerships",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/advanced-navigation-opens-uk-pnt-centre-and-seeks-european-technology-partnerships/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797430319
+},
 {
 "t": "When a Drone Is the Wrong Tool for a Cleaning Job",
 "u": "https://www.commercialuavnews.com/when-drone-is-wrong-tool-for-cleaning-job",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1796903640
-},
-{
-"t": "Flytrex Joins Toast Partner Ecosystem",
-"u": "https://www.suasnews.com/2026/12/flytrex-joins-toast-partner-ecosystem/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796903523
 }
 ],
 "nodate": [
