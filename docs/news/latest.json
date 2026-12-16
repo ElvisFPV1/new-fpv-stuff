@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T08:49:45Z",
+"updated": "2026-12-16T09:33:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Unmanned Airspace",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Defense Advancement",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Tesco and Wing set to trial retail deliveries in Chorley",
+"u": "https://www.unmannedairspace.info/uncategorized/tesco-and-wing-set-to-trial-retail-deliveries-in-chorley/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797413528
+},
 {
 "t": "Ukrainian Drone Manufacturer Skyfall to Establish Production in Denmark",
 "u": "https://militarnyi.com/en/news/skyfall-to-establish-production-in-denmark/",
@@ -1920,13 +1927,6 @@
 "s": "Defense News",
 "c": "Resten av verden",
 "ts": 1796848016
-},
-{
-"t": "Helvetis publishes a starting price for the Jabali fixed-wing VTOL drone: from USD 80,000 ready to fly",
-"u": "https://www.suasnews.com/2026/12/helvetis-publishes-a-starting-price-for-the-jabali-fixed-wing-vtol-drone-from-usd-80000-ready-to-fly/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796842844
 }
 ],
 "nodate": [
