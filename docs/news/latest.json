@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T13:34:35Z",
+"updated": "2026-12-17T13:44:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Droneavisa",
@@ -186,11 +186,39 @@
 "ts": 1797514190
 },
 {
+"t": "Rajant Says One Operator Flew 71 Drones at Once in Kentucky",
+"u": "https://dronexl.co/2026/12/17/rajant-71-drones-three-autonomous-missions-one-operator-kentucky/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797511440
+},
+{
+"t": "AeroVironment Says Army-Hired Tester Verified P550 Open Architecture",
+"u": "https://dronexl.co/2026/12/17/aerovironment-p550-mosa-verification-army-long-range-reconnaissance/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797508200
+},
+{
 "t": "Hæren fikk 24 nye droner på bare 82 dager",
 "u": "https://www.dronemag.no/haeren-fikk-24-nye-droner-pa-bare-82-dager/",
 "s": "Dronemagasinet",
 "c": "Norge",
 "ts": 1797507621
+},
+{
+"t": "AEye Stock Jumps 83% on Anduril Lidar Deal With No Dollar Figure",
+"u": "https://dronexl.co/2026/12/17/aeye-anduril-apollo-lidar-deal-stock/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797506640
+},
+{
+"t": "DJI Flip Combo at $545 Now Arrives Before Christmas, the Neo Doesn't",
+"u": "https://dronexl.co/2026/12/17/dji-flip-fly-more-combo-545-amazon-christmas-rc-2-449/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797505560
 },
 {
 "t": "SkyFall engineering laboratory for drone and robotics development opened at Kyiv-Mohyla Academy",
@@ -1899,34 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796966913
-},
-{
-"t": "FPV Shopping List – Best FPV Drones, Parts & Gear",
-"u": "https://oscarliang.com/fpv-shopping-list/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796947231
-},
-{
-"t": "DroneXL Opens a Free Drone Pilot Directory, Certificate Required",
-"u": "https://dronexl.co/2026/12/10/dronexl-drone-service-providers-directory-launch/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796946180
-},
-{
-"t": "DronePort appoints Thomas Van Lokeren as CEO",
-"u": "https://www.unmannedairspace.info/latest-news-and-information/droneport-appoints-thomas-van-lokeren-as-ceo/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796942476
-},
-{
-"t": "Frantic Chase For Source Of Drones Over Langley AFB Detailed In New Documents",
-"u": "https://www.twz.com/air/police-logs-detail-frantic-hunt-for-drone-intruders-over-langley-afb",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1796940972
 }
 ],
 "nodate": [
