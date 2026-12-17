@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T05:44:43Z",
+"updated": "2026-12-17T06:34:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,27 @@
 }
 ],
 "items": [
+{
+"t": "Thales secures additional GM200 radar orders for Dutch and Belgian air defence",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/thales-secures-additional-gm200-radar-orders-for-dutch-and-belgian-air-defence/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797489044
+},
+{
+"t": "Droneshow i Norge: dette kreves for å få tillatelse",
+"u": "https://droneavisa.no/droneshow-i-norge-tillatelse/",
+"s": "Droneavisa",
+"c": "Norge",
+"ts": 1797489000
+},
+{
+"t": "Chinese Student Filmed Drone Defences Near Putin’s Daughter’s Office",
+"u": "https://www.uasvision.com/2026/12/17/chinese-student-filmed-drone-defences-near-putins-daughters-one-office/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797488109
+},
 {
 "t": "Rheinmetall secures new international customer for Skyranger 35 air defence system",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-new-international-customer-for-skyranger-35-air-defence-system/",
@@ -1906,27 +1927,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796917439
-},
-{
-"t": "Carr: More Covered List Additions Coming, but No Specifics",
-"u": "https://dronexl.co/2026/12/10/fcc-carr-covered-list-additions-2027-drones-robotics/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796916780
-},
-{
-"t": "General Cherry and U.S.-based DataShapesAI to Develop AI-Powered Counter-Drone Technologies",
-"u": "https://militarnyi.com/en/news/general-cherry-and-datashapesai-cooperation/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796916564
-},
-{
-"t": "Helsing Wins First US Military HX-2 Deal For Special Ops Exercise",
-"u": "https://dronexl.co/2026/12/10/helsing-first-us-military-hx-2-drone-contract/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1796916060
 }
 ],
 "nodate": [
