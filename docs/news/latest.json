@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T04:54:19Z",
+"updated": "2026-12-17T05:44:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -191,6 +191,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797475082
+},
+{
+"t": "Tinkerglass: FREE Analog FPV Mod for DJI Goggles 3 – Better Than Visor?",
+"u": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797465625
 },
 {
 "t": "Air Defense, Drones and Training: Denmark to Provide Ukraine With €657 Million in Military Aid",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1796916060
-},
-{
-"t": "Ukraine’s Defense Forces Receive Ukrainian-German Furia Interceptors for Countering Shahed and Gerbera Drones",
-"u": "https://militarnyi.com/en/news/ukraine-receives-furia-interceptors/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796913361
 }
 ],
 "nodate": [
