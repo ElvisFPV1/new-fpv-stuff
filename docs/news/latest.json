@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T13:44:19Z",
+"updated": "2026-12-17T14:01:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Droneavisa",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 38
+"n": 39
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "\"A lot of things just go to dust.\" The Ministry of Defense launched \"SAP Exchange\" to transfer drones between units",
+"u": "https://dev.ua/en/news/sap-obmin-dronamy-1797514204",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797515400
+},
+{
+"t": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
+"u": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797514901
+},
 {
 "t": "Federal Funding Targets Faster, Lower-Cost American Drone Manufacturing",
 "u": "https://dronelife.com/2026/12/17/american-drone-manufacturing-aevex-mississippi-state/",
@@ -1913,20 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796968831
-},
-{
-"t": "‘Shazam for Drones’ Startup Monava Selected for NATO 2027 DIANA Cohort",
-"u": "https://www.suasnews.com/2026/12/shazam-for-drones-startup-monava-selected-for-nato-2027-diana-cohort/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796968332
-},
-{
-"t": "Texas A&M University and Near Earth AutonomyPartner on Autonomous Firefighting Helicopters",
-"u": "https://www.suasnews.com/2026/12/texas-am-university-and-near-earth-autonomypartner-on-autonomous-firefighting-helicopters/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796966913
 }
 ],
 "nodate": [
