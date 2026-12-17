@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T15:44:29Z",
+"updated": "2026-12-17T16:51:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Defense startup Korven Systems has developed its own missiles to intercept drones",
+"u": "https://dev.ua/en/news/korven-systems-rozrobyv-vlasni-rakety-1797524752",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797525840
+},
 {
 "t": "Ukraine Lets Military Units Swap Unused Drones Through a Virtual Warehouse",
 "u": "https://united24media.com/defense-tech/ukraine-lets-military-units-swap-unused-drones-through-a-virtual-warehouse-25329",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Europa",
 "ts": 1796971657
-},
-{
-"t": "Who is Hiring Drone Operators in the US: December 2026",
-"u": "https://www.uasvision.com/2026/12/11/who-is-hiring-drone-operators-in-the-us-december-2026/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796971219
 }
 ],
 "nodate": [
