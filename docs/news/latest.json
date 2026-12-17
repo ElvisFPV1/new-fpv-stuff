@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T20:39:51Z",
+"updated": "2026-12-17T21:01:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 37
+"n": 38
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
+"u": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1797540895
+},
 {
 "t": "Powering America’s drone dominance starts with domestic battery manufacturing",
 "u": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796992430
-},
-{
-"t": "Airvolute selected for the NATO DIANA 2027 Accelerator Programme",
-"u": "https://www.suasnews.com/2026/12/airvolute-selected-for-the-nato-diana-2027-accelerator-programme/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796991096
 }
 ],
 "nodate": [
