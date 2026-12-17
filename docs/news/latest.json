@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T17:01:58Z",
+"updated": "2026-12-17T18:02:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 39
+"n": 37
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Production of K3 SCOUT Maritime Drones, Which Ukraine Uses to Attack the Russian Navy, Will Begin in the USA",
+"u": "https://militarnyi.com/en/news/k3-scout-ukraine-attack-russian-navy-in-usa/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797530038
+},
 {
 "t": "Finnish Border Guard develops EUR 76 million counter-drone capability",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/finnish-border-guard-develops-eur-76-million-counter-drone-capability/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796988284
-},
-{
-"t": "Met: London Prison Drone Gangs Sold Drops for Up to £3,000",
-"u": "https://dronexl.co/2026/12/11/met-police-prison-drone-gangs-95-arrests-19-million-contraband/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796986800
 }
 ],
 "nodate": [
