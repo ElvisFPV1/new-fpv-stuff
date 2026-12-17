@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T20:11:22Z",
+"updated": "2026-12-17T20:31:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "Powering America’s drone dominance starts with domestic battery manufacturing",
+"u": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1797538586
+},
+{
 "t": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
 "u": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
 "s": "Breaking Defense",
 "c": "Europa",
 "ts": 1797538111
+},
+{
+"t": "Airspace Link Is Hiring an Enterprise Account Manager",
+"u": "https://dronexl.co/2026/12/17/airspace-link-is-hiring-an-enterprise-account-manager/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797534060
 },
 {
 "t": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
@@ -1913,20 +1927,6 @@
 "s": "sUAS News",
 "c": "Europa",
 "ts": 1796991096
-},
-{
-"t": "Gangs sentenced for smuggling contraband into UK prisons by drone",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/gangs-sentenced-for-smuggling-contraband-into-uk-prisons-by-drone/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1796990955
-},
-{
-"t": "Sovereign Hunter trials innovative UK autonomous tech",
-"u": "https://www.suasnews.com/2026/12/sovereign-hunter-trials-innovative-uk-autonomous-tech/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796990566
 }
 ],
 "nodate": [
