@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T11:09:28Z",
+"updated": "2026-12-17T11:51:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,7 +179,14 @@
 ],
 "items": [
 {
-"t": "An engineering laboratory for the development of drones and robotics was opened at the Kyiv-Mohyla Academy",
+"t": "Hæren fikk 24 nye droner på bare 82 dager",
+"u": "https://www.dronemag.no/haeren-fikk-24-nye-droner-pa-bare-82-dager/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1797507621
+},
+{
+"t": "SkyFall engineering laboratory for drone and robotics development opened at Kyiv-Mohyla Academy",
 "u": "https://dev.ua/en/news/skyfall-v-mohyliantsi-1797504419",
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796938134
-},
-{
-"t": "Thermal Drone Pilot Who Tracks Deer Finds Missing German Shepherd",
-"u": "https://dronexl.co/2026/12/10/thermal-drone-finds-missing-german-shepherd-west-virginia/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1796935320
 }
 ],
 "nodate": [
