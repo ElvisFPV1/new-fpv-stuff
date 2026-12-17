@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T18:21:07Z",
+"updated": "2026-12-17T18:51:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 37
+"n": 38
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
+"u": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1797533242
+},
 {
 "t": "Production of K3 SCOUT Maritime Drones, Which Ukraine Uses to Attack the Russian Navy, Will Begin in the USA",
 "u": "https://militarnyi.com/en/news/k3-scout-ukraine-attack-russian-navy-in-usa/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796990390
-},
-{
-"t": "Nordic Unmanned med ny dronekontrakt i EU for 86 millioner",
-"u": "https://www.dronemag.no/nordic-unmanned-med-ny-dronekontrakt-i-eu-for-86-millioner/",
-"s": "Dronemagasinet",
-"c": "Norden",
-"ts": 1796984738
 }
 ],
 "nodate": [
