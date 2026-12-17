@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T14:01:28Z",
+"updated": "2026-12-17T14:13:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Two Primary Oil Refining Units Caught Fire at the Ryazan Oil Refinery Following a Drone Strike — General Staff of the Armed Forces of Ukraine",
+"u": "https://militarnyi.com/en/news/two-oil-refining-units-caught-fire-ryazan-oil-refinery/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797516522
+},
 {
 "t": "\"A lot of things just go to dust.\" The Ministry of Defense launched \"SAP Exchange\" to transfer drones between units",
 "u": "https://dev.ua/en/news/sap-obmin-dronamy-1797514204",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1796969830
-},
-{
-"t": "Gloster Javelin – the 15-Ton Monster Too Dangerous to Slow Down",
-"u": "https://www.uasvision.com/2026/12/11/gloster-javelin-the-15-ton-monster-too-dangerous-to-slow-down/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796968831
 }
 ],
 "nodate": [
