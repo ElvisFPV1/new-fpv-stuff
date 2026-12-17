@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T10:32:10Z",
+"updated": "2026-12-17T11:05:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "An engineering laboratory for the development of drones and robotics was opened at the Kyiv-Mohyla Academy",
+"u": "https://dev.ua/en/news/skyfall-v-mohyliantsi-1797504419",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797504900
+},
+{
+"t": "Ukraine’s Operation Whale Took Drone Warfare to New Heights—With Flying Drones Airdropping Explosive Robots",
+"u": "https://united24media.com/war-in-ukraine/ukraines-operation-whale-took-drone-warfare-to-new-heights-with-flying-drones-airdropping-explosive-robots-25317",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797504813
+},
 {
 "t": "Detect, track, mitigate: Understanding US local law enforcement’s new counter-drone authority",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/detect-track-mitigate-understanding-us-local-law-enforcements-new-counter-drone-authority/",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1796935320
-},
-{
-"t": "CBP Says Its Border Drone Ban Is A 'Control Box' To Learn Who Flies",
-"u": "https://dronexl.co/2026/12/10/cbp-says-border-drone-ban-control-box-learn-who-flies/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796932980
-},
-{
-"t": "Airbus pushes drone-killer role for Tiger helo after French success in Middle East",
-"u": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/",
-"s": "Breaking Defense",
-"c": "Europa",
-"ts": 1796932026
 }
 ],
 "nodate": [
