@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T09:52:10Z",
+"updated": "2026-12-17T10:32:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Detect, track, mitigate: Understanding US local law enforcement’s new counter-drone authority",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/detect-track-mitigate-understanding-us-local-law-enforcements-new-counter-drone-authority/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797503361
+},
 {
 "t": "UK military gets new powers to counter hostile drones",
 "u": "https://cuashub.com/en/content/uk-military-gets-new-powers-to-counter-hostile-drones/",
@@ -1920,13 +1927,6 @@
 "s": "Breaking Defense",
 "c": "Europa",
 "ts": 1796932026
-},
-{
-"t": "Drone Firm Says Unlicensed Sprayers Pushed It Off New York Farms",
-"u": "https://dronexl.co/2026/12/10/new-york-drone-firm-backs-away-farm-spraying-unlicensed-operators/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796930340
 }
 ],
 "nodate": [
