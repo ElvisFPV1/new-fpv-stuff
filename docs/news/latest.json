@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T11:59:55Z",
+"updated": "2026-12-17T13:34:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -169,7 +169,7 @@
 {
 "name": "United24 Media",
 "ok": true,
-"n": 22
+"n": 23
 },
 {
 "name": "Digital State UA",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Federal Funding Targets Faster, Lower-Cost American Drone Manufacturing",
+"u": "https://dronelife.com/2026/12/17/american-drone-manufacturing-aevex-mississippi-state/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797514190
+},
 {
 "t": "Hæren fikk 24 nye droner på bare 82 dager",
 "u": "https://www.dronemag.no/haeren-fikk-24-nye-droner-pa-bare-82-dager/",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1796940972
-},
-{
-"t": "ParaZero receives fifth DefendAir order from Israeli defence company",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-fifth-defendair-order-from-israeli-defence-company/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796938134
 }
 ],
 "nodate": [
