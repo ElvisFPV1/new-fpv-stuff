@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T21:01:18Z",
+"updated": "2026-12-17T21:11:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Saab signs SEK 300 million air defence contract for Moldova",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saab-signs-sek-300-million-air-defence-contract-for-moldova/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797541394
+},
 {
 "t": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
 "u": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796994240
-},
-{
-"t": "New competition launched to find soldier-portable C-UAS for US Army",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/new-competition-launched-to-find-soldier-portable-c-uas-for-us-army/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796992430
 }
 ],
 "nodate": [
