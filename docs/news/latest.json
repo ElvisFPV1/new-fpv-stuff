@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T16:51:05Z",
+"updated": "2026-12-17T17:01:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "Finnish Border Guard develops EUR 76 million counter-drone capability",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/finnish-border-guard-develops-eur-76-million-counter-drone-capability/",
+"s": "Unmanned Airspace",
+"c": "Norden",
+"ts": 1797526677
+},
+{
 "t": "Defense startup Korven Systems has developed its own missiles to intercept drones",
 "u": "https://dev.ua/en/news/korven-systems-rozrobyv-vlasni-rakety-1797524752",
 "s": "dev.ua",
@@ -200,6 +207,27 @@
 "ts": 1797521689
 },
 {
+"t": "Russian Clip Claims Intercept of Schmidt's Hornet Drone on a Balloon",
+"u": "https://dronexl.co/2026/12/17/russia-intercepts-hornet-drone-starlink-balloon/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1797521340
+},
+{
+"t": "Red Cat's Quaze Wins $150,000 Army Prize for Backpack Drone Charger",
+"u": "https://dronexl.co/2026/12/17/red-cat-quaze-fox-army-xtech-kinetic-reach-wireless-charging/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797520500
+},
+{
+"t": "Joliet Approves $2.2M Axon Drone Program 8-1 Over Surveillance Fears",
+"u": "https://dronexl.co/2026/12/17/joliet-axon-drone-first-responder-8-1-vote-manteca-decatur/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797519360
+},
+{
 "t": "From Exporting to Establishing: Why U.S. Drone Companies Should Build a European Presence",
 "u": "https://www.commercialuavnews.com/us-drone-companies-build-european-presence",
 "s": "Commercial UAV News",
@@ -207,11 +235,32 @@
 "ts": 1797519274
 },
 {
+"t": "CASA's FPV Spotter Plan Would Bring Australia Close to US Rules",
+"u": "https://dronexl.co/2026/12/17/casa-avlos-fpv-visual-observer-proposal-australia/",
+"s": "DroneXL",
+"c": "Hobby og FPV",
+"ts": 1797518100
+},
+{
 "t": "Two Primary Oil Refining Units Caught Fire at the Ryazan Oil Refinery Following a Drone Strike — General Staff of the Armed Forces of Ukraine",
 "u": "https://militarnyi.com/en/news/two-oil-refining-units-caught-fire-ryazan-oil-refinery/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797516522
+},
+{
+"t": "Australia Drops About 100 Drones From a C-130J to Test Its Defenses",
+"u": "https://dronexl.co/2026/12/17/australia-c-130j-100-drone-swarm-southern-arrow-26/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797516300
+},
+{
+"t": "State Department's $61.5M Quantum Systems Drone Deal Reaches Pakistan",
+"u": "https://dronexl.co/2026/12/17/state-department-quantum-systems-vector-drones-pakistan-inl/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1797515520
 },
 {
 "t": "\"A lot of things just go to dust.\" The Ministry of Defense launched \"SAP Exchange\" to transfer drones between units",
@@ -233,6 +282,13 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797514190
+},
+{
+"t": "If a Drone Is Spying on YOU, Here’s What To Do!",
+"u": "https://dronexl.co/2026/12/17/drone-spying-on-you-what-to-do-federal-crime-to-shoot-down/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797514020
 },
 {
 "t": "Rajant Says One Operator Flew 71 Drones at Once in Kentucky",
@@ -1871,62 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796986800
-},
-{
-"t": "Dynateq to build modular, scalable C-UAS following European tests",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/dynateq-to-build-modular-scalable-c-uas-following-european-tests/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1796986528
-},
-{
-"t": "Nordic Unmanned med ny dronekontrakt i EU for 86 millioner",
-"u": "https://www.dronemag.no/nordic-unmanned-med-ny-dronekontrakt-i-eu-for-86-millioner/",
-"s": "Dronemagasinet",
-"c": "Norden",
-"ts": 1796984738
-},
-{
-"t": "Australia proposes new rules for flying drones with observers",
-"u": "https://www.unmannedairspace.info/uncategorized/australia-proposes-new-rules-for-flying-drones-with-observers/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796981565
-},
-{
-"t": "Drones Attack Acron Chemical Plant in Russian Veliky Novgorod and Ust-Luga Port",
-"u": "https://militarnyi.com/en/news/drones-attack-acron-chemical-plant-russia/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796974654
-},
-{
-"t": "Australia – Proposed indexation of the commercial drone registration levy – (CD 2621SS)",
-"u": "https://www.suasnews.com/2026/12/australia-proposed-indexation-of-the-commercial-drone-registration-levy-cd-2621ss/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796974423
-},
-{
-"t": "Russia wants to build underground \"doomsday data centers\" in Arctic coal mines after Ukrainian drone strikes",
-"u": "https://dev.ua/en/news/russia-wants-to-build-underground-doomsday-data-centers-in-arctic-coal-mines-after-ukrainian-drone-strikes",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1796973060
-},
-{
-"t": "Auterion raises $150 million to expand its military drone software",
-"u": "https://dronedj.com/2026/12/10/auterion-funding-series-c-drone/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1796973023
-},
-{
-"t": "Anduril to Build Helicopter Drones for British Army",
-"u": "https://www.uasvision.com/2026/12/11/anduril-to-build-helicopter-drones-for-british-army/",
-"s": "UAS Vision",
-"c": "Europa",
-"ts": 1796971657
 }
 ],
 "nodate": [
