@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T06:44:41Z",
+"updated": "2026-12-17T06:54:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -184,6 +184,13 @@
 "s": "First Quadcopter",
 "c": "Hobby og FPV",
 "ts": 1797489637
+},
+{
+"t": "Diehl Defence Successfully Flight Tests New RAAVEN Effector",
+"u": "https://www.uasvision.com/2026/12/17/diehl-defence-successfully-flight-tests-new-raaven-effector/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797489613
 },
 {
 "t": "Thales secures additional GM200 radar orders for Dutch and Belgian air defence",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796920260
-},
-{
-"t": "Greece Develops MAR-01 Underwater Drone for Mine Hunting and Submarine Detection",
-"u": "https://militarnyi.com/en/news/greece-develops-mar-01-underwater-drone/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796918055
 }
 ],
 "nodate": [
