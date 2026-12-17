@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-17",
+  "title": "Finland bygger dronenett langs grensen mot Russland – og ukrainske Skyfall skal produsere i Danmark",
+  "intro": "Dagens utgave handler mye om Norden: Finland bygger et nettverk for å oppdage og stanse droner langs grensen mot Russland, Danmark får en fabrikk fra en av Ukrainas mest kjente droneprodusenter, og danskene sender en ny hjelpepakke med vekt på droner og luftvern. I tillegg: tusenvis av HX-2-droner er levert til den tyske brigaden i Litauen, Hellas har åpnet sin første dronefabrikk, et droneangrep mot en festival i Colombia, automatisk batteribytte for politidroner, en ny bilradio fra RadioMaster og et nytt ukrainsk kjøretøyjammesystem.",
+  "sections": [
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Finland bygger motdronenett langs grensen mot Russland",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/Fin-bezpilotnyk-pid-chas-navchan-NATO-Cold-Response-2026-1.jpg",
+          "imageCredit": "Associated Press, via Militarnyi",
+          "imageAlt": "Finsk soldat med drone under NATO-øvelsen Cold Response 2026",
+          "paras": [
+            "Den finske grensevakten kunngjorde onsdag at den skal bygge et nettverk for å oppdage og bekjempe droner langs grensen mot Russland. Første fase har en ramme på 76 millioner euro, finansiert over statsbudsjettet og med EU-midler.",
+            "Et konsortium på sju selskaper er valgt til å levere systemet: Sensofusion, Saab Finland, Nokia, 61N Solutions, Sisu Auto, Marine Alutech og Northrop Grumman. Sammensetningen sier noe om bredden i prosjektet – her er både sensor- og motdroneselskaper, telekom, kjøretøy- og båtbyggere.",
+            "Planen er at faste enheter skal stå på prioriterte steder innen utgangen av 2026. Patruljebåter og kjøretøy skal få mobile systemer, med prototyper til testing i 2027. Hele nettverket ventes ferdig i løpet av 2027 og 2028. Finland og Ukraina signerte en egen droneavtale i september."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/finland-counter-drone-system-against-russia/"
+            }
+          ]
+        },
+        {
+          "title": "Ukrainske Skyfall skal produsere droner i Danmark",
+          "image": "https://storage.united24media.com/og/f/3e/fd4077d43446854cd71267a4400243ef.jpg",
+          "imageCredit": "United24 Media",
+          "imageAlt": "Illustrasjonsbilde fra United24 Media om Skyfall og Danmark",
+          "paras": [
+            "Det danske forsvarsdepartementet melder at den ukrainske droneprodusenten Skyfall skal etablere produksjon i Danmark, som del av initiativet «Build with Ukraine in Denmark». Saken er omtalt av både Militarnyi, United24 og dev.ua.",
+            "Skyfall er blant de mest kjente ukrainske droneselskapene, med blant annet bombedronen Vampire, FPV-dronen Shrike og avskjæringsdronen P1-SUN. Forsvarsminister Jeppe Bruus sier etableringen sikrer forsyninger og styrker begge lands forsvarsevne, mens næringsminister Martin Lidegaard peker på et akutt behov for bærekraftig droneproduksjon.",
+            "For Danmark betyr det direkte tilgang til ukrainsk teknologi og erfaring fra fronten. For Ukraina betyr det en produksjonsbase innenfor EU og utenfor rekkevidden til russiske missiler. United24 minner samtidig om at den tysk-ukrainske fellesbedriften QFI har fullført sin første kontrakt på 10 000 Linza 3.0-droner i Tyskland."
+          ],
+          "links": [
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraines-drone-industry-expands-further-into-europe-as-skyfall-sets-its-sights-on-denmark-25270"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/ukrainskyi-vyrobnyk-droniv-skyfall-rozhorne-vyrobnytstvo-v-danii-1797416244"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/skyfall-to-establish-production-in-denmark/"
+            }
+          ]
+        },
+        {
+          "title": "Danmark gir Ukraina 657 millioner euro – luftvern mot jetdroner i fokus",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/avtomatyzovana-turel-2-.jpg",
+          "imageCredit": "Skjermbilde fra Brave1-video, via Militarnyi",
+          "imageAlt": "Automatisert våpentårn fra en Brave1-video",
+          "paras": [
+            "Danmark har lagt fram en ny militær hjelpepakke til Ukraina på rundt 657 millioner euro. Hovedvekten ligger på luftvern mot Russlands jetdrevne angrepsdroner.",
+            "Pengene skal også gå til innkjøp av ukrainskproduserte droner og overvåkingsutstyr, satellittkommunikasjon og treningssentre i Ukraina. Pakken ble kunngjort etter konsultasjoner med Folketingets utenrikspolitiske nevn, og forsvarsminister Jeppe Bruus besøkte Ukraina tidligere i desember."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/air-defense-drones-and-training-denmark-to-provide-ukraine-with-657-million-in-military-aid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Tusenvis av HX-2-droner levert til den tyske brigaden i Litauen",
+          "image": "https://militarnyi.com/wp-content/uploads/2025/02/1000179499-1.jpg",
+          "imageCredit": "Helsing, via Militarnyi",
+          "imageAlt": "HX-2-angrepsdroner fra Helsing (arkivbilde fra februar 2025)",
+          "paras": [
+            "Det tyske forsvarsselskapet Helsing har levert tusenvis av HX-2-angrepsdroner til Bundeswehrs 45. panserbrigade, som er stasjonert i Rudninkai i Litauen, ikke langt fra grensen til Hviterussland.",
+            "HX-2 er en elektrisk drone med faste vinger på rundt 12 kilo. Helsing oppgir en rekkevidde på opptil 100 kilometer og en toppfart på 220 km/t, og dronen bruker kunstig intelligens til å hjelpe med å oppdage og identifisere mål.",
+            "Brigaden skal bestå av rundt 4800 soldater og 200 sivile og være fullt operativ innen utgangen av 2027. Dermed har NATOs østflanke nå store mengder vandrende ammunisjon klar til bruk.",
+            "Samtidig har Helsing fått sin første produksjonskontrakt i USA. HX-2-droner bygget ved selskapets fabrikk i Martinsburg i West Virginia skal til spesialstyrker i hæren, marinekorpset og luftforsvaret, som skal bruke dem under øvelsen Sonic Spear 2027 i Mississippi. Verdien og antallet droner er ikke oppgitt. Fabrikken, Helsings første utenfor Europa, har laget 115 HX-2 på én uke og er dimensjonert for rundt 2000 i måneden.",
+            "Treffsikkerheten er omdiskutert: En ukrainsk vurdering gjengitt av Welt talte fem treff på 14 kampoppdrag, mens det amerikanske testprogrammet Project Flytrap skal ha gitt 15 treff på 17 forsøk. Helsing selv oppgir rundt 80 prosent i områder med jamming – et tall som ikke er uavhengig bekreftet."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/hx-2-drones-in-german-brigade-in-lithuania/"
+            },
+            {
+              "name": "UAS Vision",
+              "url": "https://www.uasvision.com/2026/12/16/helsing-wins-first-u-s-order-for-american-built-hx-2-drones-for-special-operators/"
+            }
+          ]
+        },
+        {
+          "title": "Hellas har åpnet sin første fabrikk for ubemannede systemer",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/nrk-1-1-1024x683.jpg",
+          "imageCredit": "InTime News, via Militarnyi",
+          "imageAlt": "Ubemannet bakkekjøretøy under åpningen av fabrikken i Malakasa",
+          "paras": [
+            "Statsminister Kyriakos Mitsotakis og forsvarsminister Nikos Dendias åpnet onsdag Hellas' første fabrikk for droner og andre ubemannede systemer, i Malakasa nord for Athen. Fabrikken bruker 2800 kvadratmeter militære lokaler som har stått tomme i 50 år.",
+            "Staten skal investere ytterligere 118 millioner euro, og målet er minst 10 000 små droner i året, i tillegg til større droner, bakkeroboter og motdronesystemer. Dendias regner med at investeringen er tjent inn på fire til fem år, og en kontrakt med Hellenic Aerospace Industry ventes i løpet av få dager."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/domestic-drones-instead-of-imports-greece-opens-its-first-unmanned-systems-factory/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Minst 60 skadet da eksplosiv rammet festival i Colombia",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/colombia-national-police-officers-patrol-car.webp",
+          "imageCredit": "National Police of Colombia / William Giovanny Medina Florez, Wikimedia Commons (CC BY-SA 2.0), via DroneXL",
+          "imageAlt": "Colombianske politifolk ved en patruljebil (arkivbilde fra 2011)",
+          "paras": [
+            "En eksplosjon rammet avslutningskonserten på en landbruks- og idrettsfestival i Inzá i Cauca-regionen i Colombia tirsdag kveld. Målet skal ha vært den lokale politistasjonen. Guvernøren i Cauca sier minst 60 ble skadet, mens avisen El Espectador har telt 69. Ingen dødsfall er bekreftet.",
+            "Eksplosivene skal ifølge meldingene ha blitt sluppet fra droner, men etterforskerne hadde ennå ikke slått fast om det var en drone eller en plassert sprengladning. Militære kilder peker mot en utbrytergruppe fra FARC, men ingen er offisielt utpekt. Samme dag ble to andre steder i Valle del Cauca rammet av droneangrep, og landet har hatt flere dødelige droneangrep denne måneden."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/16/colombia-drone-attack-inza-cauca-festival-60-injured/"
+            }
+          ]
+        },
+        {
+          "title": "BRINC innfører automatisk batteribytte for politidroner",
+          "image": "https://dronelife.com/wp-content/uploads/2026/12/Responder-Station-RoboSwap-in-Front-of-BRINC-HQ-1024x683.jpg",
+          "imageCredit": "BRINC, via DroneLife",
+          "imageAlt": "Responder Station med RoboSwap foran BRINCs hovedkontor",
+          "paras": [
+            "Det amerikanske selskapet BRINC lanserer RoboSwap, et system for automatisk batteribytte i dokkstasjonen til Responder-dronen. Stasjonene brukes av politiet til såkalte «drone as first responder»-oppdrag, der dronen letter mot et nødanrop før patruljen er framme.",
+            "Batteribyttet tar rundt 90 sekunder, og BRINC sier det kan gi en oppetid på 96 prosent – omtrent 23 timer i døgnet. Ladekontaktene beholdes som reserve. Eksisterende kunder får oppgraderingen uten ekstra kostnad, og leveransene starter i 2027. Saken er omtalt av DroneLife, DroneXL, sUAS News og Commercial UAV News."
+          ],
+          "links": [
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/16/drone-battery-swapping-brinc-roboswap/"
+            },
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/16/brinc-roboswap-responder-station-battery-swap/"
+            },
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/brinc-announces-roboswap-nest-for-responder-drone-removing-the-need-to-charge-your-dfr-drone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "RadioMaster MT8: Bardwell liker den nye bilradioen – hvis prisen er rett",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/radiomaster-mt8-surface-radio-bardwell-thumbnail.webp",
+          "imageCredit": "Joshua Bardwell / YouTube, via DroneXL",
+          "imageAlt": "Joshua Bardwell med RadioMaster MT8",
+          "paras": [
+            "Joshua Bardwell har testet RadioMaster MT8, en liten pistolgrep-radio for RC-biler med innebygd ExpressLRS. Radioen er ikke lansert ennå, og prisen er ukjent.",
+            "MT8 har ratt med Hall-sensor, gasshendel, fire programmerbare knapper og to potmetre, med trim og kanalreversering på undersiden. Batteriet er innebygd og lades via USB-C. Oppsettet gjøres i en nettleser over USB, ikke i EdgeTX, og ELRS står som standard på 250 Hz og maks 100 mW. Bardwell testet med både en firekanals og en tikanals PWM-mottaker.",
+            "Den største svakheten er at radioen ikke kan lagre flere modeller, så alle biler må dele samme oppsett. Bardwells konklusjon: Til 40 dollar eller mindre er den svært fristende, men til 60–70 dollar havner den i konkurranse med RadioMasters egen MT12."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/16/radiomaster-mt8-surface-radio-bardwell-40-dollar-test/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Udav KA-7: Ny 360-graders jammer beskytter kjøretøy mot FPV-droner",
+          "image": "https://storage.united24media.com/og/2/1a/3afaee6ef81a91147747f98679cab1a2.jpeg",
+          "imageCredit": "UkrMT Company, via United24 Media",
+          "imageAlt": "Udav KA-7 montert på taket av en pickup",
+          "paras": [
+            "Ukrainas forsvarsstyrker har godkjent et nytt system for elektronisk krigføring som skal beskytte militære kjøretøy mot droner, inkludert FPV-droner. Systemet heter Udav KA-7 og er laget av UkrMT Company. Det er kodifisert og klarert for bruk i avdelingene.",
+            "Jammeren dekker frekvensområdet 300–1020 MHz med 75–115 watt per kanal. Den gir 360 graders dekning og skal slå ut droner på minst 70 meters avstand rundt kjøretøyet. Batteriet holder i minst 90 minutter på én lading. Systemet er ikke lite: Det måler opptil 2000 × 1500 × 400 mm og veier opptil 120 kilo, hvorav signalgeneratoren står for opptil 75 og strømenheten opptil 40 kilo.",
+            "70 meter høres kanskje kort ut, men for en FPV-pilot som stuper mot en bil er det nettopp de siste metrene som avgjør. Mister dronen videosignalet der, er angrepet som regel mislykket."
+          ],
+          "links": [
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraine-expands-its-counter-drone-arsenal-with-new-360-degree-vehicle-protection-system-udav-ka-7-25286"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var dagens dronenyheter. Neste utgave kommer i morgen tidlig."
+}
