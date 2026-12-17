@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T09:06:34Z",
+"updated": "2026-12-17T09:14:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Drones Reportedly Strike Railway Traction Substation in Russia’s Ryazan",
+"u": "https://militarnyi.com/en/news/drones-strike-ryazan-traction-substation/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797498450
+},
 {
 "t": "Two Companies Partnering with Ukrainian Tech Firms Win U.S. Drone Bomber Competition",
 "u": "https://militarnyi.com/en/news/u-s-drone-bomber-competition-winners/",
@@ -1920,13 +1927,6 @@
 "s": "Breaking Defense",
 "c": "Europa",
 "ts": 1796928254
-},
-{
-"t": "China Unveils High-Speed Unmanned Helicopter UX2",
-"u": "https://militarnyi.com/en/news/china-high-speed-unmanned-helicopter-ux2/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1796927809
 }
 ],
 "nodate": [
