@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T15:11:37Z",
+"updated": "2026-12-17T15:44:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Lets Military Units Swap Unused Drones Through a Virtual Warehouse",
+"u": "https://united24media.com/defense-tech/ukraine-lets-military-units-swap-unused-drones-through-a-virtual-warehouse-25329",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797521825
+},
+{
+"t": "Sweden’s RISE expands drone testing capabilities with mobile laboratory",
+"u": "https://www.unmannedairspace.info/civilmilitary-integration/swedens-rise-expands-drone-testing-capabilities-with-mobile-laboratory/",
+"s": "Unmanned Airspace",
+"c": "Norden",
+"ts": 1797521689
+},
 {
 "t": "From Exporting to Establishing: Why U.S. Drone Companies Should Build a European Presence",
 "u": "https://www.commercialuavnews.com/us-drone-companies-build-european-presence",
@@ -1913,20 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796971219
-},
-{
-"t": "Patria and General Cherry Demo AI Drone Swarm",
-"u": "https://www.uasvision.com/2026/12/11/patria-and-general-cherry-demo-ai-drone-swarm/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796970613
-},
-{
-"t": "uAvionix Announces pingModule ADS-B Receiver – Built for High-Volume Drone OEMs",
-"u": "https://www.uasvision.com/2026/12/11/uavionix-announces-pingmodule-ads-b-receiver-built-for-high-volume-drone-oems/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1796970033
 }
 ],
 "nodate": [
