@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T21:11:06Z",
+"updated": "2026-12-17T22:51:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 38
+"n": 36
 },
 {
 "name": "Breaking Defense",
@@ -179,6 +179,20 @@
 ],
 "items": [
 {
+"t": "Air Force Plans Drone Defense Crews of Up to 26 Airmen at 52 Bases",
+"u": "https://dronexl.co/2026/12/17/air-force-point-defense-52-bases-counter-drone-teams/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797546000
+},
+{
+"t": "NATO Trial Lead Says Arctic Cold Cuts Drone Battery Life to a Third",
+"u": "https://dronexl.co/2026/12/17/nato-task-force-x-arctic-drone-network-norway/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1797544980
+},
+{
 "t": "Saab signs SEK 300 million air defence contract for Moldova",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saab-signs-sek-300-million-air-defence-contract-for-moldova/",
 "s": "Unmanned Airspace",
@@ -260,21 +274,7 @@
 "u": "https://dronexl.co/2026/12/17/russia-intercepts-hornet-drone-starlink-balloon/",
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
-"ts": 1797521340
-},
-{
-"t": "Red Cat's Quaze Wins $150,000 Army Prize for Backpack Drone Charger",
-"u": "https://dronexl.co/2026/12/17/red-cat-quaze-fox-army-xtech-kinetic-reach-wireless-charging/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797520500
-},
-{
-"t": "Joliet Approves $2.2M Axon Drone Program 8-1 Over Surveillance Fears",
-"u": "https://dronexl.co/2026/12/17/joliet-axon-drone-first-responder-8-1-vote-manteca-decatur/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797519360
+"ts": 1797519480
 },
 {
 "t": "From Exporting to Establishing: Why U.S. Drone Companies Should Build a European Presence",
@@ -284,11 +284,11 @@
 "ts": 1797519274
 },
 {
-"t": "CASA's FPV Spotter Plan Would Bring Australia Close to US Rules",
-"u": "https://dronexl.co/2026/12/17/casa-avlos-fpv-visual-observer-proposal-australia/",
+"t": "Red Cat's Quaze Wins $150,000 Army Prize for Backpack Drone Charger",
+"u": "https://dronexl.co/2026/12/17/red-cat-quaze-fox-army-xtech-kinetic-reach-wireless-charging/",
 "s": "DroneXL",
-"c": "Hobby og FPV",
-"ts": 1797518100
+"c": "Resten av verden",
+"ts": 1797518280
 },
 {
 "t": "Two Primary Oil Refining Units Caught Fire at the Ryazan Oil Refinery Following a Drone Strike — General Staff of the Armed Forces of Ukraine",
@@ -298,18 +298,11 @@
 "ts": 1797516522
 },
 {
-"t": "Australia Drops About 100 Drones From a C-130J to Test Its Defenses",
-"u": "https://dronexl.co/2026/12/17/australia-c-130j-100-drone-swarm-southern-arrow-26/",
+"t": "Joliet Approves $2.2M Axon Drone Program 8-1 Over Surveillance Fears",
+"u": "https://dronexl.co/2026/12/17/joliet-axon-drone-first-responder-8-1-vote-manteca-decatur/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1797516300
-},
-{
-"t": "State Department's $61.5M Quantum Systems Drone Deal Reaches Pakistan",
-"u": "https://dronexl.co/2026/12/17/state-department-quantum-systems-vector-drones-pakistan-inl/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1797515520
+"ts": 1797516480
 },
 {
 "t": "\"A lot of things just go to dust.\" The Ministry of Defense launched \"SAP Exchange\" to transfer drones between units",
@@ -319,11 +312,25 @@
 "ts": 1797515400
 },
 {
+"t": "CASA's FPV Spotter Plan Would Bring Australia Close to US Rules",
+"u": "https://dronexl.co/2026/12/17/casa-avlos-fpv-visual-observer-proposal-australia/",
+"s": "DroneXL",
+"c": "Hobby og FPV",
+"ts": 1797515280
+},
+{
 "t": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
 "u": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797514901
+},
+{
+"t": "Australia Drops About 100 Drones From a C-130J to Test Its Defenses",
+"u": "https://dronexl.co/2026/12/17/australia-c-130j-100-drone-swarm-southern-arrow-26/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797514680
 },
 {
 "t": "Federal Funding Targets Faster, Lower-Cost American Drone Manufacturing",
@@ -333,11 +340,18 @@
 "ts": 1797514190
 },
 {
+"t": "State Department's $61.5M Quantum Systems Drone Deal Reaches Pakistan",
+"u": "https://dronexl.co/2026/12/17/state-department-quantum-systems-vector-drones-pakistan-inl/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1797514080
+},
+{
 "t": "If a Drone Is Spying on YOU, Here’s What To Do!",
 "u": "https://dronexl.co/2026/12/17/drone-spying-on-you-what-to-do-federal-crime-to-shoot-down/",
 "s": "DroneXL",
 "c": "Resten av verden",
-"ts": 1797514020
+"ts": 1797513480
 },
 {
 "t": "Rajant Says One Operator Flew 71 Drones at Once in Kentucky",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796995320
-},
-{
-"t": "AUVSI Asks House To Hand Counter-Drone Powers To Ports And Pipelines",
-"u": "https://dronexl.co/2026/12/11/auvsi-feddersen-house-testimony-counter-drone-authority-critical-infrastructure/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796994780
-},
-{
-"t": "NORAD Pick Can't Say Who Redacted Port Shuaiba Wounded Count",
-"u": "https://dronexl.co/2026/12/11/frank-norad-northcom-hearing-port-shuaiba-drone-report/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796994240
 }
 ],
 "nodate": [
