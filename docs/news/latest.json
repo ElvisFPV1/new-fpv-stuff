@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T08:13:15Z",
+"updated": "2026-12-17T08:23:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine’s WINFLY Unveils STR 17, an Aerial Platform for Carrying Interceptor Drones",
+"u": "https://militarnyi.com/en/news/winfly-unveils-str-17-carrying-interceptors/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797495735
+},
 {
 "t": "What Is a Drone Docking Station? Types, Capabilities and What to Look For",
 "u": "https://enterprise-insights.dji.com/blog/what-is-a-drone-docking-station-types-and-what-to-look-for",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796924520
-},
-{
-"t": "The Race for Faster Autonomous Drones: Czech Researchers Target 350 km/h",
-"u": "https://dronelife.com/2026/12/10/high-speed-autonomous-drones-czech-research/",
-"s": "DroneLife",
-"c": "Europa",
-"ts": 1796921530
 }
 ],
 "nodate": [
