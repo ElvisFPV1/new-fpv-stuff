@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T03:23:11Z",
+"updated": "2026-12-17T04:54:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Rheinmetall secures new international customer for Skyranger 35 air defence system",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-new-international-customer-for-skyranger-35-air-defence-system/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797482493
+},
 {
 "t": "ENAIRE targets 2027 start for U-space operations in Benidorm",
 "u": "https://www.unmannedairspace.info/uncategorized/enaire-targets-2027-start-for-u-space-operations-in-benidorm/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796913361
-},
-{
-"t": "AeroNous wins NIS 37 million Israeli Ministry of Defense counter-drone order",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-wins-nis-37-million-israeli-ministry-of-defense-counter-drone-order/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1796911799
 }
 ],
 "nodate": [
