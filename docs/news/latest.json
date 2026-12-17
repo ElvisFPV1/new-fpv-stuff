@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T09:14:22Z",
+"updated": "2026-12-17T09:52:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "UK military gets new powers to counter hostile drones",
+"u": "https://cuashub.com/en/content/uk-military-gets-new-powers-to-counter-hostile-drones/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1797500565
+},
 {
 "t": "Drones Reportedly Strike Railway Traction Substation in Russia’s Ryazan",
 "u": "https://militarnyi.com/en/news/drones-strike-ryazan-traction-substation/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1796930340
-},
-{
-"t": "UK selects Anduril for Apache drone wingman project",
-"u": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
-"s": "Breaking Defense",
-"c": "Europa",
-"ts": 1796928254
 }
 ],
 "nodate": [
@@ -1963,6 +1963,7 @@
 "https://en.defence-ua.com/news/ukrainian_fpv_drones_destroy_russian_self_propelled_artillery_system_in_multiple_strikes_video-20690.html",
 "https://en.defence-ua.com/news/ukrainian_naval_drones_hunting_russian_kalibr_submarines_for_britain_sounds_tempting_but_the_uk_only_hired_contractors_to_watch_them-20695.html",
 "https://en.defence-ua.com/news/ukrainian_wild_division_drone_operators_thwart_russian_infantry_infiltration_attempt_in_camouflage_video-20736.html",
+"https://en.defence-ua.com/news/what_is_known_about_pelargonia_drone_russias_latest_geran_5k_variant_with_a_200_kg_warhead-20778.html",
 "https://en.defence-ua.com/weapon_and_tech/americas_1980s_abrams_ttb_tested_an_unmanned_turret_paved_the_way_for_a_140mm_block_iii_but_ended_up_in_museum-20671.html",
 "https://en.defence-ua.com/weapon_and_tech/china_built_new_trimaran_drone_to_ensure_pla_navy_advantage_over_us_navy-20731.html",
 "https://en.defence-ua.com/weapon_and_tech/china_unveils_a_loitering_munition_fired_straight_from_a_tanks_125mm_gun_offered_for_export_with_the_vt_4b-20641.html",
