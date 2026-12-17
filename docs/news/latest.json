@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T06:34:58Z",
+"updated": "2026-12-17T06:44:41Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Antigravity A1 Holiday Update: Reindeer Mode & Christmas Goggles Theme",
+"u": "https://www.firstquadcopter.com/news/antigravity-a1-holiday-update-reindeer-mode-christmas-goggles-theme/",
+"s": "First Quadcopter",
+"c": "Hobby og FPV",
+"ts": 1797489637
+},
 {
 "t": "Thales secures additional GM200 radar orders for Dutch and Belgian air defence",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/thales-secures-additional-gm200-radar-orders-for-dutch-and-belgian-air-defence/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796918055
-},
-{
-"t": "What We Learned From Commercial UAV News Webinars in 2026",
-"u": "https://www.commercialuavnews.com/what-we-learned-from-commercial-uav-news-webinars-in-2026",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1796917439
 }
 ],
 "nodate": [
