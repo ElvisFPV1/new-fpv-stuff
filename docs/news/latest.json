@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T11:51:10Z",
+"updated": "2026-12-17T11:59:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
