@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T06:54:26Z",
+"updated": "2026-12-17T07:05:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "General Atomics Reopens Legendary MQ-9A Reaper Production Line",
+"u": "https://www.uasvision.com/2026/12/17/general-atomics-reopens-legendary-mq-9a-reaper-production-line/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797489912
+},
 {
 "t": "Antigravity A1 Holiday Update: Reindeer Mode & Christmas Goggles Theme",
 "u": "https://www.firstquadcopter.com/news/antigravity-a1-holiday-update-reindeer-mode-christmas-goggles-theme/",
@@ -424,6 +431,13 @@
 "ts": 1797423480
 },
 {
+"t": "No More Ads for Patreon Members: New Patreon Benefit",
+"u": "https://oscarliang.com/no-more-ads-for-patreon-members/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797423375
+},
+{
 "t": "Colombia Drone Attack Aimed at Police Injures 60 at a Town Festival",
 "u": "https://dronexl.co/2026/12/16/colombia-drone-attack-inza-cauca-festival-60-injured/",
 "s": "DroneXL",
@@ -576,13 +590,6 @@
 "s": "Dronemagasinet",
 "c": "Norden",
 "ts": 1797373628
-},
-{
-"t": "No More Ads for Patreon Members: New Patreon Benefit",
-"u": "https://oscarliang.com/no-more-ads-for-patreon-members/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797373305
 },
 {
 "t": "USA to Resume Production of MQ-9A Reaper Drones Amid Losses in Iran",
@@ -935,18 +942,18 @@
 "ts": 1797311933
 },
 {
+"t": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
+"u": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797290303
+},
+{
 "t": "Skydio R10 at $6,000 vs. a $958 Lit Avata 2: What the Extra Money Buys",
 "u": "https://dronexl.co/2026/12/14/skydio-r10-webinar-dji-avata-2-light-kit-indoor-dfr/",
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797290280
-},
-{
-"t": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
-"u": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797290266
 },
 {
 "t": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
@@ -1324,7 +1331,7 @@
 "u": "https://oscarliang.com/waterproofing-drone-electronics/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1797206453
+"ts": 1797207983
 },
 {
 "t": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
@@ -1353,6 +1360,13 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797167160
+},
+{
+"t": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
+"u": "https://oscarliang.com/table-prop-motor-lipo-weight/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797166763
 },
 {
 "t": "The Armed Forces of Ukraine first used the \"Wedge\" technology in combat, which allows one operator to control a swarm of drones even under the influence of electronic warfare.",
@@ -1402,13 +1416,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797147069
-},
-{
-"t": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
-"u": "https://oscarliang.com/table-prop-motor-lipo-weight/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797120033
 },
 {
 "t": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
@@ -1514,6 +1521,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797067194
+},
+{
+"t": "FPV Shopping List – Best FPV Drones, Parts & Gear",
+"u": "https://oscarliang.com/fpv-shopping-list/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797029806
 },
 {
 "t": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
@@ -1824,13 +1838,6 @@
 "ts": 1796966913
 },
 {
-"t": "FPV Shopping List – Best FPV Drones, Parts & Gear",
-"u": "https://oscarliang.com/fpv-shopping-list/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1796947231
-},
-{
 "t": "DroneXL Opens a Free Drone Pilot Directory, Certificate Required",
 "u": "https://dronexl.co/2026/12/10/dronexl-drone-service-providers-directory-launch/",
 "s": "DroneXL",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1796921208
-},
-{
-"t": "Bipartisan Senate Bill Would Expand Airspace Access for Recreational Drone and Model Aircraft Flyers",
-"u": "https://dronelife.com/2026/12/10/safe-sites-act-recreational-drone-airspace/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796920260
 }
 ],
 "nodate": [
