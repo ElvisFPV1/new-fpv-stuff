@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T14:17:20Z",
+"updated": "2026-12-17T15:11:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 22
+"n": 23
 },
 {
 "name": "Unmanned Systems Technology",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "From Exporting to Establishing: Why U.S. Drone Companies Should Build a European Presence",
+"u": "https://www.commercialuavnews.com/us-drone-companies-build-european-presence",
+"s": "Commercial UAV News",
+"c": "Europa",
+"ts": 1797519274
+},
 {
 "t": "Two Primary Oil Refining Units Caught Fire at the Ryazan Oil Refinery Following a Drone Strike — General Staff of the Armed Forces of Ukraine",
 "u": "https://militarnyi.com/en/news/two-oil-refining-units-caught-fire-ryazan-oil-refinery/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1796970033
-},
-{
-"t": "NMITE opens expressions of interest for pioneering Radio Frequency Engineering MSc as new Professor appointed to lead programme",
-"u": "https://www.suasnews.com/2026/12/nmite-opens-expressions-of-interest-for-pioneering-radio-frequency-engineering-msc-as-new-professor-appointed-to-lead-programme/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1796969830
 }
 ],
 "nodate": [
