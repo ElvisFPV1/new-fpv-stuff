@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T21:00:08Z",
+"updated": "2026-12-17T02:44:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 36
+"n": 38
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "ENAIRE targets 2027 start for U-space operations in Benidorm",
+"u": "https://www.unmannedairspace.info/uncategorized/enaire-targets-2027-start-for-u-space-operations-in-benidorm/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797475082
+},
 {
 "t": "Air Defense, Drones and Training: Denmark to Provide Ukraine With €657 Million in Military Aid",
 "u": "https://militarnyi.com/en/news/air-defense-drones-and-training-denmark-to-provide-ukraine-with-657-million-in-military-aid/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1796911799
-},
-{
-"t": "UK – UAS Advisory Committee",
-"u": "https://www.suasnews.com/2026/12/uk-uas-advisory-committee/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1796910876
 }
 ],
 "nodate": [
