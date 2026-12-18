@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T11:02:42Z",
+"updated": "2026-12-18T11:18:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The Pentagon Wants Hundreds of Vampire K2 Drones After Ukraine’s SkyFall Wins Yet Another US Trial",
+"u": "https://united24media.com/defense-tech/the-pentagon-wants-hundreds-of-vampire-k2-drones-after-ukraines-skyfall-wins-yet-another-us-trial-25351",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797591838
+},
 {
 "t": "Disaster relief drones fly in Tokyo archipelago exercise",
 "u": "https://www.unmannedairspace.info/uncategorized/disaster-relief-drones-fly-in-tokyo-archipelago-exercise/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797073959
-},
-{
-"t": "DJI Pocket 4P Firmware Switches D-Log Automatically Between Cameras",
-"u": "https://dronexl.co/2026/12/12/dji-pocket-4p-firmware-d-log-switch-cameras-jake-sloan/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797073860
 }
 ],
 "nodate": [
