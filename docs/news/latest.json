@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T20:53:33Z",
+"updated": "2026-12-18T21:31:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The French Navy Forms Its First Squadron of Ship-Based Drones",
+"u": "https://militarnyi.com/en/news/the-french-navy-forms-its-first-squadron-of-ship-based-drones/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1797627317
+},
 {
 "t": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
 "u": "https://dronelife.com/2026/12/18/apellix-military-manufacturing-modernization/",
@@ -1920,13 +1927,6 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797220835
-},
-{
-"t": "How to Waterproof FPV Drones with Conformal Coating",
-"u": "https://oscarliang.com/waterproofing-drone-electronics/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797206453
 }
 ],
 "nodate": [
