@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T15:28:05Z",
+"updated": "2026-12-18T15:29:21Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -88,8 +88,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
