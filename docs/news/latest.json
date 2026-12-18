@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T08:06:14Z",
+"updated": "2026-12-18T08:18:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -326,6 +326,13 @@
 "ts": 1797526677
 },
 {
+"t": "Israel Increases Export Licenses for Anti-Drone Systems to Ukraine",
+"u": "https://militarnyi.com/en/news/israel-export-licenses-anti-drone-systems-ukraine/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797526529
+},
+{
 "t": "Defense startup Korven Systems has developed its own missiles to intercept drones",
 "u": "https://dev.ua/en/news/korven-systems-rozrobyv-vlasni-rakety-1797524752",
 "s": "dev.ua",
@@ -352,6 +359,13 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1797519480
+},
+{
+"t": "Ukraine and EU Expand Drone Deal & Launch Strategic Defense Industry Partnership",
+"u": "https://militarnyi.com/en/news/ukraine-eu-defense-industry-partnership/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797519457
 },
 {
 "t": "From Exporting to Establishing: Why U.S. Drone Companies Should Build a European Presence",
@@ -485,6 +499,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797503361
+},
+{
+"t": "Japan Slashes Missile Purchases by a Third and Drone Orders by Nearly Half, Cuts Aircraft and Munitions Procurement",
+"u": "https://militarnyi.com/en/news/japan-cuts-missile-purchases-drone-orders/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797501539
 },
 {
 "t": "UK military gets new powers to counter hostile drones",
@@ -1906,27 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797016680
-},
-{
-"t": "Russians Kill 25 People in Drone Attacks on Two Buses in Zaporizhzhia",
-"u": "https://militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797012754
-},
-{
-"t": "Ukraine's Klyn Drone Swarm Gets Through Russian Jamming on First Combat Mission",
-"u": "https://united24media.com/defense-tech/ukraines-klyn-drone-swarm-gets-through-russian-jamming-on-first-combat-mission-25158",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797009393
-},
-{
-"t": "The US is failing to capitalize on Ukraine’s battlefield experience",
-"u": "https://cuashub.com/en/content/the-us-is-failing-to-capitalize-on-ukraines-battlefield-experience/",
-"s": "CUAS Hub",
-"c": "Krigen i Ukraina",
-"ts": 1797006108
 }
 ],
 "nodate": [
