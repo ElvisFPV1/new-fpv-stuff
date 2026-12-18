@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:23:13Z",
+"updated": "2026-12-18T10:41:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -198,6 +198,13 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797586847
+},
+{
+"t": "Missiles and Drones Strike Railway Section of Crimean Bridge, Train Traffic Suspended",
+"u": "https://militarnyi.com/en/news/missiles-and-drones-strike-railway-section-of-crimean-bridge-train-traffic-suspended/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797584002
 },
 {
 "t": "Drones Attack Air Base in Lipetsk: Explosions Heard 5 km Away",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797071002
-},
-{
-"t": "In Veliky Novgorod, Drones Attacked OKB-Planeta Plant—Manufacturer of Components for Iskander Missiles",
-"u": "https://militarnyi.com/en/news/veliky-novgorod-drone-attack-okb-planeta-plant/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797067194
 }
 ],
 "nodate": [
