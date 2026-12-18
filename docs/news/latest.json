@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:41:20Z",
+"updated": "2026-12-18T11:02:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Disaster relief drones fly in Tokyo archipelago exercise",
+"u": "https://www.unmannedairspace.info/uncategorized/disaster-relief-drones-fly-in-tokyo-archipelago-exercise/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797591263
+},
 {
 "t": "US Army awards Epirus contract expansion deal for mobile Leonidas systems",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-awards-epirus-contract-expansion-deal-for-mobile-leonidas-systems/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797073860
-},
-{
-"t": "Geran-5 K5-K: Ready-Made Missile Components Manufactured in China",
-"u": "https://militarnyi.com/en/news/geran-5-k5-k-ready-made-components-manufactured-in-china/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797071002
 }
 ],
 "nodate": [
