@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T15:29:21Z",
+"updated": "2026-12-18T15:51:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -88,8 +88,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "Start-Up Uses Next-Generation Tech to Make Safer Drone Batteries",
+"u": "https://dronelife.com/2026/12/18/start-up-uses-next-generation-tech-to-make-safer-drone-batteries/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797608245
+},
+{
 "t": "Around the Commercial Drone Industry: Kangaroo Sightings, Investment Outlook, Facility Monitoring",
 "u": "https://www.commercialuavnews.com/kangaroo-sightings-investment-outlook-facility-monitoring",
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1797606258
+},
+{
+"t": "TSA Awards AI Coding Startup Cognition $10M No-Bid Counter-Drone Deal",
+"u": "https://dronexl.co/2026/12/18/tsa-cognition-ai-no-bid-counter-drone-contract/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797605460
 },
 {
 "t": "2026: A Tale of Two Aviation Industries",
@@ -221,11 +235,25 @@
 "ts": 1797597840
 },
 {
+"t": "Iraq's 181 Seized Drones Include 70 Meraj-532s and Jet Hadid-110s",
+"u": "https://dronexl.co/2026/12/18/iraq-cts-181-drones-meraj-532-shahed-hadid-110-baghdad/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797597120
+},
+{
 "t": "Axon says police drones are cutting response times by 65%",
 "u": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1797595806
+},
+{
+"t": "Fulton Jail's Dedrone Flagged a Drone; Warrant Lists No Contraband",
+"u": "https://dronexl.co/2026/12/18/fulton-county-jail-dedrone-drone-arrests/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797595740
 },
 {
 "t": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
@@ -235,11 +263,25 @@
 "ts": 1797595348
 },
 {
+"t": "Canada's Record Drone Test Buy: 840 FPVs From a Drone Parachute Maker",
+"u": "https://dronexl.co/2026/12/18/canada-avss-840-fpv-drones-flying-beehive/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797595020
+},
+{
 "t": "U.S. Plans to Order Hundreds of Ukrainian Vampire K2 Drones After Manufacturer Wins Drone Dominance",
 "u": "https://militarnyi.com/en/news/us-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones-after-manufacturer-wins-drone-dominance/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797594329
+},
+{
+"t": "Tesco's Chorley Drone Base Welcomed, With Noise and Privacy Caveats",
+"u": "https://dronexl.co/2026/12/18/tesco-chorley-drone-delivery-chamber-of-commerce-noise-privacy/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797594180
 },
 {
 "t": "Echodyne and Airwise to integrate radar data into C-UAS platform",
@@ -254,6 +296,20 @@
 "s": "dev.ua",
 "c": "Hobby og FPV",
 "ts": 1797593040
+},
+{
+"t": "Russia's Quiet Ring-Wing KVS FPV Drones Hit Zaporizhzhia",
+"u": "https://dronexl.co/2026/12/18/russia-kvs-ring-wing-fpv-drones-zaporizhzhia/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1797592620
+},
+{
+"t": "ROTOR Act Fixes Military ADS-B, Not Drones' Blind Spot for Helicopters",
+"u": "https://dronexl.co/2026/12/18/rotor-act-passes-congress-ads-b-in-2031-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797591900
 },
 {
 "t": "The Pentagon Wants Hundreds of Vampire K2 Drones After Ukraine’s SkyFall Wins Yet Another US Trial",
@@ -1871,62 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797165900
-},
-{
-"t": "Russia Plans Five New Bars-Rubicon Units to Defend Against Ukrainian Drones",
-"u": "https://militarnyi.com/en/news/russia-five-bars-rubicon-against-drones/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797165628
-},
-{
-"t": "Army Puts Loaded Missile Launchers on Palm Beach as Drone TFRs Start",
-"u": "https://dronexl.co/2026/12/13/palm-beach-army-missile-launchers-norad-tfr-january-3/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797164220
-},
-{
-"t": "Air Force Chief Flew the F-15EX That Sent Fury After a Live Target",
-"u": "https://dronexl.co/2026/12/13/air-force-chief-f-15ex-yfq-44-fury-aim-120-live-target-emerald-flag/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797162480
-},
-{
-"t": "Bars Missile-Drone Maker Hit By Phishing, Surveillance In Germany",
-"u": "https://dronexl.co/2026/12/13/bars-missile-drone-maker-germany-phishing-surveillance/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1797161520
-},
-{
-"t": "Marines 3D Print And Fly A Drone Against The Clock At Camp Pendleton",
-"u": "https://dronexl.co/2026/12/13/marines-3d-print-fly-drone-steel-knight-26-camp-pendleton/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797159900
-},
-{
-"t": "Poland Orders German Vector AI Drones Tested in Ukraine",
-"u": "https://militarnyi.com/en/news/poland-orders-german-vector-ai-drones-tested-in-ukraine/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797147069
-},
-{
-"t": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
-"u": "https://oscarliang.com/table-prop-motor-lipo-weight/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797120033
-},
-{
-"t": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
-"u": "https://dronexl.co/2026/12/12/pakistan-drone-bill-section-188a-prison-unauthorized-flights/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797093720
 }
 ],
 "nodate": [
