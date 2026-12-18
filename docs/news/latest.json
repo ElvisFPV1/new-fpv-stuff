@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T14:51:16Z",
+"updated": "2026-12-18T15:19:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Around the Commercial Drone Industry: Kangaroo Sightings, Investment Outlook, Facility Monitoring",
+"u": "https://www.commercialuavnews.com/kangaroo-sightings-investment-outlook-facility-monitoring",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1797606258
+},
 {
 "t": "2026: A Tale of Two Aviation Industries",
 "u": "https://www.commercialuavnews.com/2026-tale-of-two-aviation-industries",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797092700
-},
-{
-"t": "SFPD Ended a Chase and Let a Skydio Drone Track a Car Reported Stolen",
-"u": "https://dronexl.co/2026/12/12/sfpd-drone-pursuit-stolen-car-alpr-skydio-video/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797087660
 }
 ],
 "nodate": [
