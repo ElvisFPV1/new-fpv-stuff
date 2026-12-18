@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T09:31:26Z",
+"updated": "2026-12-18T09:41:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "New C-UAS policy to protect military sites becomes law in the UK",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/new-c-uas-policy-to-protect-military-sites-becomes-law-in-the-uk/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797586847
+},
 {
 "t": "Drones Attack Air Base in Lipetsk: Explosions Heard 5 km Away",
 "u": "https://militarnyi.com/en/news/drones-attack-air-base-in-lipetsk-explosions-heard-5-km-away/",
@@ -1920,13 +1927,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1797019984
-},
-{
-"t": "Ukraine's Klyn Drone Swarm Gets Through Russian Jamming on First Combat Mission",
-"u": "https://united24media.com/defense-tech/ukraines-klyn-drone-swarm-gets-through-russian-jamming-on-first-combat-mission-25158",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797009393
 }
 ],
 "nodate": [
