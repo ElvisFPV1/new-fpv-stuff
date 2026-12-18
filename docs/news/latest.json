@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T16:31:23Z",
+"updated": "2026-12-18T17:13:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -153,8 +153,8 @@
 },
 {
 "name": "The Defender",
-"ok": true,
-"n": 6
+"ok": false,
+"n": 0
 },
 {
 "name": "AIN Defense Tech",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Pyka Is Hiring a Logistics Coordinator in Alameda, California",
+"u": "https://dronexl.co/2026/12/18/pyka-is-hiring-a-logistics-coordinator-in-alameda-california/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797613200
+},
 {
 "t": "Shahed jets, an interceptor up to 400 km/h and Russian strategic aviation: Twist Robotics presented a large-scale update of the Obriy UAV simulator",
 "u": "https://dev.ua/en/news/twist-robotics-predstavyla-masshtabne-onovlennia-symuliatora-bpla-obrii-1797610529",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797168360
-},
-{
-"t": "DJI Pocket 4P Teleconverter Is Official At 299 Yuan, In China Only",
-"u": "https://dronexl.co/2026/12/13/dji-osmo-pocket-4p-teleconverter-official-china-299-yuan/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797167160
 }
 ],
 "nodate": [
