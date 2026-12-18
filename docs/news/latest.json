@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T12:51:15Z",
+"updated": "2026-12-18T13:01:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "JIATF 401 awards USD500M contract to DZYNE",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-awards-usd500m-contract-to-dzyne/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797598790
+},
+{
+"t": "South Korea bets big on unmanned weaponry in standoff with the North",
+"u": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+"s": "Defense News",
+"c": "Resten av verden",
+"ts": 1797598676
+},
 {
 "t": "Active-duty members of the Armed Forces of Ukraine have launched FPV Teams on Steam, a simulator where you assemble drones, deploy masts, and drive to positions",
 "u": "https://dev.ua/en/news/fpv-teams-1797597005",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797085440
-},
-{
-"t": "Secret Service Says It Can Bring Down G20 Drones as Miami Ban Grows",
-"u": "https://dronexl.co/2026/12/12/secret-service-g20-drone-detection-mitigation-miami-tfr-changes/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797083820
-},
-{
-"t": "Iran Claims Its EW Landed 3 US Red Dragon Drones Built to Beat Jamming",
-"u": "https://dronexl.co/2026/12/12/irgc-claims-ew-landed-three-us-red-dragon-drones/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797082740
 }
 ],
 "nodate": [
