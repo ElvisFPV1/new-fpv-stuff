@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T09:23:48Z",
+"updated": "2026-12-18T09:31:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -631,7 +631,7 @@
 "u": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1797471877
+"ts": 1797465625
 },
 {
 "t": "Air Defense, Drones and Training: Denmark to Provide Ukraine With €657 Million in Military Aid",
@@ -823,13 +823,6 @@
 "ts": 1797423480
 },
 {
-"t": "No More Ads for Patreon Members: New Patreon Benefit",
-"u": "https://oscarliang.com/no-more-ads-for-patreon-members/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797423375
-},
-{
 "t": "Colombia Drone Attack Aimed at Police Injures 60 at a Town Festival",
 "u": "https://dronexl.co/2026/12/16/colombia-drone-attack-inza-cauca-festival-60-injured/",
 "s": "DroneXL",
@@ -996,6 +989,13 @@
 "s": "Dronemagasinet",
 "c": "Norden",
 "ts": 1797373628
+},
+{
+"t": "No More Ads for Patreon Members: New Patreon Benefit",
+"u": "https://oscarliang.com/no-more-ads-for-patreon-members/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797373305
 },
 {
 "t": "USA to Resume Production of MQ-9A Reaper Drones Amid Losses in Iran",
@@ -1327,18 +1327,18 @@
 "ts": 1797311933
 },
 {
-"t": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
-"u": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797290303
-},
-{
 "t": "Skydio R10 at $6,000 vs. a $958 Lit Avata 2: What the Extra Money Buys",
 "u": "https://dronexl.co/2026/12/14/skydio-r10-webinar-dji-avata-2-light-kit-indoor-dfr/",
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797290280
+},
+{
+"t": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
+"u": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797290266
 },
 {
 "t": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
@@ -1716,7 +1716,7 @@
 "u": "https://oscarliang.com/waterproofing-drone-electronics/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1797207983
+"ts": 1797206453
 },
 {
 "t": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
@@ -1745,13 +1745,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797167160
-},
-{
-"t": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
-"u": "https://oscarliang.com/table-prop-motor-lipo-weight/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797166763
 },
 {
 "t": "The Armed Forces of Ukraine first used the \"Wedge\" technology in combat, which allows one operator to control a swarm of drones even under the influence of electronic warfare.",
@@ -1801,6 +1794,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797147069
+},
+{
+"t": "FPV Motor and Propeller Size Lookup Table: KV, Battery and Weight",
+"u": "https://oscarliang.com/table-prop-motor-lipo-weight/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797120033
 },
 {
 "t": "Pakistan Bill Would Jail Unauthorized Drone Pilots at Least 2 Years",
@@ -1908,13 +1908,6 @@
 "ts": 1797067194
 },
 {
-"t": "FPV Shopping List – Best FPV Drones, Parts & Gear",
-"u": "https://oscarliang.com/fpv-shopping-list/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797029806
-},
-{
 "t": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
 "u": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/",
 "s": "DroneXL",
@@ -1927,6 +1920,13 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1797019984
+},
+{
+"t": "Ukraine's Klyn Drone Swarm Gets Through Russian Jamming on First Combat Mission",
+"u": "https://united24media.com/defense-tech/ukraines-klyn-drone-swarm-gets-through-russian-jamming-on-first-combat-mission-25158",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797009393
 }
 ],
 "nodate": [
