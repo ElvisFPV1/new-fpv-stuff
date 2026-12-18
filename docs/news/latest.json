@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:19:21Z",
+"updated": "2026-12-18T10:23:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "US Army awards Epirus contract expansion deal for mobile Leonidas systems",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-awards-epirus-contract-expansion-deal-for-mobile-leonidas-systems/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797589272
+},
 {
 "t": "Jacto receives software approval for Brazil’s UTM project",
 "u": "https://www.unmannedairspace.info/uncategorized/jacto-receives-software-approval-for-brazils-utm-project/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797067194
-},
-{
-"t": "Ukraine Says Its Klyn Drone Swarm Beat Russian EW In First Combat Use",
-"u": "https://dronexl.co/2026/12/11/ukraine-klyn-drone-swarm-first-combat-use-achilles/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1797020040
 }
 ],
 "nodate": [
