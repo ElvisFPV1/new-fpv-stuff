@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T15:51:37Z",
+"updated": "2026-12-18T16:31:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Shahed jets, an interceptor up to 400 km/h and Russian strategic aviation: Twist Robotics presented a large-scale update of the Obriy UAV simulator",
+"u": "https://dev.ua/en/news/twist-robotics-predstavyla-masshtabne-onovlennia-symuliatora-bpla-obrii-1797610529",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797611160
+},
 {
 "t": "Start-Up Uses Next-Generation Tech to Make Safer Drone Batteries",
 "u": "https://dronelife.com/2026/12/18/start-up-uses-next-generation-tech-to-make-safer-drone-batteries/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797167160
-},
-{
-"t": "The Armed Forces of Ukraine first used the \"Wedge\" technology in combat, which allows one operator to control a swarm of drones even under the influence of electronic warfare.",
-"u": "https://dev.ua/en/news/klyn-1797164423",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797165900
 }
 ],
 "nodate": [
