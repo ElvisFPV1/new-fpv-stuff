@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:01:32Z",
+"updated": "2026-12-18T19:11:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
+"u": "https://dronelife.com/2026/12/18/apellix-military-manufacturing-modernization/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797620442
+},
 {
 "t": "UC Riverside Leads $1.5 Million U.S.-Japan Project to Build Intelligent Drone Networks",
 "u": "https://dronelife.com/2026/12/18/wireless-drone-networks-urban-delivery-research/",
@@ -1920,13 +1927,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1797206453
-},
-{
-"t": "Forterra Is Hiring a Staff Mechanical Engineer in Maryland",
-"u": "https://dronexl.co/2026/12/13/forterra-is-hiring-a-staff-mechanical-engineer-in-maryland/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797181200
 }
 ],
 "nodate": [
