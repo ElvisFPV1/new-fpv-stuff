@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T13:01:22Z",
+"updated": "2026-12-18T13:18:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -179,7 +179,14 @@
 ],
 "items": [
 {
-"t": "JIATF 401 awards USD500M contract to DZYNE",
+"t": "DHS S&T hosts 10-day C-UAS technology assessment to inform future acquisitions",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/dhs-st-hosts-10-day-c-uas-technology-assessment-to-inform-future-acquisitions/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797599849
+},
+{
+"t": "JIATF 401 awards USD500M counter-drone contract to DZYNE",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-awards-usd500m-contract-to-dzyne/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797085800
-},
-{
-"t": "Syracuse Airport Police Charge Pilot Accused of 50+ Drone Flights",
-"u": "https://dronexl.co/2026/12/12/syracuse-airport-drone-pilot-charged-50-flights/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797085440
 }
 ],
 "nodate": [
