@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T11:32:32Z",
+"updated": "2026-12-18T11:51:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "U.S. Plans to Order Hundreds of Ukrainian Vampire K2 Drones After Manufacturer Wins Drone Dominance",
+"u": "https://militarnyi.com/en/news/us-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones-after-manufacturer-wins-drone-dominance/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797594329
+},
 {
 "t": "The Ministry of Defense has introduced a new procedure for testing serial drones. The first to be tested will be FPV on fiber optics",
 "u": "https://dev.ua/en/news/minoborony-zaprovadylo-novyi-poriadok-vyprobuvan-seriinykh-droniv-1797592560",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797076920
-},
-{
-"t": "Pentagon's $100M Drone Fleet Contest Goes to Anduril, Palantir, SpaceX",
-"u": "https://dronexl.co/2026/12/12/pentagon-avo-challenge-winners-anduril-palantir-spacex/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797075240
 }
 ],
 "nodate": [
