@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T08:18:40Z",
+"updated": "2026-12-18T08:41:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -153,8 +153,8 @@
 },
 {
 "name": "The Defender",
-"ok": true,
-"n": 6
+"ok": false,
+"n": 0
 },
 {
 "name": "AIN Defense Tech",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Drones Attack Air Base in Lipetsk: Explosions Heard 5 km Away",
+"u": "https://militarnyi.com/en/news/drones-attack-air-base-in-lipetsk-explosions-heard-5-km-away/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797583188
+},
 {
 "t": "KrateoSky Emerges from Stealth to Build the American Leader in Autonomous Aerial Robotics",
 "u": "https://www.suasnews.com/2026/12/krateosky-emerges-from-stealth-to-build-the-american-leader-in-autonomous-aerial-robotics/",
@@ -1920,13 +1927,6 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797018678
-},
-{
-"t": "Saildrone Is Hiring a Network Engineer in Alameda, California",
-"u": "https://dronexl.co/2026/12/11/saildrone-is-hiring-a-network-engineer-in-alameda-california/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797016680
 }
 ],
 "nodate": [
