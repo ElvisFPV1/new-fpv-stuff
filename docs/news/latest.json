@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T06:11:30Z",
+"updated": "2026-12-18T06:19:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -180,10 +180,17 @@
 "items": [
 {
 "t": "Assembly Dronenthusiast posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/agricultural-spraying-drone-price-new-eft-z60-z100-with-first-ord",
+"u": "https://diydrones.com/profiles/blogs/agricultural-spraying-drone-price-new-eft-z60-z100",
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797573693
+},
+{
+"t": "Vought F4U-2 Corsair – the 400mph Monster Japan Couldn’t See",
+"u": "https://www.uasvision.com/2026/12/18/vought-f4u-2-corsair-the-400mph-monster-japan-couldnt-see/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797573655
 },
 {
 "t": "Air Force Plans Drone Defense Crews of Up to 26 Airmen at 52 Bases",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796995838
-},
-{
-"t": "Senate Bill Would Extend Fixed-Site Drone Rule Into Class E Airspace",
-"u": "https://dronexl.co/2026/12/11/safe-sites-act-s-5874-recreational-drone-fixed-sites-class-e-airspace/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796995320
 }
 ],
 "nodate": [
