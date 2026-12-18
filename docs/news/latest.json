@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T03:12:12Z",
+"updated": "2026-12-18T06:11:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Assembly Dronenthusiast posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/agricultural-spraying-drone-price-new-eft-z60-z100-with-first-ord",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797573693
+},
 {
 "t": "Air Force Plans Drone Defense Crews of Up to 26 Airmen at 52 Bases",
 "u": "https://dronexl.co/2026/12/17/air-force-point-defense-52-bases-counter-drone-teams/",
@@ -975,13 +982,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797348488
-},
-{
-"t": "Assembly Dronenthusiast posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/overseas-partners-tour-agricultural-drone-manufacturer-eft",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797348295
 },
 {
 "t": "Ukraine’s Battle-Tested Lynx+ Ground Robot Takes on the Arctic—and Passes Finland’s Military Trials",
