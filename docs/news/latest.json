@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T06:51:05Z",
+"updated": "2026-12-18T07:03:44Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -179,11 +179,39 @@
 ],
 "items": [
 {
+"t": "KrateoSky Emerges from Stealth to Build the American Leader in Autonomous Aerial Robotics",
+"u": "https://www.suasnews.com/2026/12/krateosky-emerges-from-stealth-to-build-the-american-leader-in-autonomous-aerial-robotics/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797576474
+},
+{
+"t": "Pentagon Picks Four Companies to Build Reusable Bomber Drones",
+"u": "https://www.uasvision.com/2026/12/18/pentagon-picks-four-companies-to-build-reusable-bomber-drones/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797576351
+},
+{
+"t": "Expression of Interest UK – UAS Operator",
+"u": "https://www.suasnews.com/2026/12/expression-of-interest-uk-uas-operator/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1797576180
+},
+{
 "t": "Quantum Systems / Frontline Robotics Mass Produce 10,000 Drones for Ukraine in Germany Ahead of Schedule",
 "u": "https://www.uasvision.com/2026/12/18/quantum-systems-frontline-robotics-mass-produce-10000-drones-for-ukraine-in-germany-ahead-of-schedule/",
 "s": "UAS Vision",
 "c": "Krigen i Ukraina",
 "ts": 1797576009
+},
+{
+"t": "UK Priority Programme: National Security and Defence",
+"u": "https://www.suasnews.com/2026/12/uk-priority-programme-national-security-and-defence/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1797575531
 },
 {
 "t": "NASA and ANRA Advance Airspace Management for Electric Air Taxis",
@@ -205,6 +233,13 @@
 "s": "UAS Vision",
 "c": "Krigen i Ukraina",
 "ts": 1797574550
+},
+{
+"t": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
+"u": "https://www.suasnews.com/2026/12/government-of-canada-to-acquire-and-test-840-canadian-made-drones-for-the-canadian-armed-forces/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797574177
 },
 {
 "t": "Assembly Dronenthusiast posted a blog post",
@@ -1892,41 +1927,6 @@
 "s": "CUAS Hub",
 "c": "Krigen i Ukraina",
 "ts": 1797006108
-},
-{
-"t": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
-"u": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
-"s": "Defense News",
-"c": "Resten av verden",
-"ts": 1797003432
-},
-{
-"t": "Portland Votes 10-0 for Drone Hub Freeze; Next Rules Could Ban Them",
-"u": "https://dronexl.co/2026/12/11/portland-council-passes-120-day-drone-delivery-hub-moratorium/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797002760
-},
-{
-"t": "50 km Range and Starlink Connectivity: Reactive Drone Unveils Kazhan Mini S Drone",
-"u": "https://militarnyi.com/en/news/50-km-range-starlink-reactive-drone-kazhan-mini-s-drone/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797000922
-},
-{
-"t": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
-"u": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797000311
-},
-{
-"t": "Will BVLOS-Ready Cities Have a Competitive Advantage?",
-"u": "https://www.commercialuavnews.com/bvlos-ready-cities-competitive-advantage",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1796999524
 }
 ],
 "nodate": [
