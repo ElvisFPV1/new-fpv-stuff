@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T11:18:37Z",
+"updated": "2026-12-18T11:32:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The Ministry of Defense has introduced a new procedure for testing serial drones. The first to be tested will be FPV on fiber optics",
+"u": "https://dev.ua/en/news/minoborony-zaprovadylo-novyi-poriadok-vyprobuvan-seriinykh-droniv-1797592560",
+"s": "dev.ua",
+"c": "Hobby og FPV",
+"ts": 1797593040
+},
 {
 "t": "The Pentagon Wants Hundreds of Vampire K2 Drones After Ukraine’s SkyFall Wins Yet Another US Trial",
 "u": "https://united24media.com/defense-tech/the-pentagon-wants-hundreds-of-vampire-k2-drones-after-ukraines-skyfall-wins-yet-another-us-trial-25351",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797075240
-},
-{
-"t": "SAFE Perimeter joins JIATF-401 C-UAS marketplace",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/safe-perimeter-joins-jiatf-401-c-uas-marketplace/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797073959
 }
 ],
 "nodate": [
