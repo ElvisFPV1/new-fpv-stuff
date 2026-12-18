@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-18",
+  "title": "Hæren fikk 24 nye droner på 82 dager – og NATO-test i Nord-Norge viser at kulda spiser dronebatteriene",
+  "intro": "Fredagens utgave starter hjemme: Hæren har fått 24 danske rekognoseringsdroner på rekordtid, og NATO har testet et arktisk dronenettverk i fjordene i Nord-Norge. Videre ser vi på Saab-kontrakt med Moldova, en ny Skyranger-kunde og droner som nå er den vanligste eksplosive faren i Svartehavet. Australia har sluppet rundt hundre droner fra et transportfly for å teste forsvaret sitt, og en mann styrte 71 droner samtidig i Kentucky. I hobbyhjørnet: en gratis analog-mod for DJI Goggles 3 og nye FPV-regler i Australia. Til slutt: Ukrainas virtuelle dronelager, roboter sluppet fra droner og nye avskjæringsmissiler.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Hæren fikk 24 nye rekognoseringsdroner på bare 82 dager",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/16161048/nordisk-samarbeid-sikrer-rask-levering-av-nye-droner-2-1920x1080-1.jpg",
+          "imageCredit": "Sky-Watch A/S, via Dronemagasinet",
+          "imageAlt": "RQ-35 Heidrun-drone fra Sky-Watch",
+          "paras": [
+            "Forsvarsmateriell fikk 18. september i oppdrag å skaffe nye overvåkings- og rekognoseringsdroner til Hæren. Den 9. desember sto alle de 24 dronene på plass på Rena leir – 82 dager etter at oppdraget ble gitt. Det er svært raskt etter forsvarsanskaffelsers målestokk.",
+            "Dronen er RQ-35 Heidrun, et lite fastvingefly fra det danske selskapet Sky-Watch. Ifølge Dronemagasinet kan den holde seg i lufta i opptil tre timer og har en rekkevidde på rundt 50 kilometer. Typen har vært i operativ bruk i Ukraina siden 2022, så Hæren får et system som allerede er prøvd i krig.",
+            "Saken er et eksempel på at nordisk samarbeid og hyllevare kan gi raske leveranser, noe som har vært etterlyst i debatten om Forsvarets dronesatsing det siste året."
+          ],
+          "links": [
+            { "name": "Dronemagasinet", "url": "https://www.dronemag.no/haeren-fikk-24-nye-droner-pa-bare-82-dager/" }
+          ]
+        },
+        {
+          "title": "NATO-test i Nord-Norge: Kulda kutter batteritida til en tredjedel",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nato-task-force-x-arctic-maritime-robotics-usv.webp",
+          "imageCredit": "NATO, via DroneXL",
+          "imageAlt": "Ubemannet båt fra Maritime Robotics i en nordnorsk fjord",
+          "paras": [
+            "NATO har publisert video fra forsøkene med Task Force X-Arctic i fjordene i Nord-Norge, ifølge DroneXL nær Tromsø. Målet er å knytte ubemannede båter, et luftskip, fastvinge- og multirotordroner og en bakkerobot sammen i ett felles overvåkingsnettverk. Blant systemene som ble vist var båter fra norske Maritime Robotics og et luftskip fra finske Kelluu.",
+            "Den største lærdommen er kanskje kulda. Lederen for styrken, kommandør João Piedade, sier at et batteri som normalt varer i en time, bare holder i 20 minutter eller mindre i Nord-Norge. En annen utfordring er at systemene fra ulike produsenter «snakker forskjellige språk», og at det er nettopp dette samspillet NATO vil løse. NATO viste også til upålitelig GPS i området.",
+            "Bakkeroboten kommer fra en norsk droneleverandør som samarbeider med partnere i Ukraina. NATO navngir ikke selskapet, men sier at modellen har vært brukt ved fronten. Task Force X-Arctic startet i juni som et 18 måneders program, og en fullskala demonstrasjon er planlagt sommeren 2027."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/17/nato-task-force-x-arctic-drone-network-norway/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Saab leverer luftvern mot droner til Moldova for 300 millioner kroner",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/20261217-en-5480605-1-750x450.jpg",
+          "imageCredit": "Saab, via Unmanned Airspace",
+          "imageAlt": "Illustrasjon fra Saab",
+          "paras": [
+            "Svenske Saab har signert en kontrakt verdt rundt 300 millioner svenske kroner om å levere kortholdsluftvern til Moldova. Kjøpet finansieres gjennom EUs fredsfasilitet (European Peace Facility), og avtalen er inngått med Estlands senter for forsvarsinvesteringer, som håndterer anskaffelsen på vegne av EU.",
+            "Moldovas forsvarsdepartement sier utstyret er en del av en bredere kapasitet mot trusler fra lufta, også droner. Saab har ikke opplyst hvilket system det gjelder, hvor mange enheter eller når leveransene kommer – bare at de skjer over de neste årene. Moldova har det siste året fått flere russiske droner inn over sitt territorium."
+          ],
+          "links": [
+            { "name": "Unmanned Airspace", "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saab-signs-sek-300-million-air-defence-contract-for-moldova" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Rheinmetall har fått ny kunde for Skyranger 35",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-00.03.11-750x450.png",
+          "imageCredit": "Rheinmetall, via Unmanned Airspace",
+          "imageAlt": "Skyranger 35 luftvernsystem",
+          "paras": [
+            "Tyske Rheinmetall skal levere Skyranger 35 til en ikke navngitt internasjonal kunde. Kontrakten er verdt et «høyt tosifret millionbeløp» i euro, inkluderer reservedeler, og de første leveransene skjer mot slutten av 2027. Kunden har også opsjon på flere systemer.",
+            "Skyranger er i ferd med å bli Europas foretrukne kanonsystem mot droner. Belgia, Danmark, Tyskland, Nederland og Østerrike kjøper Skyranger 30, Romania har valgt Skyranger 35 på Lynx-kjøretøyet, og Ukraina får også systemet."
+          ],
+          "links": [
+            { "name": "Unmanned Airspace", "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-new-international-customer-for-skyranger-35-air-defence-system/" }
+          ]
+        },
+        {
+          "title": "Droner, ikke miner, er nå den vanligste eksplosive faren i Svartehavet",
+          "image": "https://www.twz.com/wp-content/uploads/2026/12/Unexploded-aerial-drone.jpg",
+          "imageCredit": "Ivan Rusev/Global Images Ukraine via Getty Images, via The War Zone",
+          "imageAlt": "Udetonert drone",
+          "paras": [
+            "En ny analyse fra sjøsikkerhetsselskapet Ambrey, omtalt av The War Zone, viser at nedskutte og drivende luft- og sjødroner nå er den vanligste typen udetonerte eksplosiver i Svartehavet. De sto for 73 prosent av hendelsene i år, mot bare 6 prosent i 2022. Av 88 hendelser i 2026 involverte 65 droner eller ubemannede båter.",
+            "Samtidig faller antall hendelser med sjøminer: fra 71 i 2023 til 11 fram til utgangen av oktober i år. I NATO-landene Romania, Bulgaria og Tyrkia økte slike hendelser fra 16 i fjor til 69 i år. I juni drev en ukrainsk sjødrone som hadde mistet kontrollen på grunn av russisk elektronisk krigføring inn i havna i Constanța og eksploderte nær en oljeterminal. Ambrey mener det er svært sannsynlig at vrakrester vil fortsette å nå den vestlige og sørlige delen av Svartehavet."
+          ],
+          "links": [
+            { "name": "The War Zone", "url": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Australia slapp rundt hundre droner fra et C-130J for å teste forsvaret",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/southern-arrow-26-target-drone-launch-shoalwater-bay.webp",
+          "imageCredit": "CPL Lachlan Campbell / Australian Department of Defence, via DroneXL",
+          "imageAlt": "Måldrone skytes opp under øvelsen Southern Arrow 26",
+          "paras": [
+            "Det australske forsvaret har avsluttet øvelsen Southern Arrow 26 i Shoalwater Bay i Queensland, som gikk fra 24. november til 10. desember. Ifølge forsvarsindustriminister Pat Conroy ble et C-130J-transportfly brukt til å slippe rundt hundre droner samtidig for å teste motdronesystemer. Hæren har ikke opplyst hvor mange som ble skutt ned.",
+            "Laser, høyeksplosive raketter, jetdrevne droner og elektronisk krigføring var i bruk, og over 500 personer deltok, blant dem amerikanske soldater. Utstyr fra blant andre DroneShield, Saab (Giraffe 1X-radar), BAE Systems og AIM Defence ble observert. Australia har satt av inntil 7 milliarder australske dollar til motdrone det neste tiåret."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/17/australia-c-130j-100-drone-swarm-southern-arrow-26/" }
+          ]
+        },
+        {
+          "title": "Rajant: Én operatør fløy 71 droner samtidig",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/rajant-71-drone-swarm-kentucky.webp",
+          "imageCredit": "Rajant Corporation, via DroneXL",
+          "imageAlt": "Quadkoptere på et hangargulv",
+          "paras": [
+            "Det amerikanske nettverksselskapet Rajant sier at én operatør overvåket 71 droner i lufta samtidig, fordelt på tre uavhengige autonome oppdrag i det østlige Kentucky 11. desember. Ifølge selskapet tok det 30 minutter fra oppsett til avgang, og alle dronene var koblet sammen i Rajants InstaMesh-nettverk.",
+            "Demonstrasjonen brukte teknologi fra Rajant, AeroSoarX, Chord Robotics og Auterion. DroneXL påpeker at alt så langt kommer fra selskapets egen pressemelding: Det er ikke publisert video, dronetype, flytid eller uavhengige observatører."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/17/rajant-71-drones-three-autonomous-missions-one-operator-kentucky/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Tinkerglass: Gratis mod gir DJI Goggles 3 analog FPV",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/tinkerglass-dji-goggles-3-mod-vs-visor-which-is-better.png",
+          "imageCredit": "Oscar Liang, via oscarliang.com",
+          "imageAlt": "DJI Goggles 3 med Tinkerglass-mod sammenlignet med Visor",
+          "paras": [
+            "Oscar Liang har testet Tinkerglass, en gratis mod med åpen kildekode som lar DJI Goggles 3 ta imot analog video på 5,8 GHz med brillenes egne antenner – uten ekstern mottaker. Det betalte alternativet Visor koster 50–60 dollar og krever lisens, konto og et eget program, mens Tinkerglass installeres rett fra nettleseren.",
+            "Liang målte forsinkelsen til rundt 16–20 millisekunder, omtrent som Visor, og innendørs var mottaket svært konkurransedyktig. Utendørstester gjenstår. Moden har innstillinger for båndbredde (10/20 MHz) og antennemodus, simulatorstøtte over USB, hodesporing mot PC og egne OSD-fonter.",
+            "Begge modene er fortsatt i beta. Liang fant feil ved DVR-opptak, og han advarer mot å oppdatere DJI-fastvaren før utviklerne har bekreftet at den er kompatibel. Moden krever fastvare v01.00.1600 og Chrome eller Edge. Til konkurranseracing ville han fortsatt valgt dedikerte analoge briller, fordi forsinkelsen hos DJI er mindre stabil. Støtte for Goggles N3 er planlagt."
+          ],
+          "links": [
+            { "name": "Oscar Liang", "url": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/" }
+          ]
+        },
+        {
+          "title": "Australia vil åpne for FPV med observatør uten egen godkjenning",
+          "paras": [
+            "Den australske luftfartsmyndigheten CASA har foreslått en ny ordning kalt assisted visual line of sight (AVLOS). Den lar FPV-piloter fly med en visuell observatør ved siden av seg uten å måtte søke om en egen godkjenning. I dag må hobbyflygere i Australia bruke en godkjent modellflyplass eller ha en egen tillatelse, noe CASA selv beskriver som kostbart og stedsavhengig.",
+            "Ifølge DroneXL vil forslaget bringe Australia nær reglene i USA, Canada og New Zealand. Ordningen gjelder ikke over 1000 fot eller nær kontrollerte flyplasser. Høringsfristen er 22. januar 2027, og CASA håper å ha regelen på plass i første halvår 2027."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/17/casa-avlos-fpv-visual-observer-proposal-australia/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "SAP Exchange: Ukrainske avdelinger kan bytte ubrukte droner i et virtuelt lager",
+          "image": "https://storage.united24media.com/og/f/ea/3787520914c6010807d56ea0dbc83eaf.webp",
+          "imageCredit": "UNITED24 Media",
+          "imageAlt": "Droner på en pappeske",
+          "paras": [
+            "Ukrainas forsvarsdepartement har lansert SAP Exchange, et verktøy i det digitale logistikksystemet som lar avdelinger overføre ubrukte droner og komponenter seg imellom. Hver avdeling som fører utstyrsregnskap får et nettbasert lager som andre registrerte avdelinger kan bla i.",
+            "Ønsker en avdeling noe, sendes en søknad som godkjennes av korpsledelsen hvis begge er i samme korps, eller av den sentrale støtteledelsen om de er i ulike korps. Godkjenningen tar én til tre dager, og mottakeren står selv for transport og kontroll av utstyret. Treningssentre kan også motta utstyr. Foreløpig gjelder ordningen bare ubemannede systemer og deler.",
+            "Viseforsvarsminister Mstyslav Banik sier at mye utstyr bare samler støv på lagre, mens naboavdelingen kan ha kritisk behov for det."
+          ],
+          "links": [
+            { "name": "UNITED24 Media", "url": "https://united24media.com/defense-tech/ukraine-lets-military-units-swap-unused-drones-through-a-virtual-warehouse-25329" },
+            { "name": "dev.ua", "url": "https://dev.ua/en/news/sap-obmin-dronamy-1797514204" }
+          ]
+        },
+        {
+          "title": "Operasjon Hval: Droner slapp eksplosive bakkeroboter bak fiendens linjer",
+          "image": "https://storage.united24media.com/og/e/e1/4b4994a161a49e5eef0f0e5e256c4e1e.jpg",
+          "imageCredit": "UNITED24 Media",
+          "imageAlt": "Illustrasjon til saken om Operasjon Hval",
+          "paras": [
+            "Oleh Apostol, sjef for Ukrainas luftangrepsstyrker, har fortalt den franske avisen Libération om motoffensiven Operasjon Hval i Oleksandrivka-sektoren. Der ble luft- og bakkedroner kombinert både til kamp og logistikk.",
+            "Ifølge UNITED24 slapp flygende droner eksplosive bakkeroboter. I ett tilfelle slapp en drone en robot som kjørte videre og sprengte en fiendtlig dekningsstilling. Fallskjermsystemer ble også brukt til forsyninger. Ukrainske styrker oppgir at 37 bosetninger ble frigjort under operasjonen."
+          ],
+          "links": [
+            { "name": "UNITED24 Media", "url": "https://united24media.com/war-in-ukraine/ukraines-operation-whale-took-drone-warfare-to-new-heights-with-flying-drones-airdropping-explosive-robots-25317" }
+          ]
+        },
+        {
+          "title": "Sjødronen K3 Scout skal produseres i USA",
+          "image": "https://militarnyi.com/wp-content/uploads/2026/12/skaut-scaled-1-1024x682.jpg",
+          "imageCredit": "Kraken Technology Group, via Militarnyi",
+          "imageAlt": "Sjødronen K3 Scout i fart",
+          "paras": [
+            "Britiske Kraken Technology Group, som lager sjødronen K3 Scout som Ukraina har brukt mot russiske fartøy, har åpnet sin første fabrikk i USA, i Flagler Beach i Florida. Produksjonen startet 7. desember, og selskapet vil investere opptil 50 millioner dollar for å nå full kapasitet i 2027.",
+            "Den første amerikanskbygde K3 Scout skal være klar i januar, og fabrikken kan lage over 1000 båter i året. Kraken har bygd over 200 K3 så langt. Selskapet signerte i november også en intensjonsavtale med det norske verftet Umoe Mandal."
+          ],
+          "links": [
+            { "name": "Militarnyi", "url": "https://militarnyi.com/en/news/k3-scout-ukraine-attack-russian-navy-in-usa/" }
+          ]
+        },
+        {
+          "title": "Korven Systems utvikler egne missiler mot droner",
+          "image": "https://dev.ua/storage/images/23/75/57/61/derived/cc86418d8526f0d55685050d15a7577f.webp",
+          "imageCredit": "Jevhen Zjebko, via dev.ua",
+          "imageAlt": "Illustrasjon fra Korven Systems",
+          "paras": [
+            "Det ukrainsk-estiske selskapet Korven Systems utvikler kortholdsmissiler som kan skytes ut fra droner eller fra bakken, og forbereder de første oppskytingene. Missilene skal bruke selskapets OraVision-avionikk, som dekker hele avskjæringen fra deteksjon og styring til visuell låsing og treff eller nærhetsutløsning.",
+            "Første versjon forberedes for prøveserieproduksjon i andre kvartal 2027. Gründer Jevhen Zjebko skriver at teamet jobber nær fronten, men trenger mer statistikk før serieproduksjon. OraVision er allerede integrert på plattformer fra blant andre ukrainske Black Bird og finske Viima Aerospace."
+          ],
+          "links": [
+            { "name": "dev.ua", "url": "https://dev.ua/en/news/korven-systems-rozrobyv-vlasni-rakety-1797524752" }
+          ]
+        },
+        {
+          "title": "Russisk video hevder å vise nedskyting av Hornet-drone under ballong",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-army-hornet-strike-drone-saber-junction-26.webp",
+          "imageCredit": "U.S. Army / Staff Sgt. Trevin Rund (DVIDS), via DroneXL",
+          "imageAlt": "Amerikansk soldat klargjør en Hornet-drone under øvelse i Tyskland",
+          "paras": [
+            "En russisk kanal har lagt ut en fem sekunder lang video som angivelig viser at en ukrainsk Hornet-angrepsdrone med Starlink-terminal ble skutt ned mens den hang under en ballong. Hornet kommer fra Eric Schmidts selskap, nå kalt Perennial Autonomy.",
+            "DroneXL understreker at ingenting i klippet er bekreftet: verken dronetype, Starlink, sted eller tidspunkt, og videoen slutter før et eventuelt treff. Tidligere tester har vist at en ballong kan løfte en Hornet til rundt 8250 meter før den slippes, noe som kan gi en rekkevidde på opptil 190–200 kilometer ifølge Defense Express."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/17/russia-intercepts-hornet-drone-starlink-balloon/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var dagens dronenyheter. God helg – nye nyheter kommer i morgen tidlig."
+}
