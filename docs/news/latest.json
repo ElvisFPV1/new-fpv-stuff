@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T17:13:35Z",
+"updated": "2026-12-18T18:51:18Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 24
+"n": 23
 },
 {
 "name": "Unmanned Systems Technology",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "To build drones for the front lines, you have to go to the front lines",
+"u": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1797619244
+},
 {
 "t": "Pyka Is Hiring a Logistics Coordinator in Alameda, California",
 "u": "https://dronexl.co/2026/12/18/pyka-is-hiring-a-logistics-coordinator-in-alameda-california/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797168960
-},
-{
-"t": "Commerce Opens Drone Tariff Relief for US Factories but Sets No Clock",
-"u": "https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797168360
 }
 ],
 "nodate": [
