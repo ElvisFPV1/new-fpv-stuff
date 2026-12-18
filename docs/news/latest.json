@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T06:19:02Z",
+"updated": "2026-12-18T06:31:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "AirDodge vil ha U-space i Oslo-området",
+"u": "https://droneavisa.no/airdodge-u-space-oslo/",
+"s": "Droneavisa",
+"c": "Norge",
+"ts": 1797575400
+},
+{
+"t": "Russia Will Release Japanese Journalist if Terra Drone Closes Project in Ukraine",
+"u": "https://www.uasvision.com/2026/12/18/russia-will-release-japanese-journalist-if-terra-drone-closes-project-in-ukraine/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1797574550
+},
 {
 "t": "Assembly Dronenthusiast posted a blog post",
 "u": "https://diydrones.com/profiles/blogs/agricultural-spraying-drone-price-new-eft-z60-z100",
@@ -1913,20 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1796997099
-},
-{
-"t": "Anduril Wins UK Apache Drone Wingman Deal in a UK-Only Tender",
-"u": "https://dronexl.co/2026/12/11/anduril-uk-27m-project-nyx-apache-loyal-wingman/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1796996400
-},
-{
-"t": "The Case for Hardware-Agnostic Drone Operations",
-"u": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796995838
 }
 ],
 "nodate": [
