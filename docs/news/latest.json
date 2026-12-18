@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T08:41:10Z",
+"updated": "2026-12-18T09:19:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -153,8 +153,8 @@
 },
 {
 "name": "The Defender",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 6
 },
 {
 "name": "AIN Defense Tech",
@@ -184,6 +184,27 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797583188
+},
+{
+"t": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
+"u": "https://www.suasnews.com/2026/12/mq-9b-completes-first-flight-with-block-30-ground-control-station/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797581444
+},
+{
+"t": "AVSS to Scale Made-in-Canada Flying Beehive Drone System for Canadian Armed Forces",
+"u": "https://www.suasnews.com/2026/12/avss-to-scale-made-in-canada-flying-beehive-drone-system-for-canadian-armed-forces/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797581160
+},
+{
+"t": "K-State to offer state’s first 3-year bachelor’s degree option",
+"u": "https://www.suasnews.com/2026/12/k-state-to-offer-states-first-3-year-bachelors-degree-option/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797580855
 },
 {
 "t": "KrateoSky Emerges from Stealth to Build the American Leader in Autonomous Aerial Robotics",
@@ -893,6 +914,20 @@
 "ts": 1797408659
 },
 {
+"t": "Terra Drone develops Japan-made transmitter for interceptor drones",
+"u": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797406598
+},
+{
+"t": "FlytBase and Lighthouse tackle a major BVLOS approval hurdle",
+"u": "https://dronedj.com/2026/12/15/flytbase-lighthouse-bvlos-drone-200/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797405680
+},
+{
 "t": "US Air Force Collaborative Combat Aircraft Test Multi-Domain Airpower",
 "u": "https://www.uasvision.com/2026/12/16/us-air-force-collaborative-combat-aircraft-test-multi-domain-airpower-yfq-44/",
 "s": "UAS Vision",
@@ -1019,13 +1054,6 @@
 "ts": 1797360994
 },
 {
-"t": "FlytBase and Lighthouse tackle a major BVLOS approval hurdle",
-"u": "https://dronedj.com/2026/12/15/flytbase-lighthouse-bvlos-drone-200/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1797355280
-},
-{
 "t": "Echodyne brings radar data to Airwise’s Nexus airspace awareness and C-UAS system",
 "u": "https://www.unmannedairspace.info/uncategorized/echodyne-brings-radar-data-to-airwises-nexus-airspace-awareness-and-c-uas-system/",
 "s": "Unmanned Airspace",
@@ -1045,13 +1073,6 @@
 "s": "Defense News",
 "c": "Resten av verden",
 "ts": 1797353033
-},
-{
-"t": "Terra Drone develops Japan-made transmitter for interceptor drones",
-"u": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1797352598
 },
 {
 "t": "Winfly unveils STR 17 interceptor carrier with an operational altitude of up to 3 km",
@@ -1906,27 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797019739
-},
-{
-"t": "Arrow Air Asks the Public to Design Its 485-Pound Open-Source Ag Drone",
-"u": "https://dronexl.co/2026/12/11/arrow-air-caribou-pt2-open-source-heavy-lift-hexacopter/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797019020
-},
-{
-"t": "Russia Starts Building Underground Facilities in Alabuga to Boost Production of Geran-5s",
-"u": "https://militarnyi.com/en/news/russia-underground-facilities-alabuga-boost-production-geran-5s/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797018957
-},
-{
-"t": "Claire Morgan commented on Patrick Meier's blog post Using Cargo Drones for Peer-to-Peer Medical Deliveries",
-"u": "https://diydrones.com/profiles/blogs/using-cargo-drones-for-peer-to-peer-medical-deliveries?commentId=7447824%3AComment%3A2250702",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797018678
 }
 ],
 "nodate": [
