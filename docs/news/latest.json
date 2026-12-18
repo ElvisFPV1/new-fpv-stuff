@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:11:12Z",
+"updated": "2026-12-18T20:53:33Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -193,13 +193,6 @@
 "ts": 1797619555
 },
 {
-"t": "To build drones for the front lines, you have to go to the front lines",
-"u": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
-"s": "Breaking Defense",
-"c": "Resten av verden",
-"ts": 1797619244
-},
-{
 "t": "Pyka Is Hiring a Logistics Coordinator in Alameda, California",
 "u": "https://dronexl.co/2026/12/18/pyka-is-hiring-a-logistics-coordinator-in-alameda-california/",
 "s": "DroneXL",
@@ -212,6 +205,13 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797611160
+},
+{
+"t": "To build drones for the front lines, you have to go to the front lines",
+"u": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1797608340
 },
 {
 "t": "Start-Up Uses Next-Generation Tech to Make Safer Drone Batteries",
