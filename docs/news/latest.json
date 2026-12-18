@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T12:17:48Z",
+"updated": "2026-12-18T12:51:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Active-duty members of the Armed Forces of Ukraine have launched FPV Teams on Steam, a simulator where you assemble drones, deploy masts, and drive to positions",
+"u": "https://dev.ua/en/news/fpv-teams-1797597005",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797597840
+},
 {
 "t": "Axon says police drones are cutting response times by 65%",
 "u": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797082740
-},
-{
-"t": "Bukele Video Shows Drones Tracking and Striking Gang Suspects in Haiti",
-"u": "https://dronexl.co/2026/12/12/bukele-haiti-drone-strike-video-carrefour-gangs/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797080580
 }
 ],
 "nodate": [
