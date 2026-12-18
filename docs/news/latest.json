@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T11:51:02Z",
+"updated": "2026-12-18T12:17:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Axon says police drones are cutting response times by 65%",
+"u": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797595806
+},
+{
+"t": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
+"u": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797595348
+},
 {
 "t": "U.S. Plans to Order Hundreds of Ukrainian Vampire K2 Drones After Manufacturer Wins Drone Dominance",
 "u": "https://militarnyi.com/en/news/us-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones-after-manufacturer-wins-drone-dominance/",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797080580
-},
-{
-"t": "Russia Deploys AI-Powered Drones Against Kyiv, Potentially Raising Risk to Civilians",
-"u": "https://united24media.com/defense-tech/russia-deploys-ai-powered-drones-against-kyiv-potentially-raising-risk-to-civilians-25172",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797077628
-},
-{
-"t": "51 Drones Hits 400K Subscribers, Gives Away Antigravity A1 Bundle",
-"u": "https://dronexl.co/2026/12/12/51-drones-400000-subscribers-antigravity-a1-infinity-bundle-giveaway/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797076920
 }
 ],
 "nodate": [
