@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T06:31:26Z",
+"updated": "2026-12-18T06:51:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Quantum Systems / Frontline Robotics Mass Produce 10,000 Drones for Ukraine in Germany Ahead of Schedule",
+"u": "https://www.uasvision.com/2026/12/18/quantum-systems-frontline-robotics-mass-produce-10000-drones-for-ukraine-in-germany-ahead-of-schedule/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1797576009
+},
+{
+"t": "NASA and ANRA Advance Airspace Management for Electric Air Taxis",
+"u": "https://www.uasvision.com/2026/12/18/nasa-and-anra-advance-airspace-management-for-electric-air-taxis/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797575411
+},
 {
 "t": "AirDodge vil ha U-space i Oslo-området",
 "u": "https://droneavisa.no/airdodge-u-space-oslo/",
@@ -1913,20 +1927,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1796999524
-},
-{
-"t": "DJI Agriculture Launches T120 and Moves Into Irrigation in China",
-"u": "https://dronexl.co/2026/12/11/dji-agriculture-t120-supply-station-sv-smart-irrigation-china/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1796998980
-},
-{
-"t": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
-"u": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1796997099
 }
 ],
 "nodate": [
