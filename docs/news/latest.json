@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T15:19:46Z",
+"updated": "2026-12-18T15:28:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -240,6 +240,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797594329
+},
+{
+"t": "Echodyne and Airwise to integrate radar data into C-UAS platform",
+"u": "https://cuashub.com/en/content/echodyne-and-airwise-to-integrate-radar-data-into-c-uas-platform/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1797593978
 },
 {
 "t": "The Ministry of Defense has introduced a new procedure for testing serial drones. The first to be tested will be FPV on fiber optics",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797093720
-},
-{
-"t": "Skyports Drone Services Hires Drone Hub Operators in Singapore",
-"u": "https://dronexl.co/2026/12/12/skyports-drone-services-hires-drone-hub-operators-in-singapore/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797092700
 }
 ],
 "nodate": [
