@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T13:18:25Z",
+"updated": "2026-12-18T14:51:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 23
+"n": 24
 },
 {
 "name": "Unmanned Systems Technology",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "2026: A Tale of Two Aviation Industries",
+"u": "https://www.commercialuavnews.com/2026-tale-of-two-aviation-industries",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1797603825
+},
 {
 "t": "DHS S&T hosts 10-day C-UAS technology assessment to inform future acquisitions",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/dhs-st-hosts-10-day-c-uas-technology-assessment-to-inform-future-acquisitions/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797087660
-},
-{
-"t": "Russia wants to shut down Terra Drone's activities in Ukraine. Why are a Japanese journalist and a tobacco company detained here?",
-"u": "https://dev.ua/en/news/terra-drone-shantazh-rusni-1797084345",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797085800
 }
 ],
 "nodate": [
