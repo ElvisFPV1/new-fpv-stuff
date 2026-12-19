@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T15:49:26Z",
+"updated": "2026-12-19T16:48:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1935,6 +1935,7 @@
 "https://digitalstate.gov.ua/news/tech/ukraine-launches-national-student-fpv-drone-racing-league-to-boost-miltech-skills",
 "https://digitalstate.gov.ua/news/tech/v-ukrayini-zapuskaiut-mission-control-yedynu-tsyfrovu-systemu-upravlinnia-dronamy",
 "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
+"https://en.defence-ua.com/analysis/why_uk_is_not_seeking_replacement_for_wildcat_ah1_helicopters_set_for_retirement_in_2027whether_uavs_could_fill_the_gap-20806.html",
 "https://en.defence-ua.com/events/from_royal_parades_in_london_to_drones_in_ukraines_armed_forces_withstanding_russias_invasion-20723.html",
 "https://en.defence-ua.com/industries/airbus_pitches_its_tiger_attack_helicopter_as_a_drone_killer_after_french_tigers_downed_iranian_uavs_in_the_gulf-20718.html",
 "https://en.defence-ua.com/industries/britain_hires_anduril_uk_to_build_drone_wingmen_for_its_ah_64e_apaches_likely_based_on_the_futuristic_thunder_tiltrotor-20742.html",
