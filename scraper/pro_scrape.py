@@ -175,6 +175,10 @@ def product_name(name, url, maker, mode, kind, subs_ok=False):
         return n
     if mode == "cuas" and kind == "s" and (subs_ok or len(n.split()) <= 3):
         return n
+    # a specialist's page whose heading is a slogan: the page address names the product (/rakurai -> RAKURAI)
+    if mode == "cuas" and kind == "s" and 1 <= len(words) <= 2 and not all(w.lower() in GENERIC_WORDS for w in words) and 3 <= len("".join(words)) <= 20 \
+            and not NEWSY.search(" ".join(words)) and not BAD_PATH.search("/" + slug + "/") and not GENERIC_TITLE.match(" ".join(words)):
+        return " ".join(w.upper() if len(w) <= 8 else w.capitalize() for w in words)
     return None
 
 
@@ -756,7 +760,8 @@ def read_maker(src, mode, prev):
         if mode == "cuas":
             if kind == "b" and not CUAS_TOPIC.search(text):
                 dbg["rej"].append(("topic", nm)); continue
-            if kind != "b" and not (CUAS_TOPIC.search(text) or DRONE_WORD.search(text)):
+            if kind != "b" and not (CUAS_TOPIC.search(text) or DRONE_WORD.search(text)
+                                    or (kind == "s" and PRODUCT_PATH.search(urlparse(u).path) and MODEL.search(nm))):  # a specialist's product page
                 dbg["rej"].append(("topic", nm)); continue
         else:
             if ACCESSORY.search(it["n"]) or not DRONE_WORD.search(text) or (re.search(r"camera|lidar|sensor|module|scanner|\bixm\b|\bilx\b|\bqube\b|ground station|gcs", it["n"], re.I) and not re.search(r"drone|uav|copter", it["n"], re.I)):
@@ -776,7 +781,9 @@ def read_maker(src, mode, prev):
     if pending:  # a specialist's product with no type words: give it the maker's usual types
         from collections import Counter
         top = [k for k, _ in Counter(x for it in items for x in it.get("sub", []) if x != "remoteid").most_common(2)]
-        for it in pending[:15]:
+        if not top:  # nothing classified yet: what the maker's pages talk about most
+            top = [k for k, _ in Counter(x for it in pending for x in match_subs(f"{it['n']} {it.get('x', '')}") if x not in ("remoteid", "c2")).most_common(2)]
+        for it in pending[:60]:
             if top and MODEL.search(it["n"]) and not re.search(r"\b(uav|uas|helicopter|engine|aircraft|airframe|drone)s?\b", it["n"], re.I):
                 it2 = finish(dict(it), top)
                 if it2:
