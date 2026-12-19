@@ -257,6 +257,32 @@
     },
     "https://sensofusion.com/airfence-rx-tx/": {
       "img": "https://sensofusion.com/assets/img/airfence-military-diagonal.png"
+    },
+    "https://delair.aero/ux11-datasheet-thank-you/": {},
+    "https://delair.aero/dt26m/": {
+      "img_q": "Delair DT26 fixed-wing UAV"
+    },
+    "https://delair.aero/delair-commercial-drones/dt26x-surveillance/": {
+      "img_q": "Delair DT26X fixed-wing UAV"
+    },
+    "https://delair.aero/delair-commercial-drones/uav-dt26m/": {
+      "img_q": "Delair DT26M fixed-wing UAV"
+    },
+    "https://delair.aero/delair-commercial-drones/dt46-long-range-made-easy/": {
+      "img_q": "Delair DT46 fixed-wing UAV",
+      "cs": [
+        "mapping",
+        "security"
+      ],
+      "n": "DT46"
+    },
+    "https://delair.aero/delair-commercial-drones-2/dt46-lidar/": {
+      "img_q": "Delair DT46 fixed-wing UAV",
+      "cs": [
+        "mapping",
+        "security"
+      ],
+      "n": "DT46"
     }
   },
   "add": [
