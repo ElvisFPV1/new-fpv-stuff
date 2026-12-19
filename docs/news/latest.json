@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T14:13:26Z",
+"updated": "2026-12-19T15:49:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "DJI Mini 5 Pro Bundle Undercuts Standard Kit, Due Before Christmas",
+"u": "https://dronexl.co/2026/12/19/dji-mini-5-pro-bundle-1124-amazon-before-christmas/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797692280
+},
+{
+"t": "Germany Keeps €3,000 Fawn-Rescue Drone Grant, Cuts 2027 Pot to €1.8M",
+"u": "https://dronexl.co/2026/12/19/germany-thermal-drone-fawn-rescue-subsidy-2027/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1797691620
+},
 {
 "t": "Swiss SORA 2.5 Approval Lets Vertical Master Train FlyCart 100 Pilots",
 "u": "https://dronexl.co/2026/12/19/vertical-master-flycart-100-sora-lodrino/",
@@ -1913,20 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797239964
-},
-{
-"t": "Ukrainian Veteran Pliemiash Wins UGV Competition in London by Controlling a Drone with His Chin",
-"u": "https://militarnyi.com/en/news/ukrainian-wins-ugv-competition-with-chin/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797238867
-},
-{
-"t": "Ukrainian Forces Strike Voronezhsintezkauchuk Chemical Plant and Taganrog Industrial Zone with Drones",
-"u": "https://militarnyi.com/en/news/strike-on-voronezhsintezkauchuk-chemplant/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797237124
 }
 ],
 "nodate": [
