@@ -1347,6 +1347,30 @@ def missing_pictures(items, prev, limit=60):
     print(f"pictures: {n} found by image search, {max(0, len(todo) - n)} products still without one")
 
 
+BACKFILL_DAY = "2026-12-19"  # whole maker catalogues were added this day; their undated products aren't new
+
+
+def backfill_firstseen(items, prev, since, today):
+    """Products without a launch date sort by when we first saw them. When a source brings in many undated products at once
+    (a whole catalogue added), they are old products, not launches: give them the list's start date, which the site shows as 'date unknown'."""
+    new = {}
+    for r in items:
+        if r.get("dq") in ("store", "image"):
+            continue
+        if r.get("f") == BACKFILL_DAY and since < BACKFILL_DAY:
+            r["f"] = since
+        elif r["u"] not in prev and r.get("f") == today:
+            new.setdefault(r["s"], []).append(r)
+    n = 0
+    for src, lst in new.items():
+        if len(lst) > 25:
+            for r in lst:
+                r["f"] = since
+            n += len(lst)
+    if n:
+        print(f"first seen: {n} undated products from whole catalogues marked as 'date unknown'")
+
+
 def english_names(items, prev, limit=150):
     """Product names on the page are English: our own list first, then earlier runs, then MyMemory for new names.
     The original name is kept in "n0" (search uses both); the link still goes to the store's own page."""
@@ -1442,6 +1466,7 @@ def main():
             continue
         seen.add(r["u"]); uniq.append(r)
     add_launch_dates(uniq, prev)
+    backfill_firstseen(uniq, prev, since, today)
     english_names(uniq, prev)
     missing_pictures(uniq, prev)
     data = {
