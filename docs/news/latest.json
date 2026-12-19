@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T22:13:22Z",
+"updated": "2026-12-19T22:41:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -267,7 +267,14 @@
 "u": "https://oscarliang.com/dji-goggles-mods/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1797638458
+"ts": 1797638518
+},
+{
+"t": "Christmas Sale 2026: Top Discounted FPV Products on Banggood",
+"u": "https://oscarliang.com/december-sale-banggood-2026/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797638414
 },
 {
 "t": "The French Navy Forms Its First Squadron of Ship-Based Drones",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797245214
-},
-{
-"t": "Frøya-aksjonen: 2 150 droneflyvninger etter oljeutslippet",
-"u": "https://droneavisa.no/tiepoint-froya-droneoperasjon/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1797229800
 }
 ],
 "nodate": [
