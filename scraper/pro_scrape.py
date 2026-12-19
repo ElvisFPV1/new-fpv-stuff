@@ -37,9 +37,19 @@ BROWSER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pro_browser.
 REUSE_DAYS = 3
 
 # ---------------------------------------------------------------- http
+_BAD_CERT = set()  # hosts with a broken certificate chain that browsers accept anyway
+
+
 def fetch(url, want_json=False, timeout=15):
     if creq is not None:
-        r = creq.get(url, headers=S.HEADERS, impersonate="chrome", timeout=timeout, allow_redirects=True)
+        host = urlparse(url).netloc
+        try:
+            r = creq.get(url, headers=S.HEADERS, impersonate="chrome", timeout=timeout, allow_redirects=True, verify=host not in _BAD_CERT)
+        except Exception as e:
+            if not re.search(r"SSL|certificate|TLS", str(e)) or host in _BAD_CERT:
+                raise
+            _BAD_CERT.add(host)  # public product pages only, nothing is sent: read them anyway
+            r = creq.get(url, headers=S.HEADERS, impersonate="chrome", timeout=timeout, allow_redirects=True, verify=False)
     else:
         r = requests.get(url, headers=S.HEADERS, timeout=timeout)
     if r.status_code != 200:

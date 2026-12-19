@@ -38,7 +38,7 @@ CUAS = [
     # Denmark
     ("mydefence", "MyDefence", "https://mydefence.com", "Denmark", "s",
      ["WINGMAN|rf", "WATCHDOG|rf", "PITBULL|jammer", "WOLFPACK|rf,c2", "IRIS|c2"]),
-    ("oddsystems", "Odd Systems", "https://oddsystems.co", "Denmark", "s", []),
+    # domain gone (checked 19 Dec 2026): ("oddsystems", "Odd Systems", "https://oddsystems.co", "Denmark", "s", []),
     ("terma", "Terma", "https://www.terma.com", "Denmark", "b", []),
     ("weibel", "Weibel Scientific", "https://weibelradars.com", "Denmark", "s", ["XENTA-M|radar", "XENTA-C|radar"]),
     # United Arab Emirates
@@ -85,7 +85,7 @@ CUAS = [
     ("elbit", "Elbit Systems", "https://elbitsystems.com", "Israel", "b", ["ReDrone|c2,rf,jammer"]),
     ("iai", "IAI / ELTA Systems", "https://www.iai.co.il", "Israel", "b", ["Drone Guard|radar,jammer,c2"]),
     ("vorpal", "Vorpal", "https://www.vorpal-corp.com", "Israel", "s", ["VigilAir|rf"]),
-    ("mctech", "MCTECH Technology", "https://www.mctech-rf.com", "Israel", "s", []),
+    # domain gone (checked 19 Dec 2026): ("mctech", "MCTECH Technology", "https://www.mctech-rf.com", "Israel", "s", []),
     ("rafael", "Rafael", "https://www.rafael.co.il", "Israel", "b", ["Drone Dome|c2,laser,jammer", "Iron Beam|laser"]),
     ("regulus", "Regulus Cyber", "https://www.regulus.com", "Israel", "s", []),
     ("sentrycs", "Sentrycs", "https://sentrycs.com", "Israel", "s", []),
@@ -109,7 +109,7 @@ CUAS = [
     ("cetc", "CETC", "https://www.cetc.com.cn", "China", "b", []),
     ("dahua", "Dahua Technology", "https://www.dahuasecurity.com", "China", "b", []),
     ("hikvision", "Hikvision", "https://www.hikvision.com", "China", "b", []),
-    ("novoquad", "Hunan NovoQuad", "https://www.novoquaddis.com", "China", "s", []),
+    # domain gone (checked 19 Dec 2026): ("novoquad", "Hunan NovoQuad", "https://www.novoquaddis.com", "China", "s", []),
     ("digitaleagle", "Jiangsu Digital Eagle", "https://www.digitaleagle-uav.com", "China", "s", []),
     ("lizheng", "Lizheng Technology", "https://www.lizhengtech.com", "China", "s", []),
     ("norinco", "NORINCO", "http://en.norinco.cn", "China", "b", []),
@@ -121,10 +121,10 @@ CUAS = [
     ("sph", "SPH Engineering", "https://www.sphengineering.com", "Latvia", "b", []),
     # Lithuania
     ("ntservice", "NT Service", "https://ntservice.lt", "Lithuania", "s", ["EDM4S SkyWiper|jammer"]),
-    ("rsieurope", "RSI Europe", "https://rsieurope.com", "Lithuania", "s", []),
+    # domain gone (checked 19 Dec 2026): ("rsieurope", "RSI Europe", "https://rsieurope.com", "Lithuania", "s", []),
     # Netherlands
     ("42solutions", "42 Solutions", "https://www.42solutions.nl", "Netherlands", "s", []),
-    ("aecskyline", "AEC Skyline", "https://www.aecskyline.com", "Netherlands", "s", []),
+    # domain gone (checked 19 Dec 2026): ("aecskyline", "AEC Skyline", "https://www.aecskyline.com", "Netherlands", "s", []),
     ("destinus", "Destinus", "https://destinus.com", "Netherlands", "b", []),
     ("microflown", "Microflown AVISA", "https://www.microflown-avisa.com", "Netherlands", "s", []),
     ("robinradar", "Robin Radar Systems", "https://www.robinradar.com", "Netherlands", "s", ["IRIS|radar", "ELVIRA|radar"]),
@@ -161,7 +161,7 @@ CUAS = [
       "NightFighter Foxtrot|jammer|https://www.sruav.co.uk/nightfighter-foxtrot", "NightFighter Echo|jammer|https://www.sruav.co.uk/nightfighter-echo",
       "NightFighter Lima|laser|https://www.sruav.co.uk/nightfighter-lima", "NightFighter Odin|jammer|https://www.sruav.co.uk/nightfighter-odin",
       "SecondSight|rf|https://www.sruav.co.uk/secondsight", "SR-1|interceptor|https://www.sruav.co.uk/sr-1"]),
-    ("altitudeangel", "Altitude Angel", "https://www.altitudeangel.com", "United Kingdom", "s", []),
+    ("altitudeangel", "Altitude Angel", "https://guardianutm.com", "United Kingdom", "s", []),
     ("aveillant", "Aveillant (Thales)", "https://www.aveillant.com", "United Kingdom", "s", ["Gamekeeper|radar"]),
     ("bae", "BAE Systems", "https://www.baesystems.com", "United Kingdom", "b", ["APKWS|missiles"]),
     ("blighter", "Blighter Surveillance Systems", "https://www.blighter.com", "United Kingdom", "s", ["A400|radar", "AUDS|c2,radar,visual,jammer"]),
@@ -194,7 +194,7 @@ CUAS = [
     ("hanwha", "Hanwha Aerospace", "https://www.hanwhaaerospace.com", "South Korea", "b", []),
     ("kai", "Korea Aerospace Industries", "https://www.koreaaero.com", "South Korea", "b", []),
     ("lignex1", "LIG Nex1", "https://www.lignex1.com", "South Korea", "b", []),
-    ("samjung", "Samjung Solution", "https://www.samjungsolution.com", "South Korea", "s", []),
+    # domain gone (checked 19 Dec 2026): ("samjung", "Samjung Solution", "https://www.samjungsolution.com", "South Korea", "s", []),
     # Taiwan
     ("ncsist", "NCSIST", "https://www.ncsist.org.tw", "Taiwan", "b", []),
     ("tronfuture", "Tron Future Tech", "https://www.tron-future.com", "Taiwan", "s", ["T.Radar|radar"]),
@@ -204,7 +204,7 @@ CUAS = [
     ("gina", "GINA Software", "https://ginasoftware.com", "Czechia", "b", []),
     # Turkey
     ("aselsan", "ASELSAN", "https://www.aselsan.com", "Turkey", "b", ["IHTAR|c2,radar,jammer", "GOKBERK|laser", "SAHIN 130/40GL|40mm"]),
-    ("harparge", "Harp Arge", "https://harparge.com.tr", "Turkey", "s", []),
+    # domain gone (checked 19 Dec 2026): ("harparge", "Harp Arge", "https://harparge.com.tr", "Turkey", "s", []),
     ("meteksan", "Meteksan Defence", "https://www.meteksan.com", "Turkey", "b", ["Retinar FAR-AD|radar"]),
     ("roketsan", "Roketsan", "https://www.roketsan.com.tr", "Turkey", "b", ["ALKA|laser"]),
     ("stm", "STM", "https://www.stm.com.tr", "Turkey", "b", []),
@@ -227,7 +227,7 @@ CUAS = [
     ("generalcherry", "General Cherry", "https://generalcherry.com", "Ukraine", "s", []),
     ("kvertus", "Kvertus", "https://kvertus.ua/en/", "Ukraine", "s", []),
     ("piranha", "Piranha Tech", "https://piranha-tech.com", "Ukraine", "s", []),
-    ("skyfall", "SkyFall", "https://skyfall.ua", "Ukraine", "s", []),
+    # domain gone (checked 19 Dec 2026): ("skyfall", "SkyFall", "https://skyfall.ua", "Ukraine", "s", []),
     ("zvook", "Zvook", "https://zvook.org", "Ukraine", "s", []),
     # United States
     ("av", "AeroVironment", "https://www.avinc.com", "United States", "b", ["Titan|cyber,rf", "LOCUST|laser"]),
@@ -264,7 +264,7 @@ CUAS = [
     # Remote ID receivers
     ("dronetag", "Dronetag", "https://dronetag.com", "Czechia", "s",
      ["Dronetag Scout|remoteid|https://www.dronetag.com/products/scout", "Dronetag RIDER|remoteid|https://www.dronetag.com/products/rider"]),
-    ("droneremoteid", "DroneRemoteID", "https://droneremoteid.com", "United States", "s", []),
+    # domain gone (checked 19 Dec 2026): ("droneremoteid", "DroneRemoteID", "https://droneremoteid.com", "United States", "s", []),
     ("uavionix", "uAvionix", "https://uavionix.com", "United States", "b", []),
     ("pierce", "Pierce Aerospace", "https://www.pierceaerospace.net", "United States", "s", []),
     ("anra", "ANRA Technologies", "https://www.anratechnologies.com", "United States", "s", []),
@@ -295,7 +295,7 @@ COMMERCIAL = [
     ("jjrc", "JJRC", "https://www.jjrc.com", "China", "s", []),
     ("syma", "SYMA", "https://www.symatoys.com", "China", "s", []),
     ("ruko", "Ruko", "https://www.rukotoy.com", "China", "s", []),
-    ("sjrc", "SJRC", "https://www.sjrc-tech.com", "China", "s", []),
+    # domain gone (checked 19 Dec 2026): ("sjrc", "SJRC", "https://www.sjrc-tech.com", "China", "s", []),
     # 2. Industrial inspection, security and special platforms
     ("freefly", "Freefly Systems", "https://freeflysystems.com", "United States", "s", ["Astro|mapping|medium", "Alta X|cinema|large"]),
     ("inspiredflight", "Inspired Flight", "https://www.inspiredflight.com", "United States", "s", ["IF800 Tomcat|inspection|medium", "IF1200A|inspection|large"]),
@@ -341,7 +341,7 @@ COMMERCIAL = [
     ("malloy", "Malloy Aeronautics (BAE Systems)", "https://www.malloyaeronautics.com", "United Kingdom", "s", ["T-150|cargo|xl"]),
     ("icr", "ICR (Sky-Futures)", "https://www.icr-world.com", "United Kingdom", "b", []),
     ("germandrones", "Germandrones", "https://www.germandrones.com", "Germany", "s", ["Songbird|mapping|large"]),
-    ("multirotor", "Multirotor Service-Drone", "https://www.multirotor.com", "Germany", "s", []),
+    # domain gone (checked 19 Dec 2026): ("multirotor", "Multirotor Service-Drone", "https://www.multirotor.com", "Germany", "s", []),
     ("globeflight", "globe flight", "https://www.globe-flight.de", "Germany", "s", []),
     ("skyeton", "Skyeton", "https://skyeton.com", "Ukraine", "s", ["Raybird|security|xl"]),
     ("ukrspec", "Ukrspecsystems", "https://ukrspecsystems.com", "Ukraine", "s", ["PD-2|security|xl", "SHARK|security|large"]),
