@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-19",
+  "title": "Pentagon vil kjøpe hundrevis av ukrainske Vampire-droner – og Canada gjør sitt største dronekjøp for testing: 840 FPV-droner",
+  "intro": "Lørdagens utgave har ingen nye norske dronesaker, så vi starter i Europa: Den franske marinen har fått sin første droneskvadron, og Storbritannia har gitt Forsvaret lov til å skyte ned droner over militære anlegg. Videre har Canada bestilt 840 hjemmelagde FPV-droner til testing, og Axon sier politidroner kutter responstiden kraftig i USA. I hobbyhjørnet: en stor sammenligning av analoge mods for DJI-briller og et FPV-spill laget av ukrainske soldater. Til slutt: Pentagon vil ha hundrevis av ukrainske Vampire K2, Russlands stille ringvinge-drone KVS og ny testordning for ukrainske serieproduserte droner.",
+  "sections": [
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Den franske marinen har fått sin første droneskvadron",
+          "image": "https://s.militarnyi.com/lBuKXKQzuAvY081P/i/1200x630/p/b/03/e9eaac7f573bdf1d597964b27b2a203b.jpg",
+          "imageCredit": "Hervé Dermoune / Naval News, via Militarnyi",
+          "imageAlt": "Schiebel Camcopter S-100 ombord på et fransk marinefartøy",
+          "paras": [
+            "Den franske marinen opprettet 15. desember skvadron 41F på flybasen Hyères i Sør-Frankrike. Det er marinens første rene droneavdeling, og droner blir dermed den fjerde grenen av fransk marineflyging, ved siden av hangarskipsfly, maritime patruljefly og helikoptre. Skvadronen ledes av Cyril Léon.",
+            "Avdelingen starter med rundt 40 personer, skal vokse til 60 innen sommeren 2027 og på sikt til 100–150. Oppgavene er i første omgang overvåking og rekognosering til sjøs, men angrepsoppdrag er planlagt senere.",
+            "I dag flyr skvadronen Schiebel Camcopter S-100: tre systemer med til sammen seks luftfartøy fordelt på tre helikopterbærere av Mistral-klassen. Våren 2027 kommer Airbus Capa-X og droner fra Survey Copter til fregattene av Horizon-klassen, og i 2028 følger TEKEVER AR3 til La Fayette-fregattene og Airbus U070 til forsyningsskipene. Om to år skal flåten telle rundt 20 droner."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/the-french-navy-forms-its-first-squadron-of-ship-based-drones/"
+            }
+          ]
+        },
+        {
+          "title": "Britisk lov lar Forsvaret slå ut droner over militære anlegg",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/dvidsLakenheath-750x450.webp",
+          "imageCredit": "US Air Force / Senior Airman Sierra Casteel, via Unmanned Airspace",
+          "imageAlt": "Fly på RAF Lakenheath under øvelsen Cobra Warrior",
+          "paras": [
+            "Den britiske Armed Forces Act 2026 har fått kongelig sanksjon. Loven gir militært personell rett til å bruke godkjent motdroneutstyr for å oppdage, avskrekke og nedkjempe droner som truer forsvarsanlegg.",
+            "Samtidig utvides de britiske restriksjonsområdene for droner: Etter 44 anlegg i februar skal ytterligere 155 forsvarsanlegg få eget forbudsluftrom innen nyttår.",
+            "Bakgrunnen er en kraftig økning i hendelser. Det britiske forsvarsdepartementet registrerte 250 dronehendelser ved eller nær sine anlegg i 2025, dobbelt så mange som de 126 i 2024, og de foreløpige tallene for 2026 ligger an til å passere 400. I november brukte RAF Lakenheath, der det amerikanske flyvåpenet holder til, motdroneteknologi for å avvise flere droner."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/new-c-uas-policy-to-protect-military-sites-becomes-law-in-the-uk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Canada kjøper 840 FPV-droner fra en fallskjermprodusent",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/avss-fpv-drones-canadian-armed-forces-ottawa.webp",
+          "imageCredit": "AVSS, via DroneXL",
+          "imageAlt": "FPV-droner i AVSS sitt anlegg i Ottawa",
+          "paras": [
+            "Canadas forsvarsminister David McGuinty kunngjorde 17. desember kontrakter verdt 7,6 millioner kanadiske dollar med selskapet AVSS (Aerial Vehicle Safety Solutions) fra Fredericton i New Brunswick. Avtalen gjelder 840 kanadiskproduserte FPV-droner, og forsvarsdepartementet kaller det de kanadiske styrkenes største enkeltkjøp av droner for testing noensinne.",
+            "Dronene skal testes sammen med AVSS sin «Flying Beehive» – en større drone som frakter og slipper flere mindre droner for overvåking og rekognosering, med forhåndsprogrammerte eller autonome oppdrag. Testingen inngår i Hærens MINERVA-initiativ og er finansiert gjennom programmet Innovative Solutions Canada.",
+            "AVSS har til nå vært mest kjent for fallskjermsystemer til droner, blant annet til DJI-modeller. DroneXL påpeker at selskapet har merket de fleste av DJI-fallskjermene som utgått. Det er ikke oppgitt leveringsplan eller pris per drone. Kontraktene kommer i tillegg til det større Defence Drone Initiative, som etter budsjettforslaget skal få 2,3 milliarder kanadiske dollar over fem år fra 2027–28."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/18/canada-avss-840-fpv-drones-flying-beehive/"
+            },
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/government-of-canada-to-acquire-and-test-840-canadian-made-drones-for-the-canadian-armed-forces/"
+            }
+          ]
+        },
+        {
+          "title": "Axon: Politidroner kutter responstiden med opptil 65 prosent",
+          "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/axon-air-dfr-skydio-drone.jpg?quality=82&strip=all&resize=1200,628",
+          "imageCredit": "DroneDJ",
+          "imageAlt": "Skydio-drone brukt i Axons Drone as First Responder-program",
+          "paras": [
+            "Axon, som står bak et av de største programmene for «drone som første responder» (DFR) i USA, sier at prioriterte utrykninger kommer fram opptil 65 prosent raskere når en Skydio-drone sendes ut først. Programmet brukes nå av hundrevis av amerikanske politi- og beredskapsetater.",
+            "Nye kunder er blant andre politiet i Bloomington (Minnesota), Peoria (Illinois), St. Joseph (Missouri), Reno (Nevada) og South Fulton (Georgia). Bloomington planlegger en av de største utbyggingene i regionen, med Skydio X10 utendørs og den nye innendørsdronen Skydio R10, i tillegg til Dedrone-deteksjon av andre droner, KI-verktøy og plattformen Fusus.",
+            "DroneDJ minner om at slike programmer også reiser spørsmål om personvern, luftrom og overvåking."
+          ],
+          "links": [
+            {
+              "name": "DroneDJ",
+              "url": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Oscar Liang sammenligner alle analoge mods for DJI-briller",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/analog-mod-hack-dji-goggles-3-N3-2-integra-compare.png",
+          "imageCredit": "Oscar Liang",
+          "imageAlt": "DJI Goggles 3, N3, 2 og Integra side om side",
+          "paras": [
+            "Etter gårsdagens sak om den gratis Tinkerglass-moden har Oscar Liang publisert en full oversikt over alle måter å få analog video inn i DJI-briller på. For Goggles 3 lister han åtte prosjekter: Visor Analog VRX (60 dollar, ned fra 80, lukket kildekode), samt de gratis alternativene Tinkerglass, Raven, OpenGoggles, Shramko Analog FPV Link, AnalG3N, OpenDJI og Free-Visor – i alt fra beta til rene forskningsprosjekter.",
+            "Liang mener valget i praksis står mellom Visor og Tinkerglass. Visor er det etablerte, betalte alternativet med enkel installasjon og en målt forsinkelse på rundt 12–20 ms. Tinkerglass er hans favoritt blant åpen kildekode, med rundt 16–24 ms, installasjon i nettleseren, ingen konto og en midlertidig modus som bare kjører i minnet.",
+            "For Goggles N3 finnes foreløpig bare eksperimentelle løsninger som OpenN3Display og Analog-N3, mens Tinkerglass, Raven og trolig Visor er under utvikling. For Goggles 2 og Integra er HaloOS i lukket testing. Rådet for eiere av disse brillene er å vente på mer modne utgivelser."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang",
+              "url": "https://oscarliang.com/dji-goggles-mods/"
+            }
+          ]
+        },
+        {
+          "title": "Ukrainske soldater har laget FPV-simulator på Steam",
+          "image": "https://dev.ua/storage/images/50/20/69/62/derived/d6d2032568028a89b2cfc4aad42f72d6.webp",
+          "imageCredit": "FPV Teams, via dev.ua",
+          "imageAlt": "Skjermbilde fra simulatoren FPV Teams",
+          "paras": [
+            "Aktive dronepiloter i de ukrainske styrkene har lansert simulatoren FPV Teams i tidlig tilgang på Steam. Her flyr man ikke bare dronen: Spilleren bygger dronene, laster en pickup, kjører til posisjon og setter opp bakkestasjon og antennemast før oppdraget.",
+            "Spillet har angrepsdroner, fiberoptiske droner, rekognoseringsdroner, nattbombere og avskjæringsdroner mot Shahed. Kartene er basert på steder som Lyman, Stepnohirsk og Slangeøya. Samarbeidsmodus tar opptil 15 spillere og PvP opptil 30.",
+            "Tidlig tilgang skal vare rundt et halvt år, og prisen skal ikke øke ved full lansering. Alle i de ukrainske styrkene kan få gratis nøkkel via utviklernes Discord. Utviklerne er åpne om at generativ KI er brukt til kode, teksturer, musikk, stemmer og oversettelse til 29 språk."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/fpv-teams-1797597005"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Pentagon vil kjøpe hundrevis av ukrainske Vampire K2",
+          "image": "https://s.militarnyi.com/rWv1hga9bbjfHxw3/i/1200x630/p/8/15/9369ca1ea302b6e93590574b902c1158.jpg",
+          "imageCredit": "Ihor Rybakovs Facebook-side, via Militarnyi",
+          "imageAlt": "Vampire K2-drone under Drone Dominance-testene",
+          "paras": [
+            "Den ukrainske produsenten SkyFall har vunnet enda en amerikansk testrunde. Den tunge bombedronen Vampire K2 ble best i Gauntlet 2.5-testene i Drone Dominance-programmet på Camp Grayling i Michigan, der den konkurrerte mot 17 selskaper sammen med den amerikanske partneren KrateoSky. Det er SkyFalls tredje seier i programmet, etter Shrike.",
+            "Ifølge grunnlegger Ihor Rybakov ble Vampire K2 rangert først på rekkevidde, utholdenhet og hvor raskt den kan settes i drift, også under elektronisk krigføring. Amerikansk personell skal ha gitt god vurdering av konstruksjonen, den lave lydsignaturen og hvor enkel den er å bruke.",
+            "Pentagon planlegger nå å bestille hundrevis av Vampire K2 til den amerikanske hæren. Den amerikanske versjonen har andre komponenter og systemoppsett enn den ukrainske for å oppfylle amerikanske krav, blant annet NDAA. Det er ikke oppgitt pris. SkyFall er det samme selskapet som nylig ble kjent for planer om produksjon i Danmark."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/us-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones-after-manufacturer-wins-drone-dominance/"
+            },
+            {
+              "name": "UNITED24 Media",
+              "url": "https://united24media.com/defense-tech/the-pentagon-wants-hundreds-of-vampire-k2-drones-after-ukraines-skyfall-wins-yet-another-us-trial-25351"
+            }
+          ]
+        },
+        {
+          "title": "Russlands stille ringvinge-drone KVS angriper Zaporizjzja",
+          "paras": [
+            "Russiske KVS-droner fra produsenten Ushkuynik angrep Zaporizjzja torsdag 17. desember, ifølge Serhij «Flash» Beskrestnov, teknologirådgiver for Ukrainas forsvarsminister. KVS er en quadkopter bygget inn i en lukket, elliptisk ringvinge. Vitner beskriver den som svært stille.",
+            "Forklaringen til Flash er at vingen gir løft, slik at propellene kan gå på lavt turtall fram mot angrepet – det gjør dronen vanskeligere å høre. Han anslår rekkevidden til opptil 50 km. Ifølge Militarnyi er det en 10-tommers fiberoptisk drone med opptil 3 kg sprengladning, på nivå med den kjente KVN-dronen, men rekkevidden er ikke offisielt oppgitt.",
+            "De første bildene av KVS ble vist av Ushkuynik-sjef Alexej Tsjadajev i mars. Den russiske kanalen Voennoe Delo melder at Dnepr-grupperingen nå bruker KVS i Zaporizjzja-sektoren. DroneXL har ikke klart å bekrefte hva dronene traff."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/18/russia-kvs-ring-wing-fpv-drones-zaporizhzhia/"
+            }
+          ]
+        },
+        {
+          "title": "Ny testordning for serieproduserte droner – fiberoptiske FPV først ut",
+          "image": "https://dev.ua/storage/images/39/03/88/97/derived/5df31b1ce7284577158a09cf6d6d1f8f.webp",
+          "imageCredit": "Ukrainas forsvarsdepartement, via dev.ua",
+          "imageAlt": "Testing av ukrainsk drone",
+          "paras": [
+            "Ukrainas forsvarsdepartement har innført en ny prosedyre for å teste droner som staten kjøper gjennom anbud. Målet er å sjekke at dronene som faktisk leveres fra serieproduksjon, holder de tekniske egenskapene produsenten har lovet, og at de kan løse kampoppdrag.",
+            "Første parti under den nye ordningen er fiberoptiske FPV-droner. Testerne måler rekkevidde og flytid, om dronen kan ta av igjen etter å ha landet – viktig for droner som ligger i bakhold – og på hvilken avstand den oppdager mål om dagen og om natten.",
+            "Testene utføres av statens forskningsinstitutt for testing og sertifisering av våpen og militært materiell, koordinert av departementets avdeling for ubemannede systemer. Departementet sier kontrollen blir permanent."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/minoborony-zaprovadylo-novyi-poriadok-vyprobuvan-seriinykh-droniv-1797592560"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var dagens dronenyheter. God lørdag – neste utgave kommer i morgen tidlig."
+}
