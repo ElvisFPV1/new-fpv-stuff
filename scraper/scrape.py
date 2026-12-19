@@ -958,15 +958,19 @@ def sitemap(src, conf=None):
     if len(todo) > per_run:  # the rest in later runs; start somewhere new each run so pages that aren't products don't block the others
         k = (int(time.time() // 600) * per_run) % len(todo)
         todo = (todo[k:] + todo[:k])[:per_run]
+    errs = []
     def one(u):
         try:
             return page_product(u, cur)
-        except Exception:
+        except Exception as e:
+            errs.append(str(e)[:40])
             return None
     with ThreadPoolExecutor(max_workers=8) as ex:
         got = [r for r in ex.map(one, todo) if r]
-    out += [r for r in got if r.pop("_ld", True) or not need_ld]
-    print(f"  {key}: {len(urls)} product pages in sitemap, {len(todo)} read this run")
+    keep = [r for r in got if r.pop("_ld", True) or not need_ld]
+    out += keep
+    print(f"  {key}: {len(urls)} product pages in sitemap, {len(todo)} read this run: {len(keep)} products, "
+          f"{len(got) - len(keep)} not product pages (e.g. {[r['n'][:30] for r in got if r not in keep][:2]}), {len(errs)} failed {errs[:2]}")
     if not out:
         raise RuntimeError("no product pages could be read")
     return out
