@@ -128,6 +128,7 @@ SOURCES = [
     ("dronesrussia_g", "Drones-Russia", "https://drones-russia.ru/catalog/fpv-glasses/", "RUB", 15, "css"),
     ("dronesrussia_j", "Drones-Russia", "https://drones-russia.ru/catalog/podavitel-dronov/", "RUB", 20, "css"),
     ("dronesrussia_v", "Drones-Russia", "https://drones-russia.ru/catalog/reb-na-avto/", "RUB", 15, "css"),
+    ("airshop", "Airshop", "https://www.airshop.ru/collection/novinki", "RUB", 40, "ua_auto"),
     ("djistor", "DJIstor", "https://djistor.ru/all/kvadrokoptery-fpv/?sort_by=timestamp&sort_order=desc", "RUB", 30, "css"),
 ]
 # sources that feed another source's listing (shown as one store)
@@ -137,7 +138,7 @@ ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "hdzero_us": "hdzero",
 # Ukrainian sources: the site has a button to show or hide them
 UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "aspiryn", "babai", "itlspectrum", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "bravetech", "carrier", "contradrone", "dec1", "difly", "droneframes", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "kiwi", "kseonics", "metalwings", "motorg", "odv", "propua", "radion", "scream", "seekuav", "sezam", "stingbee", "udc", "victory", "vidik", "vyriy", "xrush4"}
 # Russian sources: the "Orcs" region on the site
-RU_KEYS = {"beastfpv", "fnsmart", "coptertime", "mydrone", "partsfpv", "dronedron", "quadrostore",
+RU_KEYS = {"airshop", "beastfpv", "fnsmart", "coptertime", "mydrone", "partsfpv", "dronedron", "quadrostore",
            "dronesrussia", "dronesrussia_g", "dronesrussia_j", "dronesrussia_v", "djistor"}
 
 FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4, "RUB": 0.13}
