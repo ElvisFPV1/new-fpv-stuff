@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T08:01:32Z",
+"updated": "2026-12-19T09:01:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Colombia Turns to Ukraine for Help in Creating Anti-Drone Shield",
+"u": "https://militarnyi.com/en/news/colombia-turns-to-ukraine-for-help-in-creating-anti-drone-shield/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797670149
+},
 {
 "t": "Drones Attack Rostvertol—One of Russia’s Largest Military Helicopter Manufacturers",
 "u": "https://militarnyi.com/en/news/drones-attack-rostvertol-one-of-russias-largest-military-helicopter-manufacturers/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797229840
-},
-{
-"t": "Frøya-aksjonen: 2 150 droneflyvninger etter oljeutslippet",
-"u": "https://droneavisa.no/tiepoint-froya-droneoperasjon/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1797229800
 }
 ],
 "nodate": [
