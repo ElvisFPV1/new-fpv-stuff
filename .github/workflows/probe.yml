@@ -1,0 +1,11 @@
+name: probe (temporary)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests beautifulsoup4 lxml curl_cffi
+      - run: python scraper/probe.py https://www.team-blacksheep.com https://rushfpv.net https://www.hglrc.com https://www.speedybee.com https://www.darwinfpv.com https://caddxfpv.com https://www.hd-zero.com https://www.hdzero.us https://www.runcam.com https://shop.emax-usa.com https://emax-usa.com https://betafpv.com https://www.fatshark.com https://shop.iflight.com https://truerc.com https://peakfpv.com https://geprc.com https://www.mateksys.com https://www.immersionrc.com https://www.eachine.com https://openipc.org https://store.openipc.org https://www.si-yi.com https://shop.siyi.biz https://www.herelink.com https://www.diyfpv.com https://www.drone-fpv-racer.com https://www.airshop.ru https://dji-rus.ru https://www.flywoo.net https://www.happymodel.cn https://vyriy.com https://www.rotorriot.com https://www.dji.com
