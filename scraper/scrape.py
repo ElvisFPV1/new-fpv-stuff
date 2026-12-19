@@ -45,23 +45,24 @@ SOURCES = [
     ("banggood", "Banggood", "https://www.banggood.com/Wholesale-FPV-System-c-2734.html", "USD", 30, "html"),
     ("aliexpress", "AliExpress", "https://www.aliexpress.com/w/wholesale-fpv.html?sortType=create_desc", "USD", 20, "html"),
     ("betafpv", "BETAFPV", "https://betafpv.com/", "USD", 3000, "shopify"),
-    ("iflight", "iFlight", "https://shop.iflight.com/index.php?route=product/category&path=33&limit=100", "USD", 40, "html"),
-    ("iflight_home", "iFlight", "https://shop.iflight.com/", "USD", 30, "iflight_home"),
+    ("iflight", "iFlight", "https://shop.iflight.com/", "USD", 3000, "sitemap"),
     ("phaser", "Phaser FPV", "https://phaserfpv.com.au/collections/new-fpv-products", "AUD", 40, "shopify"),
     # manufacturers and more shops: platform auto-detected, newest products first
-    ("tbs", "Team BlackSheep", "https://www.team-blacksheep.com/", "USD", 20, "auto"),
+    ("tbs", "Team BlackSheep", "https://www.team-blacksheep.com/", "USD", 3000, "sitemap"),
     ("rushfpv", "RUSHFPV", "https://rushfpv.net/", "USD", 3000, "auto"),
     ("foxeer", "Foxeer", "https://www.foxeer.com/new-arrival-t-57", "USD", 400, "foxeer"),
     ("hglrc", "HGLRC", "https://www.hglrc.com/", "USD", 3000, "auto"),
-    ("speedybee", "SpeedyBee", "https://www.speedybee.com/", "USD", 20, "auto"),
+    ("speedybee", "SpeedyBee", "https://www.speedybee.com/", "USD", 3000, "sitemap"),
     ("darwinfpv", "DarwinFPV", "https://www.darwinfpv.com/", "USD", 3000, "auto"),
     ("dji", "DJI", "https://store.dji.com/no", "EUR", 30, "dji"),
     ("caddx", "CaddxFPV", "https://caddxfpv.com/", "USD", 3000, "auto"),
-    ("hdzero", "HDZero", "https://www.hd-zero.com/shop", "USD", 20, "html"),
+    ("hdzero", "HDZero", "https://www.hd-zero.com/shop", "USD", 3000, "sitemap"),
     ("hdzero_us", "HDZero", "https://www.hdzero.us/", "USD", 3000, "auto"),
     ("runcam", "RunCam", "https://www.runcam.com/", "USD", 3000, "auto"),
     ("emax", "EMAX USA", "https://shop.emax-usa.com/", "USD", 3000, "shopify"),
-    ("fatshark", "Fat Shark", "https://www.fatshark.com/shop", "USD", 20, "html"),
+    ("fatshark", "Fat Shark", "https://www.fatshark.com/shop", "USD", 3000, "sitemap"),
+    ("siyi", "SIYI", "https://shop.siyi.biz/", "USD", 3000, "sitemap"),
+    ("flywoo", "Flywoo", "https://flywoo.net/", "USD", 3000, "sitemap"),
     ("flymod", "Flymod", "https://flymod.net/", "UAH", 20, "auto"),
     ("fpvua", "FPVUA", "https://fpvua.com/", "UAH", 20, "auto"),
     ("fpvkit", "FPVkit", "https://fpvkit.com.ua/", "UAH", 20, "auto"),
@@ -127,7 +128,7 @@ SOURCES = [
     ("djistor", "DJIstor", "https://djistor.ru/all/kvadrokoptery-fpv/?sort_by=timestamp&sort_order=desc", "RUB", 30, "css"),
 ]
 # sources that feed another source's listing (shown as one store)
-ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "hdzero_us": "hdzero",
+ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "hdzero_us": "hdzero",
          "dronesrussia_g": "dronesrussia", "dronesrussia_j": "dronesrussia", "dronesrussia_v": "dronesrussia"}
 
 # Ukrainian sources: the site has a button to show or hide them
@@ -801,7 +802,15 @@ def static_list(src):
 
 # sitemap strategy: product links from the maker's sitemap, details from each product page.
 # key -> (sitemap urls, product-url regex, pages to read per run)
-SITEMAPS = {}
+SITEMAPS = {
+    "tbs": (["https://www.team-blacksheep.com/sitemap.xml"], r"/product/(?:tbs|ethix)[-_][^/]+$", 200),  # their own products, not the other brands they sell
+    "iflight": (["https://shop.iflight.com/sitemap.xml"], r"-pro\d+/?$", 200),
+    "speedybee": (["https://www.speedybee.com/xmlsitemap.php"], r"speedybee\.com/[^/?#]+/$", 150, True),  # mixed with FAQ pages: keep product pages only
+    "hdzero": (["https://www.hd-zero.com/store-products-sitemap.xml"], r"/product-page/", 150),
+    "fatshark": (["https://www.fatshark.com/store-products-sitemap.xml"], r"/product-page/", 150),
+    "siyi": (["https://shop.siyi.biz/sitemap.xml"], r"/products/[^/]+$", 150),
+    "flywoo": (["https://flywoo.net/sitemap_products_1.xml"], r"/products/[^/]+$", 200),
+}
 _PREV_CACHE = None
 
 
@@ -878,12 +887,14 @@ def page_product(u, cur):
         c = meta("product:price:currency", "og:price:currency") or c
     if not name:
         raise RuntimeError("no name")
-    return item(name, u, price, (c or cur).upper(), urljoin(u, img) if img else "")
+    it = item(name, u, price, (c or cur).upper(), urljoin(u, img) if img else "")
+    it["_ld"] = bool(re.search(r'"@type"\s*:\s*"Product', t))
+    return it
 
 
 def sitemap(src):
     key, name, url, cur, lim, _ = src
-    sms, pat, per_run = SITEMAPS[key]
+    sms, pat, per_run, need_ld = (SITEMAPS[key] + (False,))[:4]
     urls = []
     for sm in sms:
         urls += _sitemap_urls(sm, pat)
@@ -905,7 +916,8 @@ def sitemap(src):
         except Exception:
             return None
     with ThreadPoolExecutor(max_workers=8) as ex:
-        out += [r for r in ex.map(one, todo) if r]
+        got = [r for r in ex.map(one, todo) if r]
+    out += [r for r in got if r.pop("_ld", True) or not need_ld]
     print(f"  {key}: {len(urls)} product pages in sitemap, {len(todo)} read this run")
     if not out:
         raise RuntimeError("no product pages could be read")
