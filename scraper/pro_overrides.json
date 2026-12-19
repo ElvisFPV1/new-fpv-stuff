@@ -14,7 +14,11 @@
     "https://metisaerospace.com/the-team",
     "https://department13.com/#mesmer",
     "https://d-fendsolutions.com/enforceair1-cuas-deployments",
-    "https://www.bigbangboom.com/products/vajra-shot"
+    "https://www.bigbangboom.com/products/vajra-shot",
+    "https://www.microflown-avisa.com/solutions/counter-battery",
+    "https://www.microflown-avisa.com/solutions/vehicle-survivability",
+    "https://www.microflown-avisa.com/solutions/others",
+    "https://kvertus.ua/en/product-category/"
   ],
   "fix": {
     "https://www.kongsberg.com/what-we-do/ocean-space/surveillance-monitoring/dr/dr100-c-uas/": {
@@ -680,6 +684,7 @@
   ],
   "drop": [
     "https://www.bigbangboom.com/products",
-    "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-detection"
+    "https://unival-group.com/en/products/counter-monitoring/dronewall-cuas/drone-detection",
+    "https://kvertus.ua/product/zasoby-reb/kvertus-ad-g-6/"
   ]
 }
