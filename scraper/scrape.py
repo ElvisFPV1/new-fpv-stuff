@@ -83,7 +83,8 @@ SOURCES = [
     ("air3f", "AIR3F", "https://air3f.com.ua", "UAH", 30, "ua_auto"),
     ("ariadna", "Ariadna", "https://bavovna.team", "UAH", 30, "ua_auto"),
     ("bloomtech", "Bloomtech", "https://bloomtech.com.ua", "UAH", 30, "ua_auto"),
-    ("bluebird", "BlueBird Tech", "https://www.blue-bird.tech/en/category/products/", "USD", 200, "bluebird"),
+    ("akktek", "AKK", "https://www.akktek.com/products.html", "USD", 200, "static"),
+    ("bluebird", "BlueBird Tech", "https://www.blue-bird.tech/en/category/products/", "USD", 200, "static"),
     ("bravetech", "Brave technics", "https://bravetechnics.market/ua", "UAH", 30, "ua_auto"),
     ("carrier", "Carrier Electronics", "https://carrier.in.ua/shop", "UAH", 30, "weblium"),
     ("contradrone", "Contra-drone", "https://contra-drone.com.ua", "UAH", 30, "ua_auto"),
@@ -766,13 +767,13 @@ def css(src):
     return _uniq(out, lim)
 
 
-def bluebird(src):
-    """blue-bird.tech blocks GitHub's servers (HTTP 403): its catalogue is kept by hand in bluebird.json."""
-    j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bluebird.json"), encoding="utf-8"))
-    return [item(n, j["base"] + path, pr, "USD", j["img"] + quote(im), d + "T00:00:00Z") for n, path, pr, d, im in j["items"]]
+def static_list(src):
+    """Sites that block GitHub's servers (BlueBird: HTTP 403, AKK: Cloudflare check): their catalogue is kept by hand in scraper/<key>.json."""
+    j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), src[0] + ".json"), encoding="utf-8"))
+    return [item(n, j["base"] + path, pr, src[3], j["img"] + quote(im), d + "T00:00:00Z" if d else None) for n, path, pr, d, im in j["items"]]
 
 
-STRATS = {"bluebird": bluebird, "css": css, "auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
+STRATS = {"static": static_list, "css": css, "auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
           "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji,
           "wix603700": wix603700, "ua_auto": ua_auto, "weblium": weblium}
 
