@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T21:31:57Z",
+"updated": "2026-12-19T02:01:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -83,8 +83,8 @@
 },
 {
 "name": "The War Zone",
-"ok": true,
-"n": 37
+"ok": false,
+"n": 0
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+"u": "https://oscarliang.com/dji-goggles-mods/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797638458
+},
 {
 "t": "The French Navy Forms Its First Squadron of Ship-Based Drones",
 "u": "https://militarnyi.com/en/news/the-french-navy-forms-its-first-squadron-of-ship-based-drones/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797228920
-},
-{
-"t": "ha yang posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/ai-tracking-module-manufacturers-for-fpv-drones-features-capabili",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797220835
 }
 ],
 "nodate": [
