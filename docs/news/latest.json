@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T05:11:55Z",
+"updated": "2026-12-19T08:01:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Drones Attack Rostvertol—One of Russia’s Largest Military Helicopter Manufacturers",
+"u": "https://militarnyi.com/en/news/drones-attack-rostvertol-one-of-russias-largest-military-helicopter-manufacturers/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797666087
+},
 {
 "t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
 "u": "https://oscarliang.com/dji-goggles-mods/",
@@ -1920,13 +1927,6 @@
 "s": "Droneavisa",
 "c": "Norge",
 "ts": 1797229800
-},
-{
-"t": "China’s Giant CH-9 Combat Drone with Full Arsenal Unveiled at Zhuhai Air Show",
-"u": "https://www.uasvision.com/2026/12/14/chinas-giant-ch-9-combat-drone-with-full-arsenal-unveiled-at-zhuhai-air-show/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797228920
 }
 ],
 "nodate": [
