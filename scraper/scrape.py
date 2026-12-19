@@ -749,7 +749,7 @@ def ua_auto(src):
     if lim > 100 and len(res) < 15:  # a maker with a small front page: its sitemap usually lists every product
         host = re.escape(urlparse(base).netloc)
         try:
-            more = sitemap(src, ([base + "/sitemap.xml"], rf"//{host}/(?:[a-z]{{2}}/)?(?:[^/?#]+/)?[^/?#]+/?$", 60, True))
+            more = sitemap(src, ([base + "/sitemap.xml"], rf"//{host}/(?:[a-z]{{2}}/)?(?:[^/?#]+/)?[^/?#]+/?$", 20, True))
             if len(more) > len(res):
                 return more
         except Exception as e:
@@ -1408,11 +1408,20 @@ def main():
         results = list(ex.map(run, srcs))
     items, report = [], []
     names = {s[0]: s[1] for s in SOURCES}
+    kept_from = {}
+    for it in prev.values():
+        kept_from.setdefault(it.get("s"), []).append(it)
     for (key, res, err, dt) in results:
         skey = ALIAS.get(key, key)
         print(f"{key:14s} {len(res):4d} items  {dt:5.1f}s  {err or ''}")
+        if not res and err and key == skey and kept_from.get(skey):  # the site didn't answer this time: keep what we had
+            res = [{k: v for k, v in it.items() if k in ("n0", "n", "u", "pr", "c", "img", "d", "ims")} for it in kept_from[skey]]
+            for r in res:
+                if r.get("n0"):
+                    r["n"] = r.pop("n0")
+            err = (err or "") + " (showing the products from the last good run)"
         report.append({"k": key, "name": names[key], "url": dict((s[0], s[2]) for s in SOURCES)[key],
-                       "ok": bool(res), "count": len(res), "error": err, "region": "ua" if key in UA_KEYS else "ru" if key in RU_KEYS else "no" if key == "elefun" else "other",
+                       "ok": bool(res) and not err, "count": len(res), "error": err, "region": "ua" if key in UA_KEYS else "ru" if key in RU_KEYS else "no" if key == "elefun" else "other",
                        **({"ua": True} if key in UA_KEYS else {})})
         for r in res:
             if not r["u"] or not r["n"]:
