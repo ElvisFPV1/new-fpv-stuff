@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T20:59:52Z",
+"updated": "2026-12-19T17:21:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 33
+"n": 35
 },
 {
 "name": "Breaking Defense",
@@ -178,13 +178,6 @@
 }
 ],
 "items": [
-{
-"t": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
-"u": "https://oscarliang.com/analog-android-phone-fpvdroid/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797706389
-},
 {
 "t": "Chaos Industries Hires an IT Support Specialist in Los Angeles",
 "u": "https://dronexl.co/2026/12/19/chaos-industries-hires-an-it-support-specialist-in-los-angeles/",
@@ -1927,6 +1920,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797243809
+},
+{
+"t": "Unnamed Country Shows Interest in Chinese Wing Loong-X Anti-Submarine Drones",
+"u": "https://militarnyi.com/en/news/unnamed-country-interested-in-wing-loong-x/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797242248
 }
 ],
 "nodate": [
