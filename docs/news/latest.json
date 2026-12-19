@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T22:41:45Z",
+"updated": "2026-12-19T22:51:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -267,7 +267,7 @@
 "u": "https://oscarliang.com/dji-goggles-mods/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1797638518
+"ts": 1797638458
 },
 {
 "t": "Christmas Sale 2026: Top Discounted FPV Products on Banggood",
@@ -1962,6 +1962,7 @@
 "https://en.defence-ua.com/news/ukraines_3rd_assault_brigade_uses_ground_robot_to_tow_american_m119_howitzer_video-20651.html",
 "https://en.defence-ua.com/news/ukraines_armed_forces_use_klyn_drone_swarm_controlled_by_single_operator_in_combat_for_first_time-20732.html",
 "https://en.defence-ua.com/news/ukraines_forces_strike_russian_rubicon_drone_center_in_occupied_berdiansk_for_third_time-20655.html",
+"https://en.defence-ua.com/news/ukraines_sbs_strikes_primorsko_akhtarsk_airfield_used_to_launch_shahed_drones-20809.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_destroy_rare_russian_r_330zh_zhitel_electronic_warfare_system_video-20674.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_strike_russian_bm_27_uragan_system_in_zaporizhzhia_region_video-20800.html",
 "https://en.defence-ua.com/news/ukrainian_fighter_pilot_intercepts_and_destroys_russian_geran_4_jet_powered_drone_video-20781.html",
