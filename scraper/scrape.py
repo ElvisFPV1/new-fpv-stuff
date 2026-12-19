@@ -44,24 +44,23 @@ SOURCES = [
     ("unmanned", "Unmanned Tech", "https://www.unmannedtechshop.co.uk/collections/new-arrivals", "GBP", 40, "shopify"),
     ("banggood", "Banggood", "https://www.banggood.com/Wholesale-FPV-System-c-2734.html", "USD", 30, "html"),
     ("aliexpress", "AliExpress", "https://www.aliexpress.com/w/wholesale-fpv.html?sortType=create_desc", "USD", 20, "html"),
-    ("betafpv", "BETAFPV", "https://betafpv.com/collections/new-arrivals", "USD", 40, "shopify"),
+    ("betafpv", "BETAFPV", "https://betafpv.com/", "USD", 3000, "shopify"),
     ("iflight", "iFlight", "https://shop.iflight.com/index.php?route=product/category&path=33&limit=100", "USD", 40, "html"),
     ("iflight_home", "iFlight", "https://shop.iflight.com/", "USD", 30, "iflight_home"),
     ("phaser", "Phaser FPV", "https://phaserfpv.com.au/collections/new-fpv-products", "AUD", 40, "shopify"),
     # manufacturers and more shops: platform auto-detected, newest products first
     ("tbs", "Team BlackSheep", "https://www.team-blacksheep.com/", "USD", 20, "auto"),
-    ("rushfpv", "RUSHFPV", "https://rushfpv.net/", "USD", 20, "auto"),
+    ("rushfpv", "RUSHFPV", "https://rushfpv.net/", "USD", 3000, "auto"),
     ("foxeer", "Foxeer", "https://www.foxeer.com/new-arrival-t-57", "USD", 400, "foxeer"),
-    ("hglrc", "HGLRC", "https://www.hglrc.com/", "USD", 20, "auto"),
+    ("hglrc", "HGLRC", "https://www.hglrc.com/", "USD", 3000, "auto"),
     ("speedybee", "SpeedyBee", "https://www.speedybee.com/", "USD", 20, "auto"),
-    ("darwinfpv", "DarwinFPV", "https://www.darwinfpv.com/", "USD", 20, "auto"),
+    ("darwinfpv", "DarwinFPV", "https://www.darwinfpv.com/", "USD", 3000, "auto"),
     ("dji", "DJI", "https://store.dji.com/no", "EUR", 30, "dji"),
-    ("caddx", "CaddxFPV", "https://caddxfpv.com/", "USD", 20, "auto"),
+    ("caddx", "CaddxFPV", "https://caddxfpv.com/", "USD", 3000, "auto"),
     ("hdzero", "HDZero", "https://www.hd-zero.com/shop", "USD", 20, "html"),
-    ("hdzero_us", "HDZero", "https://www.hdzero.us/", "USD", 20, "auto"),
-    ("runcam", "RunCam", "https://www.runcam.com/", "USD", 20, "auto"),
-    ("emax", "EMAX USA", "https://shop.emax-usa.com/collections/new-products", "USD", 20, "shopify"),
-    ("betafpv_all", "BETAFPV", "https://betafpv.com/", "USD", 20, "auto"),
+    ("hdzero_us", "HDZero", "https://www.hdzero.us/", "USD", 3000, "auto"),
+    ("runcam", "RunCam", "https://www.runcam.com/", "USD", 3000, "auto"),
+    ("emax", "EMAX USA", "https://shop.emax-usa.com/", "USD", 3000, "shopify"),
     ("fatshark", "Fat Shark", "https://www.fatshark.com/shop", "USD", 20, "html"),
     ("flymod", "Flymod", "https://flymod.net/", "UAH", 20, "auto"),
     ("fpvua", "FPVUA", "https://fpvua.com/", "UAH", 20, "auto"),
@@ -70,49 +69,49 @@ SOURCES = [
     ("hobbyt", "Hobbyt", "https://hobbyt.com.ua/", "UAH", 20, "auto"),
     ("flasharmy", "FlashArmy", "https://flasharmy.com.ua/", "UAH", 20, "auto"),
     ("inkas", "INKAS", "https://shop.inkas.ua/", "UAH", 20, "auto"),
-    ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 60, "woo"),
+    ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 3000, "woo"),
     ("truerc", "TrueRC", "https://truerc.com/shop-c2", "USD", 40, "prestashop"),
-    ("s603700", "603700", "https://www.603700fpv.com.ua/catalog", "UAH", 40, "wix603700"),
+    ("s603700", "603700", "https://www.603700fpv.com.ua/catalog", "UAH", 3000, "wix603700"),
     # Ukrainian makers and shops (added 6 Dec 2026): platform auto-detected, one quick try each
-    ("aspiryn", "Аспірин", "https://aspiryn.com.ua", "UAH", 30, "ua_auto"),
-    ("babai", "БАБАЙ", "https://babai.com.ua", "UAH", 30, "ua_auto"),
-    ("itlspectrum", "ІТЛ Спектрум", "https://itl-spectrum.com/", "UAH", 30, "html"),
-    ("ovatech", "ТОВ ОВА ТЕХ", "https://ova-tech.com/", "UAH", 30, "html"),
-    ("dronebud", "ЧДБ", "https://dronebud.pro/shop/cat/virobi-cherkasidronbud", "UAH", 30, "weblium"),
-    ("aeronetix", "Aeronetix", "https://aeronetix.net/ua/product_list?sort=-date_created", "UAH", 30, "html"),
-    ("air3f", "AIR3F", "https://air3f.com.ua", "UAH", 30, "ua_auto"),
-    ("ariadna", "Ariadna", "https://bavovna.team", "UAH", 30, "ua_auto"),
-    ("bloomtech", "Bloomtech", "https://bloomtech.com.ua", "UAH", 30, "ua_auto"),
+    ("aspiryn", "Аспірин", "https://aspiryn.com.ua", "UAH", 3000, "ua_auto"),
+    ("babai", "БАБАЙ", "https://babai.com.ua", "UAH", 3000, "ua_auto"),
+    ("itlspectrum", "ІТЛ Спектрум", "https://itl-spectrum.com/", "UAH", 3000, "html"),
+    ("ovatech", "ТОВ ОВА ТЕХ", "https://ova-tech.com/", "UAH", 3000, "html"),
+    ("dronebud", "ЧДБ", "https://dronebud.pro/shop/cat/virobi-cherkasidronbud", "UAH", 3000, "weblium"),
+    ("aeronetix", "Aeronetix", "https://aeronetix.net/ua/product_list?sort=-date_created", "UAH", 3000, "html"),
+    ("air3f", "AIR3F", "https://air3f.com.ua", "UAH", 3000, "ua_auto"),
+    ("ariadna", "Ariadna", "https://bavovna.team", "UAH", 3000, "ua_auto"),
+    ("bloomtech", "Bloomtech", "https://bloomtech.com.ua", "UAH", 3000, "ua_auto"),
     ("akktek", "AKK", "https://www.akktek.com/products.html", "USD", 200, "static"),
     ("bluebird", "BlueBird Tech", "https://www.blue-bird.tech/en/category/products/", "USD", 200, "static"),
-    ("bravetech", "Brave technics", "https://bravetechnics.market/ua", "UAH", 30, "ua_auto"),
-    ("carrier", "Carrier Electronics", "https://carrier.in.ua/shop", "UAH", 30, "weblium"),
-    ("contradrone", "Contra-drone", "https://contra-drone.com.ua", "UAH", 30, "ua_auto"),
-    ("dec1", "DEC1", "https://spot.dec1rnd.com/", "UAH", 30, "html"),
-    ("difly", "DiFly", "https://difly.net/ua", "UAH", 30, "ua_auto"),
-    ("droneframes", "DRONE FRAMES", "https://drone-frames.com.ua", "UAH", 30, "ua_auto"),
-    ("fiberform", "FiberForm", "https://www.fiberform.com.ua/products-and-services/", "UAH", 30, "html"),
-    ("flytex", "Flytex", "https://flytex.pro", "UAH", 30, "ua_auto"),
-    ("ftsystems", "FT", "https://ft.systems", "UAH", 30, "ua_auto"),
-    ("inlab", "Intelligent Lab", "https://inlab.kyiv.ua", "UAH", 30, "ua_auto"),
-    ("ismcomp", "ISM Components", "https://ismcomponents.com", "UAH", 30, "ua_auto"),
-    ("karadag", "KARA DAG", "https://karadagtech.com", "UAH", 30, "ua_auto"),
-    ("kiwi", "Kiwi", "https://kiwidrone.com.ua", "UAH", 30, "ua_auto"),
-    ("kseonics", "Kseonics Technology", "https://kseonics-smart.com.ua/ua/product_list?sort=-date_created", "UAH", 30, "html"),
-    ("metalwings", "Metal Wings", "https://metal-wings.com/ua/product_list?sort=-date_created", "UAH", 30, "html"),
-    ("motorg", "motor-g", "https://motor-g.com", "UAH", 30, "ua_auto"),
-    ("odv", "ODV", "https://odv.com.ua", "UAH", 30, "ua_auto"),
-    ("propua", "PROP UA", "https://prom.ua/ua/c3954652-prop.html", "UAH", 30, "ua_auto"),
-    ("radion", "Radion", "https://radion.com.ua", "UAH", 30, "ua_auto"),
-    ("scream", "Scream Industries", "https://scream-industries.com", "UAH", 30, "ua_auto"),
-    ("seekuav", "Seek UAV", "https://seekuav.com", "UAH", 30, "ua_auto"),
-    ("sezam", "Sezam video", "https://sezam.video", "UAH", 30, "ua_auto"),
-    ("stingbee", "Stingbee", "https://stingbee.com.ua/stingbee-products?sort=p.date_added&order=DESC&limit=100", "UAH", 30, "html"),
-    ("udc", "UDC", "https://udc.net.ua", "UAH", 30, "ua_auto"),
-    ("victory", "Victory solutions", "https://victory-solutions.com.ua/products", "UAH", 30, "html"),
-    ("vidik", "VIDIK", "https://micro-wave.com.ua/products/vidik", "UAH", 30, "ua_auto"),
-    ("vyriy", "VYRIY", "https://vyriy.com/", "UAH", 30, "html"),
-    ("xrush4", "XRush4", "https://xrush4.tech", "UAH", 30, "ua_auto"),
+    ("bravetech", "Brave technics", "https://bravetechnics.market/ua", "UAH", 3000, "ua_auto"),
+    ("carrier", "Carrier Electronics", "https://carrier.in.ua/shop", "UAH", 3000, "weblium"),
+    ("contradrone", "Contra-drone", "https://contra-drone.com.ua", "UAH", 3000, "ua_auto"),
+    ("dec1", "DEC1", "https://spot.dec1rnd.com/", "UAH", 3000, "html"),
+    ("difly", "DiFly", "https://difly.net/ua", "UAH", 3000, "ua_auto"),
+    ("droneframes", "DRONE FRAMES", "https://drone-frames.com.ua", "UAH", 3000, "ua_auto"),
+    ("fiberform", "FiberForm", "https://www.fiberform.com.ua/products-and-services/", "UAH", 3000, "html"),
+    ("flytex", "Flytex", "https://flytex.pro", "UAH", 3000, "ua_auto"),
+    ("ftsystems", "FT", "https://ft.systems", "UAH", 3000, "ua_auto"),
+    ("inlab", "Intelligent Lab", "https://inlab.kyiv.ua", "UAH", 3000, "ua_auto"),
+    ("ismcomp", "ISM Components", "https://ismcomponents.com", "UAH", 3000, "ua_auto"),
+    ("karadag", "KARA DAG", "https://karadagtech.com", "UAH", 3000, "ua_auto"),
+    ("kiwi", "Kiwi", "https://kiwidrone.com.ua", "UAH", 3000, "ua_auto"),
+    ("kseonics", "Kseonics Technology", "https://kseonics-smart.com.ua/ua/product_list?sort=-date_created", "UAH", 3000, "html"),
+    ("metalwings", "Metal Wings", "https://metal-wings.com/ua/product_list?sort=-date_created", "UAH", 3000, "html"),
+    ("motorg", "motor-g", "https://motor-g.com", "UAH", 3000, "ua_auto"),
+    ("odv", "ODV", "https://odv.com.ua", "UAH", 3000, "ua_auto"),
+    ("propua", "PROP UA", "https://prom.ua/ua/c3954652-prop.html", "UAH", 3000, "ua_auto"),
+    ("radion", "Radion", "https://radion.com.ua", "UAH", 3000, "ua_auto"),
+    ("scream", "Scream Industries", "https://scream-industries.com", "UAH", 3000, "ua_auto"),
+    ("seekuav", "Seek UAV", "https://seekuav.com", "UAH", 3000, "ua_auto"),
+    ("sezam", "Sezam video", "https://sezam.video", "UAH", 3000, "ua_auto"),
+    ("stingbee", "Stingbee", "https://stingbee.com.ua/stingbee-products?sort=p.date_added&order=DESC&limit=100", "UAH", 3000, "html"),
+    ("udc", "UDC", "https://udc.net.ua", "UAH", 3000, "ua_auto"),
+    ("victory", "Victory solutions", "https://victory-solutions.com.ua/products", "UAH", 3000, "html"),
+    ("vidik", "VIDIK", "https://micro-wave.com.ua/products/vidik", "UAH", 3000, "ua_auto"),
+    ("vyriy", "VYRIY", "https://vyriy.com/", "UAH", 3000, "html"),
+    ("xrush4", "XRush4", "https://xrush4.tech", "UAH", 3000, "ua_auto"),
     # Russian shops and makers (added 12 Dec 2026), shown under the "Orcs" region on the site
     ("beastfpv", "BEASTFPV", "https://beastfpv.ru/category/new/", "RUB", 30, "css"),
     ("fnsmart", "FNSmart", "https://fnsmart.ru/", "RUB", 30, "css"),
@@ -128,7 +127,7 @@ SOURCES = [
     ("djistor", "DJIstor", "https://djistor.ru/all/kvadrokoptery-fpv/?sort_by=timestamp&sort_order=desc", "RUB", 30, "css"),
 ]
 # sources that feed another source's listing (shown as one store)
-ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "betafpv_all": "betafpv", "hdzero_us": "hdzero",
+ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "iflight_home": "iflight", "hdzero_us": "hdzero",
          "dronesrussia_g": "dronesrussia", "dronesrussia_j": "dronesrussia", "dronesrussia_v": "dronesrussia"}
 
 # Ukrainian sources: the site has a button to show or hide them
@@ -249,19 +248,40 @@ def item(name, url, price, cur, image, date=None):
 
 
 # ---------------------------------------------------------------- strategies
+NOT_AIR = re.compile(r"\b(rc ?cars?|cars?|trucks?|crawlers?|buggy|buggies|boats?|ships?|submarines?|underwater|rovers?)\b", re.I)
+
+
+def shopify_all(base, pages=20):
+    """Every product in a Shopify store, newest first (products.json, 250 per page)."""
+    prods = []
+    for pg in range(1, pages + 1):
+        j = get(f"{base}/products.json?limit=250&page={pg}", want_json=True, tries=2)
+        got = j.get("products", []) if isinstance(j, dict) else []
+        prods += got
+        if len(got) < 250:
+            break
+    return sorted(prods, key=lambda p: p.get("created_at") or p.get("published_at") or "", reverse=True)
+
+
 def shopify(src):
     key, name, url, cur, lim, _ = src
     base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
-    try:
-        j = get(url.rstrip("/") + f"/products.json?limit={min(lim, 250)}", want_json=True)
-        prods = j.get("products", [])
-    except Exception:
-        prods = []
-    if not prods:  # collection missing: newest products of the whole store
-        j = get(base + "/products.json?limit=250", want_json=True)
-        prods = sorted(j.get("products", []), key=lambda p: p.get("created_at") or "", reverse=True)
+    prods = []
+    if lim > 250:  # a maker: the whole catalogue
+        prods = shopify_all(base)
+    else:
+        try:
+            j = get(url.rstrip("/") + f"/products.json?limit={min(lim, 250)}", want_json=True)
+            prods = j.get("products", [])
+        except Exception:
+            prods = []
+        if not prods:  # collection missing: newest products of the whole store
+            j = get(base + "/products.json?limit=250", want_json=True)
+            prods = sorted(j.get("products", []), key=lambda p: p.get("created_at") or "", reverse=True)
     out = []
-    for p in prods[:lim]:
+    for p in prods:
+        if NOT_AIR.search(p.get("product_type") or ""):  # RC cars, boats and the like
+            continue
         imgs = p.get("images") or []
         img = imgs[0]["src"] if imgs else ""
         if img:
@@ -271,6 +291,8 @@ def shopify(src):
                   cur, img, p.get("created_at") or p.get("published_at") or None)
         it["desc"] = BeautifulSoup(p.get("body_html") or "", "lxml").get_text(" ")[:1500] + " " + " ".join(p.get("tags") or [])
         out.append(it)
+        if len(out) >= lim:
+            break
     if not out:
         raise RuntimeError("no products in products.json")
     return out
@@ -289,6 +311,10 @@ def woo(src):
             if cid:
                 params += f"&category={cid}"
         j = get(api + params, want_json=True)
+        pg = 1
+        while lim > 100 and len(j) == 100 * pg and pg < 30:  # a maker: the whole catalogue
+            pg += 1
+            j += get(api + params + f"&page={pg}", want_json=True)
     except Exception:
         return html(src)
     out = []
@@ -532,7 +558,7 @@ def auto(src):
     except Exception as e:
         errs.append(f"shopify:{e}")
     try:
-        j = get(base + f"/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page={lim}", want_json=True, tries=1)
+        j = get(base + f"/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page={min(lim, 100)}", want_json=True, tries=1)
         if isinstance(j, list) and j:
             return woo((key, name, base + "/", cur, lim, "woo"))
     except Exception as e:
@@ -690,7 +716,7 @@ def ua_auto(src):
     except Exception as e:
         errs.append(f"shopify:{e}"[:80])
     try:
-        j = get(base + f"/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page={lim}", want_json=True, tries=1, timeout=20)
+        j = get(base + f"/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page={min(lim, 100)}", want_json=True, tries=1, timeout=20)
         if isinstance(j, list) and j:
             return woo((key, name, base + "/", cur, lim, "woo"))
     except Exception as e:
