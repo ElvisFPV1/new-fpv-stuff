@@ -100,7 +100,7 @@ SOURCES = [
     ("inlab", "Intelligent Lab", "https://inlab.kyiv.ua", "UAH", 3000, "ua_auto"),
     ("ismcomp", "ISM Components", "https://ismcomponents.com", "UAH", 3000, "ua_auto"),
     ("karadag", "KARA DAG", "https://karadagtech.com", "UAH", 3000, "ua_auto"),
-    ("kiwi", "Kiwi", "https://kiwidrone.com.ua", "UAH", 3000, "ua_auto"),
+    ("kiwi", "Kiwi", "https://kiwidrone.com.ua", "USD", 3000, "static"),
     ("kseonics", "Kseonics Technology", "https://kseonics-smart.com.ua/ua/product_list?sort=-date_created", "UAH", 3000, "html"),
     ("metalwings", "Metal Wings", "https://metal-wings.com/ua/product_list?sort=-date_created", "UAH", 3000, "html"),
     ("motorg", "motor-g", "https://motor-g.com", "UAH", 3000, "ua_auto"),

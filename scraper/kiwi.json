@@ -1,0 +1,23 @@
+{
+ "_help": "KIWI (kiwidrone.com.ua) sends GitHub's servers empty product pages, so the list is kept here by hand (read in Chrome 19 Dec 2026 from the English catalogue). Each row: [name, path, price USD, launch date, picture under /content/images/]. Two kit prices that looked like hryvnia are left out.",
+ "base": "https://kiwidrone.com.ua/en/",
+ "img": "https://kiwidrone.com.ua/content/images/",
+ "items": [
+  ["KIWI-F405 12S flight controller (ArduCopter, Betaflight)", "polotnyi-kontroler-kiwi-f405-12s-flight-controller-arducopter-betaflight/", 62, null, "30/1488x1362l80mc0/77986122572501.webp"],
+  ["KIWI H743 12S FPV flight controller (dual gyro)", "polotnyi-kontroler-kiwi-h743-12s-fpv-dva-hiroskopy/", 132, null, "14/1035x965l80mc0/kiwi-f743-fpv-65957034454123.webp"],
+  ["KIWI F722 FPV flight controller AirDefence Edition", "kiwi-f722-fpv/", 72, null, "15/1800x1572l80mc0/kiwi-f722-fpv-86433873891179.webp"],
+  ["KIWI PIXWING H743 12S flight controller with PDB", "kiwi-pixwing-h743-12s/", 231, null, "26/1800x1155l80mc0/kiwi-pixwing-h743-12s-60032755588731.webp"],
+  ["KIWI PDB power board for PIXWING H743 12S", "plata-zhyvlennia-pdb-dlia-kiwi-pixwing-h743-12s/", 85, null, "36/1800x1800l80mc0/64741832768251.webp"],
+  ["KIWI PDB 400A solder-on power board for 4 motors", "plata-zhyvlennia-pid-paiku-na-4-motory-pdb-400a/", 12, null, "28/764x829l80mc0/plata-zhyvlennia-pid-paiku-na-4-motory-pdb-400a-39210133576320.webp"],
+  ["KIWI Raspberry Pi carrier board for FPV", "plata-piddnannia-raspberry-do-fpv/", 38, null, "19/1800x1033l80mc0/plata-piddnannia-raspberry-do-fpv-94846471783477.webp"],
+  ["KIWI reinforced Raspberry Pi camera ribbon cable", "posylenyi-shleif-raspberry-camera/", 64, null, "20/536x496l80mc0/posylenyi-shleif-raspberwry-camera-50155206104772.webp"],
+  ["KIWI SH1.0 10-pin to 10-pin cable 50 mm", "kabel-sh1.0-10pin-10pin-50-mm/", 22, null, "35/1280x1280l80mc0/kabel-sh1.0-10pin-10pin-50-mm-50755180972025.webp"],
+  ["KIWI short 3-position switch for RadioMaster", "tumbler-radiomaster-3-pozytsii-korotkyi/", 110, null, "18/934x814l80mc0/tumbler-radiomaster-3-pozytsii-korotkyi-15813566903779.webp"],
+  ["KIWI Ground Station Kit", "kiwi-ground-station-kit/", 350, null, "16/974x806l80mc0/kiwi-ground-station-kit-33175223562977.webp"],
+  ["KIWI universal initiator", "universalnyi-initsiator-dlia-min/", 600, null, "23/772x702l80mc0/40174052133979.webp"],
+  ["KIWI Drobodrone", "drobodrone/", 1600, null, "25/1800x1390l80mc0/53397064130699.webp"],
+  ["KIWI AirDefence PNP 10\" FPV drone", "kiwi-airdefence-pnp-10/", null, null, ""],
+  ["KIWI FPV drone kit 520", "zbirky-fpv/520/", null, null, ""],
+  ["KIWI 3D-printed PETG parts (50 g)", "3d-druk-modeli-petg-50hram/", 68, null, ""]
+ ]
+}
