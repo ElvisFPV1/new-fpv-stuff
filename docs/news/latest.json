@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T16:48:45Z",
+"updated": "2026-12-19T16:51:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Ordered Four L-39 Skyfox Aircraft in Anti-Drone Configuration",
+"u": "https://militarnyi.com/en/news/ukraine-ordered-four-l-39-skyfox-aircraft-in-anti-drone-configuration/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797696393
+},
 {
 "t": "DJI Mini 5 Pro Bundle Undercuts Standard Kit, Due Before Christmas",
 "u": "https://dronexl.co/2026/12/19/dji-mini-5-pro-bundle-1124-amazon-before-christmas/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797241724
-},
-{
-"t": "Korea plans UTM and policy improvements after an increase in drone deliveries",
-"u": "https://www.unmannedairspace.info/uncategorized/korea-plans-utm-and-policy-improvements-after-an-increase-in-drone-deliveries/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797239964
 }
 ],
 "nodate": [
