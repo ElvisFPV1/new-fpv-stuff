@@ -621,7 +621,12 @@ def prestashop(src):
     if lim > 100:  # a maker: every page of the category, 100 per page
         out, pg = [], 1
         while pg < 30:
-            res = prestashop((key, name, url + ("&" if "?" in url else "?") + f"resultsPerPage=100&page={pg}", cur, 100, "prestashop"))
+            try:
+                res = prestashop((key, name, url + ("&" if "?" in url else "?") + f"resultsPerPage=100&page={pg}", cur, 100, "prestashop"))
+            except Exception:
+                if out:
+                    break  # past the last page
+                raise
             new = [r for r in res if r["u"] not in {o["u"] for o in out}]
             out += new
             if not new:  # some servers ignore resultsPerPage, so go on until a page brings nothing new
@@ -927,7 +932,8 @@ def page_product(u, cur):
     if not name:
         raise RuntimeError("no name")
     it = item(name, u, price, (c or cur).upper(), urljoin(u, img) if img else "")
-    it["_ld"] = bool(re.search(r'"@type"\s*:\s*"Product', t))
+    # a product page: JSON-LD or microdata Product, og:type product, or a price tag
+    it["_ld"] = bool(re.search(r'"@type"\s*:\s*"Product|itemtype="https?://schema\.org/Product|og:type"\s+content="product|product:price:amount|itemprop="price"', t, re.I))
     return it
 
 
