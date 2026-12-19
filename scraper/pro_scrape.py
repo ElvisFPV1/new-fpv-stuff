@@ -774,7 +774,8 @@ def read_maker(src, mode, prev):
                                     or (kind == "s" and PRODUCT_PATH.search(urlparse(u).path) and MODEL.search(nm))):  # a specialist's product page
                 dbg["rej"].append(("topic", nm)); continue
         else:
-            if ACCESSORY.search(it["n"]) or not DRONE_WORD.search(text) or (re.search(r"camera|lidar|sensor|module|scanner|\bixm\b|\bilx\b|\bqube\b|ground station|gcs", it["n"], re.I) and not re.search(r"drone|uav|copter", it["n"], re.I)):
+            spec_page = kind == "s" and MODEL.search(it["n"]) and re.search(r"/(products?|uavs?|uas|drones?|aircraft|platforms?|systems?|series|copters?)/", urlparse(u).path, re.I)
+            if ACCESSORY.search(it["n"]) or not (DRONE_WORD.search(text) or spec_page) or (re.search(r"camera|lidar|sensor|module|scanner|\bixm\b|\bilx\b|\bqube\b|ground station|gcs", it["n"], re.I) and not re.search(r"drone|uav|copter", it["n"], re.I)):
                 dbg["rej"].append(("cam-acc", nm)); continue
             if kind == "f" and not CINELIFT.search(text):
                 continue
