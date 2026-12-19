@@ -805,10 +805,10 @@ def static_list(src):
 SITEMAPS = {
     "tbs": (["https://www.team-blacksheep.com/sitemap.xml"], r"/product/(?:tbs|ethix)[-_][^/]+$", 200),  # their own products, not the other brands they sell
     "iflight": (["https://shop.iflight.com/sitemap.xml"], r"-pro\d+/?$", 200),
-    "speedybee": (["https://www.speedybee.com/xmlsitemap.php"], r"speedybee\.com/[^/?#]+/$", 150, True),  # mixed with FAQ pages: keep product pages only
+    "speedybee": (["https://www.speedybee.com/xmlsitemap.php?type=products&page=1"], r"speedybee\.com/[^/?#]+/$", 150),
     "hdzero": (["https://www.hd-zero.com/store-products-sitemap.xml"], r"/product-page/", 150),
     "fatshark": (["https://www.fatshark.com/store-products-sitemap.xml"], r"/product-page/", 150),
-    "siyi": (["https://shop.siyi.biz/sitemap.xml"], r"/products/[^/]+$", 150),
+    "siyi": (["LIST:https://shop.siyi.biz/products/?page={page}"], r"/products/[a-z0-9-]+$", 150),  # the sitemap is out of date
     "flywoo": (["https://flywoo.net/sitemap_products_1.xml"], r"/products/[^/]+$", 200),
     # the drone pages are still on the old site (the new one only lists two aircraft)
     "vyriy": (["https://old.vyriy.com/drone-sitemap.xml", "https://vyriy.com/__sitemap__/en-US.xml"], r"/en/(?:drone|products)/[^/]+/?$", 50),
@@ -827,7 +827,22 @@ def _prev_items():
 
 
 def _sitemap_urls(sm, pat, depth=0):
-    """All page urls in a sitemap (follows sitemap indexes, reads .gz)."""
+    """All page urls in a sitemap (follows sitemap indexes, reads .gz).
+    "LIST:<url with {page}>" instead reads a paged product list and takes the links that match pat."""
+    if sm.startswith("LIST:"):
+        out = []
+        for pg in range(1, 40):
+            u = sm[5:].format(page=pg)
+            try:
+                soup = BeautifulSoup(get(u, tries=2), "lxml")
+            except Exception:
+                break
+            found = [urljoin(u, a["href"]).split("?")[0] for a in soup.find_all("a", href=True)]
+            new = [x for x in dict.fromkeys(found) if re.search(pat, x) and x not in out]
+            if not new:
+                break
+            out += new
+        return out
     try:
         if sm.endswith(".gz"):
             import gzip
