@@ -860,6 +860,7 @@ def run_mode(mode, only, rates, deadline):
             seen.add(it["u"]); uniq.append(it)
     uniq = apply_overrides(mode, uniq, report, old.get("items", []))
     nok_fill(uniq, rates)
+    backfill_firstseen(uniq, since, {it["u"] for it in old.get("items", [])})
     for it in uniq:  # launch date: store/page date, else first seen
         d = it.get("d")
         if d and re.match(r"\d{4}-\d\d-\d\d", d):
@@ -879,6 +880,27 @@ def run_mode(mode, only, rates, deadline):
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
 
 
+BACKFILL_DAYS = ("2026-12-19", "2026-12-20")  # whole maker catalogues were added these days
+
+
+def backfill_firstseen(items, since, old_urls):
+    """Undated products that arrive in bulk (a maker's catalogue read in full for the first time) are old products, not launches:
+    give them the list's start date, which the site shows as 'date unknown'."""
+    from collections import defaultdict
+    new = defaultdict(list)
+    for it in items:
+        if it.get("d"):
+            continue
+        if it.get("f") in BACKFILL_DAYS and since < it["f"]:
+            it["f"] = since
+        elif it["u"] not in old_urls and it.get("f") and it["f"] > since:
+            new[it["s"]].append(it)
+    for lst in new.values():
+        if len(lst) > 5:
+            for it in lst:
+                it["f"] = since
+
+
 def nok_fill(items, rates):
     """Hand-added products with a price but no NOK yet."""
     for it in items:
@@ -896,6 +918,7 @@ def main_overrides():
             continue
         d["items"] = apply_overrides(mode, d["items"], d["sources"], d["items"])
         nok_fill(d["items"], d.get("rates") or {})
+        backfill_firstseen(d["items"], d.get("since") or "2026-12-14", {it["u"] for it in d["items"]})
         json.dump(d, open(OUT[mode], "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         print(mode, len(d["items"]), "after hand corrections")
 
