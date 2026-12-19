@@ -61,6 +61,7 @@ SOURCES = [
     ("runcam", "RunCam", "https://www.runcam.com/", "USD", 3000, "auto"),
     ("emax", "EMAX USA", "https://shop.emax-usa.com/", "USD", 3000, "shopify"),
     ("fatshark", "Fat Shark", "https://www.fatshark.com/shop", "USD", 3000, "sitemap"),
+    ("matek", "Matek", "https://www.mateksys.com/", "USD", 3000, "wpapi"),
     ("siyi", "SIYI", "https://shop.siyi.biz/", "USD", 3000, "sitemap"),
     ("flywoo", "Flywoo", "https://flywoo.net/", "USD", 3000, "sitemap"),
     ("flymod", "Flymod", "https://flymod.net/", "UAH", 20, "auto"),
@@ -71,7 +72,7 @@ SOURCES = [
     ("flasharmy", "FlashArmy", "https://flasharmy.com.ua/", "UAH", 20, "auto"),
     ("inkas", "INKAS", "https://shop.inkas.ua/", "UAH", 20, "auto"),
     ("peakfpv", "PeakFPV", "https://peakfpv.com/shop/", "USD", 3000, "woo"),
-    ("truerc", "TrueRC", "https://truerc.com/shop-c2", "USD", 40, "prestashop"),
+    ("truerc", "TrueRC", "https://truerc.com/shop-c2", "USD", 3000, "prestashop"),
     ("s603700", "603700", "https://www.603700fpv.com.ua/catalog", "UAH", 3000, "wix603700"),
     # Ukrainian makers and shops (added 6 Dec 2026): platform auto-detected, one quick try each
     ("aspiryn", "Аспірин", "https://aspiryn.com.ua", "UAH", 3000, "ua_auto"),
@@ -615,6 +616,16 @@ def magento(src):
 def prestashop(src):
     """PrestaShop category sorted by date added (TrueRC): .js-product-miniature"""
     key, name, url, cur, lim, _ = src
+    if lim > 100:  # a maker: every page of the category, 100 per page
+        out, pg = [], 1
+        while pg < 30:
+            res = prestashop((key, name, url + ("&" if "?" in url else "?") + f"resultsPerPage=100&page={pg}", cur, 100, "prestashop"))
+            new = [r for r in res if r["u"] not in {o["u"] for o in out}]
+            out += new
+            if len(res) < 100 or not new:
+                break
+            pg += 1
+        return out[:lim]
     page = url + ("&" if "?" in url else "?") + "order=product.date_add.desc"
     raw = get(page)
     if raw.lstrip().startswith("{"):  # PrestaShop answers JSON when the Accept header allows it
@@ -941,6 +952,32 @@ def sitemap(src):
     return out
 
 
+# WordPress sites without a shop: products are posts of their own type, read through the WordPress API.
+WP_TYPES = {"matek": "portfolio"}
+
+
+def wpapi(src):
+    key, name, url, cur, lim, _ = src
+    base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
+    out = []
+    for pg in range(1, 20):
+        j = get(f"{base}/?rest_route=/wp/v2/{WP_TYPES[key]}&per_page=100&page={pg}&_embed=wp:featuredmedia", want_json=True, tries=2)
+        if not isinstance(j, list) or not j:
+            break
+        for p in j:
+            n = BeautifulSoup((p.get("title") or {}).get("rendered", ""), "lxml").get_text()
+            if re.search(r"\(EOL\)|discontinued", n, re.I):  # end of life
+                continue
+            media = ((p.get("_embedded") or {}).get("wp:featuredmedia") or [{}])[0] or {}
+            img = ((media.get("media_details") or {}).get("sizes") or {}).get("medium_large", {}).get("source_url") or media.get("source_url") or ""
+            out.append(item(n, p.get("link"), None, cur, img, (p.get("date_gmt") or p.get("date") or "")[:19] + "Z" if p.get("date") else None))
+        if len(j) < 100:
+            break
+    if not out:
+        raise RuntimeError("no products from the WordPress API")
+    return out[:lim]
+
+
 FOXEER_CATS = ("new-arrival-t-57 fpv-t-58 action-cam-t-46 fpv-cam-t-40 hi-res-t-47 racing-t-48 full-weather-t-49 night-fly-t-51 "
                "classic-t-50 zoom-t-55 flight-controller-t-78 esc-t-79 vtx-vrx-t-80 elrs-t-75 others-t-82 accessory-t-6 hd-cam-parts-t-70 "
                "t-rex-parts-t-62 predator-parts-t-63 toothless-parts-t-64 cat-parts-t-65 falkor-parts-t-66 razer-parts-t-67 arrow-parts-t-68 "
@@ -1001,7 +1038,7 @@ def foxeer(src):
     return out[:lim]
 
 
-STRATS = {"static": static_list, "foxeer": foxeer, "sitemap": sitemap, "css": css, "auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
+STRATS = {"static": static_list, "foxeer": foxeer, "sitemap": sitemap, "wpapi": wpapi, "css": css, "auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
           "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji,
           "wix603700": wix603700, "ua_auto": ua_auto, "weblium": weblium}
 
