@@ -113,7 +113,7 @@ SOURCES = [
     ("udc", "UDC", "https://udc.net.ua", "UAH", 3000, "ua_auto"),
     ("victory", "Victory solutions", "https://victory-solutions.com.ua/products", "UAH", 3000, "html"),
     ("vidik", "VIDIK", "https://micro-wave.com.ua/products/vidik", "UAH", 3000, "ua_auto"),
-    ("vyriy", "VYRIY", "https://vyriy.com/", "UAH", 3000, "sitemap"),
+    ("vyriy", "VYRIY", "https://vyriy.com/", "UAH", 3000, "static"),
     ("xrush4", "XRush4", "https://xrush4.tech", "UAH", 3000, "ua_auto"),
     # Russian shops and makers (added 12 Dec 2026), shown under the "Orcs" region on the site
     ("beastfpv", "BEASTFPV", "https://beastfpv.ru/category/new/", "RUB", 30, "css"),
@@ -623,7 +623,7 @@ def prestashop(src):
             res = prestashop((key, name, url + ("&" if "?" in url else "?") + f"resultsPerPage=100&page={pg}", cur, 100, "prestashop"))
             new = [r for r in res if r["u"] not in {o["u"] for o in out}]
             out += new
-            if len(res) < 100 or not new:
+            if not new:  # some servers ignore resultsPerPage, so go on until a page brings nothing new
                 break
             pg += 1
         return out[:lim]
@@ -809,21 +809,19 @@ def css(src):
 def static_list(src):
     """Sites that block GitHub's servers (BlueBird: HTTP 403, AKK: Cloudflare check): their catalogue is kept by hand in scraper/<key>.json."""
     j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), src[0] + ".json"), encoding="utf-8"))
-    return [item(n, j["base"] + path, pr, src[3], im if im.startswith("http") else j["img"] + quote(im), d + "T00:00:00Z" if d else None) for n, path, pr, d, im in j["items"]]
+    return [item(n, path if path.startswith("http") else j["base"] + path, pr, src[3], im if im.startswith("http") else j["img"] + quote(im), d + "T00:00:00Z" if d else None) for n, path, pr, d, im in j["items"]]
 
 
 # sitemap strategy: product links from the maker's sitemap, details from each product page.
 # key -> (sitemap urls, product-url regex, pages to read per run)
 SITEMAPS = {
     "tbs": (["https://www.team-blacksheep.com/sitemap.xml"], r"/product/(?:tbs|ethix)[-_][^/]+$", 200),  # their own products, not the other brands they sell
-    "iflight": (["https://shop.iflight.com/sitemap.xml"], r"-pro\d+/?$", 200),
+    "iflight": (["https://shop.iflight.com/sitemap.xml"], r"(?i)-pro\d+/?$|route=product/product&product_id=\d+", 200),
     "speedybee": (["https://www.speedybee.com/xmlsitemap.php?type=products&page=1"], r"speedybee\.com/[^/?#]+/$", 150),
     "hdzero": (["https://www.hd-zero.com/store-products-sitemap.xml"], r"/product-page/", 150),
     "fatshark": (["https://www.fatshark.com/store-products-sitemap.xml"], r"/product-page/", 150),
     "siyi": (["LIST:https://shop.siyi.biz/products/?page={page}"], r"/products/[a-z0-9-]+$", 150),  # the sitemap is out of date
     "flywoo": (["https://flywoo.net/sitemap_products_1.xml"], r"/products/[^/]+$", 200),
-    # the drone pages are still on the old site (the new one only lists two aircraft)
-    "vyriy": (["https://old.vyriy.com/drone-sitemap.xml", "https://vyriy.com/__sitemap__/en-US.xml"], r"/en/(?:drone|products)/[^/]+/?$", 50),
 }
 _PREV_CACHE = None
 

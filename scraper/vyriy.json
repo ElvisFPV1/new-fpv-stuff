@@ -1,0 +1,20 @@
+{
+ "_help": "VYRIY: the product pages are on old.vyriy.com, which doesn't answer GitHub's servers, so the list is kept here by hand (read in Chrome 19 Dec 2026). The two reconnaissance aircraft are on the new site. Each row: [name, path, price, launch date (month the picture was uploaded), picture].",
+ "base": "https://old.vyriy.com/en/drone/",
+ "img": "https://old.vyriy.com/wp-content/uploads/",
+ "items": [
+  ["VYRIY 10 FPV drone", "vyriy-10/", null, "2025-07-01", "2025/07/vyriy_10_1.jpg"],
+  ["VYRIY 15 FPV drone", "vyriy-max-15-2/", null, "2025-07-01", "2025/07/vyriy_15_1.jpg"],
+  ["VYRIY OPTO 10 fiber-optic FPV drone", "vyriy-opto-10-3/", null, "2025-08-01", "2025/08/vyriy_opto_10_1.jpg"],
+  ["VYRIY OPTO 15 long-range fiber-optic FPV drone", "vyriy-opto-15/", null, "2025-08-01", "2025/08/vyriy_opto_15_1.jpg"],
+  ["VYRIY 19 ground station", "ground-station-vyriy-19/", null, "2025-07-01", "2025/07/vyriy19_1.jpg"],
+  ["BAYBAK 5.8 GHz ground signal repeater", "baybak-2/", null, "2025-07-01", "2025/07/baybak2.jpg"],
+  ["TERRA tethered signal relay 4.9-5.8 GHz", "terra-4-9-5-8-ghz/", null, "2025-07-01", "2025/07/img_5300-1024x576.png"],
+  ["TERRA Scream tethered signal relay 5.8 GHz", "terra-scream-4-9-5-8-ghz/", null, "2025-07-01", "2025/07/terra_screem1.jpg"],
+  ["MARA LITE drone-mounted signal relay", "mara-2/", null, "2025-07-01", "2025/07/maralite1.jpg"],
+  ["MARA PRO drone-mounted repeater", "mara-pro-2/", null, "2025-07-01", "2025/07/marapro6.jpg"],
+  ["MARA PLUS drone-mounted signal relay", "mara-plus/", null, "2026-09-01", "2026/09/img_5299_1.jpg"],
+  ["Sokil reconnaissance UAV", "https://vyriy.com/en/products/sokil", null, "2026-03-01", "https://vyriy.com/media/images/meta/sokil.jpg"],
+  ["Slavic tactical reconnaissance UAV", "https://vyriy.com/en/products/slavic", null, null, "https://vyriy.com/media/images/meta/slavic-en.png"]
+ ]
+}
