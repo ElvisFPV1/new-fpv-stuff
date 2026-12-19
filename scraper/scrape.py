@@ -1248,7 +1248,10 @@ def tidy_name(r, skey, names):
 
 
 JUNK = re.compile(r"zigbee|sonoff|tuya|ewelink|розумн\w* (автомат|розетка)|автомат .*wi-?fi|інвертор|tourniquet|турнікет|foot warmer|insole|gas spray|tactical medicine|first aid"
-                  r"|подводн|underwater|катер\b|лодк|\bboat\b|радиоуправляем\w* машин|\brc car\b|автомодел", re.I)
+                  r"|подводн|underwater|катер\b|лодк|\bboat\b|радиоуправляем\w* машин|\brc car\b|автомодел"
+                  # 3D printers and their supplies (not drone gear)
+                  r"|bambu ?lab|\bfilament|філамент|филамент|3d[- ]?printers?\b|3d-?принтер|\bextruder|экструдер|екструдер|hot ?end\b|хотэнд|build plate"
+                  r"|creality|prusa|anycubic|elegoo|flashforge|\bqidi\b|\bresin\b|фотополимер", re.I)
 FLASHARMY_KEEP = re.compile(r"drone|дрон|fpv|detector|детектор|chuika|чуйка|antenna|антен|reconnaissance|розвідк|mhz|ghz|arrakis|dzyha", re.I)
 
 
