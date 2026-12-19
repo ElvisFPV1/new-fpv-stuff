@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T12:41:10Z",
+"updated": "2026-12-19T14:03:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 37
+"n": 36
 },
 {
 "name": "Breaking Defense",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "California Man Indicted Over Shot-Down Utility Drone: Up to 20 Years",
+"u": "https://dronexl.co/2026/12/19/federal-indictment-tracy-man-shot-down-utility-drone/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797687240
+},
 {
 "t": "Drones Attacked Three Ships Near Romania; One Was Heading to Ukraine",
 "u": "https://militarnyi.com/en/news/drones-attacked-three-ships-near-romania-one-was-heading-to-ukraine/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797235844
-},
-{
-"t": "Grupo Oesía Integrates Micromag’s Radar Low-Observability with UAV Navigation for UAS Stealth Missions",
-"u": "https://www.uasvision.com/2026/12/14/grupo-oesia-integrates-micromags-radar-low-observability-with-uav-navigation-for-uas-stealth-missions/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797230704
 }
 ],
 "nodate": [
