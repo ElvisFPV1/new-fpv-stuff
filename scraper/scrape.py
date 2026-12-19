@@ -84,6 +84,7 @@ SOURCES = [
     ("air3f", "AIR3F", "https://air3f.com.ua", "UAH", 3000, "ua_auto"),
     ("ariadna", "Ariadna", "https://bavovna.team", "UAH", 3000, "ua_auto"),
     ("bloomtech", "Bloomtech", "https://bloomtech.com.ua", "UAH", 3000, "ua_auto"),
+    ("geprc", "GEPRC", "https://geprc.com/", "USD", 3000, "static"),
     ("akktek", "AKK", "https://www.akktek.com/products.html", "USD", 200, "static"),
     ("bluebird", "BlueBird Tech", "https://www.blue-bird.tech/en/category/products/", "USD", 200, "static"),
     ("bravetech", "Brave technics", "https://bravetechnics.market/ua", "UAH", 3000, "ua_auto"),
