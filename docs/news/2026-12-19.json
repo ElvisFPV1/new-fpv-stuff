@@ -1,8 +1,34 @@
 {
   "date": "2026-12-19",
   "title": "Pentagon vil kjøpe hundrevis av ukrainske Vampire-droner – og Canada gjør sitt største dronekjøp for testing: 840 FPV-droner",
-  "intro": "Lørdagens utgave har ingen nye norske dronesaker, så vi starter i Europa: Den franske marinen har fått sin første droneskvadron, og Storbritannia har gitt Forsvaret lov til å skyte ned droner over militære anlegg. Videre har Canada bestilt 840 hjemmelagde FPV-droner til testing, og Axon sier politidroner kutter responstiden kraftig i USA. I hobbyhjørnet: en stor sammenligning av analoge mods for DJI-briller og et FPV-spill laget av ukrainske soldater. Til slutt: Pentagon vil ha hundrevis av ukrainske Vampire K2, Russlands stille ringvinge-drone KVS og ny testordning for ukrainske serieproduserte droner.",
+  "intro": "Lørdagens utgave starter i Norge: Hærens nye Heidrun-droner skal først testes i Finnmark, og Forsvaret vurderer å kjøpe flere. I Europa har den franske marinen fått sin første droneskvadron, Storbritannia har gitt Forsvaret lov til å skyte ned droner over militære anlegg, og tre handelsskip ble truffet av droner ved Romania. Videre har Canada bestilt 840 hjemmelagde FPV-droner til testing, Axon sier politidroner kutter responstiden kraftig i USA, og Colombia ber Ukraina om hjelp med et dronevern. I hobbyhjørnet: en stor sammenligning av analoge mods for DJI-briller og et FPV-spill laget av ukrainske soldater. Til slutt: Pentagon vil ha hundrevis av ukrainske Vampire K2, droner angrep helikopterfabrikken Rostvertol, satellitter fant brann på en Shahed-base, Russland har tatt i bruk en stille ringvinge-drone, og Ukraina innfører en ny testordning for serieproduserte droner.",
   "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Heidrun-dronene sendes først til Finnmark – Hæren vurderer å kjøpe flere",
+          "image": "https://image.forsvaretsforum.no/539336.jpg?imageId=539336&x=0&y=0&cropw=100&croph=71.67&panox=0&panoy=0&panow=100&panoh=71.67&width=1200&height=683",
+          "imageCredit": "Øystein Windstad, Forsvarets forum",
+          "imageAlt": "Hærsjef John Olav Fuglem med en RQ-35 Heidrun-drone",
+          "paras": [
+            "Torsdag skrev vi om at Hæren fikk 24 RQ-35 Heidrun-droner på rekordtid. Forsvarets forum har nå flere detaljer: De første 24 dronene går til Finnmark, der soldater fra Porsangerbataljonen i Finnmarksbrigaden skal teste dem. Soldatene har allerede fått opplæring i Sverige. Systemet ble presentert på Kjeller 16. desember.",
+            "Heidrun er en ubevæpnet rekognoseringsdrone på rundt tre kilo med et vingespenn på omtrent 1,65 meter. Den kastes opp for hånd, er klar til bruk på rundt fem minutter og styres av én operatør fra et nettbrett. Den har både optisk kamera og varmekamera og filmer i 4K. Hvis radiofrekvensen blir jammet, oppdager dronen det selv og bytter automatisk til en annen frekvens. Produsenten Sky-Watch skal ha testet dette både i Ukraina og i arktiske forhold på Grønland.",
+            "Kjøpet er gjort sammen med Sverige og Danmark gjennom det nordiske forsvarssamarbeidet NORDEFCO. Foreløpig har Norge kjøpt 24 droner. Om det blir flere, avhenger ifølge Forsvarets forum av hvordan testene i Finnmark går. Hæren planlegger også angrepsdroner og andre typer, som skal presenteres senere."
+          ],
+          "links": [
+            {
+              "name": "Forsvarets forum",
+              "url": "https://www.forsvaretsforum.no/droner-fma-forsvarsmateriell/her-er-haerens-nye-varmesokjande-auge-i-lufta/539123"
+            },
+            {
+              "name": "Dronemagasinet+",
+              "url": "https://www.dronemag.no/haeren-fikk-24-nye-droner-pa-bare-82-dager/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Europa",
       "stories": [
@@ -37,6 +63,23 @@
             {
               "name": "Unmanned Airspace",
               "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/new-c-uas-policy-to-protect-military-sites-becomes-law-in-the-uk"
+            }
+          ]
+        },
+        {
+          "title": "Droner traff tre handelsskip ved Romania – rumenske og tyrkiske jagerfly på vingene",
+          "image": "https://s.militarnyi.com/MBvSSdOybizi0eDT/i/1200x630/p/f/0b/e206e1c8a2d0861a27bbb33b25e4f0bf.jpg",
+          "imageCredit": "ShipSpotting, via Militarnyi",
+          "imageAlt": "Lasteskipet GMA Sultan",
+          "paras": [
+            "Torsdag 18. desember ble tre handelsskip truffet av droner i Svartehavet like ved Romania. Det panamaflaggede tankskipet Oris Sophie var på vei uten last fra Tyrkia til Izmail i Ukraina, og det begynte å brenne om bord. Det togoflaggede lasteskipet GMA Sultan lå til anker da det ble truffet. Brannen der ble slukket samme natt av et redningsfartøy. Det kyprosflaggede Queen B II ble truffet på babord side rundt ni kilometer sørvest for Sulina-munningen. Ingen skal være skadet.",
+            "Minst to droner kom inn i rumensk luftrom fra retning Slangeøya før de forsvant fra radaren. Ifølge Romanias forsvarsminister Radu Oprea gikk både rumenske og tyrkiske jagerfly til motangrep mot dronene. Romanias utenriksdepartement kaller angrepene en ny og uansvarlig opptrapping og knytter dem til Russlands krig mot Ukraina, men har ikke formelt pekt ut hvem som sendte dronene.",
+            "Det er ikke første gang: I november ble flere skip truffet på samme måte i området rundt Sulina-kanalen, som er en viktig eksportåre for Ukraina."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/drones-attacked-three-ships-near-romania-one-was-heading-to-ukraine/"
             }
           ]
         }
@@ -80,6 +123,23 @@
             {
               "name": "DroneDJ",
               "url": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/"
+            }
+          ]
+        },
+        {
+          "title": "Colombia ber Ukraina om hjelp til å bygge et dronevern",
+          "paras": [
+            "Colombias president Abelardo de la Espriella skriver at landet skal samarbeide med Ukraina om et nasjonalt skjold mot droner. En delegasjon fra presidentens kontor skal reise til Ukraina for å diskutere detaljene. Volodymyr Zelenskyj bekrefter at Ukraina vil dele kunnskap og teknologi, og at partene ser på muligheten for å starte produksjon i Colombia. Forsvarsministrene skal følge opp initiativet.",
+            "Bakgrunnen er en kraftig økning i droneangrep fra væpnede grupper. Ifølge Militarnyi er det registrert 358 angrep med kamikazedroner i Colombia fra januar til og med november i år. Colombia lanserte allerede i januar et nasjonalt dronevern-program, men det har ennå ikke blitt operativt."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/colombia-turns-to-ukraine-for-help-in-creating-anti-drone-shield/"
+            },
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://unmannedairspace.info/counter-uas-systems-and-policies/colombias-counter-drone-ambitions-face-an-evolving-threat"
             }
           ]
         }
@@ -145,6 +205,38 @@
             {
               "name": "UNITED24 Media",
               "url": "https://united24media.com/defense-tech/the-pentagon-wants-hundreds-of-vampire-k2-drones-after-ukraines-skyfall-wins-yet-another-us-trial-25351"
+            }
+          ]
+        },
+        {
+          "title": "Droneangrep mot helikopterfabrikken Rostvertol i Rostov",
+          "image": "https://s.militarnyi.com/R97NNjyjDaa1k11H/i/1200x630/p/d/64/2e3f57961b09c8724b85c3cbf487764d.jpg",
+          "imageCredit": "Slava Stepanov, via Militarnyi",
+          "imageAlt": "Sluttmonteringshallen på Rostvertol",
+          "paras": [
+            "Natt til lørdag 19. desember ble Rostov ved Don angrepet av droner, og ifølge det russiske uavhengige mediet ASTRA ble trolig produksjonsområdet til Rostvertol truffet. Fabrikken er en av Russlands største helikopterprodusenter og lager angrepshelikoptrene Mi-28N og Mi-35M og det tunge transporthelikopteret Mi-26. Den hører til Russian Helicopters, som eies av Rostec.",
+            "Lokale innbyggere har lagt ut videoer med sirener og eksplosjoner. Omfanget av skadene er ikke bekreftet. Guvernøren i regionen hevder at over 40 droner ble skutt ned."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/drones-attack-rostvertol-one-of-russias-largest-military-helicopter-manufacturers/"
+            }
+          ]
+        },
+        {
+          "title": "Satellitter oppdaget brann på Shahed-basen Primorsko-Akhtarsk",
+          "image": "https://s.militarnyi.com/z4e7uz3hrmRGhJ7K/i/1200x630/p/1/31/6ac8b715f7cd4eec0d79470a97845311.jpg",
+          "imageCredit": "Militarnyi",
+          "imageAlt": "Satellittdata over flybasen Primorsko-Akhtarsk",
+          "paras": [
+            "NASAs brannovervåking FIRMS registrerte lørdag en brann på flybasen Primorsko-Akhtarsk i Krasnodar, i området der ammunisjon og drivstoff lagres. OSINT-prosjektet Falcon Insight var først ute. Basen brukes til å lagre, klargjøre og skyte opp Shahed-droner (Geran-2) mot Ukraina.",
+            "Kvelden før varslet russiske Telegram-kanaler flere ganger om droneangrep i regionen, og en overvåkingskanal mener rundt 40 nye Geran-2 kan ha blitt levert til basen 18. desember. Hva som startet brannen, og hva som ble skadet, er ikke bekreftet."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/satellites-detected-fire-at-russian-primorsko-akhtarsk-air-base-following-drone-attack/"
             }
           ]
         },
