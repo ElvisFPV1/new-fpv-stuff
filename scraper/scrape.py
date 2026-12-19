@@ -954,7 +954,9 @@ def sitemap(src, conf=None):
             out.append(item(o.get("n0") or o["n"], u, o.get("pr"), o.get("c") or cur, o.get("img"), o.get("d") if o.get("dq") == "store" else None))
         else:
             todo.append(u)
-    todo = todo[:per_run]  # the rest next run
+    if len(todo) > per_run:  # the rest in later runs; start somewhere new each run so pages that aren't products don't block the others
+        k = (int(time.time() // 600) * per_run) % len(todo)
+        todo = (todo[k:] + todo[:k])[:per_run]
     def one(u):
         try:
             return page_product(u, cur)
