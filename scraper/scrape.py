@@ -61,6 +61,7 @@ SOURCES = [
     ("runcam", "RunCam", "https://www.runcam.com/", "USD", 3000, "auto"),
     ("emax", "EMAX USA", "https://shop.emax-usa.com/", "USD", 3000, "shopify"),
     ("fatshark", "Fat Shark", "https://www.fatshark.com/shop", "USD", 3000, "sitemap"),
+    ("immersionrc", "ImmersionRC", "https://www.immersionrc.com/", "USD", 3000, "auto"),  # site under maintenance Dec 2026
     ("matek", "Matek", "https://www.mateksys.com/", "USD", 3000, "wpapi"),
     ("siyi", "SIYI", "https://shop.siyi.biz/", "USD", 3000, "sitemap"),
     ("flywoo", "Flywoo", "https://flywoo.net/", "USD", 3000, "sitemap"),
@@ -734,10 +735,21 @@ def ua_auto(src):
             return woo((key, name, base + "/", cur, lim, "woo"))
     except Exception as e:
         errs.append(f"woo:{e}"[:80])
+    res = []
     try:
-        return html(src, get(url, tries=1, timeout=25))
+        res = html(src, get(url, tries=1, timeout=25))
     except Exception as e:
         errs.append(f"html:{e}"[:120])
+    if lim > 100 and len(res) < 15:  # a maker with a small front page: its sitemap usually lists every product
+        host = re.escape(urlparse(base).netloc)
+        try:
+            more = sitemap(src, ([base + "/sitemap.xml"], rf"//{host}/(?:[a-z]{{2}}/)?(?:[^/?#]+/)?[^/?#]+/?$", 60, True))
+            if len(more) > len(res):
+                return more
+        except Exception as e:
+            errs.append(f"sitemap:{e}"[:80])
+    if res:
+        return res
     raise RuntimeError("; ".join(errs)[:280])
 
 
@@ -919,9 +931,9 @@ def page_product(u, cur):
     return it
 
 
-def sitemap(src):
+def sitemap(src, conf=None):
     key, name, url, cur, lim, _ = src
-    sms, pat, per_run, need_ld = (SITEMAPS[key] + (False,))[:4]
+    sms, pat, per_run, need_ld = ((conf or SITEMAPS[key]) + (False,))[:4]
     urls = []
     for sm in sms:
         urls += _sitemap_urls(sm, pat)
