@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T21:38:41Z",
+"updated": "2026-12-19T22:13:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -1922,11 +1922,11 @@
 "ts": 1797245214
 },
 {
-"t": "PANDRONE AI project moves to experimental test phase",
-"u": "https://www.unmannedairspace.info/uncategorized/pandrone-ai-project-moves-to-experimental-test-phase/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797243809
+"t": "Frøya-aksjonen: 2 150 droneflyvninger etter oljeutslippet",
+"u": "https://droneavisa.no/tiepoint-froya-droneoperasjon/",
+"s": "Droneavisa",
+"c": "Norge",
+"ts": 1797229800
 }
 ],
 "nodate": [
