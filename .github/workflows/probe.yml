@@ -1,0 +1,13 @@
+name: probe (temporary)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests beautifulsoup4 lxml curl_cffi
+      - run: PRO_DEBUG=1 python scraper/pro_scrape.py skydio yuneec hoverair flyability acsl teal powervision gdu ideaforge terradrone griff carbonix swoop yellowscan hubsan skyeton fixar || true
+      - run: python -c "import json;d=json.load(open('docs/pro-debug.json'));[print(k, 'cands',v.get('cands'),'pl',v.get('pl'),'read',v.get('read'),'| sample',v.get('sample',[])[:10],'| rej',v.get('rej',[])[:12]) for k,v in d.items()]"
