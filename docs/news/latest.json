@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T09:01:31Z",
+"updated": "2026-12-19T10:21:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Satellites Detected Fire at Russian Primorsko-Akhtarsk Air Base Following Drone Attack",
+"u": "https://militarnyi.com/en/news/satellites-detected-fire-at-russian-primorsko-akhtarsk-air-base-following-drone-attack/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797674618
+},
 {
 "t": "Colombia Turns to Ukraine for Help in Creating Anti-Drone Shield",
 "u": "https://militarnyi.com/en/news/colombia-turns-to-ukraine-for-help-in-creating-anti-drone-shield/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Europa",
 "ts": 1797230448
-},
-{
-"t": "Palladyne AI’s SwarmOS Lets 300 Drones Autonomously Collaborate to Find and Track Moving Targets",
-"u": "https://www.uasvision.com/2026/12/14/palladyne-ais-swarmos-lets-300-drones-autonomously-collaborate-to-find-and-track-moving-targets/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797229840
 }
 ],
 "nodate": [
