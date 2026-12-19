@@ -111,7 +111,7 @@ SOURCES = [
     ("udc", "UDC", "https://udc.net.ua", "UAH", 3000, "ua_auto"),
     ("victory", "Victory solutions", "https://victory-solutions.com.ua/products", "UAH", 3000, "html"),
     ("vidik", "VIDIK", "https://micro-wave.com.ua/products/vidik", "UAH", 3000, "ua_auto"),
-    ("vyriy", "VYRIY", "https://vyriy.com/", "UAH", 3000, "html"),
+    ("vyriy", "VYRIY", "https://vyriy.com/", "UAH", 3000, "sitemap"),
     ("xrush4", "XRush4", "https://xrush4.tech", "UAH", 3000, "ua_auto"),
     # Russian shops and makers (added 12 Dec 2026), shown under the "Orcs" region on the site
     ("beastfpv", "BEASTFPV", "https://beastfpv.ru/category/new/", "RUB", 30, "css"),
@@ -810,6 +810,8 @@ SITEMAPS = {
     "fatshark": (["https://www.fatshark.com/store-products-sitemap.xml"], r"/product-page/", 150),
     "siyi": (["https://shop.siyi.biz/sitemap.xml"], r"/products/[^/]+$", 150),
     "flywoo": (["https://flywoo.net/sitemap_products_1.xml"], r"/products/[^/]+$", 200),
+    # the drone pages are still on the old site (the new one only lists two aircraft)
+    "vyriy": (["https://old.vyriy.com/drone-sitemap.xml", "https://vyriy.com/__sitemap__/en-US.xml"], r"/en/(?:drone|products)/[^/]+/?$", 50),
 }
 _PREV_CACHE = None
 
