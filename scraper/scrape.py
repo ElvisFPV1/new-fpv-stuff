@@ -799,6 +799,119 @@ def static_list(src):
     return [item(n, j["base"] + path, pr, src[3], im if im.startswith("http") else j["img"] + quote(im), d + "T00:00:00Z" if d else None) for n, path, pr, d, im in j["items"]]
 
 
+# sitemap strategy: product links from the maker's sitemap, details from each product page.
+# key -> (sitemap urls, product-url regex, pages to read per run)
+SITEMAPS = {}
+_PREV_CACHE = None
+
+
+def _prev_items():
+    global _PREV_CACHE
+    if _PREV_CACHE is None:
+        try:
+            _PREV_CACHE = {it["u"]: it for it in json.load(open(OUT, encoding="utf-8")).get("items", [])}
+        except Exception:
+            _PREV_CACHE = {}
+    return _PREV_CACHE
+
+
+def _sitemap_urls(sm, pat, depth=0):
+    """All page urls in a sitemap (follows sitemap indexes, reads .gz)."""
+    try:
+        if sm.endswith(".gz"):
+            import gzip
+            r = creq.get(sm, headers=HEADERS, impersonate="chrome", timeout=40) if creq else requests.get(sm, headers=HEADERS, timeout=40)
+            t = gzip.decompress(r.content).decode("utf-8", "replace")
+        else:
+            t = get(sm, tries=2)
+    except Exception:
+        return []
+    locs = [x.replace("&amp;", "&").strip() for x in re.findall(r"<loc>\s*([^<]+?)\s*</loc>", t)]
+    if "<sitemapindex" in t and depth < 2:
+        out = []
+        for l in locs:
+            if re.search(r"product|goods|item|store|catalog|sitemap", l, re.I) and not re.search(r"blog|post|page_|pages-|collection|categor|article|tag", l, re.I):
+                out += _sitemap_urls(l, pat, depth + 1)
+        return out
+    return [l for l in locs if re.search(pat, l)]
+
+
+def page_product(u, cur):
+    """Name, picture and price from one product page: JSON-LD Product, else og/meta tags."""
+    t = get(u, tries=2, timeout=30)
+    soup = BeautifulSoup(t, "lxml")
+    name = img = ""; price = None; c = cur
+    for s in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(s.string or s.get_text() or "")
+        except Exception:
+            continue
+        stack = data if isinstance(data, list) else [data]
+        while stack:
+            d = stack.pop(0)
+            if isinstance(d, list):
+                stack.extend(d); continue
+            if not isinstance(d, dict):
+                continue
+            stack.extend(d.get("@graph", []))
+            ty = d.get("@type")
+            if ty == "Product" or (isinstance(ty, list) and "Product" in ty) or ty == "ProductGroup":
+                name = name or d.get("name") or ""
+                im = d.get("image")
+                if isinstance(im, list):
+                    im = im[0] if im else ""
+                if isinstance(im, dict):
+                    im = im.get("url") or im.get("contentUrl") or ""
+                img = img or (im or "")
+                offers = d.get("offers") or {}
+                if isinstance(offers, list):
+                    offers = offers[0] if offers else {}
+                if price is None and isinstance(offers, dict):
+                    price = parse_amount(offers.get("price") or offers.get("lowPrice"), cur)
+                    c = offers.get("priceCurrency") or c
+    meta = lambda *ks: next((m.get("content") for k in ks for m in [soup.find("meta", attrs={"property": k}) or soup.find("meta", attrs={"name": k})] if m and m.get("content")), "")
+    name = name or meta("og:title") or (soup.title.get_text() if soup.title else "")
+    name = re.sub(r"\s*[|–-]\s*[^|–-]{2,40}$", "", clean(name)) if not soup.find("script", type="application/ld+json") else clean(name)
+    img = img or meta("og:image", "twitter:image")
+    if price is None:
+        price = parse_amount(meta("product:price:amount", "og:price:amount"), cur)
+        c = meta("product:price:currency", "og:price:currency") or c
+    if not name:
+        raise RuntimeError("no name")
+    return item(name, u, price, (c or cur).upper(), urljoin(u, img) if img else "")
+
+
+def sitemap(src):
+    key, name, url, cur, lim, _ = src
+    sms, pat, per_run = SITEMAPS[key]
+    urls = []
+    for sm in sms:
+        urls += _sitemap_urls(sm, pat)
+    urls = list(dict.fromkeys(u.split("#")[0] for u in urls))[:lim]
+    if not urls:
+        raise RuntimeError("no product urls in sitemap")
+    prev = _prev_items()
+    out, todo = [], []
+    for u in urls:
+        o = prev.get(u)
+        if o and o.get("s") == ALIAS.get(key, key) and o.get("img"):
+            out.append(item(o.get("n0") or o["n"], u, o.get("pr"), o.get("c") or cur, o.get("img"), o.get("d") if o.get("dq") == "store" else None))
+        else:
+            todo.append(u)
+    todo = todo[:per_run]  # the rest next run
+    def one(u):
+        try:
+            return page_product(u, cur)
+        except Exception:
+            return None
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        out += [r for r in ex.map(one, todo) if r]
+    print(f"  {key}: {len(urls)} product pages in sitemap, {len(todo)} read this run")
+    if not out:
+        raise RuntimeError("no product pages could be read")
+    return out
+
+
 FOXEER_CATS = ("new-arrival-t-57 fpv-t-58 action-cam-t-46 fpv-cam-t-40 hi-res-t-47 racing-t-48 full-weather-t-49 night-fly-t-51 "
                "classic-t-50 zoom-t-55 flight-controller-t-78 esc-t-79 vtx-vrx-t-80 elrs-t-75 others-t-82 accessory-t-6 hd-cam-parts-t-70 "
                "t-rex-parts-t-62 predator-parts-t-63 toothless-parts-t-64 cat-parts-t-65 falkor-parts-t-66 razer-parts-t-67 arrow-parts-t-68 "
@@ -859,7 +972,7 @@ def foxeer(src):
     return out[:lim]
 
 
-STRATS = {"static": static_list, "foxeer": foxeer, "css": css, "auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
+STRATS = {"static": static_list, "foxeer": foxeer, "sitemap": sitemap, "css": css, "auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
           "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji,
           "wix603700": wix603700, "ua_auto": ua_auto, "weblium": weblium}
 
