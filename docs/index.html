@@ -254,7 +254,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 {
 const FPV_CATS=[
  ['jammer','Jammers',/^(?!.*(indicator|tester|detector|detection|electronic support|analy[sz]|scanner|noise|capacitor|filter|індикатор|тестер|детектор)).*(jamm|suppressor|suppression|\bew\b|\breb\b|electronic warfare|counter[- ]?(uav|drone)|anti-?(drone|uav)|drone (shield|dome|blocker)|глушилк|глушител|подавител|подавлен|придушувач|(^|[^а-яёіїєґa-z])р[еэ]б([^а-яёіїєґa-z]|$)|радиоэлектронн|радіоелектронн|протидії|противодейств|антидрон)/],
- ['detector','Drone detectors',/\bew\b.*(indicator|tester)|(indicator|tester).*\bew\b|detector|detection|детектор|виявлен|chuika|чуйка|reconnaissance|розвідк|arrakis|dzyha|spectrum analy|сканер част|радар|radar/],
+ ['detector','Drone detectors',/\bew\b.*(indicator|tester)|(indicator|tester).*\bew\b|detector|detection|детектор|виявлен|chuika|chuyka|чуйка|reconnaissance|розвідк|arrakis|dzyha|spectrum analy|сканер част|радар|radar/],
  ['charger','Chargers & power',/charger|power supply|\blader\b|powerstage|power adapter|зарядн|блок живлення|перетворювач/],
  ['frame','Frames',/frame|canopy|(^|\s)рама(\s|$)/],
  ['prop','Props',/\bprops?\b|propell|juicy|hurricane|fury \d|\d-?blade|пропелер/],
@@ -367,7 +367,7 @@ const SIZE={mini:['Mini, under 250 g',1],small:['Small, 0.25–2 kg',2],medium:[
 const subF={id:'sub',label:'Type',get:o=>(o.sub||[]).filter(x=>SUB[x]&&SUB[x][1]===cat),name:k=>SUB[k]?.[0]||k,ord:k=>SUB[k]?.[2]||99};
 const sizeF={id:'size',label:'Size',get:o=>o.sz?[o.sz]:[],name:k=>SIZE[k]?.[0]||k,ord:k=>SIZE[k]?.[1]||9};
 // RF detectors split in two: cheap analog FPV video scanners, and everything else
-const AVS=/video|відео|видео|analog|аналог|5[.,]8 ?g|1[.,]2 ?g|\bfpv\b|chuika|чуйка|obri[iy]|обрій|wideband|широкосмуг|indicator|індикатор|индикатор|tester|тестер|scanner|сканер|\bvrx\b|frequency (meter|counter)|частотомер/i;
+const AVS=/video|відео|видео|analog|аналог|5[.,]8 ?g|1[.,]2 ?g|\bfpv\b|chuika|chuyka|чуйка|obri[iy]|обрій|wideband|широкосмуг|indicator|індикатор|индикатор|tester|тестер|scanner|сканер|\bvrx\b|frequency (meter|counter)|частотомер/i;
 const rfType=o=>AVS.test(o.n+' '+(o.n0||'')+' '+(o.x||''))||(!String(o.s).startsWith('x-')&&o.nok!=null&&o.nok<15000)?'avs':'other';
 const rfF={id:'rft',label:'RF type',get:o=>sel.sub==='rf'&&(o.sub||[]).includes('rf')?[rfType(o)]:[],name:k=>({avs:'Analog video scanners',other:'Other RF'})[k]||k,ord:k=>k==='avs'?1:2};
 const CUAS_FACETS={detect:[subF,rfF],counter:[subF,bandF]};

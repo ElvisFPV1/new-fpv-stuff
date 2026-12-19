@@ -650,6 +650,32 @@
       ],
       "img": "https://cdn.prod.website-files.com/6979a3442fa21e2d95d5a474/69c5220453733c7f23bfa4ae_c2%20sysytem.png",
       "x": "AI command & control with sensor fusion, computer vision and friend-or-foe identification."
+    },
+    {
+      "mode": "cuas",
+      "maker": "bluebirdtech",
+      "n": "Chipa net launcher",
+      "u": "https://www.blue-bird.tech/en/products/net-launcher-chipa-by-bluebird-tech/",
+      "sub": [
+        "nets"
+      ],
+      "pr": 73.64,
+      "c": "USD",
+      "img": "https://www.blue-bird.tech/wp-content/uploads/2026/01/sitkomet_chipa_vid_bluebird_tech_4-scaled.jpg",
+      "x": "Compact hand-held net launcher against FPV drones and light UAVs at short range: 3×3 m net, about 0.2 s deployment."
+    },
+    {
+      "mode": "cuas",
+      "maker": "bluebirdtech",
+      "n": "Pouch for the Chipa net launcher",
+      "u": "https://www.blue-bird.tech/en/products/pouch-for-the-chipa-net-launcher/",
+      "sub": [
+        "nets"
+      ],
+      "pr": 15.68,
+      "c": "USD",
+      "img": "https://www.blue-bird.tech/wp-content/uploads/2026/11/1-2.jpg",
+      "x": "Carry pouch for the Chipa net launcher."
     }
   ],
   "drop": [

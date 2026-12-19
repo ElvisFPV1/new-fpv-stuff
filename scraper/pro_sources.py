@@ -223,7 +223,7 @@ CUAS = [
     ("tytan", "TYTAN Technologies", "https://tytan-technologies.com", "Germany", "s", []),
     ("unival", "unival group", "https://www.unival-group.com", "Germany", "s", []),
     # Ukraine
-    ("bluebirdtech", "BlueBird Tech", "https://bluebird.tech", "Ukraine", "s", []),
+    ("bluebirdtech", "BlueBird Tech", "https://www.blue-bird.tech/en/", "Ukraine", "x", []),  # blocks GitHub; products are in scrape.py / pro_overrides.json
     ("generalcherry", "General Cherry", "https://generalcherry.com", "Ukraine", "s", []),
     ("kvertus", "Kvertus", "https://kvertus.ua/en/", "Ukraine", "s", []),
     ("piranha", "Piranha Tech", "https://piranha-tech.com", "Ukraine", "s", []),

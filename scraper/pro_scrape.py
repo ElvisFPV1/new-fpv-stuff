@@ -841,6 +841,7 @@ def run_mode(mode, only, rates, deadline):
         if it["u"] not in seen:
             seen.add(it["u"]); uniq.append(it)
     uniq = apply_overrides(mode, uniq, report, old.get("items", []))
+    nok_fill(uniq, rates)
     for it in uniq:  # launch date: store/page date, else first seen
         d = it.get("d")
         if d and re.match(r"\d{4}-\d\d-\d\d", d):
@@ -860,6 +861,14 @@ def run_mode(mode, only, rates, deadline):
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
 
 
+def nok_fill(items, rates):
+    """Hand-added products with a price but no NOK yet."""
+    for it in items:
+        c = (it.get("c") or "USD").upper()
+        if it.get("pr") and it.get("nok") is None and c in rates:
+            it["nok"] = round(it["pr"] * rates[c])
+
+
 def main_overrides():
     """Apply pro_overrides.json to the current lists (no maker sites are read)."""
     for mode in ("cuas", "cam"):
@@ -868,6 +877,7 @@ def main_overrides():
         except Exception:
             continue
         d["items"] = apply_overrides(mode, d["items"], d["sources"], d["items"])
+        nok_fill(d["items"], d.get("rates") or {})
         json.dump(d, open(OUT[mode], "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         print(mode, len(d["items"]), "after hand corrections")
 
