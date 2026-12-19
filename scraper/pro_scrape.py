@@ -612,7 +612,7 @@ def read_maker(src, mode, prev):
     today = datetime.datetime.now(OSLO).date().isoformat()
     items, err, how = [], None, ""
     old = {it["u"]: it for it in prev}
-    lim = (30 if mode == "cuas" else 20) if kind in ("s", "f") else 12
+    lim = 80 if kind in ("s", "f") else 30  # whole catalogues from makers (earlier 30/20/12)
 
     dbg = DEBUG.setdefault(key, {"rej": []})
 
@@ -672,7 +672,7 @@ def read_maker(src, mode, prev):
         it = finish(dict(p, f=None))
         if it:
             keep(it)
-        if len(items) >= (25 if mode == "cam" else 15):
+        if len(items) >= 150:
             break
 
     # 2. product pages from the sitemap / home page

@@ -1,0 +1,13 @@
+name: probe (temporary)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests beautifulsoup4 lxml curl_cffi
+      - run: PRO_DEBUG=1 python scraper/pro_scrape.py millibeam skeydrone bradar accipiter airmatrix calian defsecintel perfsol patria exavision paras rrp zen arielphotonics skapion login cetc dahua lizheng sph destinus microflown tno pitradwar wbgroup yugoimport datcon art gmv forceeffect kirintec securiton carmenta walkera jjrc ruko sunflower ehang topxgun aereo nearthlab robotaviation icr globeflight xm2 || true
+      - run: python -c "import json;d=json.load(open('docs/pro-debug.json'));[print(k, 'cands',v.get('cands'),'pl',v.get('pl'),'read',v.get('read'),'| sample',v.get('sample',[])[:8],'| rej',v.get('rej',[])[:8]) for k,v in d.items()]"
