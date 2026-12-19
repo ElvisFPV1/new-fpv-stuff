@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T10:21:20Z",
+"updated": "2026-12-19T12:11:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1975,6 +1975,7 @@
 "https://en.defence-ua.com/weapon_and_tech/poland_calls_its_san_counter_drone_system_test_a_success_though_the_apkws_launcher_was_empty_and_one_turret_reportedly_kept_missing-20719.html",
 "https://en.defence-ua.com/weapon_and_tech/rheinmetall_unveils_rv_008_an_fpv_drone_that_doubles_as_smart_mine_with_warhead_that_swivels_to_pierce_600mm_of_armor_from_the_ground-20617.html",
 "https://en.defence-ua.com/weapon_and_tech/ukraine_uses_ai_powered_interceptor_drone_to_shoot_down_jet_powered_geran_5_drone_for_the_first_time_video-20685.html",
+"https://en.defence-ua.com/weapon_and_tech/ukraines_21st_brigade_deploys_ai_assisted_merops_interceptors_against_russian_shahed_drones-20804.html",
 "https://en.defence-ua.com/weapon_and_tech/what_could_be_new_version_of_aim_9x_missile_used_in_ukraine_to_shoot_down_russian_missiles_drones_what_makes_it_special-20596.html",
 "https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
 "https://militarnyi.com/en/news/japan-cuts-missile-purchases-drone-orders/",
