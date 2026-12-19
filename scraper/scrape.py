@@ -51,7 +51,7 @@ SOURCES = [
     # manufacturers and more shops: platform auto-detected, newest products first
     ("tbs", "Team BlackSheep", "https://www.team-blacksheep.com/", "USD", 20, "auto"),
     ("rushfpv", "RUSHFPV", "https://rushfpv.net/", "USD", 20, "auto"),
-    ("foxeer", "Foxeer", "https://www.foxeer.com/new-arrival-t-57", "USD", 20, "html"),
+    ("foxeer", "Foxeer", "https://www.foxeer.com/new-arrival-t-57", "USD", 400, "foxeer"),
     ("hglrc", "HGLRC", "https://www.hglrc.com/", "USD", 20, "auto"),
     ("speedybee", "SpeedyBee", "https://www.speedybee.com/", "USD", 20, "auto"),
     ("darwinfpv", "DarwinFPV", "https://www.darwinfpv.com/", "USD", 20, "auto"),
@@ -773,7 +773,67 @@ def static_list(src):
     return [item(n, j["base"] + path, pr, src[3], im if im.startswith("http") else j["img"] + quote(im), d + "T00:00:00Z" if d else None) for n, path, pr, d, im in j["items"]]
 
 
-STRATS = {"static": static_list, "css": css, "auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
+FOXEER_CATS = ("new-arrival-t-57 fpv-t-58 action-cam-t-46 fpv-cam-t-40 hi-res-t-47 racing-t-48 full-weather-t-49 night-fly-t-51 "
+               "classic-t-50 zoom-t-55 flight-controller-t-78 esc-t-79 vtx-vrx-t-80 elrs-t-75 others-t-82 accessory-t-6 hd-cam-parts-t-70 "
+               "t-rex-parts-t-62 predator-parts-t-63 toothless-parts-t-64 cat-parts-t-65 falkor-parts-t-66 razer-parts-t-67 arrow-parts-t-68 "
+               "periphery-t-60 clearance-t-59").split()  # airsoft-t-61 left out
+
+
+def foxeer(src):
+    """The whole Foxeer catalogue. Pictures are lazy-loaded (a spinner gif in src), so take whichever
+    attribute points at /upload/; the upload folder (goods/YYYY-MM-DD) is the launch date."""
+    key, name, url, cur, lim, _ = src
+    base = "https://www.foxeer.com"
+
+    def pic(im):
+        if im is None:
+            return ""
+        for v in im.attrs.values():
+            v = " ".join(v) if isinstance(v, list) else str(v)
+            m = re.search(r"(?:https?:)?//[^\s\"',]*?/upload/[^\s\"',]+|/upload/[^\s\"',]+", v)
+            if m:
+                return urljoin(base, m.group(0).replace("//upload/", "/upload/"))
+        return ""
+
+    def cat(c):
+        out = []
+        for pg in range(1, 30):
+            try:
+                soup = BeautifulSoup(get(f"{base}/{c}?page={pg}"), "lxml")
+            except Exception:
+                break
+            cards = soup.select("li.product-item")
+            new = 0
+            for li in cards:
+                a = li.select_one("h3 a[href], .product-name a[href]") or li.find("a", href=re.compile(r"-g-\d+"))
+                if not a:
+                    continue
+                u = urljoin(base, a["href"]).split("?")[0]
+                if any(o["u"] == u for o in out):
+                    continue
+                new += 1
+                img = pic(li.find("img"))
+                m = re.search(r"/goods/(\d{4}-\d\d-\d\d)/", img)
+                pe = li.select_one(".price ins") or li.select_one(".price")
+                out.append(item(a.get_text(" "), u, parse_amount(pe.get_text(" ") if pe else None, cur), cur, img,
+                                m.group(1) + "T00:00:00Z" if m else None))
+            if not cards or not new:
+                break
+        return out
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        lists = list(ex.map(cat, FOXEER_CATS))
+    out, seen = [], set()
+    for lst in lists:
+        for r in lst:
+            if r["u"] not in seen:
+                seen.add(r["u"]); out.append(r)
+    if not out:
+        raise RuntimeError("no product cards found")
+    return out[:lim]
+
+
+STRATS = {"static": static_list, "foxeer": foxeer, "css": css, "auto": auto, "shopify": shopify, "woo": woo, "html": html, "elefun": elefun, "iflight_home": iflight_home,
           "bigcommerce": bigcommerce, "magento": magento, "prestashop": prestashop, "dji": dji,
           "wix603700": wix603700, "ua_auto": ua_auto, "weblium": weblium}
 
