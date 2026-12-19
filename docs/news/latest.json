@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T22:01:33Z",
+"updated": "2026-12-19T21:38:41Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -242,13 +242,6 @@
 "ts": 1797683799
 },
 {
-"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
-"u": "https://oscarliang.com/dji-goggles-mods/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797680747
-},
-{
 "t": "Satellites Detected Fire at Russian Primorsko-Akhtarsk Air Base Following Drone Attack",
 "u": "https://militarnyi.com/en/news/satellites-detected-fire-at-russian-primorsko-akhtarsk-air-base-following-drone-attack/",
 "s": "Militarnyi",
@@ -263,25 +256,18 @@
 "ts": 1797670149
 },
 {
-"t": "DJI Price Going Up Soon in December – Will Goggles 3, N3 and O4 Air Units Get More Expensive?",
-"u": "https://oscarliang.com/dji-price-going-up-2026/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797668391
-},
-{
-"t": "Tinkerglass: FREE Analog FPV Mod for DJI Goggles 3 – Better Than Visor?",
-"u": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797668372
-},
-{
 "t": "Drones Attack Rostvertol—One of Russia’s Largest Military Helicopter Manufacturers",
 "u": "https://militarnyi.com/en/news/drones-attack-rostvertol-one-of-russias-largest-military-helicopter-manufacturers/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797666087
+},
+{
+"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+"u": "https://oscarliang.com/dji-goggles-mods/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797638458
 },
 {
 "t": "The French Navy Forms Its First Squadron of Ship-Based Drones",
@@ -949,6 +935,13 @@
 "ts": 1797475082
 },
 {
+"t": "Tinkerglass: FREE Analog FPV Mod for DJI Goggles 3 – Better Than Visor?",
+"u": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797465625
+},
+{
 "t": "Air Defense, Drones and Training: Denmark to Provide Ukraine With €657 Million in Military Aid",
 "u": "https://militarnyi.com/en/news/air-defense-drones-and-training-denmark-to-provide-ukraine-with-657-million-in-military-aid/",
 "s": "Militarnyi",
@@ -1138,13 +1131,6 @@
 "ts": 1797423480
 },
 {
-"t": "No More Ads for Patreon Members: New Patreon Benefit",
-"u": "https://oscarliang.com/no-more-ads-for-patreon-members/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797423375
-},
-{
 "t": "Colombia Drone Attack Aimed at Police Injures 60 at a Town Festival",
 "u": "https://dronexl.co/2026/12/16/colombia-drone-attack-inza-cauca-festival-60-injured/",
 "s": "DroneXL",
@@ -1311,6 +1297,13 @@
 "s": "Dronemagasinet",
 "c": "Norden",
 "ts": 1797373628
+},
+{
+"t": "No More Ads for Patreon Members: New Patreon Benefit",
+"u": "https://oscarliang.com/no-more-ads-for-patreon-members/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797373305
 },
 {
 "t": "USA to Resume Production of MQ-9A Reaper Drones Amid Losses in Iran",
@@ -1642,18 +1635,18 @@
 "ts": 1797311933
 },
 {
-"t": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
-"u": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797290303
-},
-{
 "t": "Skydio R10 at $6,000 vs. a $958 Lit Avata 2: What the Extra Money Buys",
 "u": "https://dronexl.co/2026/12/14/skydio-r10-webinar-dji-avata-2-light-kit-indoor-dfr/",
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797290280
+},
+{
+"t": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
+"u": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797290266
 },
 {
 "t": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
@@ -1927,6 +1920,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797245214
+},
+{
+"t": "PANDRONE AI project moves to experimental test phase",
+"u": "https://www.unmannedairspace.info/uncategorized/pandrone-ai-project-moves-to-experimental-test-phase/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797243809
 }
 ],
 "nodate": [
