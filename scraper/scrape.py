@@ -827,7 +827,7 @@ def css(src):
 def static_list(src):
     """Sites that block GitHub's servers (BlueBird: HTTP 403, AKK: Cloudflare check): their catalogue is kept by hand in scraper/<key>.json."""
     j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), src[0] + ".json"), encoding="utf-8"))
-    return [item(n, path if path.startswith("http") else j["base"] + path, pr, src[3], im if im.startswith("http") else j["img"] + quote(im), d + "T00:00:00Z" if d else None) for n, path, pr, d, im in j["items"]]
+    return [item(n, path if path.startswith("http") else j["base"] + path, pr, src[3], (im if im.startswith("http") else j["img"] + quote(im)) if im else "", d + "T00:00:00Z" if d else None) for n, path, pr, d, im in j["items"]]
 
 
 # sitemap strategy: product links from the maker's sitemap, details from each product page.
