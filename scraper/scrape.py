@@ -1295,6 +1295,45 @@ def machine_translate(text, lang=None):
     return t.replace("&quot;", '"').replace("&#39;", "'").replace("&amp;", "&")
 
 
+NO_PIC = re.compile(r"default-home_default|wpspin|placeholder|no[-_]?image|noimage|/default\.(?:png|jpe?g)$", re.I)
+
+
+def missing_pictures(items, prev, limit=60):
+    """Products whose store has no picture get the first Bing image result for their name (kept between runs)."""
+    import html as H
+    todo = []
+    for r in items:
+        if r.get("img") and not NO_PIC.search(r["img"]):
+            continue
+        o = prev.get(r["u"]) or {}
+        if o.get("ims") and o.get("img"):
+            r["img"], r["ims"] = o["img"], 1
+        else:
+            todo.append(r)
+    def find(r):
+        q = r["n"] if re.search(r"[a-z]", r["n"], re.I) else r["n"]
+        try:
+            t = get("https://www.bing.com/images/search?q=" + requests.utils.quote(q[:120]) + "&form=HDRSC2&first=1&setlang=en", tries=1, timeout=15)
+        except Exception:
+            return ""
+        for m in re.finditer(r'\bm="(\{[^"]+\})"', t):
+            try:
+                j = json.loads(H.unescape(m.group(1)))
+            except Exception:
+                continue
+            if j.get("turl"):
+                return j["turl"].split("&")[0] + "&w=500&h=400"
+        return ""
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        found = list(ex.map(find, todo[:limit]))
+    n = 0
+    for r, im in zip(todo, found):
+        if im:
+            r["img"], r["ims"] = im, 1
+            n += 1
+    print(f"pictures: {n} found by image search, {max(0, len(todo) - n)} products still without one")
+
+
 def english_names(items, prev, limit=150):
     """Product names on the page are English: our own list first, then earlier runs, then MyMemory for new names.
     The original name is kept in "n0" (search uses both); the link still goes to the store's own page."""
@@ -1382,6 +1421,7 @@ def main():
         seen.add(r["u"]); uniq.append(r)
     add_launch_dates(uniq, prev)
     english_names(uniq, prev)
+    missing_pictures(uniq, prev)
     data = {
         "since": since,
         "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
