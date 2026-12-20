@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T17:11:50Z",
+"updated": "2026-12-20T18:41:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 32
+"n": 31
 },
 {
 "name": "Breaking Defense",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Colombia Asks Ukraine for Anti-Drone Help, Eyes Production at Home",
+"u": "https://dronexl.co/2026/12/20/colombia-asks-ukraine-help-anti-drone-shield/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1797788640
+},
+{
+"t": "Epirus Says Leonidas Microwave Could Guard a US Base by Christmas",
+"u": "https://dronexl.co/2026/12/20/epirus-leonidas-microwave-first-us-base-deployment-christmas/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797787980
+},
 {
 "t": "CX2 Is Hiring a Manufacturing Supervisor in El Segundo",
 "u": "https://dronexl.co/2026/12/20/cx2-is-hiring-a-manufacturing-supervisor-in-el-segundo/",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797251220
-},
-{
-"t": "Axon Is Building a Taser Drone Its Ethics Board Advised Against",
-"u": "https://dronexl.co/2026/12/14/axon-taser-drone-thor-wired-face-recognition/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797250800
-},
-{
-"t": "STARK announces AI-enabled integrated counter-drone system",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/stark-announces-ai-enabled-integrated-counter-drone-system/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797249614
 }
 ],
 "nodate": [
