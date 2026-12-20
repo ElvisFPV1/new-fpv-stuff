@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T12:11:56Z",
+"updated": "2026-12-20T15:28:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Én pilot får fly fire droner samtidig – nye avanserte BLOS-tillatelser i USA",
+"u": "https://www.dronemag.no/en-pilot-far-fly-fire-droner-samtidig-nye-avanserte-blos-tillatelser-i-usa/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1797779977
+},
 {
 "t": "Japan to Replace Attack and Reconnaissance Helicopters with Drones by 2031",
 "u": "https://militarnyi.com/en/news/japan-to-replace-attack-and-reconnaissance-helicopters-with-drones-by-2031/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797248280
-},
-{
-"t": "Marines Evacuate ATO Veteran from Occupied Oleshky Across the Dnipro River Using a Heavy Shot Drone",
-"u": "https://militarnyi.com/en/news/drone-evacuates-ato-veteran-from-oleshky/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797247734
 }
 ],
 "nodate": [
