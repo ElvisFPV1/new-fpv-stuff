@@ -85,7 +85,7 @@ CUAS = [
     ("elbit", "Elbit Systems", "https://elbitsystems.com", "Israel", "b", ["ReDrone|c2,rf,jammer"]),
     ("iai", "IAI / ELTA Systems", "https://www.iai.co.il", "Israel", "b", ["Drone Guard|radar,jammer,c2"]),
     ("vorpal", "Vorpal", "https://www.vorpal-corp.com", "Israel", "s", ["VigilAir|rf"]),
-    # domain gone (checked 19 Dec 2026): ("mctech", "MCTECH Technology", "https://www.mctech-rf.com", "Israel", "s", []),
+    ("mctech", "MCTECH Technology", "https://www.mctech-jammers.com", "Israel", "s", []),  # moved to a new domain (found 20 Dec 2026)
     ("rafael", "Rafael", "https://www.rafael.co.il", "Israel", "b", ["Drone Dome|c2,laser,jammer", "Iron Beam|laser"]),
     ("regulus", "Regulus Cyber", "https://www.regulus.com", "Israel", "s", []),
     ("sentrycs", "Sentrycs", "https://sentrycs.com", "Israel", "s", []),
@@ -109,7 +109,7 @@ CUAS = [
     ("cetc", "CETC", "https://www.cetc.com.cn", "China", "b", []),
     ("dahua", "Dahua Technology", "https://www.dahuasecurity.com", "China", "b", []),
     ("hikvision", "Hikvision", "https://www.hikvision.com", "China", "b", []),
-    # domain gone (checked 19 Dec 2026): ("novoquad", "Hunan NovoQuad", "https://www.novoquaddis.com", "China", "s", []),
+    ("novoquad", "Hunan NovoQuad", "https://www.nqdefense.com", "China", "s", []),  # moved to a new domain (found 20 Dec 2026)
     ("digitaleagle", "Jiangsu Digital Eagle", "https://www.digitaleagle-uav.com", "China", "s", []),
     ("lizheng", "Lizheng Technology", "https://www.lizhengtech.com", "China", "s", []),
     ("norinco", "NORINCO", "http://en.norinco.cn", "China", "b", []),
