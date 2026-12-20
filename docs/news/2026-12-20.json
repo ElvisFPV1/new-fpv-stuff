@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-20",
+  "title": "Ukraina har bestilt fire L-39 Skyfox som «dronejegere» – og Android-telefonen kan bli en analog FPV-skjerm",
+  "intro": "En rolig helg i dronenyhetene, men det er likevel nok å lese. Ukraina har skrevet kontrakt på fire tsjekkiske jetfly bygget for å skyte ned droner, Tyskland fortsetter å betale for varmekameradroner som redder rådyrkalver, og i Sveits får piloter nå trene på DJIs største lastedrone. I USA vil en ammunisjonsprodusent lage batteripakker til droner, og en mann er tiltalt for å ha skutt ned en inspeksjonsdrone over strømlinjer. Til slutt for FPV-folket: en gratis app og en Wi-Fi-pinne til rundt hundre kroner gjør Android-telefonen til en analog FPV-skjerm.",
+  "sections": [
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Tyskland fortsetter å betale for droner som redder rådyrkalver – men potten krymper",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+          "imageCredit": "DroneXL",
+          "imageAlt": "Illustrasjonsbilde av flere DJI-droner",
+          "paras": [
+            "Hver vår dør tusenvis av rådyrkalver i Europa under slåttemaskinene. Kalvene ligger musestille i det høye graset og er nesten umulige å se. Med en drone med varmekamera kan frivillige fly over enga tidlig om morgenen, finne kalvene og bære dem i sikkerhet før bonden starter slåtten. I Tyskland har staten i flere år gitt penger til dette, og ordningen fortsetter i 2027.",
+            "Det tyske landbruksdepartementet (BMLEH) opplyste 17. desember at det er satt av 1,8 millioner euro til ordningen neste år. Det er rundt 300 000 euro mindre enn i 2026, da potten var på 2,1 millioner euro – et kutt på omtrent 14 prosent. Hver drone kan fortsatt få inntil 3000 euro i støtte. Landbruksminister Alois Rainer sier han ønsker at varmekameradroner skal brukes til å redde rådyrkalver over hele landet.",
+            "DroneXL har regnet på tallene og anslår at pengene vil dekke rundt 600 droner i 2027, mot omtrent 700 i år. Departementet selv oppgir ikke noe antall. Søknadsfristen åpner sent i første kvartal 2027 hos det føderale kontoret for landbruk og mat (BLE). Det er jaktlag, jegerforeninger og lokale rådyrredningsforeninger som kan søke.",
+            "Etter fjorårets regler må dronen være ny, ha både varmekamera og vanlig kamera, minst 20 minutters flytid og en funksjon for automatisk retur. Koster utstyret mindre enn 3000 euro, får foreningen bare dekket den faktiske prisen. Dronene som er kjøpt med støtte, kan også brukes ved utbrudd av dyresykdommer som afrikansk svinepest og fugleinfluensa, men da bare etter ordre fra myndighetene."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/19/germany-thermal-drone-fawn-rescue-subsidy-2027/" }
+          ]
+        },
+        {
+          "title": "Sveitsisk skole får trene piloter på DJIs 100-kilos lastedrone",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-flycart-100-mountain-flight.webp",
+          "imageCredit": "DJI, via DroneXL",
+          "imageAlt": "DJI FlyCart 100 i lufta over fjell",
+          "paras": [
+            "Den sveitsiske droneskolen Vertical Master, som holder til i Payerne i kantonen Vaud, har fått en SORA 2.5-tillatelse fra luftfartsmyndigheten FOCA. Den gir skolen lov til å utdanne piloter på DJI FlyCart 100 ved Swiss Drone Competence Center på flyplassen i Lodrino i Ticino. Skolen kunngjorde tillatelsen 4. desember, og innovasjonsparken i Ticino fulgte opp 14. desember med å kalle det den første SORA-godkjenningen på Lodrino.",
+            "FlyCart 100 er DJIs største lastedrone. Den ble vist fram i juni 2025, har en maksimal avgangsvekt på 170 kilo og kan bære opptil 100 kilo. Slike droner brukes blant annet til å frakte utstyr opp i fjellet, der alternativet ofte er helikopter. Skolen kjøpte dronen 21. september og hadde tillatelsen i hånden om lag ti uker senere. Ifølge innovasjonsparken skal all FlyCart 100-opplæring i Sveits samles i Lodrino.",
+            "Vilkårene i tillatelsen er ikke offentlige. Det er ikke oppgitt hvilket risikonivå (SAIL) operasjonen er satt til, eller om det gjelder begrensninger på høyde, last eller flyging innenfor synsvidde. FOCA har bare tatt imot søknader etter SORA 2.5 siden 1. april i år, og opplyser at saksbehandlingen for tiden tar lengre tid enn vanlig. SORA er den felles europeiske metoden for å vurdere risiko i den spesifikke kategorien – den samme metoden norske operatører bruker overfor Luftfartstilsynet."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/19/vertical-master-flycart-100-sora-lodrino/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Ammunisjonsprodusent vil lage batteripakker til droner",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/first-breach-drone-prototypes-hagerstown.webp",
+          "imageCredit": "First Breach, via DroneXL",
+          "imageAlt": "To droneprototyper fra First Breach",
+          "paras": [
+            "First Breach Inc., en børsnotert ammunisjonsprodusent fra Hagerstown i Maryland, kunngjorde 16. desember at selskapet vil begynne å sette sammen litium-ion-batteripakker til droner tidlig i 2027. Pakkene skal brukes i selskapets egne droner, men skal også selges til andre droneprodusenter. Selskapet nevner i tillegg forsvar, elsykler og forbrukerelektronikk som mulige kunder.",
+            "Batteriene skal lages innenfor et ISO 9001-kvalitetssystem og testes etter FNs transportstandard UN 38.3, som kreves for å sende litiumbatterier. Målet er å produsere 2500 droner i uka fra andre kvartal 2027. Selskapet har i dag rundt 7400 kvadratmeter i drift, og en utvidelse på omtrent 18 500 kvadratmeter er under planlegging.",
+            "Bare to dager før, 14. desember, viste First Breach fram en 15-tommers drone i to versjoner – én for rekognosering og én for enveisangrep – med opptil 55 minutters flytid. Den første ordren på droner kom 10. desember fra et ikke navngitt internasjonalt konsulentselskap. Størrelsen på ordren er ikke oppgitt. Saken er et eksempel på hvordan amerikansk forsvarsindustri nå prøver å bygge opp hele leverandørkjeden for droner selv, inkludert batteriene som i dag stort sett kommer fra Asia."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/19/first-breach-drone-battery-packs-maryland/" }
+          ]
+        },
+        {
+          "title": "Mann tiltalt for å ha skutt ned inspeksjonsdrone over strømlinjer – risikerer 20 år",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-matrice-30-enterprise-inspection-drone-front.webp",
+          "imageCredit": "DroneXL",
+          "imageAlt": "Illustrasjonsbilde av en DJI Matrice 30-inspeksjonsdrone (ikke dronen i saken)",
+          "paras": [
+            "En føderal storjury i California har tiltalt en 50 år gammel mann for å ha skutt ned en drone som inspiserte strømlinjer i byen Tracy. Ifølge tiltalen skjøt han dronen ned med et luftgevær 12. august 2025, la den i bilen sin og dumpet den senere ved en vei. Tiltalen ble avgitt 17. desember og kunngjort av statsadvokaten dagen etter.",
+            "Mannen er tiltalt på to punkter: skade på eller ødeleggelse av et luftfartøy, som har en strafferamme på inntil 20 år, og skade på eiendom tilhørende et energianlegg, med inntil fem år. Ved ransaking av bilen fant politiet et luftgevær, ammunisjon og annet utstyr. FBI har etterforsket saken sammen med det lokale politiet.",
+            "Det er ikke oppgitt hvilket kraftselskap som eide dronen, hvilken modell det var eller hva den var verdt. Tiltalen kom 16 måneder etter hendelsen. Saken er likevel et tydelig signal om at amerikanske myndigheter behandler droner som luftfartøy i straffeloven, slik at det å skyte ned en drone kan straffes like strengt som å skade et fly. Mannen regnes som uskyldig til det motsatte er bevist."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/19/federal-indictment-tracy-man-shot-down-utility-drone/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Gjør Android-telefonen til analog FPV-skjerm med en Wi-Fi-pinne til hundre kroner",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/Analog-FPV-Video-Android-Phone-fpvDROID-testing-setup.png",
+          "imageCredit": "Oscar Liang",
+          "imageAlt": "Android-telefon med USB-adapter som viser analog FPV-video",
+          "paras": [
+            "Oscar Liang har testet fpvDROID, en gratis app med åpen kildekode som gjør en vanlig Android-telefon til en mottaker for analog FPV-video på 5,8 GHz. Trikset er en billig USB-Wi-Fi-adapter med Realtek-brikken RTL8812BU. Appen styrer brikken direkte, slik at den kan ta imot det analoge videosignalet fra dronen og vise det på telefonskjermen.",
+            "Adapteren må ha akkurat denne brikken. Liang nevner en Comfast-modell til rundt 10 dollar fra AliExpress og TP-Link Archer T3U Plus til rundt 17 dollar, som er den han selv testet med. I tillegg trengs en USB 3.0 OTG-adapter, og telefonen må ha Android 10 eller nyere og en USB 3-port. Han testet med en OnePlus 7 Pro med Android 12.",
+            "Forsinkelsen fra kamera til skjerm målte han til 12–20 millisekunder med skjermen på 90 Hz, og 16–28 millisekunder på 60 Hz. Det er overraskende bra for et så enkelt oppsett. Appen kan også søke automatisk etter kanaler, fungere som spektrumanalysator, ta opp video og bruke to adaptere for diversity. Den viser signaler fra DJI, Walksnail og HDZero i spektrumet, men kan bare vise selve videoen fra analog og HDZero. Liang skriver at Divimath, selskapet bak HDZero, har tatt kontakt med utvikleren, så HDZero-støtten kan bli fjernet senere.",
+            "Konklusjonen hans er at dette er en fin skjerm for tilskuere eller for å sjekke hvilke kanaler som er i bruk på banen, men ingen erstatning for briller. Batteriet tappes raskt, telefonen kan ikke lades mens den brukes, appen må installeres utenfor Play-butikken, og den er fortsatt eksperimentell. Til sammenligning koster en enkel tre-tommers FPV-skjerm rundt 90–100 dollar."
+          ],
+          "links": [
+            { "name": "Oscar Liang", "url": "https://oscarliang.com/analog-android-phone-fpvdroid/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Ukraina har bestilt fire tsjekkiske L-39 Skyfox for å jakte på droner",
+          "image": "https://www.twz.com/wp-content/uploads/2026/11/L39NG.jpg",
+          "imageCredit": "Aero Vodochody, via The War Zone",
+          "imageAlt": "Et L-39NG Skyfox-fly fra Aero Vodochody",
+          "paras": [
+            "Ukraina har skrevet kontrakt på fire tsjekkiske L-39 Skyfox-fly i en egen versjon for å skyte ned droner. Det sa Ukrainas ambassadør i Tsjekkia, Vasyl Zvarytsj, i et intervju med Radio Svoboda. Flyene skal ha utstyr for å oppdage og bekjempe mål i lufta. Ambassadøren begrunnet kjøpet med at det ikke er økonomisk å bruke F-16 til å skyte ned droner, og at de lette jetflyene vil være et ekstra verktøy i luftvernet.",
+            "L-39NG Skyfox er et lett trenings- og angrepsfly fra Aero Vodochody. Produsenten har laget et «Drone Hunter»-konsept med et elektrooptisk siktesystem og raketter på 70 millimeter med laserstyring. Ifølge The War Zone koster en flytime rundt 1700–2300 dollar, mot rundt 22 000 dollar for et kampfly i F-16-klassen. En lasersøkende 70 mm-rakett koster 20 000–25 000 dollar, mens en luft-til-luft-rakett av typen AIM-9X koster rundt en halv million. Drone Hunter-versjonen er ennå ikke i operativ tjeneste noe sted.",
+            "Tsjekkia har tidligere sagt at landet kan levere opptil 16 Skyfox til Ukraina – de fire som nå er avtalt pluss tolv til som er under diskusjon. Aero lager rundt tolv fly i året, og produksjonen er etter det som er kjent fullbooket fram til andre kvartal 2027. Spørsmålet om å levere eldre L-159-fly fra det tsjekkiske flyvåpenet er fortsatt åpent. Defense Express har tidligere meldt at regningen for en hel skvadron av slike fly til Ukraina kan bli delt mellom flere europeiske land, blant dem Norge – det er ikke kjent om Norge er med på å betale."
+          ],
+          "links": [
+            { "name": "Militarnyi", "url": "https://militarnyi.com/en/news/ukraine-ordered-four-l-39-skyfox-aircraft-in-anti-drone-configuration/" },
+            { "name": "Radio Svoboda", "url": "https://www.radiosvoboda.org/a/news-ukraina-cheski-litaky/33922993.html" },
+            { "name": "The War Zone", "url": "https://www.twz.com/air/l-39ng-skyfox-jets-could-give-ukraine-a-critical-new-russian-drone-hunting-capability.md" },
+            { "name": "Defense Express", "url": "https://en.defence-ua.com/industries/europe_may_order_full_squadron_of_10_anti_shahed_l_39ng_skyfox_jets_for_ukraine_250_300m_bill_could_go_to_norway_denmark_netherlands_and_belgium-18865.html" }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var dagens utgave. Neste utgave kommer i morgen tidlig – med alt som har skjedd i helgen."
+}
