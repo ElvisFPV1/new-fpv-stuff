@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T10:51:23Z",
+"updated": "2026-12-20T11:15:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -184,6 +184,34 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797763216
+},
+{
+"t": "Asheville Police Captain Says His Skydio R10 Costs Over $8K a Year",
+"u": "https://dronexl.co/2026/12/20/skydio-r10-annual-cost-asheville-police/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797762960
+},
+{
+"t": "Allenwood Drone Plot Ends in Prison, With a Registration Conviction",
+"u": "https://dronexl.co/2026/12/20/allenwood-prison-drone-sentencing/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797762240
+},
+{
+"t": "No Trojan Robots Act Runs the DJI Playbook on Robot Dogs, Not Drones",
+"u": "https://dronexl.co/2026/12/20/no-trojan-robots-act/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797761640
+},
+{
+"t": "Army Sends 15 Counter-Drone Finalists, Including Powerus, to Morocco",
+"u": "https://dronexl.co/2026/12/20/army-c-uas-fly-away-kit-finalists-morocco/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797760980
 },
 {
 "t": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
@@ -1899,34 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797247200
-},
-{
-"t": "Exia Labs’ C-UAS decision support platform joins NATO DIANA programme",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/exia-labs-c-uas-decision-support-platform-joins-nato-diana-programme/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797247047
-},
-{
-"t": "Defensor and Nordan AI form partnership on C-UAS and electronic warfare",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/defensor-and-nordan-ai-form-partnership-on-c-uas-and-electronic-warfare/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797246537
-},
-{
-"t": "Aston Martin F1 Drops Drone Maker Ondas Within a Month, Won't Say Why",
-"u": "https://dronexl.co/2026/12/14/aston-martin-drops-ondas-sponsorship/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797246000
-},
-{
-"t": "Bluetti Elite 200 Mini: 2kWh Portable Power Station in Just 18.8 kg",
-"u": "https://www.firstquadcopter.com/accessories/power-stations/bluetti-elite-200-mini/",
-"s": "First Quadcopter",
-"c": "Hobby og FPV",
-"ts": 1797245711
 }
 ],
 "nodate": [
