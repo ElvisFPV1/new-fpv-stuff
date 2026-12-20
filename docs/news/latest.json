@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T03:06:00Z",
+"updated": "2026-12-20T10:51:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Russia Unveils Kholm Radar System Designed to Detect Drones",
+"u": "https://militarnyi.com/en/news/russia-unveils-kholm-radar-system-designed-to-detect-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797763216
+},
 {
 "t": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
 "u": "https://oscarliang.com/analog-android-phone-fpvdroid/",
@@ -1920,13 +1927,6 @@
 "s": "First Quadcopter",
 "c": "Hobby og FPV",
 "ts": 1797245711
-},
-{
-"t": "JIATF 401 selects D-Fend Solutions’ C-UAS sensors",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-selects-d-fend-solutions-c-uas-sensors/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797245214
 }
 ],
 "nodate": [
