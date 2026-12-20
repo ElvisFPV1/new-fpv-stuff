@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T11:15:39Z",
+"updated": "2026-12-20T11:41:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Japan to Replace Attack and Reconnaissance Helicopters with Drones by 2031",
+"u": "https://militarnyi.com/en/news/japan-to-replace-attack-and-reconnaissance-helicopters-with-drones-by-2031/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797765081
+},
 {
 "t": "Russia Unveils Kholm Radar System Designed to Detect Drones",
 "u": "https://militarnyi.com/en/news/russia-unveils-kholm-radar-system-designed-to-detect-drones/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797247734
-},
-{
-"t": "Iran Claims It Destroyed a US Drone Command Center in Kuwait",
-"u": "https://dronexl.co/2026/12/14/irgc-claims-kuwait-ali-al-salem-drone-command-center/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797247200
 }
 ],
 "nodate": [
