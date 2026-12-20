@@ -76,6 +76,7 @@ SOURCES = [
     ("truerc", "TrueRC", "https://truerc.com/shop-c2", "USD", 3000, "prestashop"),
     ("s603700", "603700", "https://www.603700fpv.com.ua/catalog", "UAH", 3000, "wix603700"),
     # Ukrainian makers and shops (added 6 Dec 2026): platform auto-detected, one quick try each
+    ("drono", "Drono", "https://drono.store/new-products", "UAH", 200, "static"),  # didn't answer GitHub; newest list kept by hand
     ("aspiryn", "Аспірин", "https://aspiryn.com.ua", "UAH", 3000, "ua_auto"),
     ("babai", "БАБАЙ", "https://babai.com.ua", "UAH", 3000, "ua_auto"),
     ("itlspectrum", "ІТЛ Спектрум", "https://itl-spectrum.com/", "UAH", 3000, "html"),
@@ -85,6 +86,8 @@ SOURCES = [
     ("air3f", "AIR3F", "https://air3f.com.ua", "UAH", 3000, "ua_auto"),
     ("ariadna", "Ariadna", "https://bavovna.team", "UAH", 3000, "ua_auto"),
     ("bloomtech", "Bloomtech", "https://bloomtech.com.ua", "UAH", 3000, "ua_auto"),
+    ("dronefpvracer", "Drone FPV Racer", "https://www.drone-fpv-racer.com/en/501-new-products", "EUR", 200, "static"),  # blocks GitHub; newest list kept by hand
+    ("eachine", "Eachine", "https://www.eachine.com/", "USD", 3000, "sitemap"),
     ("geprc", "GEPRC", "https://geprc.com/", "USD", 3000, "static"),
     ("akktek", "AKK", "https://www.akktek.com/products.html", "USD", 200, "static"),
     ("bluebird", "BlueBird Tech", "https://www.blue-bird.tech/en/category/products/", "USD", 200, "static"),
@@ -128,6 +131,7 @@ SOURCES = [
     ("dronesrussia_g", "Drones-Russia", "https://drones-russia.ru/catalog/fpv-glasses/", "RUB", 15, "css"),
     ("dronesrussia_j", "Drones-Russia", "https://drones-russia.ru/catalog/podavitel-dronov/", "RUB", 20, "css"),
     ("dronesrussia_v", "Drones-Russia", "https://drones-russia.ru/catalog/reb-na-avto/", "RUB", 15, "css"),
+    ("djirus", "DJI-Rus", "https://dji-rus.ru/seriya-fpv-dji/", "RUB", 200, "static"),  # resets GitHub's connections; kept by hand
     ("airshop", "Airshop", "https://www.airshop.ru/collection/novinki", "RUB", 40, "ua_auto"),
     ("djistor", "DJIstor", "https://djistor.ru/all/kvadrokoptery-fpv/?sort_by=timestamp&sort_order=desc", "RUB", 30, "css"),
 ]
@@ -136,9 +140,9 @@ ALIAS = {"getfpv_p2": "getfpv", "hobbyrc_fpv": "hobbyrc", "hdzero_us": "hdzero",
          "dronesrussia_g": "dronesrussia", "dronesrussia_j": "dronesrussia", "dronesrussia_v": "dronesrussia"}
 
 # Ukrainian sources: the site has a button to show or hide them
-UA_KEYS = {"flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "aspiryn", "babai", "itlspectrum", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "bravetech", "carrier", "contradrone", "dec1", "difly", "droneframes", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "kiwi", "kseonics", "metalwings", "motorg", "odv", "propua", "radion", "scream", "seekuav", "sezam", "stingbee", "udc", "victory", "vidik", "vyriy", "xrush4"}
+UA_KEYS = {"drono", "flymod", "fpvua", "fpvkit", "rcstore", "hobbyt", "flasharmy", "inkas", "s603700", "aspiryn", "babai", "itlspectrum", "ovatech", "dronebud", "aeronetix", "air3f", "ariadna", "bloomtech", "bluebird", "bravetech", "carrier", "contradrone", "dec1", "difly", "droneframes", "fiberform", "flytex", "ftsystems", "inlab", "ismcomp", "karadag", "kiwi", "kseonics", "metalwings", "motorg", "odv", "propua", "radion", "scream", "seekuav", "sezam", "stingbee", "udc", "victory", "vidik", "vyriy", "xrush4"}
 # Russian sources: the "Orcs" region on the site
-RU_KEYS = {"airshop", "beastfpv", "fnsmart", "coptertime", "mydrone", "partsfpv", "dronedron", "quadrostore",
+RU_KEYS = {"djirus", "airshop", "beastfpv", "fnsmart", "coptertime", "mydrone", "partsfpv", "dronedron", "quadrostore",
            "dronesrussia", "dronesrussia_g", "dronesrussia_j", "dronesrussia_v", "djistor"}
 
 FALLBACK_RATES = {"NOK": 1.0, "USD": 10.0, "EUR": 11.0, "GBP": 13.0, "CAD": 7.0, "AUD": 6.5, "UAH": 0.24, "CNY": 1.4, "RUB": 0.13}
@@ -840,6 +844,8 @@ SITEMAPS = {
     "fatshark": (["https://www.fatshark.com/store-products-sitemap.xml"], r"/product-page/", 150),
     "siyi": (["LIST:https://shop.siyi.biz/products/?page={page}"], r"/products/[a-z0-9-]+$", 150),  # the sitemap is out of date
     "flywoo": (["https://flywoo.net/sitemap_products_1.xml"], r"/products/[^/]+$", 200),
+    "eachine": (["LIST:https://www.eachine.com/" + c + ".html?{page}" for c in ("FPV-Racing-Drone-c-2", "FPV-Goggles-c-11", "FPV-Monitor-c-12", "FPV-Camera-c-14", "FPV-System-c-10")],
+                r"-p-\d+\.html$", 100),  # its FPV categories only (Eachine also sells toys and RC cars)
 }
 _PREV_CACHE = None
 
