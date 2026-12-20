@@ -708,6 +708,103 @@
    "c": "USD",
    "img": "https://www.blue-bird.tech/wp-content/uploads/2026/11/1-2.jpg",
    "x": "Carry pouch for the Chipa net launcher."
+  },
+  {
+   "mode": "cuas",
+   "maker": "mctech",
+   "n": "MC-HORIZON 360E V",
+   "u": "https://www.mctech-jammers.com/#p-e360",
+   "sub": [
+    "radar",
+    "rf",
+    "visual",
+    "jammer"
+   ],
+   "img": "https://www.mctech-jammers.com/img/p-e360-3.webp",
+   "x": "Long-range site protection: 360° radar and RF SIGINT detection over 20 km, EO/IR tracking, RF jamming out to more than 6 km."
+  },
+  {
+   "mode": "cuas",
+   "maker": "mctech",
+   "n": "MC-HORIZON D360DFS.V5",
+   "u": "https://www.mctech-jammers.com/#p-dfs",
+   "sub": [
+    "rf",
+    "jammer"
+   ],
+   "img": "https://www.mctech-jammers.com/img/p-dfs-2.webp",
+   "x": "Mobile reactive jamming system against drones, quadcopters and small UAVs, with RF direction finding."
+  },
+  {
+   "mode": "cuas",
+   "maker": "mctech",
+   "n": "MC-HORIZON D360S.V5",
+   "u": "https://www.mctech-jammers.com/#p-d360s",
+   "sub": [
+    "rf",
+    "jammer"
+   ],
+   "img": "https://www.mctech-jammers.com/img/p-d360s-v4.webp",
+   "x": "Multi-layer reactive counter-drone jamming system for wide-area, long-range protection."
+  },
+  {
+   "mode": "cuas",
+   "maker": "mctech",
+   "n": "MC-HORIZON D360S.SPF.V5",
+   "u": "https://www.mctech-jammers.com/#p-d360spf",
+   "sub": [
+    "rf",
+    "jammer"
+   ],
+   "img": "https://www.mctech-jammers.com/img/p-d360spf-2.webp",
+   "x": "MIL-STD counter-drone system with reactive jamming and GNSS spoofing."
+  },
+  {
+   "mode": "cuas",
+   "maker": "mctech",
+   "n": "MC-HORIZON D360VMS.V5",
+   "u": "https://www.mctech-jammers.com/#p-vm",
+   "sub": [
+    "rf",
+    "jammer"
+   ],
+   "img": "https://www.mctech-jammers.com/img/p-vm-1.webp",
+   "x": "Vehicle-mounted reactive anti-drone jamming system for convoys and moving units."
+  },
+  {
+   "mode": "cuas",
+   "maker": "mctech",
+   "n": "MC-HORIZON DEC360 V5",
+   "u": "https://www.mctech-jammers.com/#p-dec",
+   "sub": [
+    "rf"
+   ],
+   "img": "https://www.mctech-jammers.com/img/p-dec.webp",
+   "x": "MIL-STD RF detector that finds and classifies drones, UAVs and their controllers."
+  },
+  {
+   "mode": "cuas",
+   "maker": "mctech",
+   "n": "MC-HORIZON D360BP.V5",
+   "u": "https://www.mctech-jammers.com/#p-bp",
+   "sub": [
+    "rf",
+    "jammer"
+   ],
+   "img": "https://www.mctech-jammers.com/img/p-bp.webp",
+   "x": "Man-pack reactive counter-drone jammer carried on a soldier's back."
+  },
+  {
+   "mode": "cuas",
+   "maker": "mctech",
+   "n": "MC-BLUEWAVE-D360DFS.V5",
+   "u": "https://www.mctech-jammers.com/#p-bw",
+   "sub": [
+    "rf",
+    "jammer"
+   ],
+   "img": "https://www.mctech-jammers.com/img/p-bw.webp",
+   "x": "Maritime reactive counter-drone system for ships and offshore sites."
   }
  ],
  "drop": [
