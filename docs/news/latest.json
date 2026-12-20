@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T15:51:44Z",
+"updated": "2026-12-20T17:11:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 33
+"n": 32
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "CX2 Is Hiring a Manufacturing Supervisor in El Segundo",
+"u": "https://dronexl.co/2026/12/20/cx2-is-hiring-a-manufacturing-supervisor-in-el-segundo/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797786000
+},
 {
 "t": "Én pilot får fly fire droner samtidig – nye avanserte BLOS-tillatelser i USA",
 "u": "https://www.dronemag.no/en-pilot-far-fly-fire-droner-samtidig-nye-avanserte-blos-tillatelser-i-usa/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797249614
-},
-{
-"t": "BlueBird Tech introduced the updated attack drone \"Bebradron 100\" with Starlink Mini and a range of 100 km",
-"u": "https://dev.ua/en/news/bebradron-100-1797249030",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797249420
 }
 ],
 "nodate": [
