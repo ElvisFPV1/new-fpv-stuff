@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T15:28:20Z",
+"updated": "2026-12-20T15:51:44Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -184,6 +184,20 @@
 "s": "Dronemagasinet",
 "c": "Norge",
 "ts": 1797779977
+},
+{
+"t": "SolaNika Flew a Drone With a 90-Second Battery for 12 Hours by Laser",
+"u": "https://dronexl.co/2026/12/20/solanika-laser-powered-drone-12-hour-flight-tunnel/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797778620
+},
+{
+"t": "Japan's 80,000-Drone Goal Is Commercial, With Wartime in Mind",
+"u": "https://dronexl.co/2026/12/20/japan-national-security-strategy-80000-drones-2030/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797777180
 },
 {
 "t": "Japan to Replace Attack and Reconnaissance Helicopters with Drones by 2031",
@@ -1913,20 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797249420
-},
-{
-"t": "Army Gives D-Fend Up to $200M for Drone Takeover, Then Orders Sensors",
-"u": "https://dronexl.co/2026/12/14/jiatf-401-d-fend-200-million-counter-drone-idiq/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797248760
-},
-{
-"t": "South Korea Logs 6,550 Drone Deliveries as US BVLOS Rule Stalls",
-"u": "https://dronexl.co/2026/12/14/south-korea-6550-drone-deliveries-2026-utm-remote-id/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797248280
 }
 ],
 "nodate": [
