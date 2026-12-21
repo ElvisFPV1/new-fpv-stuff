@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:01:06Z",
+"updated": "2026-12-21T12:11:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian-Made Sky Sentinel Turret Integrated Onto 60th Brigade’s THeMIS UGV",
+"u": "https://militarnyi.com/en/news/ukrainian-made-sky-sentinel-turret-integrated-onto-60th-brigades-themis-ugv/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797854640
+},
 {
 "t": "MatrixSpace reaches phase 2 of US Army C-UAS competition",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/matrixspace-reaches-phase-2-of-us-army-c-uas-competition/",
@@ -1920,13 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1797273733
-},
-{
-"t": "This Drone Flies in Any Weather: DJI Matrice 5T Hands-On",
-"u": "https://dronexl.co/2026/12/14/dji-matrice-5t-flies-in-any-weather-hands-on/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797273480
 }
 ],
 "nodate": [
