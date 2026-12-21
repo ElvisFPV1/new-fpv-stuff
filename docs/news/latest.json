@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T05:11:35Z",
+"updated": "2026-12-21T06:42:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -93,8 +93,8 @@
 },
 {
 "name": "Oscar Liang",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Dronethusiast",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Patria’s Autonomous Air and Sea Systems Operate Together",
+"u": "https://www.uasvision.com/2026/12/21/patrias-autonomous-air-and-sea-systems-operate-together/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797834042
+},
 {
 "t": "Colombia Asks Ukraine for Anti-Drone Help, Eyes Production at Home",
 "u": "https://dronexl.co/2026/12/20/colombia-asks-ukraine-help-anti-drone-shield/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797251727
-},
-{
-"t": "Frøya-aksjonen: 2 150 droneflyvninger etter oljeutslippet",
-"u": "https://droneavisa.no/tiepoint-froya-droneoperasjon/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1797229800
 }
 ],
 "nodate": [
