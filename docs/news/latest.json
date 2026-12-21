@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T18:52:16Z",
+"updated": "2026-12-21T19:12:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "AVSS lands $7.6 million deal for Canadian military drone system",
+"u": "https://dronedj.com/2026/12/21/canada-avss-drone-flying-beehive/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797879836
+},
 {
 "t": "Bulgaria Votes to Shoot Down Drones, but Not Where the Ships Sank",
 "u": "https://dronexl.co/2026/12/21/bulgaria-drone-shootdown-law-black-sea-eez/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797324303
-},
-{
-"t": "Russia Reportedly Develops “Pelargonia” Geran-5 Drone Variant With Heavier Warhead",
-"u": "https://united24media.com/defense-tech/russia-reportedly-develops-pelargonia-geran-5-drone-variant-with-heavier-warhead-25224",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797323868
 }
 ],
 "nodate": [
