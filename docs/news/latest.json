@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:43:39Z",
+"updated": "2026-12-21T12:51:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Black Sea attacks expose counter-UAS protection gap for commercial shipping",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/black-sea-attacks-expose-counter-uas-protection-gap-for-commercial-shipping/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797857483
+},
 {
 "t": "Bulgaria adopts new legislation on countering drones in its national airspace",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/bulgaria-adopts-new-legislation-on-countering-drones-in-its-national-airspace/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797274409
-},
-{
-"t": "Caddx Nexus X5 Tops BetaFPV's P1 in Bardwell Test, Needs Fixes to Fly",
-"u": "https://dronexl.co/2026/12/14/caddx-nexus-x5-aio-walksnail-ascent-whoop-bardwell-test/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797274380
 }
 ],
 "nodate": [
