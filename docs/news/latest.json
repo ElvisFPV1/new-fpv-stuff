@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T16:52:36Z",
+"updated": "2026-12-21T16:59:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 29
+"n": 28
 },
 {
 "name": "Breaking Defense",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1971,6 +1971,7 @@
 "https://en.defence-ua.com/news/ukrainian_drone_operators_hit_russian_d_30_giatsint_b_and_akatsiya_systems_burying_one_howitzer_under_earth-20812.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_strike_russian_bm_27_uragan_system_in_zaporizhzhia_region_video-20800.html",
 "https://en.defence-ua.com/news/ukrainian_drones_strike_armored_russian_locomotive_and_70_car_train_video-20828.html",
+"https://en.defence-ua.com/news/ukrainian_drones_strike_russian_armored_locomotive_and_70_car_train_video-20828.html",
 "https://en.defence-ua.com/news/ukrainian_fighter_pilot_intercepts_and_destroys_russian_geran_4_jet_powered_drone_video-20781.html",
 "https://en.defence-ua.com/news/ukrainian_fpv_drones_destroy_russian_self_propelled_artillery_system_in_multiple_strikes_video-20690.html",
 "https://en.defence-ua.com/news/ukrainian_naval_drones_hunting_russian_kalibr_submarines_for_britain_sounds_tempting_but_the_uk_only_hired_contractors_to_watch_them-20695.html",
