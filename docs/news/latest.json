@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T07:01:44Z",
+"updated": "2026-12-21T08:00:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Patrol police are testing sending drones to respond to calls and plan to use them to register traffic accidents",
+"u": "https://dev.ua/en/news/drony-politsii-1797837553",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797838980
+},
 {
 "t": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
 "u": "https://www.uasvision.com/2026/12/21/mq-9b-completes-first-flight-with-block-30-ground-control-station/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797252960
-},
-{
-"t": "Ukraine’s defence industry can produce over 10 million drones a year — Ministry of Defence",
-"u": "https://thedefender.media/en/2026/12/ukraine-drone-production-capacity/",
-"s": "The Defender",
-"c": "Krigen i Ukraina",
-"ts": 1797252609
 }
 ],
 "nodate": [
