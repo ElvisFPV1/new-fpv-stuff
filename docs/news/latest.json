@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T16:59:42Z",
+"updated": "2026-12-21T17:06:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
+"u": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
+"s": "Breaking Defense",
+"c": "Europa",
+"ts": 1797872400
+},
 {
 "t": "Army Special Ops Drone Techs Filmed Training on Chinese Airframes",
 "u": "https://dronexl.co/2026/12/21/army-special-ops-robotics-technicians-chinese-heewing-skywalker-drones/",
@@ -1920,13 +1927,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1797318120
-},
-{
-"t": "CAMCOPTER S-100 Part of European CBRN Capability Selected for Collaborative Procurement",
-"u": "https://www.uasvision.com/2026/12/15/camcopter-s-100-part-of-european-cbrn-capability-selected-for-collaborative-procurement/",
-"s": "UAS Vision",
-"c": "Europa",
-"ts": 1797317403
 }
 ],
 "nodate": [
