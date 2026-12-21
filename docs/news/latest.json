@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T11:00:07Z",
+"updated": "2026-12-21T11:13:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,6 +179,27 @@
 ],
 "items": [
 {
+"t": "Patton AI creates palm-sized C-UAS for soldier protection",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/patton-ai-creates-palm-sized-c-uas-for-soldier-protection/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797851465
+},
+{
+"t": "UK Defence – The Worst Is Booked for Next Year",
+"u": "https://www.suasnews.com/2026/12/uk-defence-the-worst-is-booked-for-next-year/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1797850882
+},
+{
+"t": "DJI Beginner Drone Gifts: $269 Flip Cuts It Close, $169 Neo Is Late",
+"u": "https://dronexl.co/2026/12/21/dji-beginner-drone-christmas-gift-amazon-prime-mini-3/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797849780
+},
+{
 "t": "Polish Striker Attack Drone, Tested in Ukraine, Wins Polish Army Trials",
 "u": "https://militarnyi.com/en/news/polish-striker-attack-drone-tested-in-ukraine-wins-polish-army-trials/",
 "s": "Militarnyi",
@@ -228,7 +249,7 @@
 "ts": 1797846799
 },
 {
-"t": "FPV UK secures CAA authorisation for observer-free FPV flights withsub-50g drones",
+"t": "FPV UK secures CAA authorisation for observer-free FPV flights with sub-50g drones",
 "u": "https://www.suasnews.com/2026/12/fpv-uk-secures-caa-authorisation-for-observer-free-fpv-flights-withsub-50g-drones/",
 "s": "sUAS News",
 "c": "Hobby og FPV",
@@ -1906,27 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797272942
-},
-{
-"t": "Ukraine Equips Upgraded Bebradrone 100 Strike UAV With Starlink Mini for 100 km Deep-Strike Missions",
-"u": "https://united24media.com/defense-tech/ukraine-equips-upgraded-bebradrone-100-strike-uav-with-starlink-mini-for-100-km-deep-strike-missions-25215",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797271902
-},
-{
-"t": "Protecting the Power Grid: The Cybersecurity Challenge of Drone Inspection Data",
-"u": "https://dronelife.com/2026/12/14/drone-inspection-data-power-grid-cybersecurity/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797271314
-},
-{
-"t": "Michigan’s Drone Manufacturing Boom: Is Federal Policy Paying Off?",
-"u": "https://dronelife.com/2026/12/14/michigan-drone-manufacturing-growth/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797270396
 }
 ],
 "nodate": [
