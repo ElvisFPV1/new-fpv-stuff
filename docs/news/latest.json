@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T09:31:46Z",
+"updated": "2026-12-21T09:58:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "AirHub to hire Business Development manager for UK, Ireland and Commonwealth",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/airhub-to-hire-business-development-manager-for-uk-ireland-and-commonwealth/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797846799
+},
 {
 "t": "Indian Army demonstrates indigenous C-UAS tech as drug smuggling by drones increases",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/indian-army-demonstrates-indigenous-c-uas-tech-as-drug-smuggling-by-drones-increases/",
@@ -1920,13 +1927,6 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1797255846
-},
-{
-"t": "DJI's New Home Battery Hits Canada With US-Style Outlets, Not The US",
-"u": "https://dronexl.co/2026/12/14/dji-power-auro-2000-elite-canada-launch-not-us/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797254580
 }
 ],
 "nodate": [
