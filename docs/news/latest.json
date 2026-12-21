@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T03:02:02Z",
+"updated": "2026-12-21T05:11:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -93,8 +93,8 @@
 },
 {
 "name": "Oscar Liang",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "Dronethusiast",
@@ -1975,6 +1975,7 @@
 "https://en.defence-ua.com/news/ukrainian_wild_division_drone_operators_thwart_russian_infantry_infiltration_attempt_in_camouflage_video-20736.html",
 "https://en.defence-ua.com/news/what_is_known_about_pelargonia_drone_russias_latest_geran_5k_variant_with_a_200_kg_warhead-20778.html",
 "https://en.defence-ua.com/news/will_the_hydis_projectselected_by_eu_as_ballistic_and_hypersonic_missile_interceptorhinder_ukrainian_freyja_initiative_with_fp_7xx_interceptor-20810.html",
+"https://en.defence-ua.com/weapon_and_tech/53t6_interceptor_from_a_135_amur_could_form_basis_for_new_kamerton_missile_system_what_we_know_about_this_weapon-20823.html",
 "https://en.defence-ua.com/weapon_and_tech/americas_1980s_abrams_ttb_tested_an_unmanned_turret_paved_the_way_for_a_140mm_block_iii_but_ended_up_in_museum-20671.html",
 "https://en.defence-ua.com/weapon_and_tech/china_built_new_trimaran_drone_to_ensure_pla_navy_advantage_over_us_navy-20731.html",
 "https://en.defence-ua.com/weapon_and_tech/china_unveils_a_loitering_munition_fired_straight_from_a_tanks_125mm_gun_offered_for_export_with_the_vt_4b-20641.html",
