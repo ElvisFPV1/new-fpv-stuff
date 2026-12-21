@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T13:33:39Z",
+"updated": "2026-12-21T14:22:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Beyond the Drone: Six Lessons from 2026 That Will Shape the Industry's Future",
+"u": "https://www.commercialuavnews.com/beyond-the-drone-six-lessons-from-2026-shape-industry-future",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1797862042
+},
 {
 "t": "Canada Fast-Tracks Military Drone Procurement to Build Domestic Industry",
 "u": "https://dronelife.com/2026/12/21/canada-military-drone-procurement/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797290280
-},
-{
-"t": "VIFLY WhoopStor 3 Gets a Better UI by Updating Firmware V1.20",
-"u": "https://oscarliang.com/vifly-whoopstor-3-new-ui-firmware/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797290266
 }
 ],
 "nodate": [
