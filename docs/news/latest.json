@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:20:51Z",
+"updated": "2026-12-21T15:24:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The Netherlands Tests Mobile Counter-Drone System Equipped with Radars, Electronic Warfare Systems and Interceptor Drones",
+"u": "https://militarnyi.com/en/news/the-netherlands-tests-mobile-counter-drone-system-equipped-with-radars-electronic-warfare-systems-and-interceptor-drones/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1797866267
+},
 {
 "t": "Kjøpte tre store droner – tiltalt for terrorforsøk i Danmark",
 "u": "https://www.dronemag.no/kjopte-tre-store-droner-tiltalt-for-terrorforsok-i-danmark/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797317149
-},
-{
-"t": "Slik lager Pyroteknikk droneshow med 200 droner",
-"u": "https://droneavisa.no/pyroteknikk-droneshow-200-droner/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1797316200
 }
 ],
 "nodate": [
