@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T10:32:05Z",
+"updated": "2026-12-21T11:00:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Polish Striker Attack Drone, Tested in Ukraine, Wins Polish Army Trials",
+"u": "https://militarnyi.com/en/news/polish-striker-attack-drone-tested-in-ukraine-wins-polish-army-trials/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797849084
+},
 {
 "t": "DroneShield launches portable kit to update counter-drone detection devices",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-launches-portable-kit-to-update-counter-drone-detection-devices/",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797270396
-},
-{
-"t": "Skydio Hires a Senior Technical Support Specialist in Bangalore",
-"u": "https://dronexl.co/2026/12/14/skydio-hires-a-senior-technical-support-specialist-in-bangalore/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797267600
 }
 ],
 "nodate": [
