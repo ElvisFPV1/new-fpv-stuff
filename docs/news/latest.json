@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:24:13Z",
+"updated": "2026-12-21T15:42:33Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 24
+"n": 23
 },
 {
 "name": "Unmanned Systems Technology",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Army Special Ops Drone Techs Filmed Training on Chinese Airframes",
+"u": "https://dronexl.co/2026/12/21/army-special-ops-robotics-technicians-chinese-heewing-skywalker-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797866880
+},
 {
 "t": "The Netherlands Tests Mobile Counter-Drone System Equipped with Radars, Electronic Warfare Systems and Interceptor Drones",
 "u": "https://militarnyi.com/en/news/the-netherlands-tests-mobile-counter-drone-system-equipped-with-radars-electronic-warfare-systems-and-interceptor-drones/",
@@ -1920,13 +1927,6 @@
 "s": "UAS Vision",
 "c": "Europa",
 "ts": 1797317403
-},
-{
-"t": "Lockheed Martin Demonstrates AI-Enabled Drone Swarms for Future Battlefields",
-"u": "https://www.uasvision.com/2026/12/15/lockheed-martin-demonstrates-ai-enabled-drone-swarms-for-future-battlefields/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797317149
 }
 ],
 "nodate": [
