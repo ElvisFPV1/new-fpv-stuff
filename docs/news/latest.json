@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T09:58:29Z",
+"updated": "2026-12-21T10:11:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,11 +179,39 @@
 ],
 "items": [
 {
+"t": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
+"u": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
+"ts": 1797847200
+},
+{
 "t": "AirHub to hire Business Development manager for UK, Ireland and Commonwealth",
 "u": "https://www.unmannedairspace.info/latest-news-and-information/airhub-to-hire-business-development-manager-for-uk-ireland-and-commonwealth/",
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797846799
+},
+{
+"t": "FPV UK secures CAA authorisation for observer-free FPV flights withsub-50g drones",
+"u": "https://www.suasnews.com/2026/12/fpv-uk-secures-caa-authorisation-for-observer-free-fpv-flights-withsub-50g-drones/",
+"s": "sUAS News",
+"c": "Hobby og FPV",
+"ts": 1797846460
+},
+{
+"t": "Lithuanian startup AMI WINGS pushes electric W-1E strike drone to 250km in winter trials",
+"u": "https://www.suasnews.com/2026/12/lithuanian-startup-ami-wings-pushes-electric-w-1e-strike-drone-to-250km-in-winter-trials/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797845975
+},
+{
+"t": "MS Dhoni-backed Garuda Aerospace Bags Indian Coast Guard Contract to Train 40 Personnel in Drone Operations",
+"u": "https://www.suasnews.com/2026/12/ms-dhoni-backed-garuda-aerospace-bags-indian-coast-guard-contract-to-train-40-personnel-in-drone-operations/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797845459
 },
 {
 "t": "Indian Army demonstrates indigenous C-UAS tech as drug smuggling by drones increases",
@@ -1899,34 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797261106
-},
-{
-"t": "Ukrainian reconnaissance drone \"Babka\" received navigation without GPS and increased flight range to 60 km",
-"u": "https://dev.ua/en/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797260040
-},
-{
-"t": "JIATF-401 awards D-Fend $200 million C-UAS contract",
-"u": "https://cuashub.com/en/content/jiatf-401-awards-d-fend-200-million-c-uas-contract/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797257756
-},
-{
-"t": "Around 300,000 People Work in Ukraine’s Defense Industry, Which Can Produce Over 10 Million Drones a Year – MoD",
-"u": "https://militarnyi.com/en/news/ukraine-can-make-10-million-drones-a-year/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797256781
-},
-{
-"t": "DARIT among three counter-drone companies selected for NATO program",
-"u": "https://cuashub.com/en/content/darit-among-three-counter-drone-companies-selected-for-nato-programme/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797255846
 }
 ],
 "nodate": [
