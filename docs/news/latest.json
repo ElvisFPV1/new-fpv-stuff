@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T20:02:10Z",
+"updated": "2026-12-21T21:24:51Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -178,6 +178,41 @@
 }
 ],
 "items": [
+{
+"t": "Navy Growler Jammer Shows Up With a Sidewinder and a Drone Kill Mark",
+"u": "https://dronexl.co/2026/12/21/navy-ea-18g-growler-aim-9x-drone-kill-mark/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797886680
+},
+{
+"t": "DroneShield Kit Updates 10 RfPatrol Drone Detectors at Once, Offline",
+"u": "https://dronexl.co/2026/12/21/droneshield-rfupdate-kit-rfpatrol-air-gapped-updates/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797885780
+},
+{
+"t": "Coventry Police's Week-Old $8,000 Drone Finds Missing Woman in Woods",
+"u": "https://dronexl.co/2026/12/21/coventry-police-drone-finds-missing-80-year-old-woman-woods/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797884940
+},
+{
+"t": "Bulloch County Drone Team Finds Lost Child, the Job It Was Built For",
+"u": "https://dronexl.co/2026/12/21/bulloch-county-sheriff-drone-finds-missing-child-georgia/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797884100
+},
+{
+"t": "Drone Drops Cannabis Sock Into Reims Prison Yard, Union Wants Defenses",
+"u": "https://dronexl.co/2026/12/21/reims-prison-drone-cannabis-resin-fo-justice/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797883320
+},
 {
 "t": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
 "u": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
@@ -1892,41 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797334522
-},
-{
-"t": "Feds: Messages in Reddit Drug Case Cite a Drone Drop at a County Jail",
-"u": "https://dronexl.co/2026/12/15/seatown-sudz-reddit-drone-drop-kent-jail-brenchley/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797334320
-},
-{
-"t": "DroneShield supports US Air Forces Central counter-drone effort",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-supports-us-air-forces-central-counter-drone-effort/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797332912
-},
-{
-"t": "Tiger attack helicopters show potential for counter-drone missions",
-"u": "https://cuashub.com/en/content/tiger-attack-helicopters-show-potential-for-counter-drone-missions/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797331818
-},
-{
-"t": "These Are Not the Lasers You Are Looking For…",
-"u": "https://www.suasnews.com/2026/12/these-are-not-the-lasers-you-are-looking-for/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797329444
-},
-{
-"t": "Six Killed in Explosive Drone Attack on Colombian Military",
-"u": "https://militarnyi.com/en/news/six-colombian-troops-killed-in-drone-attack/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797327159
 }
 ],
 "nodate": [
