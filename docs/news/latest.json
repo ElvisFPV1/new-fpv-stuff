@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T06:42:50Z",
+"updated": "2026-12-21T06:51:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "China Reveals Robotic Dog Equipped with Belt-Fed Close-Range C-UAS Automatic Shotgun",
+"u": "https://www.uasvision.com/2026/12/21/china-reveals-robotic-dog-equipped-with-belt-fed-close-range-c-uas-automatic-shotgun/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797835252
+},
+{
+"t": "Saw-Wielding Forestry Drone Cleaves Trees from Above",
+"u": "https://www.uasvision.com/2026/12/21/saw-wielding-forestry-drone-cleaves-trees-from-above/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797834634
+},
 {
 "t": "Patria’s Autonomous Air and Sea Systems Operate Together",
 "u": "https://www.uasvision.com/2026/12/21/patrias-autonomous-air-and-sea-systems-operate-together/",
@@ -1913,23 +1927,10 @@
 "s": "The Defender",
 "c": "Krigen i Ukraina",
 "ts": 1797252609
-},
-{
-"t": "China Video Shows 610 Interceptor Drones Against a 400-Drone Swarm",
-"u": "https://dronexl.co/2026/12/14/china-cec-1010-drone-swarm-vs-swarm-counter-drone-drill-zhuhai/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797252300
-},
-{
-"t": "Starting at 85,900 UAH and Controlled via Starlink: Ukraine Codifies the Ptashka-17 Starlink Strike FPV Drone",
-"u": "https://militarnyi.com/en/news/ukraine-codifies-ptashka-17-starlink-fpv/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797251727
 }
 ],
 "nodate": [
+"https://cuashub.com/en/content/jiatf-401-shifts-c-uas-evaluation-from-one-off-demos-to-continuous-testing/",
 "https://digitalstate.gov.ua/news/tech/aeromotors-masshtabuye-vlasne-vyrobnytstvo-dvyhuniv-dlia-droniv",
 "https://digitalstate.gov.ua/news/tech/brave1-to-present-ukrainian-drones-and-defense-tech-to-us-investors",
 "https://digitalstate.gov.ua/news/tech/ukraine-launches-national-student-fpv-drone-racing-league-to-boost-miltech-skills",
