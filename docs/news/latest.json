@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T17:06:10Z",
+"updated": "2026-12-21T17:23:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -183,6 +183,13 @@
 "u": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
 "s": "Breaking Defense",
 "c": "Europa",
+"ts": 1797872400
+},
+{
+"t": "Doodle Labs Is Hiring a Planner in Singapore",
+"u": "https://dronexl.co/2026/12/21/doodle-labs-is-hiring-a-planner-in-singapore/",
+"s": "DroneXL",
+"c": "Resten av verden",
 "ts": 1797872400
 },
 {
@@ -1920,13 +1927,6 @@
 "s": "Dronemagasinet",
 "c": "Norge",
 "ts": 1797321639
-},
-{
-"t": "DJI Power Auro 2000 Elite launches in Canada, but US buyers miss out",
-"u": "https://dronedj.com/2026/12/14/dji-power-auro-2000-elite/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1797318120
 }
 ],
 "nodate": [
