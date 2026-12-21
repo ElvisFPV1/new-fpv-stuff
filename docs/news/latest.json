@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T10:21:48Z",
+"updated": "2026-12-21T10:32:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -179,6 +179,20 @@
 ],
 "items": [
 {
+"t": "DroneShield launches portable kit to update counter-drone detection devices",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-launches-portable-kit-to-update-counter-drone-detection-devices/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797849062
+},
+{
+"t": "Australian government considers ADS-B mandate as part of its new National AAM Strategy",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/australian-government-considers-ads-b-mandate-as-part-of-its-new-national-aam-strategy/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797848629
+},
+{
 "t": "UK drone and model aircraft association members can fly micro UAS without competent observers",
 "u": "https://www.unmannedairspace.info/uncategorized/uk-drone-and-model-aircraft-association-members-can-fly-micro-uas-without-competent-observers/",
 "s": "Unmanned Airspace",
@@ -200,7 +214,7 @@
 "ts": 1797847200
 },
 {
-"t": "AirHub to hire Business Development manager for UK, Ireland and Commonwealth",
+"t": "AirHub to hire Business Development Manager for UK, Ireland and Commonwealth",
 "u": "https://www.unmannedairspace.info/latest-news-and-information/airhub-to-hire-business-development-manager-for-uk-ireland-and-commonwealth/",
 "s": "Unmanned Airspace",
 "c": "Europa",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797267600
-},
-{
-"t": "Uncrewed Views 2026 Year in Review: Regulation, Domestic Manufacturing, Workforce and New Drone Uses",
-"u": "https://www.commercialuavnews.com/uncrewed-views-2026-year-in-review-drone-industry-themes",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1797265933
-},
-{
-"t": "QinetiQ takes laser weapon expertise to international defence summit",
-"u": "https://www.suasnews.com/2026/12/qinetiq-takes-laser-weapon-expertise-to-international-defence-summit/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797262214
 }
 ],
 "nodate": [
