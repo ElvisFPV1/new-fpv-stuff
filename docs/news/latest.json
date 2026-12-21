@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T13:27:25Z",
+"updated": "2026-12-21T13:33:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "Canada Fast-Tracks Military Drone Procurement to Build Domestic Industry",
+"u": "https://dronelife.com/2026/12/21/canada-military-drone-procurement/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797859464
+},
+{
+"t": "Ruko F11PRO 2 Plus (RC4) First Flight: Flies Like a DJI Drone",
+"u": "https://dronexl.co/2026/12/21/ruko-f11pro-2-plus-rc4-first-flight/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797858480
+},
 {
 "t": "Black Sea attacks expose counter-UAS protection gap for commercial shipping",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/black-sea-attacks-expose-counter-uas-protection-gap-for-commercial-shipping/",
@@ -1913,20 +1927,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1797290266
-},
-{
-"t": "DroneXL Now Has One Marketplace for Drone Jobs, Providers and Projects",
-"u": "https://dronexl.co/2026/12/14/dronexl-projects-launch-drone-jobs-directory-marketplace/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797284760
-},
-{
-"t": "Joby starts test flights between two vertiports in Dubai",
-"u": "https://www.unmannedairspace.info/uncategorized/joby-starts-test-flights-between-two-vertiports-in-dubai/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797275458
 }
 ],
 "nodate": [
