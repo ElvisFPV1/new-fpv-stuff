@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T11:13:50Z",
+"updated": "2026-12-21T12:01:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "MatrixSpace reaches phase 2 of US Army C-UAS competition",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/matrixspace-reaches-phase-2-of-us-army-c-uas-competition/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797854118
+},
 {
 "t": "Patton AI creates palm-sized C-UAS for soldier protection",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/patton-ai-creates-palm-sized-c-uas-for-soldier-protection/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797273480
-},
-{
-"t": "US and Moroccan armed forces trial autonomous aircraft for casualty evacuation",
-"u": "https://www.unmannedairspace.info/uncategorized/us-and-moroccan-armed-forces-trial-autonomous-aircraft-for-casualty-evacuation/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797272942
 }
 ],
 "nodate": [
