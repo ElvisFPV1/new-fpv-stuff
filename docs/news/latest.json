@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T14:22:20Z",
+"updated": "2026-12-21T14:25:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1942,6 +1942,7 @@
 "https://en.defence-ua.com/industries/britain_hires_anduril_uk_to_build_drone_wingmen_for_its_ah_64e_apaches_likely_based_on_the_futuristic_thunder_tiltrotor-20742.html",
 "https://en.defence-ua.com/industries/china_imposes_export_controls_on_its_robot_wolves_from_december_29_guarding_possible_stepping_stone_to_combat_humanoids-20712.html",
 "https://en.defence-ua.com/industries/china_plans_to_produce_up_to_100000_jet_powered_shahed_copies_a_year_right_next_to_volvo_and_toyota_car_body_production-20698.html",
+"https://en.defence-ua.com/industries/czech_pbs_aerospace_plans_to_build_up_to_5000_jet_engines_for_missiles_and_drones_in_the_us_in_2027-20827.html",
 "https://en.defence-ua.com/industries/denmark_will_buy_drones_instead_of_new_tanks_but_without_drone_units_or_operators_its_lessons_from_ukraine_stay_on_paper-20705.html",
 "https://en.defence-ua.com/industries/turkiyes_baykar_k2_kamikaze_drone_drops_an_azak_e6_bomb_and_returns_to_base_turning_a_one_way_weapon_into_a_reusable_bomber-20672.html",
 "https://en.defence-ua.com/industries/vietnam_unveils_tn_03_a_12_meter_mini_submarine_for_combat_divers_instead_of_building_a_long_range_naval_drone-20748.html",
