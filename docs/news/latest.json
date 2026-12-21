@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T14:51:44Z",
+"updated": "2026-12-21T15:12:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 23
+"n": 24
 },
 {
 "name": "Unmanned Systems Technology",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Kjøpte tre store droner – tiltalt for terrorforsøk i Danmark",
+"u": "https://www.dronemag.no/kjopte-tre-store-droner-tiltalt-for-terrorforsok-i-danmark/",
+"s": "Dronemagasinet",
+"c": "Norden",
+"ts": 1797865492
+},
 {
 "t": "Beyond the Drone: Six Lessons from 2026 That Will Shape the Industry's Future",
 "u": "https://www.commercialuavnews.com/beyond-the-drone-six-lessons-from-2026-shape-industry-future",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797313123
-},
-{
-"t": "DroneShield Delivers Counter-UAS Capability to U.S. Air Forces Central",
-"u": "https://www.suasnews.com/2026/12/droneshield-delivers-counter-uas-capability-to-u-s-air-forces-central/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797311933
 }
 ],
 "nodate": [
