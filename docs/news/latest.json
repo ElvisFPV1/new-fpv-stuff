@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T17:51:31Z",
+"updated": "2026-12-21T18:30:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 28
+"n": 29
 },
 {
 "name": "Breaking Defense",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -613,6 +613,20 @@
 "ts": 1797666087
 },
 {
+"t": "Axon says police drones are cutting response times by 65%",
+"u": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797664206
+},
+{
+"t": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
+"u": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1797663748
+},
+{
 "t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
 "u": "https://oscarliang.com/dji-goggles-mods/",
 "s": "Oscar Liang",
@@ -732,25 +746,11 @@
 "ts": 1797597120
 },
 {
-"t": "Axon says police drones are cutting response times by 65%",
-"u": "https://dronedj.com/2026/12/18/axon-air-dfr-skydio-drone/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1797595806
-},
-{
 "t": "Fulton Jail's Dedrone Flagged a Drone; Warrant Lists No Contraband",
 "u": "https://dronexl.co/2026/12/18/fulton-county-jail-dedrone-drone-arrests/",
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797595740
-},
-{
-"t": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
-"u": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1797595348
 },
 {
 "t": "Canada's Record Drone Test Buy: 840 FPVs From a Drone Parachute Maker",
