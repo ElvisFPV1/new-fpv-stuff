@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:11:50Z",
+"updated": "2026-12-21T12:15:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -179,11 +179,11 @@
 ],
 "items": [
 {
-"t": "Ukrainian-Made Sky Sentinel Turret Integrated Onto 60th Brigade’s THeMIS UGV",
-"u": "https://militarnyi.com/en/news/ukrainian-made-sky-sentinel-turret-integrated-onto-60th-brigades-themis-ugv/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797854640
+"t": "Bulgaria adopts new legislation on countering drones in its national airspace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/bulgaria-adopts-new-legislation-on-countering-drones-in-its-national-airspace/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797855185
 },
 {
 "t": "MatrixSpace reaches phase 2 of US Army C-UAS competition",
