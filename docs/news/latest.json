@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T09:21:48Z",
+"updated": "2026-12-21T09:31:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797844440
+},
+{
+"t": "Drones Strike Russia’s 68th GRAU Ammunition Depot, the Largest in North Caucasus",
+"u": "https://militarnyi.com/en/news/drones-strike-russias-68th-grau-ammunition-depot-the-largest-in-north-caucasus/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797843734
 },
 {
 "t": "DJI Goggles 3 Analog Mod: Tinkerglass vs Visor Compared",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797254580
-},
-{
-"t": "Korean Air and Archer team up on next-gen UAS",
-"u": "https://www.unmannedairspace.info/urban-air-mobility/korean-air-and-archer-team-up-on-next-gen-uas/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797254103
 }
 ],
 "nodate": [
