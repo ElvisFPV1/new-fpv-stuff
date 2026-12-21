@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T08:45:23Z",
+"updated": "2026-12-21T09:21:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Indian Army demonstrates indigenous C-UAS tech as drug smuggling by drones increases",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/indian-army-demonstrates-indigenous-c-uas-tech-as-drug-smuggling-by-drones-increases/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797844440
+},
 {
 "t": "DJI Goggles 3 Analog Mod: Tinkerglass vs Visor Compared",
 "u": "https://www.firstquadcopter.com/news/dji-goggles-3-analog-mod-tinkerglass-vs-visor-compared/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797254103
-},
-{
-"t": "Fairfax County Drones Find 3 Critically Missing People in 3 Days",
-"u": "https://dronexl.co/2026/12/14/fairfax-county-police-dfr-drones-find-three-missing-people/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797253680
 }
 ],
 "nodate": [
