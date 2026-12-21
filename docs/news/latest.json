@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T01:06:38Z",
+"updated": "2026-12-21T03:02:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1965,6 +1965,7 @@
 "https://en.defence-ua.com/news/ukraines_armed_forces_use_klyn_drone_swarm_controlled_by_single_operator_in_combat_for_first_time-20732.html",
 "https://en.defence-ua.com/news/ukraines_forces_strike_russian_rubicon_drone_center_in_occupied_berdiansk_for_third_time-20655.html",
 "https://en.defence-ua.com/news/ukraines_sbs_strikes_primorsko_akhtarsk_airfield_used_to_launch_shahed_drones-20809.html",
+"https://en.defence-ua.com/news/ukrainian_air_defenses_shoot_down_more_than_8500_russian_uavs_in_one_week-20821.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_destroy_rare_russian_r_330zh_zhitel_electronic_warfare_system_video-20674.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_hit_russian_d_30_giatsint_b_and_akatsiya_systems_burying_one_howitzer_under_earth-20812.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_strike_russian_bm_27_uragan_system_in_zaporizhzhia_region_video-20800.html",
