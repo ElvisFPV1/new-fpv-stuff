@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:51:39Z",
+"updated": "2026-12-21T13:27:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797857483
+},
+{
+"t": "CubePilot Celebrates 30,000 Herelink Radio Systems Manufactured in Geelong, Australia",
+"u": "https://www.suasnews.com/2026/12/cubepilot-celebrates-30000-herelink-radio-systems-manufactured-in-geelong-australia/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797856988
 },
 {
 "t": "Bulgaria adopts new legislation on countering drones in its national airspace",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797275458
-},
-{
-"t": "MSI Defense announces sale of EAGLS X C-UAS system to Kosovo",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/msi-defense-announces-sale-of-eagls-x-c-uas-system-to-kosovo/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797274409
 }
 ],
 "nodate": [
