@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-21",
+  "title": "Japan vil bygge 80 000 droner i året og bytte ut kamphelikoptrene – og en drone fløy i tolv timer på laserstråle",
+  "intro": "Helgen var stille på hjemmebane, så denne mandagsutgaven ser ut i verden. Japan legger om hele forsvarsplanen med droner i sentrum, en amerikansk base kan få mikrobølgevåpen mot droner før jul, og et japansk oppstartsselskap holdt en drone med 90 sekunders batteri i lufta i tolv timer ved hjelp av laser. Til slutt: smarte avskjæringsdroner, langtrekkende angrepsdroner og en ny russisk droneradar fra krigen i Ukraina.",
+  "sections": [
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Japan vil kunne produsere 80 000 droner i året – og bytter ut kamphelikoptrene med droner",
+          "image": "https://s.militarnyi.com/qphDul0rMB9caHtf/i/1200x630/p/a/ba/b3e98edeb7fda381abdc8e6cb9a33baa.webp",
+          "imageCredit": "Japans forsvarsdepartement, via Militarnyi",
+          "imageAlt": "Japansk militærhelikopter",
+          "paras": [
+            "Fredag 18. desember godkjente den japanske regjeringen til statsminister Sanae Takaichi en omskriving av landets tre viktigste sikkerhetsdokumenter. Den reviderte nasjonale sikkerhetsstrategien setter et konkret mål: innen 2030 skal Japan ha kapasitet til å produsere 80 000 sivile droner i året.",
+            "DroneXL understreker at dette er et mål for produksjonskapasitet i den sivile industrien, ikke en bestilling av 80 000 militære droner. Men tanken bak er tydelig: Et land som kan lage droner i stor skala i fredstid, kan raskt legge om produksjonen i en krise. Utenriksminister Toshimitsu Motegi har også koblet ubemannet krigføring direkte til alliansen med USA.",
+            "Pengene bak er store. Det nye femårige forsvarsprogrammet er på 66,3 billioner yen, rundt 410 milliarder dollar, og det er 54 prosent mer enn forrige program. Japan vil også at 75 prosent av våpnene skal produseres i eget land, og sikter mot rundt 1 billion yen i våpensalg rundt 2035. Tidligere i år ble det kjent at Anduril skal ha vært i samtaler om å kjøpe Nissans bilfabrikk i Oppama nær Yokosuka for å lage droner der.",
+            "Militarnyi skriver samtidig at det japanske forsvarsdepartementet vil erstatte angreps- og rekognoseringshelikoptrene med droner i planperioden 2027–2031. Det gjelder AH-1S Cobra, AH-64D Apache og OH-1 Ninja. Per 31. mars 2026 hadde bakkestyrkene 34 Cobra, 12 Apache og 25 Ninja. De fleste flyavdelingene i divisjoner og brigader skal legges ned, og helikopterdriften samles under de regionale kommandoene.",
+            "I stedet kommer flerbruks-, angreps- og rekognoseringsdroner, blant annet et konsept for en langtidsdrone som også kan drive elektronisk krigføring. Bakkestyrkene vil dessuten kjøpe FPV-droner, rekognoseringsquadcoptere og tre typer små angrepsdroner. Alt inngår i et lagdelt kystforsvar kalt SHIELD."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/20/japan-national-security-strategy-80000-drones-2030/"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/japan-to-replace-attack-and-reconnaissance-helicopters-with-drones-by-2031/"
+            }
+          ]
+        },
+        {
+          "title": "Mikrobølgevåpenet Leonidas kan stå vakt ved en amerikansk base før jul",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/epirus-leonidas-hpm-field-deployment.webp",
+          "imageCredit": "Epirus, via DroneXL",
+          "imageAlt": "Leonidas mikrobølgesystem ute i felt",
+          "paras": [
+            "Epirus-sjef Andy Lowery sier til DroneXL at han venter at soldater fra Army National Guard begynner å bruke selskapets mikrobølgevåpen Leonidas ved en ikke navngitt amerikansk base innen jul, og at systemet blir stående der i rundt seks måneder. Det er hans forventning, ikke en kunngjøring fra Pentagon.",
+            "Basen er en av fem i et ettårig pilotprosjekt mot droner som drives sammen med luftfartsmyndigheten FAA og den nordamerikanske forsvarskommandoen NORTHCOM: Fort Bliss i Texas, Fort Huachuca i Arizona, Grand Forks i North Dakota, Naval Base Kitsap i Washington og Whiteman i Missouri. Leonidas er det eneste mikrobølgevåpenet i forsøket, som ellers bruker lasere fra AeroVironment, Kord og Boeing.",
+            "Leonidas slår ut elektronikken i droner på rundt én kilometers avstand og kan ta flere droner samtidig. Hæren utvidet nylig kontrakten med Epirus med 18 millioner dollar for mobile Leonidas-systemer, og en helt mobil prototyp på en Ford F-600 er planlagt tidlig neste år. Selskapet søker også penger til to systemer til."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/20/epirus-leonidas-microwave-first-us-base-deployment-christmas/"
+            }
+          ]
+        },
+        {
+          "title": "Drone med 90 sekunders batteri fløy i tolv timer – drevet av laser",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/solanika-laser-powered-drone-12-hour-flight-cover.webp",
+          "imageCredit": "SolaNika, via DroneXL",
+          "imageAlt": "Drone som får strøm fra en laserstråle i en tunnel",
+          "paras": [
+            "Oppstartsselskapet SolaNika i Tokyo sier at det holdt en drone i lufta i tolv timer ved å sende energi til den med laser fra 100 meters avstand. Forsøket ble gjort 4. og 5. desember i en tunnel på privat grunn i Chichibu i Saitama. Batteriet om bord varer bare rundt 90 sekunder alene, men ifølge selskapet falt ikke ladningen i løpet av flygingen.",
+            "Et skjermbilde fra forsøket viser en laser på 999 watt på 99,3 meters avstand, 171,8 watt fram til panelet på dronen og 168,3 watt brukt av dronen – null fra batteriet. DroneXL har regnet ut at bare rundt 17 prosent av energien når fram til panelet. Panelet tåler opptil 225 watt, og strålen traff innenfor omtrent én centimeter.",
+            "SolaNika ble grunnlagt i mai 2025, har tolv ansatte og springer ut av Institute of Science Tokyo. Neste steg er forsøk utendørs. Det første produktet er tenkt for søk og redning, med brannvesenet som første kunde, og levering til offentlige etater rundt 2028. Påstanden om at dette er en verdensnyhet bygger på selskapets egen gjennomgang og definisjon."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/20/solanika-laser-powered-drone-12-hour-flight-tunnel/"
+            }
+          ]
+        },
+        {
+          "title": "Politisjef: Skydio R10 koster over 8000 dollar i året – en DJI Avata under 2000",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/skydio-r10-indoor-drone-pipe-lights.webp",
+          "imageCredit": "Skydio, via DroneXL",
+          "imageAlt": "Skydio R10 innendørsdrone",
+          "paras": [
+            "Politikaptein Brandon Moore i Asheville i North Carolina skriver i en LinkedIn-kommentar at én Skydio R10 til patruljebruk koster avdelingen hans over 8000 dollar i året. Til sammenligning anslår han at en DJI Avata 360 koster under 2000 dollar ferdig oppsatt. Asheville-politiet flyr i dag DJI Dock, en Skydio Dock, DJI Avata og Avata 2 – og én R10.",
+            "Skydio oppgir ikke pris for R10 på sine nettsider. DroneXL anslår selv rundt 9000 dollar det første året, 6000 for dronen og 3000 i årlig serviceavgift, og deretter 3000 i året – men det er ikke bekreftet at avgiften fortsatt gjelder. Byen DeKalb i Illinois godkjente i oktober to R10 via Axon med en avtale på inntil 43 042 dollar over fem år, som DroneXL regner til rundt 4300 dollar per drone per år. Axon er nå Skydios eksklusive forhandler til politi og nødetater i USA og Canada."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/20/skydio-r10-annual-cost-asheville-police/"
+            }
+          ]
+        },
+        {
+          "title": "Femten finalister skal teste flyttbare antidronesett i Marokko",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-c-uas-fly-away-kit-bumblebee-morocco.webp",
+          "imageCredit": "U.S. Army / Sgt. 1st Class Rodney Roldan, via DroneXL",
+          "imageAlt": "Soldater under øvelsen African Lion i Marokko",
+          "paras": [
+            "Den amerikanske hæren har plukket ut 15 finalister i en konkurranse om «fly away kits» mot droner – sett som skal kunne fraktes raskt ut og oppdage, følge og slå ut små og mellomstore droner, også når GPS blir jammet eller forfalsket. Hver finalist får 25 000 dollar, og konkurransen avgjøres under en øvelse ledet av soldater i Marokko 15.–26. februar 2027.",
+            "Finalistene er fordelt på fem klasser: deteksjon og identifisering, kinetisk nedkjemping, ikke-kinetisk nedkjemping, passiv beskyttelse og komplette systemer, der bare Powerus og DefSecIntel er med. Blant de andre er DRS RADA, MatrixSpace, Hoverfly og Regulus Cyber. Opptil fem vinnere får 50 000 dollar hver, og inntil 15 selskaper kan få avtaler verdt til sammen opptil 5 millioner dollar."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/20/army-c-uas-fly-away-kit-finalists-morocco/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Simulatoren Obriy får jet-Shahed og avskjærer som går i 400 km/t",
+          "image": "https://dev.ua/storage/images/49/70/34/69/derived/1f525ca4928fdbd80682ef0aec407820.webp",
+          "imageCredit": "Illustrasjon, via dev.ua",
+          "imageAlt": "Skjermbilde fra dronesimulatoren Obriy",
+          "paras": [
+            "Ukrainske Twist Robotics har sluppet versjon 11 av dronesimulatoren Obriy, som brukes av over 160 militære avdelinger og mer enn 80 treningssentre. Ifølge selskapet har over 25 000 droneoperatører trent i simulatoren, med til sammen mer enn 120 000 treningstimer.",
+            "Den nye versjonen har digitale modeller av de jetdrevne Geran-4 og Geran-5, og en virtuell prototyp av en multirotor-avskjærer kalt «Interceptor 400» som kan nå 400 km/t. Ekte ukrainske avskjæringsdroner som Sting, VB-140 Blyskavka, Kraken og Bullet er også lagt inn. Kartene dekker over 120 000 kvadratkilometer, inkludert hele frontlinjen, og nye mål er blant annet Iskander, Buk og Smerch på bakken, MiG-31K, Tu-95MS og Tu-160 på flyplasser og Mi-8-helikoptre i lufta."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/twist-robotics-predstavyla-masshtabne-onovlennia-symuliatora-bpla-obrii-1797610529"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "21. brigade jakter Shahed-droner med KI-assisterte MEROPS-avskjærere",
+          "image": "https://en.defence-ua.com/media/illustration/articles/14c6b267273405a9.jpg",
+          "imageCredit": "Ukrainas 21. brigade, via Defense Express",
+          "imageAlt": "MEROPS avskjæringsdrone",
+          "paras": [
+            "Ukrainas 21. brigade bruker nå de raske MEROPS-avskjæringsdronene med kunstig intelligens som hjelp i styringen, skriver Defense Express. MEROPS er en drone med faste vinger som skytes ut med katapult og er laget for å angripe andre ubemannede fly – først og fremst Shahed-angrepsdroner og russiske rekognoseringsdroner.",
+            "Kameraet om bord sender video til operatøren, og algoritmer hjelper til med å kjenne igjen og følge målet, slik at piloten ikke bare må stole på det han ser. Brigaden betjener og vedlikeholder systemet selv, og sier at det allerede er i kamp mot både angreps- og rekognoseringsdroner. Brigaden har lagt ut bilder av dronene på sin offisielle side."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/weapon_and_tech/ukraines_21st_brigade_deploys_ai_assisted_merops_interceptors_against_russian_shahed_drones-20804.html"
+            }
+          ]
+        },
+        {
+          "title": "FP-2, Behemoth og Hornet: Slik brukes Ukrainas mellomdistanse-angrepsdroner",
+          "image": "https://en.defence-ua.com/media/illustration/articles/64e6b283cd2e89ac.jpg",
+          "imageCredit": "Åpen kilde (illustrasjonsfoto), via Defense Express",
+          "imageAlt": "Behemoth angrepsdrone",
+          "paras": [
+            "Defense Express har gått gjennom klassen ukrainerne kaller «middle strike». Det ukrainske forsvarsdepartementet definerer dette som angrepsdroner med faste vinger, en oppgitt rekkevidde på 30 til 200 kilometer og et stridshode på minst fem kilo. Kjente navn er FP-2 fra Fire Point, Behemoth fra GLEFA og Culver Aerospace, B-2 fra Atma Sky, Bulava fra DeViRo, Darts, Blyskavka og Hornet, som lages av det amerikanske selskapet Project Eagle. Tyskland leverer i tillegg HX-1 og HX-2.",
+            "Tallene er store. Ukrainske soldater brukte mer enn 10 000 Hornet-droner i løpet av tre sommermåneder i 2026, og én Hornet koster rundt 10 000–11 000 dollar ifølge artikkelen. Darts og Blyskavka har en bekreftet rekkevidde på 80–100 kilometer, men flys vanligvis bare rundt 30 kilometer, og fungerer dermed i praksis som taktiske droner.",
+            "Phalanx-senteret og enkelte artilleribrigader i de luftmobile styrkene bruker nå FP-2 og Behemoth til oppdrag som tidligere krevde HIMARS-raketter. Ifølge den ukrainske generalstaben har Russland mistet 548 luftvernsystemer og nesten 119 000 kjøretøy og drivstoffbiler på under ett år, per 17. desember. Det finnes ingen offentlige tall for hvor mange mellomdistansedroner som er brukt totalt."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/analysis/fp_2_behemoth_darts_blyskavka_hornet_how_ukraines_middle_strike_attack_drones_are_used_against_russia_deployment_evolution_of_class-20820.html"
+            }
+          ]
+        },
+        {
+          "title": "Russland viser fram radaren Kholm for å oppdage lavtflygende droner",
+          "image": "https://s.militarnyi.com/1_QlWw6El7Vxarbh/i/1200x630/p/2/3a/7e983e23854a7ae34baaafa478c0c3a2.webp",
+          "imageCredit": "Stillbilde fra video av TV-kanalen Zvezda, via Militarnyi",
+          "imageAlt": "Radarmast i snølandskap",
+          "paras": [
+            "Den russiske statskanalen Zvezda har vist fram en ny radar kalt Kholm, laget for å oppdage mål som flyr lavt – som droner. Antennen står på en metallmast omtrent like høy som et bygg på elleve etasjer, og dekker 360 grader uten å rotere mekanisk.",
+            "Radaren skal være utplassert i Leningrad oblast og skal jobbe sammen med luftvernsystemer. Innslaget viste en radioteknisk bataljon sammen med S-400. Slike avdelinger oppdager og følger mål og sender dataene videre til luftvernet. Russland har ikke gitt ut offisielle data, så frekvenser, effekt og rekkevidde er ukjent."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/russia-unveils-kholm-radar-system-designed-to-detect-drones/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for denne mandagen. Neste utgave kommer i morgen tidlig."
+}
