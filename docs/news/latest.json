@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:15:19Z",
+"updated": "2026-12-21T12:43:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797855185
+},
+{
+"t": "Ukrainian-Made Sky Sentinel Turret Integrated Onto 60th Brigade’s THeMIS UGV",
+"u": "https://militarnyi.com/en/news/ukrainian-made-sky-sentinel-turret-integrated-onto-60th-brigades-themis-ugv/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797854640
 },
 {
 "t": "MatrixSpace reaches phase 2 of US Army C-UAS competition",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797274380
-},
-{
-"t": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
-"u": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1797273733
 }
 ],
 "nodate": [
