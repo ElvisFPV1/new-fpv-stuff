@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T17:23:10Z",
+"updated": "2026-12-21T17:51:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Fire Point Built a €35M Crimean Bridge Replica to Practice Hitting It",
+"u": "https://dronexl.co/2026/12/21/fire-point-kerch-bridge-replica-35-million-fp-1-shaped-charge/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797874320
+},
 {
 "t": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
 "u": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797322260
-},
-{
-"t": "FFI: Autonomi er nøkkel for dronesvermer",
-"u": "https://www.dronemag.no/ffi-autonomi-er-nokkel-for-dronesvermer/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1797321639
 }
 ],
 "nodate": [
