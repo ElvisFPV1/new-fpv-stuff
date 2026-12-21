@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T10:11:43Z",
+"updated": "2026-12-21T10:21:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "UK drone and model aircraft association members can fly micro UAS without competent observers",
+"u": "https://www.unmannedairspace.info/uncategorized/uk-drone-and-model-aircraft-association-members-can-fly-micro-uas-without-competent-observers/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797848304
+},
+{
+"t": "Intelic demonstrates integrated mobile counter-UAS capability with industry partners",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/intelic-demonstrates-integrated-mobile-counter-uas-capability-with-industry-partners/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797848274
+},
 {
 "t": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
 "u": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/",
@@ -1913,20 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797262214
-},
-{
-"t": "Apache drone ‘loyal wingmen’ to be delivered by Anduril UK as Defence signs latest uncrewed contract",
-"u": "https://www.suasnews.com/2026/12/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1797261779
-},
-{
-"t": "Avilus 9Z Bussard: 14-hour fixed-wing reconnaissance without reliance on GNSS",
-"u": "https://www.suasnews.com/2026/12/avilus-9z-bussard-14-hour-fixed-wing-reconnaissance-without-reliance-on-gnss/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797261106
 }
 ],
 "nodate": [
