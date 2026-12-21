@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T18:30:50Z",
+"updated": "2026-12-21T18:52:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,34 @@
 }
 ],
 "items": [
+{
+"t": "Bulgaria Votes to Shoot Down Drones, but Not Where the Ships Sank",
+"u": "https://dronexl.co/2026/12/21/bulgaria-drone-shootdown-law-black-sea-eez/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797877680
+},
+{
+"t": "Pulaski County Standoff Drone Finds Armed Man Dead in Basement",
+"u": "https://dronexl.co/2026/12/21/pulaski-county-kentucky-drone-robot-standoff-two-dead/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797876900
+},
+{
+"t": "South Korea Draft Would Let Airports Jam Drones Without Liability",
+"u": "https://dronexl.co/2026/12/21/south-korea-counter-drone-act-jamming-immunity-airports-nuclear-plants/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797876000
+},
+{
+"t": "SkyFall's StarGate Drone Flies 10th Wounded Soldier Out in 14°F Frost",
+"u": "https://dronexl.co/2026/12/21/stargate-drone-tenth-evacuation-frostbite-minus-10c/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797875160
+},
 {
 "t": "Fire Point Built a €35M Crimean Bridge Replica to Practice Hitting It",
 "u": "https://dronexl.co/2026/12/21/fire-point-kerch-bridge-replica-35-million-fp-1-shaped-charge/",
@@ -1899,34 +1927,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1797323868
-},
-{
-"t": "Dronemagasinet blir Dronemagasinet+ – fortsatt gratis for medlemmene",
-"u": "https://www.dronemag.no/dronemagasinet-blir-dronemagasinet-fortsatt-gratis-for-medlemmene/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1797323681
-},
-{
-"t": "German-Ukrainian Company Produces 10,000 Linza 3.0 Drones for Ukraine’s Armed Forces Ahead of Schedule",
-"u": "https://militarnyi.com/en/news/linza-drones-for-ukraine-ahead-of-schedule/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797322615
-},
-{
-"t": "NORCE pekte på rekvisisjon som vei til droneheimevern",
-"u": "https://www.dronemag.no/norce-pekte-pa-rekvisisjon-som-vei-til-droneheimevern/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1797322487
-},
-{
-"t": "German-Ukrainian company Quantum Frontline Industries has produced the first 10,000 \"Linza 3.0\" drones for the Defense Forces and is preparing a new contract for 2027",
-"u": "https://dev.ua/en/news/german-ukrainian-company-quantum-frontline-industries-has-produced-the-first-10000-linza-30-drones-for-the-defense-forces-and-is-preparing-a-new-contract-for-2027",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797322260
 }
 ],
 "nodate": [
