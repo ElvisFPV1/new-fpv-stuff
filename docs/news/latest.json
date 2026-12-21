@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T06:53:29Z",
+"updated": "2026-12-21T07:01:44Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
+"u": "https://www.uasvision.com/2026/12/21/mq-9b-completes-first-flight-with-block-30-ground-control-station/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797835541
+},
 {
 "t": "China Reveals Robotic Dog Equipped with Belt-Fed Close-Range C-UAS Automatic Shotgun",
 "u": "https://www.uasvision.com/2026/12/21/china-reveals-robotic-dog-equipped-with-belt-fed-close-range-c-uas-automatic-shotgun/",
@@ -604,13 +611,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797583188
-},
-{
-"t": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
-"u": "https://www.suasnews.com/2026/12/mq-9b-completes-first-flight-with-block-30-ground-control-station/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797581444
 },
 {
 "t": "AVSS to Scale Made-in-Canada Flying Beehive Drone System for Canadian Armed Forces",
