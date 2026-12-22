@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T15:30:28Z",
+"updated": "2026-12-22T15:40:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "Chainsmokers' Drew Taggart Hit by Drone; Festival Says Not Its Crew",
+"u": "https://dronexl.co/2026/12/22/chainsmokers-drew-taggart-drone-hit-head-gurugram-india/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797953280
+},
+{
 "t": "Britain’s 1,000-Day Defense Challenge: Can Drones Close the Readiness Gap? DRONELIFE Exclusive Op-Ed",
 "u": "https://dronelife.com/2026/12/22/uk-defense-readiness-drone-deployment/",
 "s": "DroneLife",
 "c": "Europa",
 "ts": 1797953043
+},
+{
+"t": "NOAA Picks Seven Firms to Compete for $74.9M in Ocean Drone Work",
+"u": "https://dronexl.co/2026/12/22/noaa-ocean-drone-data-contract-saildrone-seasats/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797952500
 },
 {
 "t": "A Bomber and a Strike Drone in One—Meet Ukraine’s Starlink-Equipped RONNI-15-S",
@@ -200,11 +214,32 @@
 "ts": 1797951645
 },
 {
+"t": "Birmingham Police Put Drones in Patrol SUVs, Staff Crime Center 24/7",
+"u": "https://dronexl.co/2026/12/22/birmingham-police-dfr-patrol-drones-crime-center/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797951540
+},
+{
+"t": "Heathrow Warned of Reported Drone on 27L Approach as Jets Kept Landing",
+"u": "https://dronexl.co/2026/12/22/heathrow-27l-drone-report-ba923-unconfirmed/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797950820
+},
+{
 "t": "Germany Foils Arson Attempt on Facility Producing UAV Components",
 "u": "https://militarnyi.com/en/news/germany-foils-arson-attempt-on-facility-producing-uav-components/",
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1797950491
+},
+{
+"t": "Palm Desert Sheriff Drone Plan Rules Out Weapons and Immigration Work",
+"u": "https://dronexl.co/2026/12/22/palm-desert-dfr-privacy-rules-axon-jan-7/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797949920
 },
 {
 "t": "CAA Lets FPV UK Members Fly Whoops Without a Spotter. US Rules Don't",
@@ -1892,41 +1927,6 @@
 "s": "United24 Media",
 "c": "Norden",
 "ts": 1797415845
-},
-{
-"t": "Tesco and Wing set to trial retail deliveries in Chorley in the UK",
-"u": "https://www.unmannedairspace.info/uncategorized/tesco-and-wing-set-to-trial-retail-deliveries-in-chorley/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797413528
-},
-{
-"t": "Ukrainian Drone Manufacturer Skyfall to Establish Production in Denmark",
-"u": "https://militarnyi.com/en/news/skyfall-to-establish-production-in-denmark/",
-"s": "Militarnyi",
-"c": "Norden",
-"ts": 1797410593
-},
-{
-"t": "Thousands of HX-2 Strike Drones Deployed to German Brigade in Lithuania",
-"u": "https://militarnyi.com/en/news/hx-2-drones-in-german-brigade-in-lithuania/",
-"s": "Militarnyi",
-"c": "Europa",
-"ts": 1797408659
-},
-{
-"t": "Terra Drone develops Japan-made transmitter for interceptor drones",
-"u": "https://dronedj.com/2026/12/15/terra-drone-b1-interceptor-japan/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1797406598
-},
-{
-"t": "FlytBase and Lighthouse tackle a major BVLOS approval hurdle",
-"u": "https://dronedj.com/2026/12/15/flytbase-lighthouse-bvlos-drone-200/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1797405680
 }
 ],
 "nodate": [
