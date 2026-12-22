@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T12:02:02Z",
+"updated": "2026-12-22T13:02:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "UAShield Expands Commercial Early Access Ahead of January Launch",
+"u": "https://www.suasnews.com/2026/12/uashield-expands-commercial-early-access-ahead-of-january-launch/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797943727
+},
 {
 "t": "Ukraine is preparing mosquito flotillas of SKYctrl radars and naval drones: they will strike targets at sea and in the air",
 "u": "https://dev.ua/en/news/moskitni-flotylii-1797938741",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797362558
-},
-{
-"t": "Terra Drone Strengthens Domestic Production of Interceptor Drones by Localizing Critical Communications Equipment",
-"u": "https://www.suasnews.com/2026/12/terra-drone-strengthens-domestic-production-of-interceptor-drones-by-localizing-critical-communications-equipment/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797362293
 }
 ],
 "nodate": [
