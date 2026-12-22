@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T19:44:33Z",
+"updated": "2026-12-22T20:29:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "MQ-25 Stingray Unmanned Refueling Aircraft Completed Nonstop Flight of 1,408 km",
+"u": "https://militarnyi.com/en/news/mq-25-stingray-unmanned-refueling-aircraft-completed-nonstop-flight-of-1408-km/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797970581
+},
+{
+"t": "Ukraine Wants to Create Mosquito Air Defense Fleets Based on Maritime Drones",
+"u": "https://militarnyi.com/en/news/ukraine-wants-to-create-mosquito-air-defense-fleets-based-on-maritime-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797969103
+},
 {
 "t": "Thales signs contract to supply long-range surveillance radar to Peruvian Air Force",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/thales-signs-agreement-with-peruvian-air-force-for-gm400-alpha-radar/",
@@ -1913,20 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797428040
-},
-{
-"t": "GANS selects Archer’s ZEE AI for air traffic management pilot in Abu Dhabi",
-"u": "https://www.unmannedairspace.info/uncategorized/gans-selects-archers-zee-ai-for-air-traffic-management-pilot-in-abu-dhabi/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797427915
-},
-{
-"t": "Hegseth's 'Elite 8' Prices Counter-Drone Above All Three Strike Lines",
-"u": "https://dronexl.co/2026/12/16/hegseth-elite-8-drone-dominance-product-lines-counter-uas/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797426180
 }
 ],
 "nodate": [
