@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T11:11:40Z",
+"updated": "2026-12-22T11:28:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -184,6 +184,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797937652
+},
+{
+"t": "Ukrainian Ground Robot Fights Back, Nets Russian Fiber-Optic FPV Drone",
+"u": "https://dronexl.co/2026/12/22/ukraine-ground-robot-net-gun-fiber-optic-fpv-drone-signum/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1797936300
 },
 {
 "t": "Drone maker Quantum Systems reaches $11 billion valuation, triples last year",
@@ -1920,13 +1927,6 @@
 "s": "Defense News",
 "c": "Resten av verden",
 "ts": 1797353033
-},
-{
-"t": "Winfly unveils STR 17 interceptor carrier with an operational altitude of up to 3 km",
-"u": "https://thedefender.media/en/2026/12/winfly-str17-interceptor-carrier/",
-"s": "The Defender",
-"c": "Krigen i Ukraina",
-"ts": 1797350428
 }
 ],
 "nodate": [
