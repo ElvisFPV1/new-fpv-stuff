@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T19:31:47Z",
+"updated": "2026-12-22T19:44:33Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Thales signs contract to supply long-range surveillance radar to Peruvian Air Force",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/thales-signs-agreement-with-peruvian-air-force-for-gm400-alpha-radar/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797968447
+},
 {
 "t": "FP-7 Ballistic Missiles Destroyed a Russian Drone Operator Base Near Primorske",
 "u": "https://militarnyi.com/en/news/fp-7-ballistic-missiles-destroyed-a-russian-drone-operator-base-near-primorske/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797426180
-},
-{
-"t": "RadioMaster MT8 Looks Appealing at $40 or Less, Says Bardwell",
-"u": "https://dronexl.co/2026/12/16/radiomaster-mt8-surface-radio-bardwell-40-dollar-test/",
-"s": "DroneXL",
-"c": "Hobby og FPV",
-"ts": 1797425460
 }
 ],
 "nodate": [
