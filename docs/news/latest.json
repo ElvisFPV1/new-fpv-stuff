@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T11:28:55Z",
+"updated": "2026-12-22T11:40:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Republic of Korea “drafts legislation to enable key facilities to counter drones without liability”",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/republic-of-korea-drafts-legislation-to-enable-key-facilities-to-counter-drones-without-liability/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797939245
+},
 {
 "t": "1,400 km Without Landing: MQ-25 Stingray Refueling Drone Completes Its Longest Test Flight",
 "u": "https://militarnyi.com/en/news/1400-km-without-landing-mq-25-stingray-refueling-drone-completes-its-longest-test-flight/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797354000
-},
-{
-"t": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
-"u": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
-"s": "Defense News",
-"c": "Resten av verden",
-"ts": 1797353033
 }
 ],
 "nodate": [
