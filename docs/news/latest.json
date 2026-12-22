@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T16:29:47Z",
+"updated": "2026-12-22T17:12:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -93,8 +93,8 @@
 },
 {
 "name": "Oscar Liang",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Dronethusiast",
@@ -178,6 +178,20 @@
 }
 ],
 "items": [
+{
+"t": "L3Harris wins USD 25 million contract to sustain US Army Avenger air defence system",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797959189
+},
+{
+"t": "Gather AI Is Hiring a Contract Deployment Technician",
+"u": "https://dronexl.co/2026/12/22/gather-ai-is-hiring-a-contract-deployment-technician/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797958800
+},
 {
 "t": "The Road to $11 Billion: How Quantum Systems Became a Defense Technology Powerhouse",
 "u": "https://dronelife.com/2026/12/22/quantum-systems-11-billion-valuation/",
@@ -1913,20 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797418316
-},
-{
-"t": "The Armed Forces of Ukraine are testing a smart sight that allows you to shoot directly from cover. An anti-drone AI module will soon be added to it",
-"u": "https://dev.ua/en/news/u-zsu-testuiut-smart-prytsil-shcho-dozvoliaie-striliaty-priamo-z-ukryttia-nezabarom-u-noho-dodadut-antydronovyi-shi-modul-1797417268",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797417780
-},
-{
-"t": "Franck Li posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/7-fiber-optic-drone-manufacturers-and-custom-uav-solution-provide",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797417686
 }
 ],
 "nodate": [
