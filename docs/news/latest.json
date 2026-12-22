@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T15:55:31Z",
+"updated": "2026-12-22T16:04:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar Technologies on the Drone Radio Show",
+"u": "https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797954928
+},
 {
 "t": "Takis Take Flight: What People Ordered by Drone in 2026",
 "u": "https://dronelife.com/2026/12/22/wing-drone-delivery-2026-most-popular-items/",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Norden",
 "ts": 1797417180
-},
-{
-"t": "LightPath receives USD 19.9 million follow-on order for C-UAS optical assemblies",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/lightpath-receives-usd-19-9-million-follow-on-order-for-c-uas-optical-assemblies/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797416639
 }
 ],
 "nodate": [
