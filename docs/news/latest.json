@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T09:19:29Z",
+"updated": "2026-12-22T09:41:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "JIATF-401 publishes C-UAS “fundamentals” handbook",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-publishes-c-uas-fundamentals-handbook/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797932193
+},
 {
 "t": "ParaZero receives follow-on order from US federal agency",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-follow-on-order-from-us-federal-agency/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797342060
-},
-{
-"t": "Babka Reconnaissance Drone Gets GPS-Denied Navigation System and Extended Range of Up to 60 km",
-"u": "https://militarnyi.com/en/news/babka-gps-denied-navigation-bigger-range/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797341460
 }
 ],
 "nodate": [
