@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T23:32:01Z",
+"updated": "2026-12-22T05:52:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -69,7 +69,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 23
+"n": 22
 },
 {
 "name": "Unmanned Systems Technology",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 28
+"n": 29
 },
 {
 "name": "Breaking Defense",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Jinlai posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/fms-s-3a-viking-twin-50mm-pnp-jet",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1797918258
+},
 {
 "t": "Navy Growler Jammer Shows Up With a Sidewinder and a Drone Kill Mark",
 "u": "https://dronexl.co/2026/12/21/navy-ea-18g-growler-aim-9x-drone-kill-mark/",
@@ -1920,13 +1927,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1797336517
-},
-{
-"t": "General Atomics Bets $600M on Reopening the Reaper Line It Shut",
-"u": "https://dronexl.co/2026/12/15/general-atomics-600-million-restart-mq-9-reaper-production/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797335760
 }
 ],
 "nodate": [
