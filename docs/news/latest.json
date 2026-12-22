@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T07:02:02Z",
+"updated": "2026-12-22T07:42:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "The Ministry of Defense contracted 2.3 times more drones in 2026: the number of interceptors increased fivefold",
+"u": "https://dev.ua/en/news/the-ministry-of-defense-contracted-23-times-more-drones-in-2026-the-number-of-interceptors-increased-fivefold",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797924780
+},
 {
 "t": "NORAD Santa Tracker 2026: How to Track Santa",
 "u": "https://www.uasvision.com/2026/12/22/norad-santa-tracker-2026-how-to-track-santa/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797340860
-},
-{
-"t": "Taiwan's $972M Drone Tender Bans Chinese Parts Down to the Brand Name",
-"u": "https://dronexl.co/2026/12/15/taiwan-drone-tender-972-million-no-chinese-parts/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797339000
 }
 ],
 "nodate": [
