@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T06:31:58Z",
+"updated": "2026-12-22T06:52:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "U.S. Plans to Order Hundreds of Ukrainian Vampire K2 Drones",
+"u": "https://www.uasvision.com/2026/12/22/u-s-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones/",
+"s": "UAS Vision",
+"c": "Krigen i Ukraina",
+"ts": 1797921055
+},
 {
 "t": "Slik vil Aviant frakte blod med drone",
 "u": "https://droneavisa.no/aviant-blod-med-drone/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797337860
-},
-{
-"t": "Terra Drone introduces transmitter for interceptor drones",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/terra-drone-introduces-transmitter-for-interceptor-drones/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797336891
 }
 ],
 "nodate": [
