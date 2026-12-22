@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T15:05:00Z",
+"updated": "2026-12-22T15:30:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Britain’s 1,000-Day Defense Challenge: Can Drones Close the Readiness Gap? DRONELIFE Exclusive Op-Ed",
+"u": "https://dronelife.com/2026/12/22/uk-defense-readiness-drone-deployment/",
+"s": "DroneLife",
+"c": "Europa",
+"ts": 1797953043
+},
 {
 "t": "A Bomber and a Strike Drone in One—Meet Ukraine’s Starlink-Equipped RONNI-15-S",
 "u": "https://united24media.com/defense-tech/a-bomber-and-a-strike-drone-in-one-meet-ukraines-starlink-equipped-ronni-15-s-25462",
@@ -1920,13 +1927,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1797405680
-},
-{
-"t": "US Air Force Collaborative Combat Aircraft Test Multi-Domain Airpower",
-"u": "https://www.uasvision.com/2026/12/16/us-air-force-collaborative-combat-aircraft-test-multi-domain-airpower-yfq-44/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797404105
 }
 ],
 "nodate": [
