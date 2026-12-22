@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:02:15Z",
+"updated": "2026-12-22T13:54:33Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -178,6 +178,27 @@
 }
 ],
 "items": [
+{
+"t": "Canadian Gunners Test Low-Cost Drones From Five Firms to Aim Artillery",
+"u": "https://dronexl.co/2026/12/22/canada-minerva-true-north-precision-sandbox-petawawa/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797946140
+},
+{
+"t": "Colombia Orders More Troops to Catatumbo After Drones Wound Two Minors",
+"u": "https://dronexl.co/2026/12/22/colombia-catatumbo-drone-attacks-tibu-el-tarra-troops/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797945360
+},
+{
+"t": "T-Motor's $177 Motor-and-ESC Unit Comes With a US Sanctions Question",
+"u": "https://dronexl.co/2026/12/22/t-motor-m-series-motor-esc-us-sanctions/",
+"s": "DroneXL",
+"c": "Hobby og FPV",
+"ts": 1797944520
+},
 {
 "t": "UAShield Expands Commercial Early Access Ahead of January Launch",
 "u": "https://www.suasnews.com/2026/12/uashield-expands-commercial-early-access-ahead-of-january-launch/",
@@ -1906,27 +1927,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1797373305
-},
-{
-"t": "USA to Resume Production of MQ-9A Reaper Drones Amid Losses in Iran",
-"u": "https://militarnyi.com/en/news/usa-resume-production-mq-9a-reaper-drones-amid-losses-in-iran/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797365575
-},
-{
-"t": "Hegseth Unveils “Elite 8” Autonomous and Counter-UAS Pathways Under Drone Dominance",
-"u": "https://www.suasnews.com/2026/12/hegseth-unveils-elite-8-autonomous-and-counter-uas-pathways-under-drone-dominance/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797363709
-},
-{
-"t": "General Atomics Reopens Legendary MQ-9A Reaper(r) Production Line",
-"u": "https://www.suasnews.com/2026/12/general-atomics-reopens-legendary-mq-9a-reaperr-production-line/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797362558
 }
 ],
 "nodate": [
