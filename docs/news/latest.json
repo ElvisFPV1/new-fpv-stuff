@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T18:29:29Z",
+"updated": "2026-12-22T18:41:33Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,11 +179,39 @@
 ],
 "items": [
 {
+"t": "South Carolina Drone Law Starts Jan. 1 With 1,500-Foot Prison Buffer",
+"u": "https://dronexl.co/2026/12/22/south-carolina-drone-law-act-150-january-1-penalties/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797964080
+},
+{
 "t": "Patria to assemble CV90 infantry fighting vehicles with anti-drone capabilities for Finland",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/patria-to-assemble-cv90-infantry-fighting-vehicles-with-anti-drone-capabilities-for-finland/",
 "s": "Unmanned Airspace",
 "c": "Norden",
 "ts": 1797963520
+},
+{
+"t": "Navy's MQ-25A Flies 875 Miles to Maryland With Its Crew Already There",
+"u": "https://dronexl.co/2026/12/22/navy-mq-25a-stingray-first-ferry-flight-patuxent-river/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797963240
+},
+{
+"t": "Romania Leans on F-16s With Allied Drone Jammers Due in January",
+"u": "https://dronexl.co/2026/12/22/romania-nato-counter-drone-jammers-interceptors-january/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1797961500
+},
+{
+"t": "Daegu 'UFO' Video Fits an RQ-170 Better Than a B-2, Korean Paper Says",
+"u": "https://dronexl.co/2026/12/22/daegu-mystery-aircraft-rq-170-stealth-drone-video/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797960780
 },
 {
 "t": "L3Harris wins USD 25 million contract to sustain US Army Avenger air defence system",
@@ -1899,34 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797423480
-},
-{
-"t": "Colombia Drone Attack Aimed at Police Injures 60 at a Town Festival",
-"u": "https://dronexl.co/2026/12/16/colombia-drone-attack-inza-cauca-festival-60-injured/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797422040
-},
-{
-"t": "Vertical Aerospace completes critical design review for Valo eVTOL",
-"u": "https://www.unmannedairspace.info/uncategorized/vertical-aerospace-completes-critical-design-review-for-valo-evtol/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797421427
-},
-{
-"t": "Grand Forks Man Gets Prison, $17,139 Bill for Smashing BRINC Drone",
-"u": "https://dronexl.co/2026/12/16/grand-forks-man-sentenced-destroying-sheriff-brinc-lemur-2-drone/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797421260
-},
-{
-"t": "Drones Target Two Tankers Off Basra; Who Launched Them Is Unclear",
-"u": "https://dronexl.co/2026/12/16/drone-hits-tanker-pure-point-basra-oil-port-iraq/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797420360
 }
 ],
 "nodate": [
