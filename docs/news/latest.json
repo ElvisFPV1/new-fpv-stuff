@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T17:31:45Z",
+"updated": "2026-12-22T18:29:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 29
+"n": 30
 },
 {
 "name": "Breaking Defense",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Patria to assemble CV90 infantry fighting vehicles with anti-drone capabilities for Finland",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/patria-to-assemble-cv90-infantry-fighting-vehicles-with-anti-drone-capabilities-for-finland/",
+"s": "Unmanned Airspace",
+"c": "Norden",
+"ts": 1797963520
+},
 {
 "t": "L3Harris wins USD 25 million contract to sustain US Army Avenger air defence system",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797420360
-},
-{
-"t": "Ukraine’s Drone Industry Expands Further Into Europe as Skyfall Sets Its Sights on Denmark",
-"u": "https://united24media.com/defense-tech/ukraines-drone-industry-expands-further-into-europe-as-skyfall-sets-its-sights-on-denmark-25270",
-"s": "United24 Media",
-"c": "Norden",
-"ts": 1797415845
 }
 ],
 "nodate": [
