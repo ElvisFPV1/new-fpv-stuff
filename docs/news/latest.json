@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T14:54:10Z",
+"updated": "2026-12-22T15:05:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -93,8 +93,8 @@
 },
 {
 "name": "Oscar Liang",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "Dronethusiast",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,27 @@
 }
 ],
 "items": [
+{
+"t": "A Bomber and a Strike Drone in One—Meet Ukraine’s Starlink-Equipped RONNI-15-S",
+"u": "https://united24media.com/defense-tech/a-bomber-and-a-strike-drone-in-one-meet-ukraines-starlink-equipped-ronni-15-s-25462",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1797951757
+},
+{
+"t": "The Human Infrastructure Behind Successful Drone Programs",
+"u": "https://www.commercialuavnews.com/the-human-infrastructure-behind-successful-drone-programs",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1797951645
+},
+{
+"t": "Germany Foils Arson Attempt on Facility Producing UAV Components",
+"u": "https://militarnyi.com/en/news/germany-foils-arson-attempt-on-facility-producing-uav-components/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1797950491
+},
 {
 "t": "CAA Lets FPV UK Members Fly Whoops Without a Spotter. US Rules Don't",
 "u": "https://dronexl.co/2026/12/22/caa-fpv-uk-tiny-whoop-no-spotter-under-50g/",
@@ -1906,27 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797404105
-},
-{
-"t": "Helsing Wins First U.S. Order for American-Built HX-2 Drones for Special Operators",
-"u": "https://www.uasvision.com/2026/12/16/helsing-wins-first-u-s-order-for-american-built-hx-2-drones-for-special-operators/",
-"s": "UAS Vision",
-"c": "Europa",
-"ts": 1797403612
-},
-{
-"t": "Korean Air Advances UAV Programmes and Autonomy",
-"u": "https://www.uasvision.com/2026/12/16/korean-air-advances-uav-programmes-and-autonomy/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797402958
-},
-{
-"t": "Aston Martin F1 Team Ends Deal with Israeli Attack Drone Maker Ondas Inc",
-"u": "https://www.uasvision.com/2026/12/16/aston-martin-f1-team-ends-deal-with-israeli-attack-drone-maker-ondas-inc/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797402047
 }
 ],
 "nodate": [
