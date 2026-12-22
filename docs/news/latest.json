@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T10:22:55Z",
+"updated": "2026-12-22T10:45:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -179,6 +179,20 @@
 ],
 "items": [
 {
+"t": "Drone maker Quantum Systems reaches $11 billion valuation, triples last year",
+"u": "https://dev.ua/en/news/drone-maker-quantum-systems-reaches-11-billion-valuation-triples-last-year",
+"s": "dev.ua",
+"c": "Europa",
+"ts": 1797936180
+},
+{
+"t": "Estonia introduces new drone flight restrictions over critical infrastructure and nature reserves",
+"u": "https://www.unmannedairspace.info/uncategorized/estonia-introduces-new-drone-flight-restrictions-over-critical-infrastructure-and-nature-reserves/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797936158
+},
+{
 "t": "DGAC confirms cyber attack on drone registration portal",
 "u": "https://www.unmannedairspace.info/uncategorized/dgac-confirms-cyber-attack-on-drone-registration-portal/",
 "s": "Unmanned Airspace",
@@ -186,11 +200,32 @@
 "ts": 1797934461
 },
 {
+"t": "NATO Deploys Counter-Drone Systems in Romania Following Attacks on Black Sea Ships",
+"u": "https://militarnyi.com/en/news/nato-deploys-counter-drone-systems-in-romania-following-attacks-on-black-sea-ships/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1797933856
+},
+{
+"t": "Hillsborough Blood Drones Go Live, Covering 70 of 900 Square Miles",
+"u": "https://dronexl.co/2026/12/22/hillsborough-blood-drones-live-december/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797933720
+},
+{
 "t": "JIATF-401 publishes C-UAS “fundamentals” handbook",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-publishes-c-uas-fundamentals-handbook/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797932193
+},
+{
+"t": "Ukrainian Drones Strike Bridge in Henichesk, Disrupting Russia’s Alternative Route to Crimea",
+"u": "https://militarnyi.com/en/news/ukrainian-drones-strike-bridge-in-henichesk-disrupting-russias-alternative-route-to-crimea/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797931899
 },
 {
 "t": "ParaZero receives follow-on order from US federal agency",
@@ -1892,41 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797350053
-},
-{
-"t": "Hegseth announces 8 Drone Dominance pathways and product lines",
-"u": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
-"s": "Breaking Defense",
-"c": "Resten av verden",
-"ts": 1797349470
-},
-{
-"t": "Pentagon Objections Could Push Final BVLOS Drone Rule Into 2027",
-"u": "https://dronelife.com/2026/12/15/pentagon-objections-could-push-final-bvlos-drone-rule-into-2027/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797348488
-},
-{
-"t": "Ukraine’s Battle-Tested Lynx+ Ground Robot Takes on the Arctic—and Passes Finland’s Military Trials",
-"u": "https://united24media.com/defense-tech/ukraines-battle-tested-lynx-ground-robot-takes-on-the-arctic-and-passes-finlands-military-trials-25244",
-"s": "United24 Media",
-"c": "Norden",
-"ts": 1797346066
-},
-{
-"t": "Engineering Around the Smallest Details: Mechanical Design Challenges in UAV Development",
-"u": "https://www.commercialuavnews.com/mechanical-design-challenges-in-uav-development",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1797343947
-},
-{
-"t": "C-UAS testing and development struggle to keep pace with drone threats",
-"u": "https://cuashub.com/en/content/c-uas-testing-and-development-struggle-to-keep-pace-with-drone-threats/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797343208
 }
 ],
 "nodate": [
