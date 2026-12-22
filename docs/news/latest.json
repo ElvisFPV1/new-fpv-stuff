@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T06:52:16Z",
+"updated": "2026-12-22T07:02:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "NORAD Santa Tracker 2026: How to Track Santa",
+"u": "https://www.uasvision.com/2026/12/22/norad-santa-tracker-2026-how-to-track-santa/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1797922223
+},
 {
 "t": "U.S. Plans to Order Hundreds of Ukrainian Vampire K2 Drones",
 "u": "https://www.uasvision.com/2026/12/22/u-s-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797339000
-},
-{
-"t": "DOJ Says Trump's Arch Is Needed for 'Drone and Countersniper Fire'",
-"u": "https://dronexl.co/2026/12/15/trump-arch-drone-counter-sniper-doj-dc-circuit-stay/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797337860
 }
 ],
 "nodate": [
