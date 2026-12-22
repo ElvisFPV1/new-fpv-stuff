@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:54:33Z",
+"updated": "2026-12-22T14:12:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -179,6 +179,27 @@
 ],
 "items": [
 {
+"t": "CAA Lets FPV UK Members Fly Whoops Without a Spotter. US Rules Don't",
+"u": "https://dronexl.co/2026/12/22/caa-fpv-uk-tiny-whoop-no-spotter-under-50g/",
+"s": "DroneXL",
+"c": "Hobby og FPV",
+"ts": 1797947880
+},
+{
+"t": "ACLED: Air and Drone Strikes Up 63% as Drones Spread to Gangs",
+"u": "https://dronexl.co/2026/12/22/acled-conflict-index-2026-air-drone-strikes-63-percent/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797947040
+},
+{
+"t": "Eve Air Mobility completes full eVTOL transition to wing-borne flight",
+"u": "https://www.suasnews.com/2026/12/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1797946839
+},
+{
 "t": "Canadian Gunners Test Low-Cost Drones From Five Firms to Aim Artillery",
 "u": "https://dronexl.co/2026/12/22/canada-minerva-true-north-precision-sandbox-petawawa/",
 "s": "DroneXL",
@@ -198,6 +219,13 @@
 "s": "DroneXL",
 "c": "Hobby og FPV",
 "ts": 1797944520
+},
+{
+"t": "Quantum Systems raises additional capital to accelerate global growth and become the global leader in hardware, software and AI for unmanned systems.",
+"u": "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
+"s": "sUAS News",
+"c": "Europa",
+"ts": 1797944176
 },
 {
 "t": "UAShield Expands Commercial Early Access Ahead of January Launch",
@@ -1899,34 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797401014
-},
-{
-"t": "WINFLY Says Its STR 17 Can Park Interceptors at 3 km on Starlink",
-"u": "https://dronexl.co/2026/12/15/winfly-str-17-interceptor-carrier-starlink/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797375840
-},
-{
-"t": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
-"u": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1797375196
-},
-{
-"t": "Mobile enheter med avskjæringsdroner operative i Danmark",
-"u": "https://www.dronemag.no/mobile-enheter-med-avskjaeringsdroner-operative-i-danmark/",
-"s": "Dronemagasinet",
-"c": "Norden",
-"ts": 1797373628
-},
-{
-"t": "No More Ads for Patreon Members: New Patreon Benefit",
-"u": "https://oscarliang.com/no-more-ads-for-patreon-members/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797373305
 }
 ],
 "nodate": [
