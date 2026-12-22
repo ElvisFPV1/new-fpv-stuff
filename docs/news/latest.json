@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T18:41:33Z",
+"updated": "2026-12-22T18:51:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "FP-7 Ballistic Missiles Destroyed a Russian Drone Operator Base Near Primorske",
+"u": "https://militarnyi.com/en/news/fp-7-ballistic-missiles-destroyed-a-russian-drone-operator-base-near-primorske/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1797965383
+},
 {
 "t": "South Carolina Drone Law Starts Jan. 1 With 1,500-Foot Prison Buffer",
 "u": "https://dronexl.co/2026/12/22/south-carolina-drone-law-act-150-january-1-penalties/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797423771
-},
-{
-"t": "Pentagon Laser Shoot-Off Ends With $1M Studies for 4 of 7 Teams",
-"u": "https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797423480
 }
 ],
 "nodate": [
