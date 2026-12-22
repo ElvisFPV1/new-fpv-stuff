@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T20:29:05Z",
+"updated": "2026-12-22T21:11:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,34 @@
 }
 ],
 "items": [
+{
+"t": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
+"u": "https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797973080
+},
+{
+"t": "Asylon Drones and Robots Scan C-130 in Under 3 Hours, Land $30M+",
+"u": "https://dronexl.co/2026/12/22/asylon-c-130-drone-ground-robot-inspection-warner-robins/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797972180
+},
+{
+"t": "Benton Harbor Gets BRINC Drone Free for a Year, Eyes Grants to Keep It",
+"u": "https://dronexl.co/2026/12/22/benton-harbor-public-safety-brinc-drone-free-first-year/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797971460
+},
+{
+"t": "France Made Drone Owners Register, Then Hackers Stole Their Data",
+"u": "https://dronexl.co/2026/12/22/france-alphatango-drone-registry-cyberattack-data-stolen/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1797970620
+},
 {
 "t": "MQ-25 Stingray Unmanned Refueling Aircraft Completed Nonstop Flight of 1,408 km",
 "u": "https://militarnyi.com/en/news/mq-25-stingray-unmanned-refueling-aircraft-completed-nonstop-flight-of-1408-km/",
@@ -1899,34 +1927,6 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1797431952
-},
-{
-"t": "Advanced Navigation opens UK PNT centre and seeks European technology partnerships",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/advanced-navigation-opens-uk-pnt-centre-and-seeks-european-technology-partnerships/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797430319
-},
-{
-"t": "When a Drone Is the Wrong Tool for a Cleaning Job",
-"u": "https://www.commercialuavnews.com/when-drone-is-wrong-tool-for-cleaning-job",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1797429748
-},
-{
-"t": "Ukraine Expands Its Counter-Drone Arsenal With New 360-Degree Vehicle Protection System, Udav KA-7",
-"u": "https://united24media.com/defense-tech/ukraine-expands-its-counter-drone-arsenal-with-new-360-degree-vehicle-protection-system-udav-ka-7-25286",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797428319
-},
-{
-"t": "Tesco's Drone Groceries Now Hinge on Chorley Council, Not the CAA",
-"u": "https://dronexl.co/2026/12/16/tesco-wing-drone-delivery-chorley-planning-application/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797428040
 }
 ],
 "nodate": [
