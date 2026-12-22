@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T15:42:23Z",
+"updated": "2026-12-22T15:55:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Takis Take Flight: What People Ordered by Drone in 2026",
+"u": "https://dronelife.com/2026/12/22/wing-drone-delivery-2026-most-popular-items/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1797953938
+},
 {
 "t": "Chainsmokers' Drew Taggart Hit by Drone; Festival Says Not Its Crew",
 "u": "https://dronexl.co/2026/12/22/chainsmokers-drew-taggart-drone-hit-head-gurugram-india/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797416639
-},
-{
-"t": "Ukraine’s Drone Industry Expands Further Into Europe as Skyfall Sets Its Sights on Denmark",
-"u": "https://united24media.com/defense-tech/ukraines-drone-industry-expands-further-into-europe-as-skyfall-sets-its-sights-on-denmark-25270",
-"s": "United24 Media",
-"c": "Norden",
-"ts": 1797415845
 }
 ],
 "nodate": [
