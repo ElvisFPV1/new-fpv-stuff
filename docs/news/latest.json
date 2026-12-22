@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T11:52:10Z",
+"updated": "2026-12-22T12:02:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "Ukraine is preparing mosquito flotillas of SKYctrl radars and naval drones: they will strike targets at sea and in the air",
+"u": "https://dev.ua/en/news/moskitni-flotylii-1797938741",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1797940620
+},
+{
 "t": "ZeroEyes to market Vizgard C-UAS technology in the US",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/zeroeyes-to-market-vizgard-c-uas-technology-in-the-us/",
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797940310
+},
+{
+"t": "New Investments Raise Quantum Systems’ Valuation to $11 Billion – the Company to Scale Up Drone Production",
+"u": "https://militarnyi.com/en/news/new-investments-raise-quantum-systems-valuation-to-11-billion-the-company-to-scale-up-drone-production/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1797940065
 },
 {
 "t": "Republic of Korea “drafts legislation to enable key facilities to counter drones without liability”",
@@ -1913,20 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797362293
-},
-{
-"t": "Skynopy and Airbus Defence and Space revolutionise Earth observation with faster, real-time imagery delivery",
-"u": "https://www.suasnews.com/2026/12/skynopy-and-airbus-defence-and-space-revolutionise-earth-observation-with-faster-real-time-imagery-delivery/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797361982
-},
-{
-"t": "Voyager Search Closes 2026 With Continued Work Across U.S. Defense and Intelligence",
-"u": "https://www.suasnews.com/2026/12/voyager-search-closes-2026-with-continued-work-across-u-s-defense-and-intelligence/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797361746
 }
 ],
 "nodate": [
