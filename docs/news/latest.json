@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T21:31:23Z",
+"updated": "2026-12-22T22:12:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 30
+"n": 31
 },
 {
 "name": "Breaking Defense",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "X-BAT VTOL Fighter Drone Engine Test Shows Crucial Design Feature",
+"u": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1797976936
+},
 {
 "t": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
 "u": "https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797433329
-},
-{
-"t": "NATO targets initial counter-drone capability on eastern flank in 2027",
-"u": "https://cuashub.com/en/content/nato-targets-initial-counter-drone-capability-on-eastern-flank-in-2027/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797431952
 }
 ],
 "nodate": [
