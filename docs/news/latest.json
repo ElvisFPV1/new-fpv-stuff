@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T07:42:11Z",
+"updated": "2026-12-22T09:19:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "ParaZero receives follow-on order from US federal agency",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-follow-on-order-from-us-federal-agency/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797930453
+},
 {
 "t": "The Ministry of Defense contracted 2.3 times more drones in 2026: the number of interceptors increased fivefold",
 "u": "https://dev.ua/en/news/the-ministry-of-defense-contracted-23-times-more-drones-in-2026-the-number-of-interceptors-increased-fivefold",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797341460
-},
-{
-"t": "Sheep Followed a DJI Mini 4 Pro to Food, but Not Into a Pen",
-"u": "https://dronexl.co/2026/12/15/sheep-follow-drone-food-swansea-study-dji-mini-4-pro/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797340860
 }
 ],
 "nodate": [
