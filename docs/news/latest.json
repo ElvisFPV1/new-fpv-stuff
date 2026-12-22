@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T14:12:04Z",
+"updated": "2026-12-22T14:31:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -184,6 +184,13 @@
 "s": "DroneXL",
 "c": "Hobby og FPV",
 "ts": 1797947880
+},
+{
+"t": "Poland Ordered 2,000 K-Crusher Interceptor Drones as Part of the Mały Łowik System",
+"u": "https://militarnyi.com/en/news/poland-ordered-2000-k-crusher-interceptor-drones-as-part-of-the-maly-lowik-system/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1797947828
 },
 {
 "t": "ACLED: Air and Drone Strikes Up 63% as Drones Spread to Gangs",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797401760
-},
-{
-"t": "Lockheed Martin Successfully Demonstrates Collaborative Swarm Autonomy at Grand Sky",
-"u": "https://www.suasnews.com/2026/12/lockheed-martin-successfully-demonstrates-collaborative-swarm-autonomy-at-grand-sky/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797401014
 }
 ],
 "nodate": [
