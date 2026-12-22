@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T10:45:34Z",
+"updated": "2026-12-22T10:52:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -2002,6 +2002,7 @@
 "https://united24media.com/defense-tech/ukraines-farsight-vision-brings-battle-tested-ai-drone-navigation-to-the-netherlands-24644",
 "https://united24media.com/defense-tech/ukraines-german-lynx-kf41-can-turn-its-cannon-into-a-giant-shotgun-against-russian-drones-24777",
 "https://united24media.com/defense-tech/ukraines-heavy-vatag-ground-drone-proves-it-can-tow-12-tons-in-latest-trials-24695",
+"https://united24media.com/defense-tech/ukraines-vartovyi-simulator-now-trains-crews-to-shoot-down-geran-4-geran-5-and-banderol-25163",
 "https://united24media.com/defense-tech/ukraines-vatag-ground-robot-can-now-travel-for-up-to-12-hours-without-stopping-24877",
 "https://united24media.com/defense-tech/us-made-puma-drones-were-grounded-by-electronic-warfare-ukraine-has-now-upgraded-them-to-fight-back-24528",
 "https://united24media.com/war-in-ukraine/russia-is-developing-a-new-geran-6-missile-and-its-speed-could-be-a-problem-for-ukraine-24493",
