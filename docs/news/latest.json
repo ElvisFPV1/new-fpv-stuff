@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T11:45:29Z",
+"updated": "2026-12-22T11:52:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -179,6 +179,13 @@
 ],
 "items": [
 {
+"t": "ZeroEyes to market Vizgard C-UAS technology in the US",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/zeroeyes-to-market-vizgard-c-uas-technology-in-the-us/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1797940310
+},
+{
 "t": "Republic of Korea “drafts legislation to enable key facilities to counter drones without liability”",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/republic-of-korea-drafts-legislation-to-enable-key-facilities-to-counter-drones-without-liability/",
 "s": "Unmanned Airspace",
@@ -186,11 +193,32 @@
 "ts": 1797939245
 },
 {
+"t": "Army's First DZYNE Order Is Dronebusters, the Jammer Driscoll Mocked",
+"u": "https://dronexl.co/2026/12/22/army-dzyne-dronebuster-500-million-counter-drone-idiq/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797939180
+},
+{
+"t": "DroneXL Marketplace Passes 50 Drone Businesses in 12 Days",
+"u": "https://dronexl.co/2026/12/22/dronexl-marketplace-50-drone-service-providers/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797938280
+},
+{
 "t": "1,400 km Without Landing: MQ-25 Stingray Refueling Drone Completes Its Longest Test Flight",
 "u": "https://militarnyi.com/en/news/1400-km-without-landing-mq-25-stingray-refueling-drone-completes-its-longest-test-flight/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797937652
+},
+{
+"t": "Denton's September Drone Hub Rules Drew No Public Speakers",
+"u": "https://dronexl.co/2026/12/22/denton-texas-drone-delivery-hub-rules-flytrex/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1797937320
 },
 {
 "t": "Ukrainian Ground Robot Fights Back, Nets Russian Fiber-Optic FPV Drone",
@@ -1899,34 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797361746
-},
-{
-"t": "Ukrainian UGV Lynx+ Successfully Passes Trials in Finland’s Arctic Conditions",
-"u": "https://militarnyi.com/en/news/ukrainian-ugv-lynx-passes-trials-finland-arctic-conditions/",
-"s": "Militarnyi",
-"c": "Norden",
-"ts": 1797361561
-},
-{
-"t": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
-"u": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
-"s": "The War Zone",
-"c": "Krigen i Ukraina",
-"ts": 1797360994
-},
-{
-"t": "Echodyne brings radar data to Airwise’s Nexus airspace awareness and C-UAS system",
-"u": "https://www.unmannedairspace.info/uncategorized/echodyne-brings-radar-data-to-airwises-nexus-airspace-awareness-and-c-uas-system/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797354808
-},
-{
-"t": "Zone 5 Technologies Hires Manufacturing Engineer in Paso Robles",
-"u": "https://dronexl.co/2026/12/15/zone-5-technologies-hires-manufacturing-engineer-in-paso-robles/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797354000
 }
 ],
 "nodate": [
