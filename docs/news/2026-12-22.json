@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-22",
+ "title": "Ukrainsk dronefirma bygde kopi av Krimbroen for 35 millioner euro – og britiske FPV-piloter slipper observatør med tiny whoops",
+ "intro": "Det er stille på norsk dronefront i dag, men like over grensen i Danmark er en mann tiltalt for å ha kjøpt store droner til terrorformål. Bulgaria får lov til å skyte ned droner – men ikke der skipene sank – og britiske FPV-piloter får fly mikrodroner uten observatør fra nyttår. Til slutt: Ukrainas forberedelser til angrepene på Krimbroen, et angrep på et russisk ammunisjonslager 700 km fra grensen og en evakueringsdrone som har reddet sin tiende soldat.",
+ "sections": [
+  {
+   "name": "Norden",
+   "stories": [
+    {
+     "title": "Kjøpte tre store droner – 30-åring tiltalt for medvirkning til terrorforsøk i Danmark",
+     "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/21160030/e0a08962fe4dc118928c5cc213108d8b.png",
+     "imageCredit": "Illustrasjonsfoto, via Dronemagasinet",
+     "imageAlt": "Illustrasjonsfoto av en DJI Matrice 350 RTK",
+     "paras": [
+      "En 30 år gammel mann er tiltalt for medvirkning til forsøk på terror i Danmark. Ifølge påtalemyndigheten hjalp han til med å kjøpe tre store droner som skulle kunne brukes av Hamas eller andre mot mål i Danmark eller i utlandet.",
+      "Statsadvokaten i København kunngjorde tiltalen mandag 21. desember, og justisministeren har gitt samtykke til saken. Ifølge tiltalen ble kjøpet planlagt og gjennomført sammen med flere andre i perioden oktober til desember 2023, og dronene ble kjøpt i en dansk butikk.",
+      "Tiltalen sier ikke hvilke dronemodeller det dreier seg om. Bildet Dronemagasinet bruker, en DJI Matrice 350 RTK, er bare et illustrasjonsfoto. Resten av saken ligger bak betalingsmur."
+     ],
+     "links": [
+      {
+       "name": "Dronemagasinet",
+       "url": "https://www.dronemag.no/kjopte-tre-store-droner-tiltalt-for-terrorforsok-i-danmark/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Europa",
+   "stories": [
+    {
+     "title": "Bulgaria får skyte ned droner – men ikke der skipene sank",
+     "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/bulgarian-navy-frigate-drazki-black-sea.webp",
+     "imageCredit": "U.S. Navy / MC1 Sean Spratt, via DroneXL",
+     "imageAlt": "Den bulgarske fregatten Drazki i Svartehavet",
+     "paras": [
+      "Nasjonalforsamlingen i Bulgaria vedtok torsdag 17. desember endringer i forsvarsloven som gir forsvarsministeren, eller en tjenesteperson han gir fullmakt, rett til å beordre bruk av våpen mot droner. Det gjelder droner som bryter luftromsreglene eller flyr inn i forbudte soner over militære anlegg, avdelinger og fartøy, og fiendtlige overflatedroner i territorialfarvannet. De fleste endringene trer i kraft 1. januar 2027.",
+      "Men fullmakten stopper ved territorialgrensen 12 nautiske mil fra land. Et forslag om å utvide den til Bulgarias økonomiske sone i Svartehavet ble nedstemt. Det er nettopp der problemene har vært: Kornskipet Betul 8 sank 16. november rundt 40 nautiske mil fra Kapp Kaliakra, og gasstankeren Gas Husky gikk ned dagen etter rundt 50 mil øst for Bjala. Alle de 19 filippinske mannskapsmedlemmene på Gas Husky ble reddet.",
+      "Forsvarsminister Dimitar Stojanov viser til havrettskonvensjonen, som bare gir en sikkerhetssone på 500 meter rundt installasjoner i den økonomiske sonen. Bulgaria har også sendt NATO en formell forespørsel om hjelp til å styrke dronevernet. Lørdag 19. desember skjøt to rumenske F-16-fly ned en drone over Svartehavet."
+     ],
+     "links": [
+      {
+       "name": "DroneXL",
+       "url": "https://dronexl.co/2026/12/21/bulgaria-drone-shootdown-law-black-sea-eez/"
+      },
+      {
+       "name": "Unmanned Airspace",
+       "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/bulgaria-adopts-new-legislation-on-countering-drones-in-its-national-airspace/"
+      }
+     ]
+    },
+    {
+     "title": "Nederland tester mobilt antidronesystem med radar, jamming og avskjæringsdroner",
+     "image": "https://s.militarnyi.com/bKGpV6hv2WlN8MkP/i/1200x630/p/2/7c/5334210a46de368e7ec3394e69b0f7c2.jpg",
+     "imageCredit": "Intelic, via Militarnyi",
+     "imageAlt": "Mobilt antidronesystem fra Intelic",
+     "paras": [
+      "Det nederlandske selskapet Intelic har sammen med Robin Radar Systems, DroneShield og Defenture vist fram et mobilt system mot droner. Alt var montert på ett taktisk kjøretøy fra Defenture og koblet sammen i Intelics programvare NEXUS, slik at operatørene fikk alt på én skjerm.",
+      "Robin Radar sto for radardeteksjon og sporing, mens DroneShield leverte radiodeteksjon og elektronisk krigføring. Operatørene kunne i tillegg fly egne avskjæringsdroner. Poenget med demonstrasjonen, som fant sted på testområdet Unmanned Valley, var at mannskapet kunne følge truslene mens kjøretøyet var i bevegelse."
+     ],
+     "links": [
+      {
+       "name": "Militarnyi",
+       "url": "https://militarnyi.com/en/news/the-netherlands-tests-mobile-counter-drone-system-equipped-with-radars-electronic-warfare-systems-and-interceptor-drones/"
+      }
+     ]
+    },
+    {
+     "title": "Drone slapp cannabis i en sokk ned i fengselsgården i Reims",
+     "paras": [
+      "Fredag 18. desember rundt klokka 15.30 slapp en drone 256 gram cannabisharpiks ned i luftegården ved varetektsfengselet i Reims nordøst i Frankrike. Pakken var en sokk knyttet til et tau. Rundt ti innsatte var ute, og vokterne beslagla pakken etter at en av dem hadde plukket den opp.",
+      "Fengselsbetjentenes fagforening FO Justice krever nå deteksjons- og antidronesystemer ved fengselet. Det er foreløpig ikke kjent hvem som fløy dronen."
+     ],
+     "links": [
+      {
+       "name": "DroneXL",
+       "url": "https://dronexl.co/2026/12/21/reims-prison-drone-cannabis-resin-fo-justice/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Resten av verden",
+   "stories": [
+    {
+     "title": "Politiets nye drone fant savnet 80-åring i skogen – etter én uke i tjeneste",
+     "paras": [
+      "Politiet i Coventry i den amerikanske delstaten Rhode Island fant lørdag kveld 19. desember en savnet 80 år gammel kvinne i skogen ved hjelp av en drone de hadde fått bare uka før. Dronen kostet rundt 8000 dollar, ifølge politiet.",
+      "Løytnant Devan Casey brukte kameraets zoom for å bekrefte at det var henne. Nabobyen Warwick har samtidig inngått en treårig avtale verdt 150 000 dollar om en dokkingstasjon-drone av typen Flock Safety Alpha."
+     ],
+     "links": [
+      {
+       "name": "DroneXL",
+       "url": "https://dronexl.co/2026/12/21/coventry-police-drone-finds-missing-80-year-old-woman-woods/"
+      }
+     ]
+    },
+    {
+     "title": "DroneShield lanserer koffert som oppdaterer ti dronedetektorer samtidig – uten nett",
+     "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/droneshield-rfupdate-kit-rfpatrol-case.webp",
+     "imageCredit": "DroneShield, via DroneXL",
+     "imageAlt": "DroneShield RfUpdate Kit i en robust koffert",
+     "paras": [
+      "Australske DroneShield lanserte mandag RfUpdate Kit, en robust koffert som laster ny programvare inn i opptil ti RfPatrol-detektorer samtidig, helt uten tilkobling til internett eller andre nettverk. Det er viktig for militære brukere som ikke kan koble sensitivt utstyr til nettet.",
+      "Settet fungerer med RfPatrol Mk2 og RfPatrol Mk2 Wideband. Pris og leveringsdato er ikke oppgitt. DroneShield fikk i september en grunnkontrakt på 500 millioner dollar fra den amerikanske innsatsstyrken JIATF-401."
+     ],
+     "links": [
+      {
+       "name": "DroneXL",
+       "url": "https://dronexl.co/2026/12/21/droneshield-rfupdate-kit-rfpatrol-air-gapped-updates/"
+      }
+     ]
+    },
+    {
+     "title": "Laser som blender dronekameraer i lufta",
+     "paras": [
+      "Det amerikanske selskapet Applied Energetics sier at de første innendørstestene på laserbanen i Tucson i Arizona viste at en automatisk sporingsenhet klarte å følge droner i flukt, mens selskapets ultrakortpulslaser satte kameraene deres ut av spill.",
+      "Neste steg er utendørstester mot mål i bevegelse. Opplysningene kommer fra selskapets egen pressemelding og er ikke uavhengig bekreftet."
+     ],
+     "links": [
+      {
+       "name": "DroneXL",
+       "url": "https://dronexl.co/2026/12/21/applied-energetics-tests-laser-that-blinds-drone-cameras/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hobby og FPV",
+   "stories": [
+    {
+     "title": "Britiske FPV-piloter kan fly mikrodroner uten observatør fra nyttår",
+     "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/fpvuk-look-mum-no-spotter.webp?fit=600%2C395&ssl=1",
+     "imageCredit": "FPV UK, via sUAS News",
+     "imageAlt": "Illustrasjon fra FPV UK om flyging uten observatør",
+     "paras": [
+      "Den britiske FPV-organisasjonen FPV UK har fått en ny operativ tillatelse fra luftfartsmyndigheten CAA. Fra 1. januar 2027 kan medlemmene fly FPV uten en kompetent observatør ved siden av seg, og tillatelsen gjelder ut 2027.",
+      "Det er tre vilkår: Dronen må veie under 50 gram med batteri, altså typisk en tiny whoop. Flygingen må skje i et avsperret område der uvedkommende holdes unna. Og høyden kan ikke overstige 18 meter.",
+      "FPV UK har jobbet for dette i over fire år, og den opprinnelige søknaden gjaldt tyngre droner. Likevel er det en reell seier for innendørs- og mikroflyging, der en observatør har vært et praktisk hinder for mange klubber."
+     ],
+     "links": [
+      {
+       "name": "sUAS News",
+       "url": "https://www.suasnews.com/2026/12/fpv-uk-secures-caa-authorisation-for-observer-free-fpv-flights-withsub-50g-drones/"
+      },
+      {
+       "name": "Unmanned Airspace",
+       "url": "https://www.unmannedairspace.info/uncategorized/uk-drone-and-model-aircraft-association-members-can-fly-micro-uas-without-competent-observers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Krigen i Ukraina",
+   "stories": [
+    {
+     "title": "Fire Point bygde kopi av Krimbroen for 35 millioner euro – og testet droner med skjærende stridshode",
+     "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/fire-point-fp-1-strike-drone-launch-rail-kerch-bridge-tests.webp",
+     "imageCredit": "Videostillbilde: Fire Point, via DroneXL",
+     "imageAlt": "FP-1-angrepsdrone på utskytningsrampe",
+     "paras": [
+      "Den ukrainske drone- og missilprodusenten Fire Point har publisert en seks minutter lang video som viser hvordan selskapet forberedte angrepene på Kertsj-broen til Krim. Ifølge selskapet brukte det 35 millioner euro av egne penger på å bygge fullskala kopier av ti konstruksjonsdeler fra broen på et testområde i Ukraina, basert på russisk designdokumentasjon.",
+      "På kopiene testet Fire Point modifiserte FP-1-kamikazedroner med en ny, bredere T-formet nese som rommer et retningsbestemt skjærende stridshode, laget for å kutte gjennom brokonstruksjonen.",
+      "Videoen kom dagen etter at Ukrainas generalstab meldte at jernbanedelen av broen ble truffet over 20 ganger i løpet av natta, og at forbindelsen til Krim er stanset. Veibanen har vært brutt siden natt til 17. november. The War Zone viser satellittbilder fra 20. desember der reparasjonsarbeid allerede er i gang."
+     ],
+     "links": [
+      {
+       "name": "DroneXL",
+       "url": "https://dronexl.co/2026/12/21/fire-point-kerch-bridge-replica-35-million-fp-1-shaped-charge/"
+      },
+      {
+       "name": "The War Zone",
+       "url": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge"
+      }
+     ]
+    },
+    {
+     "title": "Droner angrep Russlands største ammunisjonslager i Nord-Kaukasus",
+     "image": "https://s.militarnyi.com/9SxHbys3Gzjnse2C/i/1200x630/p/c/8d/43f679021f51a87c262377dc64e368dc.webp",
+     "imageCredit": "Google Earth, via Militarnyi",
+     "imageAlt": "Satellittbilde av 68. arsenal ved Mozdok",
+     "paras": [
+      "Natt til 21. desember angrep droner det 68. arsenalet til GRAU ved Mozdok i Nord-Ossetia, rundt 700 kilometer fra grensen til Ukraina. Videoer ble lagt ut av Telegram-kanalen Supernova+.",
+      "Ifølge Militarnyi har anlegget rundt 37 nedgravde bunkere, 73 lagerbygg og 17 åpne lagerområder, med egen jernbaneterminal. Analytikere i CSIS har pekt ut Mozdok som et av knutepunktene for nordkoreansk ammunisjon til Russland."
+     ],
+     "links": [
+      {
+       "name": "Militarnyi",
+       "url": "https://militarnyi.com/en/news/drones-strike-russias-68th-grau-ammunition-depot-the-largest-in-north-caucasus/"
+      }
+     ]
+    },
+    {
+     "title": "Evakueringsdronen StarGate har fløyet ut sin tiende sårede soldat",
+     "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skyfall-stargate-drone-flight-closed-stretcher-pod.webp",
+     "imageCredit": "Videostillbilde: SkyFall, via DroneXL",
+     "imageAlt": "StarGate-dronen i lufta med lukket båremodul",
+     "paras": [
+      "Ukrainas 475. selvstendige stormregiment har fløyet ut sin tiende sårede soldat med SkyFalls tunge drone StarGate, i minus ti grader. Infanteristen med kallenavnet Ikar hadde frostskader i armer og bein og ligger nå på sykehus.",
+      "Regimentet hadde gjennomført seks slike evakueringer per 12. november, så fire til har kommet på rundt fem uker. Ifølge produsenten kan StarGate bære opptil 150 kilo og fly i 105 km/t, men tallene er ikke uavhengig testet. Prisen er oppgitt til minst 50 000 dollar per system."
+     ],
+     "links": [
+      {
+       "name": "DroneXL",
+       "url": "https://dronexl.co/2026/12/21/stargate-drone-tenth-evacuation-frostbite-minus-10c/"
+      }
+     ]
+    },
+    {
+     "title": "Luftvernstårn med KI montert på bakkeroboten THeMIS",
+     "image": "https://s.militarnyi.com/klp5kjbylYkGU-C7/i/1200x630/p/8/30/058201aa7f6b8085052506b038550308.webp",
+     "imageCredit": "Aquila-regimentet, via Militarnyi",
+     "imageAlt": "THeMIS-bakkerobot med luftvernstårn",
+     "paras": [
+      "Soldater i 60. mekaniserte brigade har montert et luftvernstårn på en estisk THeMIS-bakkerobot fra Milrem Robotics. Videoen ble lagt ut av luftvernregimentet Aquila.",
+      "Tårnet antas å være det ukrainskutviklede Sky Sentinel, som bruker maskinsyn og kunstig intelligens til å oppdage, følge og skyte mot mål i lufta, men militæret har ikke bekreftet navnet. Ideen er at roboten kjører inn i faresonen mens mannskapet holder seg unna."
+     ],
+     "links": [
+      {
+       "name": "Militarnyi",
+       "url": "https://militarnyi.com/en/news/ukrainian-made-sky-sentinel-turret-integrated-onto-60th-brigades-themis-ugv/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig."
+}
