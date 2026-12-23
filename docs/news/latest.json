@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T19:51:43Z",
+"updated": "2026-12-23T20:18:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Shield AI's Upright X-BAT Engine Run Reveals a Hidden Second Intake",
+"u": "https://dronexl.co/2026/12/23/shield-ai-x-bat-vertical-engine-run-auxiliary-inlet/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798056180
+},
 {
 "t": "Drone safety reporting: Here’s how you can make the skies safer",
 "u": "https://www.suasnews.com/2026/12/drone-safety-reporting-heres-how-you-can-make-the-skies-safer/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797516522
-},
-{
-"t": "Joliet Approves $2.2M Axon Drone Program 8-1 Over Surveillance Fears",
-"u": "https://dronexl.co/2026/12/17/joliet-axon-drone-first-responder-8-1-vote-manteca-decatur/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797516480
 }
 ],
 "nodate": [
