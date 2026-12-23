@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:33:16Z",
+"updated": "2026-12-23T15:11:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Behind the Scenes of a Drone Light Show",
+"u": "https://www.commercialuavnews.com/behind-the-scenes-of-a-drone-light-show",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1798037089
+},
 {
 "t": "When Mountains Move: Mapping Alaska with Uncrewed Aircraft",
 "u": "https://www.commercialuavnews.com/when-mountains-move-mapping-alaska-with-uncrewed-aircraft",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797503361
-},
-{
-"t": "Japan Slashes Missile Purchases by a Third and Drone Orders by Nearly Half, Cuts Aircraft and Munitions Procurement",
-"u": "https://militarnyi.com/en/news/japan-cuts-missile-purchases-drone-orders/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797501539
 }
 ],
 "nodate": [
