@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:37:35Z",
+"updated": "2026-12-23T09:13:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Vigilant Aerospace launches FlightHorizon TEMPO 3.0 at Oklahoma spaceport",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/vigilant-aerospace-launches-flighthorizon-tempo-3-0-at-oklahoma-spaceport/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798016964
+},
 {
 "t": "Ukrainian Heavy-Lifter Goes Stateside: Vampire K2 Wins Pentagon’s Gauntlet 2.5, Production Headed to Michigan",
 "u": "https://www.suasnews.com/2026/12/ukrainian-heavy-lifter-goes-stateside-vampire-k2-wins-pentagons-gauntlet-2-5-production-headed-to-michigan/",
@@ -1920,13 +1927,6 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1797440383
-},
-{
-"t": "Echodyne and Airwise Sign Strategic Collaboration Agreement for Airspace Awareness",
-"u": "https://www.suasnews.com/2026/12/echodyne-and-airwise-sign-strategic-collaboration-agreement-for-airspace-awareness/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797440354
 }
 ],
 "nodate": [
