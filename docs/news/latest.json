@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T12:01:43Z",
+"updated": "2026-12-23T12:13:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -198,13 +198,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798023480
-},
-{
-"t": "Intelic and defense partners test integrated counter-drone systems in the Netherlands",
-"u": "https://cuashub.com/en/content/intelic-and-defense-partners-test-integrated-counter-drone-systems-in-the-netherlands/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1798022059
 },
 {
 "t": "Virginia State Police Ask Drone Pilots to Stay Clear of I-64 Rockslide",
@@ -1927,6 +1920,13 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797488109
+},
+{
+"t": "Rheinmetall secures new international customer for Skyranger 35 air defence system",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-new-international-customer-for-skyranger-35-air-defence-system/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1797482493
 }
 ],
 "nodate": [
