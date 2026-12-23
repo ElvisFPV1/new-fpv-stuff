@@ -1266,6 +1266,7 @@ JUNK = re.compile(r"zigbee|sonoff|tuya|ewelink|розумн\w* (автомат|�
                   r"|teltonika|bitrek|wialon|\btrimble\b|teejet|agroline|fuel (?:level|consumption)|\btractor|towed equipment|gps (?:monitoring|tracker)|eurolink|hicom|cel-fi|hitech dcs"
                   r"|(?<![.\d])[234]g\b.*(?:repeater|booster|amplifier|signal)|\bgsm\b|repeater installation|gift card|\bbanner\b"
                   r"|^(?:оборудование для fpv|fpv-комплекты готовые|fpv-дроны и комплекты|цифровой видеопротокол$|зарядка для аккумуляторов$)"  # category tiles
+                  r"|price difference|make up the difference|free shipping info"
                   r"|\(return\)|testing of paid|\btest product|item customi[sz]ation|special order link|free gps tracking"
                   r"|creality|prusa|anycubic|elegoo|flashforge|\bqidi\b|\bresin\b|фотополимер", re.I)
 FLASHARMY_KEEP = re.compile(r"drone|дрон|fpv|detector|детектор|chuika|чуйка|antenna|антен|reconnaissance|розвідк|mhz|ghz|arrakis|dzyha", re.I)
@@ -1330,16 +1331,31 @@ def machine_translate(text, lang=None):
 NO_PIC = re.compile(r"default-home_default|wpspin|placeholder|no[-_]?image|noimage|/default\.(?:png|jpe?g)$", re.I)
 
 
+def pick_image(page, name):
+    """The first Bing image result whose title or page address names the product: at least two thirds of the words, and every model number."""
+    import html as H
+    words = [w for w in re.findall(r"[a-z0-9à-ÿа-яіїєґ]+", name.lower()) if len(w) > 1 and w not in ("the", "for", "and", "with", "of")]
+    codes = [w for w in words if re.search(r"\d", w)]
+    for m in list(re.finditer(r'\bm="(\{[^"]+\})"', page))[:12]:
+        try:
+            j = json.loads(H.unescape(m.group(1)))
+        except Exception:
+            continue
+        hay = re.sub(r"[^a-z0-9à-ÿа-яіїєґ]", "", " ".join(str(j.get(k) or "") for k in ("t", "desc", "purl", "murl")).lower())
+        if j.get("turl") and words and all(c in hay for c in codes) and sum(w in hay for w in words) >= len(words) * 2 / 3:
+            return j["turl"].split("&")[0] + "&w=500&h=400"
+    return ""
+
+
 def missing_pictures(items, prev, limit=60):
     """Products whose store has no picture get the first Bing image result for their name (kept between runs)."""
-    import html as H
     todo = []
     for r in items:
         if r.get("img") and not NO_PIC.search(r["img"]):
             continue
         o = prev.get(r["u"]) or {}
-        if o.get("ims") and o.get("img"):
-            r["img"], r["ims"] = o["img"], 1
+        if o.get("imv") and o.get("img"):
+            r["img"], r["ims"], r["imv"] = o["img"], 1, 1
         else:
             todo.append(r)
     def find(r):
@@ -1348,21 +1364,16 @@ def missing_pictures(items, prev, limit=60):
             t = get("https://www.bing.com/images/search?q=" + requests.utils.quote(q[:120]) + "&form=HDRSC2&first=1&setlang=en", tries=1, timeout=15)
         except Exception:
             return ""
-        for m in re.finditer(r'\bm="(\{[^"]+\})"', t):
-            try:
-                j = json.loads(H.unescape(m.group(1)))
-            except Exception:
-                continue
-            if j.get("turl"):
-                return j["turl"].split("&")[0] + "&w=500&h=400"
-        return ""
+        return pick_image(t, q)
     with ThreadPoolExecutor(max_workers=6) as ex:
         found = list(ex.map(find, todo[:limit]))
     n = 0
     for r, im in zip(todo, found):
         if im:
-            r["img"], r["ims"] = im, 1
+            r["img"], r["ims"], r["imv"] = im, 1, 1
             n += 1
+        else:
+            r["img"] = ""  # the page shows a symbol
     print(f"pictures: {n} found by image search, {max(0, len(todo) - n)} products still without one")
 
 

@@ -202,6 +202,7 @@ html:has(.sheet[open]){overflow:hidden}
 .nw-arch a[aria-current=page]{font-weight:650}
 .nw-arch small{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
 
+@media(max-width:900px){.row{flex-wrap:wrap}.search{flex:1 1 100%}#store,#sort{flex:1}select{max-width:none}}
 @media(max-width:600px){
   .mast{grid-template-columns:1fr}.nav{order:-1;justify-self:stretch;margin:-14px -16px 2px;padding:0 6px;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{flex:none;padding:0 9px}.nav .l{display:none}.nav .s{display:inline}
   .row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none;font-size:14px}.region summary{font-size:14px;padding:0 24px 0 8px}.region summary::after{right:9px}.region summary .l{display:none}.region summary .s{display:inline}.region{flex:none}.regmenu{left:auto}
@@ -541,7 +542,7 @@ function apply(reset=true){
   }
   $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
   $('more').hidden=shown>=view.length||'IntersectionObserver' in window;
-  try{localStorage.setItem(MODES[MODE].ls,JSON.stringify({cat,st,so:$('sort').value,sel,wh:$('when').value,rg:[...REG],v2:1}))}catch(e){}
+  try{localStorage.setItem(MODES[MODE].ls,JSON.stringify({cat,st,so:$('sort').value,sel,wh:$('when').value,rg:[...REG],kn:REGS,v2:1}))}catch(e){}
 }
 function bandChips(){
   const el=$('bands'),FS=FACETS[cat];el.hidden=!FS;
@@ -706,7 +707,7 @@ function prepare(D,first){
 }
 function restore(m){try{const s=ST[m],M=JSON.parse(localStorage.getItem(MODES[m].ls)||'{}');
   if(M.cat&&s.ALL.some(o=>catHas(o,M.cat)))s.cat=M.cat;if(M.so)s.so=M.so;if(M.wh)s.wh=M.wh;if(M.sel&&typeof M.sel==='object'&&!Array.isArray(M.sel))s.sel=M.sel;
-  if(Array.isArray(M.rg)){const r=M.rg.filter(x=>s.REGS.includes(x));if(m==='fpv'&&!M.v2&&['ua','no','other'].every(x=>r.includes(x)))r.push('ru');if(r.length)s.REG=new Set(r)}else if(m==='fpv'&&M.ua===false)s.REG=new Set(['no','other']);
+  if(Array.isArray(M.rg)){const r=M.rg.filter(x=>s.REGS.includes(x));if(m==='fpv'&&!M.v2&&['ua','no','other'].every(x=>r.includes(x)))r.push('ru');if(Array.isArray(M.kn))s.REGS.forEach(x=>{if(!M.kn.includes(x)&&M.kn.every(k=>M.rg.includes(k)))r.push(x)});else if(m!=='fpv'&&r.length>=s.REGS.length-4)r.push(...s.REGS);if(r.length)s.REG=new Set(r)}else if(m==='fpv'&&M.ua===false)s.REG=new Set(['no','other']);
   if(M.st&&s.SOURCES.some(x=>x.k===M.st&&s.REG.has(x.region||(m==='fpv'?regOfSrc(x):''))))s.st=M.st}catch(e){}}
 const regOfSrc=x=>x.region||(x.ua?'ua':x.k==='elefun'?'no':'other');
 // Opening on News: the news comes first and the product lists load right after it, or at once when a product tab is opened.

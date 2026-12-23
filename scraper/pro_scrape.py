@@ -487,22 +487,15 @@ CUR_OF = {"China": "USD", "United States": "USD", "United Kingdom": "GBP", "Germ
 LOGO = re.compile(r"logo|favicon|placeholder|default[-_]?(image|og|share)|og[-_]default|social[-_]share", re.I)
 
 
-def image_find(q):
-    """First image result (Bing thumbnail, which any page may show) for products the maker's page has no picture for."""
+def image_find(q, must=None):
+    """First image result (Bing thumbnail) that really is about the product. Bing sometimes answers GitHub's servers with
+    pictures that have nothing to do with the question, so the result's title or page address must name the product
+    (every word of its name) or the search words in q; otherwise the card shows a plain symbol instead of a wrong picture."""
     try:
         t = fetch("https://www.bing.com/images/search?q=" + requests.utils.quote(q) + "&form=HDRSC2&first=1&setlang=en", timeout=12)
     except Exception:
         return ""
-    import html as H
-    for m in re.finditer(r'\bm="(\{[^"]+\})"', t):
-        try:
-            j = json.loads(H.unescape(m.group(1)))
-        except Exception:
-            continue
-        if j.get("turl"):
-            return j["turl"].split("&")[0] + "&w=500&h=400"
-    m = re.search(r'src2?="(https://tse\d\.mm\.bing\.net/th[^"]+)"', t)
-    return m.group(1).replace("&amp;", "&") if m else ""
+    return S.pick_image(t, must or q)
 
 
 def web_find(base, q):
@@ -539,6 +532,7 @@ def web_find(base, q):
 DEBUG = {}
 SEED_TYPES = {m: {pre + s[0]: {sd.split("|")[0]: sd.split("|")[1].split(",") for sd in s[5]} for s in lst}
               for m, pre, lst in (("cuas", "x-", CUAS), ("cam", "d-", COMMERCIAL))}
+PICS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pro_pictures.json")  # "maker|product" -> picture, for makers without one
 OVR_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pro_overrides.json")
 
 
@@ -614,6 +608,17 @@ def apply_overrides(mode, items, sources, old_items=()):
         if not it["img"] and a.get("img_q"):
             picture(it, a["img_q"])
         items.append(it)
+    try:
+        pics = json.load(open(PICS, encoding="utf-8"))
+    except Exception:
+        pics = {}
+    for it in items:
+        p = pics.get(it["s"] + "|" + it["n"])
+        if p and (it.get("ims") or it.get("home") or not it.get("img")):  # a picture chosen by eye
+            it["img"], it["ims"], it["imv"] = p, 1, 1
+        elif it.get("ims") and not it.get("imv") and not it.get("imq"):  # an unchecked guess from before the check existed
+            it["img"] = ""
+            it.pop("ims")
     return items
 try:
     BROWSER_PAGES = json.load(open(BROWSER, encoding="utf-8"))
@@ -822,13 +827,13 @@ def read_maker(src, mode, prev):
                     keep(it2)
     for it in items:
         o = old.get(it["u"]) or {}
-        if (not it.get("img") or LOGO.search(it["img"])) and o.get("img") and o.get("ims"):
-            it["img"], it["ims"] = o["img"], 1
+        if (not it.get("img") or LOGO.search(it["img"])) and o.get("img") and o.get("imv"):
+            it["img"], it["ims"], it["imv"] = o["img"], 1, 1
     for it in items:
         if (not it.get("img") or LOGO.search(it["img"])) and time.time() < t_end + 30:
-            im = image_find(f"{name} {it['n']}" + (" drone" if mode == "cam" else ""))
+            im = image_find(f"{name} {it['n']}" + (" drone" if mode == "cam" else ""), re.split(r"[\s(]", name)[0] + " " + it["n"])
             if im:
-                it["img"], it["ims"] = im, 1
+                it["img"], it["ims"], it["imv"] = im, 1, 1
     if not items and not err:
         err = "no products found"
     for it in items:
@@ -934,7 +939,6 @@ def english(items):
 
 
 BACKFILL_UNTIL = "2026-12-23"  # until this day, products of slow sites got a new "first seen" date when they came back
-BACKFILL_DAYS = ("2026-12-19", "2026-12-20")  # whole maker catalogues were added these days
 
 
 def backfill_firstseen(items, since, old_urls):
@@ -945,7 +949,7 @@ def backfill_firstseen(items, since, old_urls):
     for it in items:
         if it.get("d"):
             continue
-        if it.get("f") and since < it["f"] and (it["f"] in BACKFILL_DAYS or "2026-12-20" < it["f"] <= BACKFILL_UNTIL):
+        if it.get("f") and since < it["f"] and it["f"] <= BACKFILL_UNTIL:
             it["f"] = since
         elif it["u"] not in old_urls and it.get("f") and it["f"] > since:
             new[it["s"]].append(it)
