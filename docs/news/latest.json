@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T11:13:09Z",
+"updated": "2026-12-23T11:31:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -198,6 +198,13 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798020960
+},
+{
+"t": "Replacing DJI Mavic and Matrice: Ukraine’s SkyFall Unveils Shrike SELENA Drone with Optical Navigation and AI",
+"u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798020619
 },
 {
 "t": "Ukraine's F-16s Fly Through the Debris of the Drones They Kill",
@@ -1920,13 +1927,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1797465625
-},
-{
-"t": "Air Defense, Drones and Training: Denmark to Provide Ukraine With €657 Million in Military Aid",
-"u": "https://militarnyi.com/en/news/air-defense-drones-and-training-denmark-to-provide-ukraine-with-657-million-in-military-aid/",
-"s": "Militarnyi",
-"c": "Norden",
-"ts": 1797454030
 }
 ],
 "nodate": [
