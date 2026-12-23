@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T06:13:14Z",
+"updated": "2026-12-23T06:51:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "A Danish startup is developing a passive sensor network for drone detection. It will be tested in Ukraine in a few months. How it works",
+"u": "https://dev.ua/en/news/danskyi-startap-rozrobliaie-pasyvnu-sensornu-merezhu-dlia-vyiavlennia-droniv-vzhe-za-kilka-misiatsiv-ii-vyprobuiut-v-ukraini-yak-vona-pratsiuie-1797963744",
+"s": "dev.ua",
+"c": "Norden",
+"ts": 1798007520
+},
 {
 "t": "ha yang posted a blog post",
 "u": "https://diydrones.com/profiles/blogs/how-to-match-fpv-motors-escs-and-batteries",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797437615
-},
-{
-"t": "Finland to Deploy a Drone-Hunting Network Along Its Border with Russia",
-"u": "https://militarnyi.com/en/news/finland-counter-drone-system-against-russia/",
-"s": "Militarnyi",
-"c": "Norden",
-"ts": 1797436682
 }
 ],
 "nodate": [
