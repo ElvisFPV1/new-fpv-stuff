@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T22:12:55Z",
+"updated": "2026-12-23T02:12:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 31
+"n": 32
 },
 {
 "name": "Breaking Defense",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -179,11 +179,11 @@
 ],
 "items": [
 {
-"t": "X-BAT VTOL Fighter Drone Engine Test Shows Crucial Design Feature",
+"t": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
 "u": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
 "s": "The War Zone",
 "c": "Resten av verden",
-"ts": 1797976936
+"ts": 1797977490
 },
 {
 "t": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
@@ -611,6 +611,13 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797918258
+},
+{
+"t": "Best SD Cards for FPV Drones, Action Cameras, Goggles, Radios and Blackbox",
+"u": "https://oscarliang.com/sd-cards-fpv/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797897616
 },
 {
 "t": "Navy Growler Jammer Shows Up With a Sidewinder and a Drone Kill Mark",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797434242
-},
-{
-"t": "Ready for the Next 911 Call: BRINC Introduces Robotic Battery Swapping",
-"u": "https://dronelife.com/2026/12/16/drone-battery-swapping-brinc-roboswap/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797433329
 }
 ],
 "nodate": [
