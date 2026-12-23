@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T13:00:52Z",
+"updated": "2026-12-23T13:11:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -179,11 +179,18 @@
 ],
 "items": [
 {
-"t": "Russia Develops Kvadriga 2.0 Hybrid Transporter Capable of Operating as UGV",
-"u": "https://militarnyi.com/en/news/russia-develops-kvadriga-20-hybrid-transporter-capable-of-operating-as-ugv/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1798030385
+"t": "Nvidia Chips Powered Iranian Drones that Attacked U.S. Forces",
+"u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/",
+"s": "UAS Vision",
+"c": "Resten av verden",
+"ts": 1798030942
+},
+{
+"t": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
+"u": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/",
+"s": "DroneLife",
+"c": "Europa",
+"ts": 1798030819
 },
 {
 "t": "BRINC promises 96% uptime with new Responder drone upgrade",
@@ -1920,13 +1927,6 @@
 "s": "DJI Enterprise",
 "c": "Resten av verden",
 "ts": 1797495057
-},
-{
-"t": "General Atomics Reopens Legendary MQ-9A Reaper Production Line",
-"u": "https://www.uasvision.com/2026/12/17/general-atomics-reopens-legendary-mq-9a-reaper-production-line/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797489912
 }
 ],
 "nodate": [
