@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T15:28:30Z",
+"updated": "2026-12-23T15:42:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -179,6 +179,20 @@
 ],
 "items": [
 {
+"t": "Montgomery, Ala. Council Pushes $56.5M Axon Drone Vote Past Jan. 1",
+"u": "https://dronexl.co/2026/12/23/montgomery-alabama-axon-drone-vote-delayed-january/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798039680
+},
+{
+"t": "Army Wants Drones That Lift 300 Pounds and a Monthly Production Plan",
+"u": "https://dronexl.co/2026/12/23/army-jtaars-autonomous-resupply-drones-300-pound-payload/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798038900
+},
+{
 "t": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
 "u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/",
 "s": "DroneLife",
@@ -186,11 +200,32 @@
 "ts": 1798038848
 },
 {
+"t": "Ukraine Says It Contracted Five Times as Many Interceptor Drones",
+"u": "https://dronexl.co/2026/12/23/ukraine-interceptor-drone-contracts-fivefold-2026/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798037940
+},
+{
+"t": "Killeen Police Launch Rooftop DFR Jan. 1 With a Public Flight Map",
+"u": "https://dronexl.co/2026/12/23/killeen-police-drone-first-responder-january-2027/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798037160
+},
+{
 "t": "Behind the Scenes of a Drone Light Show",
 "u": "https://www.commercialuavnews.com/behind-the-scenes-of-a-drone-light-show",
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1798037089
+},
+{
+"t": "Warren Police Drone Finds Stabbing Suspect Hiding Under a Deck",
+"u": "https://dronexl.co/2026/12/23/warren-police-drone-thermal-stabbing-suspect-deck/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798036320
 },
 {
 "t": "When Mountains Move: Mapping Alaska with Uncrewed Aircraft",
@@ -1892,41 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797508200
-},
-{
-"t": "Hæren fikk 24 nye droner på bare 82 dager",
-"u": "https://www.dronemag.no/haeren-fikk-24-nye-droner-pa-bare-82-dager/",
-"s": "Dronemagasinet",
-"c": "Norge",
-"ts": 1797507621
-},
-{
-"t": "AEye Stock Jumps 83% on Anduril Lidar Deal With No Dollar Figure",
-"u": "https://dronexl.co/2026/12/17/aeye-anduril-apollo-lidar-deal-stock/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797506640
-},
-{
-"t": "DJI Flip Combo at $545 Now Arrives Before Christmas, the Neo Doesn't",
-"u": "https://dronexl.co/2026/12/17/dji-flip-fly-more-combo-545-amazon-christmas-rc-2-449/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797505560
-},
-{
-"t": "SkyFall engineering laboratory for drone and robotics development opened at Kyiv-Mohyla Academy",
-"u": "https://dev.ua/en/news/skyfall-v-mohyliantsi-1797504419",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797504900
-},
-{
-"t": "Ukraine’s Operation Whale Took Drone Warfare to New Heights—With Flying Drones Airdropping Explosive Robots",
-"u": "https://united24media.com/war-in-ukraine/ukraines-operation-whale-took-drone-warfare-to-new-heights-with-flying-drones-airdropping-explosive-robots-25317",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797504813
 }
 ],
 "nodate": [
