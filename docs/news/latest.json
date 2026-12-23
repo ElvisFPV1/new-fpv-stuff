@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T12:31:57Z",
+"updated": "2026-12-23T13:00:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -179,11 +179,32 @@
 ],
 "items": [
 {
+"t": "Russia Develops Kvadriga 2.0 Hybrid Transporter Capable of Operating as UGV",
+"u": "https://militarnyi.com/en/news/russia-develops-kvadriga-20-hybrid-transporter-capable-of-operating-as-ugv/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798030385
+},
+{
 "t": "BRINC promises 96% uptime with new Responder drone upgrade",
 "u": "https://dronedj.com/2026/12/23/brinc-battery-swapping-dfr-drone/",
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1798029080
+},
+{
+"t": "Secret Service Reviews Doral Drone Report on G20 Ban's Last Day",
+"u": "https://dronexl.co/2026/12/23/secret-service-doral-drone-day-after-g20-tfr/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798028040
+},
+{
+"t": "Skydio CEO Says Drone Protesters Have a Point, and Some Facts Wrong",
+"u": "https://dronexl.co/2026/12/23/skydio-adam-bry-san-mateo-protest-ice-israel-flock/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798027140
 },
 {
 "t": "Russia suspected of drone attack on factory in Serbia. Moscow wants to join investigation",
@@ -1906,27 +1927,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797489912
-},
-{
-"t": "Antigravity A1 Holiday Update: Reindeer Mode & Christmas Goggles Theme",
-"u": "https://www.firstquadcopter.com/news/antigravity-a1-holiday-update-reindeer-mode-christmas-goggles-theme/",
-"s": "First Quadcopter",
-"c": "Hobby og FPV",
-"ts": 1797489637
-},
-{
-"t": "Diehl Defence Successfully Flight Tests New RAAVEN Effector",
-"u": "https://www.uasvision.com/2026/12/17/diehl-defence-successfully-flight-tests-new-raaven-effector/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797489613
-},
-{
-"t": "Thales secures additional GM200 radar orders for Dutch and Belgian air defence",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/thales-secures-additional-gm200-radar-orders-for-dutch-and-belgian-air-defence/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797489044
 }
 ],
 "nodate": [
