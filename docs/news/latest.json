@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T18:32:03Z",
+"updated": "2026-12-23T18:51:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -179,11 +179,39 @@
 ],
 "items": [
 {
+"t": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
+"u": "https://dronexl.co/2026/12/23/usdot-diig-drone-inspection-grants-open-15-awards-february-2027/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798050480
+},
+{
+"t": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
+"u": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798049700
+},
+{
 "t": "SpaceX Restricts Starlink Use in Ukraine Over “Unauthorized” Deployment of Terminals on Drones",
 "u": "https://militarnyi.com/en/news/spacex-restricts-starlink-use-in-ukraine-over-unauthorized-deployment-of-terminals-on-drones/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798049381
+},
+{
+"t": "Serbia Blast That Killed 20 Tied to Suspected GRU Drone Attack: NYT",
+"u": "https://dronexl.co/2026/12/23/serbia-prva-iskra-explosion-drone-attack-russia-gru-nyt/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798047900
+},
+{
+"t": "DJI Mavic 4 Pro Kits Cost More, and Only One Arrives by Christmas",
+"u": "https://dronexl.co/2026/12/23/dji-mavic-4-pro-amazon-christmas-fly-more-combo-2830-creator-3679/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798047180
 },
 {
 "t": "Anduril Is Hiring a Radar Engineer for Air Defense in Irvine",
@@ -1899,34 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797515400
-},
-{
-"t": "CASA's FPV Spotter Plan Would Bring Australia Close to US Rules",
-"u": "https://dronexl.co/2026/12/17/casa-avlos-fpv-visual-observer-proposal-australia/",
-"s": "DroneXL",
-"c": "Hobby og FPV",
-"ts": 1797515280
-},
-{
-"t": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
-"u": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797514901
-},
-{
-"t": "Australia Drops About 100 Drones From a C-130J to Test Its Defenses",
-"u": "https://dronexl.co/2026/12/17/australia-c-130j-100-drone-swarm-southern-arrow-26/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797514680
-},
-{
-"t": "Federal Funding Targets Faster, Lower-Cost American Drone Manufacturing",
-"u": "https://dronelife.com/2026/12/17/american-drone-manufacturing-aevex-mississippi-state/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797514190
 }
 ],
 "nodate": [
