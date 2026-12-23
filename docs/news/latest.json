@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T20:32:02Z",
+"updated": "2026-12-23T20:52:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Germany Holds 2 Latvians In Alleged Arson Plot On Drone Parts Maker",
+"u": "https://dronexl.co/2026/12/23/germany-latvians-arrested-arson-plot-drone-parts-firm/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798057800
+},
 {
 "t": "Shield AI's Upright X-BAT Engine Run Reveals a Hidden Second Intake",
 "u": "https://dronexl.co/2026/12/23/shield-ai-x-bat-vertical-engine-run-auxiliary-inlet/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797518280
-},
-{
-"t": "Two Primary Oil Refining Units Caught Fire at the Ryazan Oil Refinery Following a Drone Strike — General Staff of the Armed Forces of Ukraine",
-"u": "https://militarnyi.com/en/news/two-oil-refining-units-caught-fire-ryazan-oil-refinery/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797516522
 }
 ],
 "nodate": [
