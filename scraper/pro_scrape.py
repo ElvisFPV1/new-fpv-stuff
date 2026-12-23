@@ -20,6 +20,7 @@ from bs4 import BeautifulSoup
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import scrape as S  # noqa: E402  (parse_amount, clean, img_of, FALLBACK_RATES)
 from pro_sources import CUAS, COMMERCIAL  # noqa: E402
+import pro_curate as P  # noqa: E402  (cleaning rules)
 
 try:
     from curl_cffi import requests as creq
@@ -69,7 +70,7 @@ CUAS_SUBS = [  # key, regex (title + description + url)
     ("radar", r"radar|радар|\bmimo\b|doppler"),
     ("rf", r"\brf\b|radio ?frequency|spectrum|direction[- ]find|passive (rf )?detection|signal (detection|intelligence)|sigint|comint|rf sensor|rf detect|радіочаст|радиочаст|детектор|detector"),
     ("visual", r"electro[- ]?optic|\beo/?ir\b|\beo\b|infrared|thermal|camera|optronic|optical (detection|tracking)|lidar|тепловиз"),
-    ("jammer", r"jamm|jamming|disrupt|inhibitor|\bew\b|electronic (warfare|attack|countermeasure)|\bdefeat (system|device)|глуш|подавит|придушувач|\bр[еэ]б\b|dronegun|drone gun|anti-drone (gun|rifle)|rifle"),
+    ("jammer", r"jamm|jamming|disrupt|inhibitor|\bew\b|electronic (warfare|attack|countermeasure)|\bdefeat (system|device)|глуш|подавит|придушувач|\bр[еэ]б\b|dronegun|drone gun|anti-drone (gun|rifle)"),
     ("interceptor", r"interceptor|intercept drone|hunter drone|drone ?hunter|kinetic drone|anti-drone drone|loitering intercept|перехоплюв|перехватчик"),
     ("shotgun", r"shotgun|shot ?shell|12 ?(ga|gauge)|cartridge|anti-drone (ammo|ammunition|round)|drone (ammo|ammunition|round)|дроб"),
     ("laser", r"laser|high[- ]energy (laser|weapon)|directed energy|\bhel\b|лазер"),
@@ -208,10 +209,7 @@ RID_TX = re.compile(r"beacon|transmitter|broadcast module|for (any|your) drone|s
 
 def cuas_classify(name, desc, url, seed_cats=None):
     if seed_cats:
-        subs = list(seed_cats)
-        for x in match_subs(f"{name} {url.replace('-', ' ')}") + match_subs(desc)[:3]:  # what the page itself says
-            if x not in subs and x != "c2" and not (x == "remoteid" and "remoteid" not in seed_cats):
-                subs.append(x)
+        subs = list(seed_cats)  # set by hand: the page's own marketing text only adds wrong types
     else:
         t = f"{name} || {url.replace('-', ' ').replace('_', ' ')}"
         subs = match_subs(t)                      # name and url first
@@ -253,7 +251,7 @@ def cam_size(name, desc, uses):
             return "mini" if kg < 0.25 else "small" if kg < 2 else "medium" if kg < 9 else "large" if kg < 25 else "xl"
     if re.search(r"\b(mini|nano|neo|flip|pocket|x1\b)", name, re.I):
         return "mini"
-    if "agri" in uses or "cargo" in uses:
+    if re.search(r"agras|spray\w*|heavy[- ]lift", name, re.I):
         return "xl"
     return None
 
@@ -539,6 +537,8 @@ def web_find(base, q):
 
 
 DEBUG = {}
+SEED_TYPES = {m: {pre + s[0]: {sd.split("|")[0]: sd.split("|")[1].split(",") for sd in s[5]} for s in lst}
+              for m, pre, lst in (("cuas", "x-", CUAS), ("cam", "d-", COMMERCIAL))}
 OVR_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pro_overrides.json")
 
 
@@ -555,6 +555,15 @@ def apply_overrides(mode, items, sources, old_items=()):
         return items
     pref = "x-" if mode == "cuas" else "d-"
     old = {it["u"]: it for it in old_items}
+    adds = {}  # hand-added products win over the same product found by the crawler
+    for a in ov.get("add", []):
+        if a.get("mode", "cuas") == mode:
+            adds.setdefault(pref + a["maker"], []).append((_nu(a["u"]), P.canon(a["u"]), P.core(a["n"])))
+    items = [it for it in items if not any(_nu(it["u"]) != n and (P.canon(it["u"]) == c or P.core(it["n"]) == k) for n, c, k in adds.get(it["s"], []))]
+    mine = {n for lst in adds.values() for n, _, _ in lst}
+    for it in items:
+        if _nu(it["u"]) in mine:  # added by hand: never counts as "missing" from the maker's site
+            it.pop("mt", None)
     ex = [_nu(x) for x in ov.get("exclude", [])]
     items = [it for it in items if not any(_nu(it["u"]).startswith(e) for e in ex)]
     drop = {_nu(x) for x in ov.get("drop", [])}  # exact pages only (prefix-safe)
@@ -568,6 +577,8 @@ def apply_overrides(mode, items, sources, old_items=()):
             it.update(sub=[x for x in sub if x != "c2"], cs=cs, c2=cs[0] if cs else "c2")
         else:
             it.update(cs=sub, c2=sub[0])
+    items = P.curate(mode, items, sources, SEED_TYPES[mode], types)
+
     def picture(it, q):
         o = old.get(it["u"]) or {}
         if o.get("imq") == q and o.get("img"):
@@ -650,6 +661,11 @@ def read_maker(src, mode, prev):
 
     bp = {pg["u"]: pg for pg in BROWSER_PAGES.get(key, [])}
 
+    def asread(o):  # an earlier item with the name it had on the page (pro_curate may have renamed it)
+        o = {k: v for k, v in o.items() if k != "mt"}
+        o["n"] = o.pop("n1", None) or o["n"]
+        return o
+
     def read_page(u, lastmod=""):
         if u in bp:
             g = bp[u]
@@ -658,13 +674,13 @@ def read_maker(src, mode, prev):
                     "rd": today, "lm": "", "art": g.get("ty") == "article"}
         o = old.get(u)
         if o and o.get("rd") and (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(o["rd"])).days < REUSE_DAYS:
-            return dict(o)
+            return asread(o)
         if time.time() > t_end:
-            return dict(o) if o else None
+            return asread(o) if o else None
         try:
             info = page_info(u, fetch(u))
         except Exception:
-            return dict(o) if o else None
+            return asread(o) if o else None
         return {"n": info["name"], "u": u, "pr": info["price"], "c": info["cur"] or CUR_OF.get(country, "USD"), "img": info["img"],
                 "d": info["date"] or None, "x": info["desc"], "rd": today, "lm": lastmod, "art": info["article"]}
 
@@ -731,8 +747,13 @@ def read_maker(src, mode, prev):
         pool = list(pl) + [c for c in cands if c not in pl and not BAD_PATH.search(urlparse(c).path + "/") and not LANG_SEG.search(urlparse(c).path)
                             and len(urlparse(c).path.rstrip("/").rsplit("/", 1)[-1].split("-")) <= 6]
         u = surl or resolve_seed(sname, pool) or None
+        fits = lambda x: any(w in NORM(urlparse(x).path) for w in (NORM(w) for w in re.split(r"[\s/]+", sname)) if len(w) >= 3)
+        if not u:  # the page found on an earlier run, so the link doesn't jump around from hour to hour
+            u = next((x["u"] for x in prev if (x.get("n1") or x["n"]) == sname and not x.get("home") and fits(x["u"])), None)
         if not u and time.time() < t_end:
             u = web_find(base, f"{name} {sname}")
+            if u and not fits(u):  # a search hit that isn't about this product
+                u = None
         it = read_page(u) if u else None
         if it is None:
             it = {"n": sname, "u": u or url, "pr": None, "c": CUR_OF.get(country, "USD"), "img": "", "d": None, "x": "", "rd": None}
@@ -751,7 +772,7 @@ def read_maker(src, mode, prev):
     for u, lm in order:
         if added >= lim or time.time() > t_end:
             break
-        if u in {x["u"] for x in items}:
+        if u in {x["u"] for x in items} or P.canon(u) in {P.canon(x["u"]) for x in items}:
             continue
         it = read_page(u, lm)
         dbg["read"] = dbg.get("read", 0) + 1
@@ -840,14 +861,27 @@ def run_mode(mode, only, rates, deadline):
             results[s[0]] = ([], "timeout" if f not in done else str(f.exception())[:200], "")
     ex.shutdown(wait=False, cancel_futures=True)
     items, report = [], []
+    seen_first = old.get("seen") or {}  # "maker|name" -> day first seen, also for products that come and go
+    fkey = lambda it: it["s"] + "|" + P.core(it.get("n1") or it["n"])
+    days = lambda d: (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(d)).days
+    for it in old.get("items", []):
+        if it.get("f"):
+            seen_first[fkey(it)] = min(it["f"], seen_first.get(fkey(it), it["f"]))
     for s in srcs:
         k = s[0]
         if k in results:
             res, err, how = results[k]
         else:
             res, err, how = [], "not run", ""
-        if not res and prev_by.get(pref + k) and err != "no products found":  # site didn't answer: keep what we had
-            res = prev_by[pref + k]
+        # Slow sites answer only partly on some runs: products that were there before stay for a week before they go.
+        got = {P.canon(x["u"]) for x in res} | {P.core(x["n"]) for x in res}
+        for o in prev_by.get(pref + k, []):
+            if P.canon(o["u"]) in got or P.core(o.get("n1") or o["n"]) in got or P.core(o["n"]) in got:
+                continue
+            o = dict(o)
+            o["mt"] = o.get("mt") or today
+            if days(o["mt"]) <= 7:
+                res = res + [o]
         print(f"{mode} {k:16s} {len(res):3d} {how or '':8s} {err or ''}")
         report.append({"k": pref + k, "name": s[1], "url": s[2], "cn": s[3], "ok": bool(res) and not err, "count": len(res), "error": err})
         for it in res:
@@ -860,7 +894,16 @@ def run_mode(mode, only, rates, deadline):
             seen.add(it["u"]); uniq.append(it)
     uniq = apply_overrides(mode, uniq, report, old.get("items", []))
     nok_fill(uniq, rates)
+    for it in uniq:
+        it["f"] = min(it.get("f") or today, seen_first.get(fkey(it), today))
+        seen_first[fkey(it)] = it["f"]
+    english(uniq)
     backfill_firstseen(uniq, since, {it["u"] for it in old.get("items", [])})
+    from collections import Counter
+    batch = Counter((it["s"], (it.get("d") or "")[:10]) for it in uniq if it.get("d"))
+    for it in uniq:  # three or more pages dated the same day: the maker rebuilt the site, it didn't launch them all at once
+        if it.get("d") and batch[(it["s"], it["d"][:10])] >= 3:
+            it["d"] = None
     for it in uniq:  # launch date: store/page date, else first seen
         d = it.get("d")
         if d and re.match(r"\d{4}-\d\d-\d\d", d):
@@ -870,7 +913,8 @@ def run_mode(mode, only, rates, deadline):
             it["d"] = None
     data = {"since": since, "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
             "updatedUtc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "rates": {k: round(v, 4) for k, v in rates.items()}, "sources": report, "items": uniq}
+            "rates": {k: round(v, 4) for k, v in rates.items()}, "sources": report, "items": uniq,
+            "seen": {k: v for k, v in seen_first.items() if k not in {fkey(it) for it in uniq}}}
     ok = [r for r in report if r["ok"]]
     print(f"{mode}: {len(uniq)} items, {len(ok)}/{len(report)} makers")
     if len(uniq) < 20 and not only:
@@ -880,6 +924,16 @@ def run_mode(mode, only, rates, deadline):
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
 
 
+def english(items):
+    """Names still in Ukrainian or Russian are translated like the FPV list (the original stays in n0)."""
+    todo = [it for it in items if S.CYR.search(it["n"])]
+    for it in todo[:20]:
+        en = S.machine_translate(it["n"])
+        if en:
+            it["n0"], it["n"] = it["n"], en
+
+
+BACKFILL_UNTIL = "2026-12-23"  # until this day, products of slow sites got a new "first seen" date when they came back
 BACKFILL_DAYS = ("2026-12-19", "2026-12-20")  # whole maker catalogues were added these days
 
 
@@ -891,7 +945,7 @@ def backfill_firstseen(items, since, old_urls):
     for it in items:
         if it.get("d"):
             continue
-        if it.get("f") in BACKFILL_DAYS and since < it["f"]:
+        if it.get("f") and since < it["f"] and (it["f"] in BACKFILL_DAYS or "2026-12-20" < it["f"] <= BACKFILL_UNTIL):
             it["f"] = since
         elif it["u"] not in old_urls and it.get("f") and it["f"] > since:
             new[it["s"]].append(it)

@@ -201,10 +201,13 @@ def rates_nok():
     return rates, src
 
 
-NUM = re.compile(r"\d[\d.,\s  ']*")
+NUM = re.compile(r"\d[\d.,\s\u00a0\u202f']*")
+SEP = "\u2063"  # put between the texts of two page elements, so a model number is never read as part of the price next to it
+# "1 549", "19.459", "1,039.99", "415" - a space or dot only counts inside a number in front of exactly three digits
+_N = r"(?:\d{1,3}(?:[\s.,'\u00a0\u202f]\d{3})+(?!\d)|\d+)(?:[.,]\d{1,2}(?!\d))?"
 PRICE_RE = re.compile(
-    r"((?:kr|NOK|US\s?\$|C\$|CA\$|A\$|AU\$|\$|£|€|EUR|GBP|USD|CAD|AUD)\s?\d[\d.,\s ]*(?:,-)?"
-    r"|\d[\d.,\s ]*\s?(?:kr|NOK|€|EUR|£|,-|грн|₴|UAH|₽|руб|RUB))", re.I)
+    r"((?:\bkr|\bNOK|US\s?\$|C\$|CA\$|A\$|AU\$|\$|£|€|\bEUR|\bGBP|\bUSD|\bCAD|\bAUD)[\s\u2063]*" + _N + r"(?:,-)?"
+    r"|(?<![\d.,])" + _N + r"[\s\u2063]*(?:kr\b|NOK|€|EUR|£|,-|грн|₴|UAH|₽|руб|RUB))", re.I)
 
 
 def parse_amount(s, cur):
@@ -213,7 +216,7 @@ def parse_amount(s, cur):
         return None
     if isinstance(s, (int, float)):
         return float(s)
-    m = NUM.search(str(s).replace(",-", ""))
+    m = NUM.search(str(s).replace(",-", "").replace(SEP, " "))
     if not m:
         return None
     t = re.sub(r"[\s  ']", "", m.group(0)).strip(".,")
@@ -425,7 +428,7 @@ def html_cards(soup, base, cur, lim):
         name = re.sub(r"^(show details for|view details for|details for)\s+", "", PRICE_RE.sub("", name), flags=re.I).strip(" -|")
         if len(name) < 4 or re.fullmatch(r"(add to cart|buy now|view|details|sold out|new|sale)", name, re.I):
             continue
-        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(card.get_text(" "))) if p]
+        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(card.get_text(SEP))) if p]
         seen.add(key)
         out.append(item(name, href, min(prices) if prices else None, cur, img_of(im, base)))
         if len(out) >= lim:
@@ -464,7 +467,7 @@ def link_cards(soup, base, cur, lim, pattern):
         if len(name) < 4:
             continue
         seen.add(href)
-        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer((box.get_text(" ") if box else "") + " " + raw)) if p]
+        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer((box.get_text(SEP) if box else "") + SEP + raw)) if p]
         out.append(item(name, href, min(prices) if prices else None, cur, img_of(im, base)))
         if len(out) >= lim:
             break
@@ -545,7 +548,7 @@ def iflight_home(src):
         nm = max(names, key=len) if names else clean((card.find("img") or {}).get("alt", ""))
         if len(nm) < 4:
             continue
-        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(card.get_text(" "))) if p]
+        prices = [p for p in (parse_amount(m.group(0), cur) for m in PRICE_RE.finditer(card.get_text(SEP))) if p]
         seen.add(href)
         out.append(item(nm, href, min(prices) if prices else None, cur, img_of(card.find("img"), url)))
         if len(out) >= lim:
@@ -1229,7 +1232,7 @@ def add_launch_dates(items, prev):
 
 
 def tidy_name(r, skey, names):
-    n = r["n"]
+    n = re.sub(r"^\s*[\[【](?:flash sale|beta test|hot|new|pre-?order)[\]】]\s*", "", r["n"], flags=re.I)
     if skey == "banggood":  # Banggood answers in the visitor's language; the URL slug is always English
         m = re.search(r"/([^/]+)-p-\d+\.html", r["u"])
         if m:
@@ -1256,7 +1259,13 @@ def tidy_name(r, skey, names):
 JUNK = re.compile(r"zigbee|sonoff|tuya|ewelink|розумн\w* (автомат|розетка)|автомат .*wi-?fi|інвертор|tourniquet|турнікет|foot warmer|insole|gas spray|tactical medicine|first aid"
                   r"|подводн|underwater|катер\b|лодк|\bboat\b|радиоуправляем\w* машин|\brc car\b|автомодел"
                   # 3D printers and their supplies (not drone gear)
-                  r"|bambu ?lab|\bfilament|філамент|филамент|3d[- ]?printers?\b|3d-?принтер|\bextruder|экструдер|екструдер|hot ?end\b|хотэнд|build plate"
+                  r"|bambu ?lab|\bfilament|філамент|филамент|3d[- ]?printers?\b|3d-?принтер|\bextruder|экструдер|екструдер|hot ?end\b|хотэнд|build plate|\bnozzles?\b|makerbot|walkie-?talkie"
+                  # RC cars and other things on wheels, returned goods, test entries in a store's own system
+                  r"|yikong|traction hobby|turbo racing (?:c\d|\d)|\btruggy|\bbuggy\b|rock crawler|monster truck|\b1[:/](?:5|6|7|8|10|12|14|16|18|24|28|64|76)\b.*\b(?:car|truck|rtr|scale|rc)\b"
+                  # vehicle trackers, farm navigation and mobile-phone boosters from the general radio shops
+                  r"|teltonika|bitrek|wialon|\btrimble\b|teejet|agroline|fuel (?:level|consumption)|\btractor|towed equipment|gps (?:monitoring|tracker)|eurolink|hicom|cel-fi|hitech dcs"
+                  r"|(?<![.\d])[234]g\b.*(?:repeater|booster|amplifier|signal)|\bgsm\b|repeater installation|gift card|\bbanner\b"
+                  r"|\(return\)|testing of paid|\btest product|item customi[sz]ation|special order link|free gps tracking"
                   r"|creality|prusa|anycubic|elegoo|flashforge|\bqidi\b|\bresin\b|фотополимер", re.I)
 FLASHARMY_KEEP = re.compile(r"drone|дрон|fpv|detector|детектор|chuika|чуйка|antenna|антен|reconnaissance|розвідк|mhz|ghz|arrakis|dzyha", re.I)
 
@@ -1366,13 +1375,13 @@ def backfill_firstseen(items, prev, since, today):
     for r in items:
         if r.get("dq") in ("store", "image"):
             continue
-        if r.get("f") == BACKFILL_DAY and since < BACKFILL_DAY:
+        if (r.get("f") == BACKFILL_DAY and since < BACKFILL_DAY) or (r["s"] == "airshop" and r.get("f") == "2026-12-22"):  # Airshop came back that day
             r["f"] = since
         elif r["u"] not in prev and r.get("f") == today:
             new.setdefault(r["s"], []).append(r)
     n = 0
     for src, lst in new.items():
-        if len(lst) > 25:
+        if len(lst) > 10:
             for r in lst:
                 r["f"] = since
             n += len(lst)
@@ -1423,11 +1432,12 @@ def english_names(items, prev, limit=150):
 def main():
     only = set(sys.argv[1:])
     rates, rate_src = rates_nok()
-    prev, since = {}, None
+    prev, since, old_seen = {}, None, {}
     today = datetime.datetime.now(OSLO).date().isoformat()
     try:
         old = json.load(open(OUT, encoding="utf-8"))
         since = old.get("since")
+        old_seen = old.get("seen") or {}
         for it in old.get("items", []):
             prev[it["u"]] = it
             since = since or it.get("f")
@@ -1442,8 +1452,10 @@ def main():
     items, report = [], []
     names = {s[0]: s[1] for s in SOURCES}
     kept_from = {}
+    first = dict(old_seen)  # "store|name" -> day first seen, so a product that drops out for a while doesn't come back as new
     for it in prev.values():
         kept_from.setdefault(it.get("s"), []).append(it)
+        first.setdefault(it.get("s", "") + "|" + (it.get("n0") or it["n"]).lower(), it.get("f") or today)
     for (key, res, err, dt) in results:
         skey = ALIAS.get(key, key)
         print(f"{key:14s} {len(res):4d} items  {dt:5.1f}s  {err or ''}")
@@ -1466,7 +1478,7 @@ def main():
             r["nok"] = round(r["pr"] * rates[c]) if r["pr"] and c in rates else None
             r["s"] = skey
             specs(r)
-            r["f"] = (prev.get(r["u"]) or {}).get("f") or today
+            r["f"] = (prev.get(r["u"]) or {}).get("f") or first.get(skey + "|" + r["n"].lower()) or today
             items.append(r)
     # drop exact duplicate URLs (hobbyrc appears twice)
     seen, uniq = set(), []
@@ -1474,9 +1486,11 @@ def main():
         if r["u"] in seen:
             continue
         seen.add(r["u"]); uniq.append(r)
+    now = {r["s"] + "|" + r["n"].lower() for r in uniq}
     add_launch_dates(uniq, prev)
     backfill_firstseen(uniq, prev, since, today)
     english_names(uniq, prev)
+    uniq = [r for r in uniq if not JUNK.search(r["n"])]  # again, now that the names are in English
     missing_pictures(uniq, prev)
     data = {
         "since": since,
@@ -1485,6 +1499,7 @@ def main():
         "rates": {k: round(v, 4) for k, v in rates.items()}, "rateSource": rate_src,
         "sources": [r for r in report if r["k"] not in ALIAS],
         "items": uniq,
+        "seen": {k: v for k, v in first.items() if k not in now and v >= (datetime.datetime.now(OSLO).date() - datetime.timedelta(days=60)).isoformat()},
     }
     for main_k in set(ALIAS.values()):
         grp = [r for r in report if r["k"] == main_k or ALIAS.get(r["k"]) == main_k]

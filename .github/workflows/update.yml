@@ -1,23 +1,9 @@
 name: Update products
-
 on:
-  schedule:
-    # Every 10 minutes. GitHub Pages allows about 10 site builds per hour,
-    # and a commit is only made when something changed (or once an hour),
-    # so this stays well inside the free limits.
-    - cron: "*/10 * * * *"
-  workflow_dispatch:
   push:
-    branches: [main]
-    paths: ["scraper/**", ".github/workflows/update.yml"]
-
+    branches: [check]
 permissions:
   contents: write
-
-concurrency:
-  group: update
-  cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -25,61 +11,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-          cache-dependency-path: .github/workflows/update.yml
+        with: {python-version: "3.12"}
       - run: pip install requests beautifulsoup4 lxml curl_cffi
-      - name: Scrape all stores
-        run: python scraper/scrape.py
-      - name: Read camera-drone and C-UAS makers (about once an hour)
-        run: python scraper/pro_scrape.py || echo "maker read failed, keeping the old lists"
-      - name: Collect latest drone-news headlines
-        run: python scraper/news_feed.py || echo "headline collection failed, keeping the old list"
-      - name: Put the new list on top of the latest main (avoids clashes with other runs)
-        run: |
-          cp docs/products.json "$RUNNER_TEMP/products.json"
-          [ -f docs/news/latest.json ] && cp docs/news/latest.json "$RUNNER_TEMP/latest.json"
-          for f in cuas commercial; do if [ -f docs/$f.json ]; then cp docs/$f.json "$RUNNER_TEMP/$f.json"; fi; done
-          git fetch --quiet origin main
-          git reset --quiet --hard origin/main
-          cp "$RUNNER_TEMP/products.json" docs/products.json
-          if [ -f "$RUNNER_TEMP/latest.json" ]; then mkdir -p docs/news; cp "$RUNNER_TEMP/latest.json" docs/news/latest.json; fi
-          for f in cuas commercial; do if [ -f "$RUNNER_TEMP/$f.json" ]; then cp "$RUNNER_TEMP/$f.json" docs/$f.json; fi; done
-      - name: Keep the old file if nothing changed (hourly heartbeat)
-        run: |
-          python - <<'EOF'
-          import json, subprocess, time
-          path = "docs/products.json"
-          try:
-              new = json.load(open(path, encoding="utf-8"))
-              old = json.loads(subprocess.check_output(["git", "show", "HEAD:" + path]))
-          except Exception as e:
-              print("compare skipped:", e); raise SystemExit(0)
-          strip = lambda d: {k: v for k, v in d.items() if k not in ("updated", "updatedUtc")}
-          last = int(subprocess.check_output(["git", "log", "-1", "--format=%ct", "--", path]).strip() or 0)
-          age = time.time() - last
-          if strip(new) == strip(old) and age < 3300:
-              subprocess.check_call(["git", "checkout", "--", path])
-              print(f"No changes (last commit {int(age/60)} min ago) - nothing to publish.")
-          else:
-              print("Changes found or hourly refresh - publishing.")
-          EOF
-      - name: Commit new product list
-        run: |
-          git config user.name "new-fpv-stuff-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add docs/products.json
-          [ -f docs/news/latest.json ] && git add docs/news/latest.json
-          for f in cuas commercial; do if [ -f docs/$f.json ]; then git add docs/$f.json; fi; done
-          git diff --cached --quiet && exit 0
-          git commit -m "Product update $(date -u '+%F %H:%M') UTC"
-          for i in 1 2 3; do
-            git push && exit 0
-            # Someone pushed meanwhile: keep our fresh list on top of theirs and try again.
-            git fetch --quiet origin main
-            git reset --quiet --soft origin/main
-            git checkout origin/main -- . ':!docs/products.json' ':!docs/news/latest.json' ':!docs/cuas.json' ':!docs/commercial.json'
-            git commit -m "Product update $(date -u '+%F %H:%M') UTC" || exit 0
-          done
-          exit 1
+      - run: python scraper/scrape.py 2>&1 | tee docs/log1.txt
+      - run: python scraper/pro_scrape.py --force 2>&1 | tee docs/log2.txt
+      - run: |
+          git config user.name bot; git config user.email actions@users.noreply.github.com
+          git add docs; git commit -qm "check"; git push
