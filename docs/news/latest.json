@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T16:31:53Z",
+"updated": "2026-12-23T17:19:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Anduril Is Hiring a Radar Engineer for Air Defense in Irvine",
+"u": "https://dronexl.co/2026/12/23/anduril-is-hiring-a-radar-engineer-for-air-defense-in-irvine/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798045200
+},
 {
 "t": "Ukrainian Air Defenses Intercepted 92% of Cruise Missiles and 84% of Jet-Powered Shahed Drones During Russian Attack on December 22-23",
 "u": "https://militarnyi.com/en/news/ukrainian-air-defenses-intercepted-92-of-cruise-missiles-and-84-of-jet-powered-shahed-drones-during-russian-attack-on-december-22-23/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1797514080
-},
-{
-"t": "If a Drone Is Spying on YOU, Here’s What To Do!",
-"u": "https://dronexl.co/2026/12/17/drone-spying-on-you-what-to-do-federal-crime-to-shoot-down/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797513480
 }
 ],
 "nodate": [
