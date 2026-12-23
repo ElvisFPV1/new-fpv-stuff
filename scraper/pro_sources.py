@@ -27,7 +27,7 @@ CUAS = [
     ("fnherstal", "FN Herstal", "https://fnherstal.com", "Belgium", "b", ["deFNder Medium|guns"]),
     ("skeydrone", "SkeyDrone", "https://skeydrone.aero", "Belgium", "s", []),
     # Brazil
-    ("bradar", "Bradar", "https://www.bradar.com.br", "Brazil", "b", []),
+    # domain now belongs to a marketing agency (checked in Chrome 23 Dec 2026): ("bradar", "Bradar", "https://www.bradar.com.br", "Brazil", "b", []),
     ("iacit", "IACIT", "https://www.iacit.com.br", "Brazil", "b", ["DRONEBlocker|jammer"]),
     # Canada
     ("accipiter", "Accipiter Radar", "https://www.accipiterradar.com", "Canada", "s", []),
@@ -60,7 +60,7 @@ CUAS = [
     ("cerbair", "CERBAIR", "https://www.cerbair.com", "France", "s", ["HYDRA|rf,cyber", "CHIMERA|jammer"]),
     ("cilas", "CILAS", "https://www.cilas.com", "France", "b", ["HELMA-P|laser"]),
     ("csgroup", "CS Group", "https://www.csgroup.eu", "France", "b", ["BOREADES|c2,jammer"]),
-    ("exavision", "Exavision", "https://www.exavision.com", "France", "b", []),
+    ("exavision", "Exavision", "https://exavision.com", "France", "b", []),
     ("harmattan", "Harmattan AI", "https://harmattan.ai", "France", "s", []),
     ("knds", "KNDS", "https://knds.com", "France", "b", ["40mm L70 HE PD|40mm,guns|https://knds.com/en/products/ammunition/40mm-l70-he-pd"]),
     ("hgh", "HGH Infrared Systems", "https://www.hgh-infrared.com", "France", "b", ["SPYNEL|visual"]),
@@ -90,7 +90,7 @@ CUAS = [
     ("regulus", "Regulus Cyber", "https://www.regulus.com", "Israel", "s", []),
     ("sentrycs", "Sentrycs", "https://sentrycs.com", "Israel", "s", []),
     ("skapion", "Skapion", "https://skapion.com", "Israel", "s", []),
-    ("skylock", "Skylock Systems", "https://www.skylock1.com", "Israel", "s", []),
+    ("skylock", "Skylock Systems", "https://skylocksys.com", "Israel", "s", []),
     ("smartshooter", "Smart Shooter", "https://www.smart-shooter.com", "Israel", "s", ["SMASH 2000L|guns", "SMASH Hopper|guns"]),
     ("thirdeye", "ThirdEye Systems", "https://thirdeye-systems.com", "Israel", "s", []),
     # Italy
@@ -98,7 +98,7 @@ CUAS = [
     ("leonardo", "Leonardo", "https://www.leonardo.com", "Italy", "b", ["Falcon Shield|c2,rf,jammer"]),
     ("benelli", "Benelli (Beretta Defense Technologies)", "https://www.benelli.it", "Italy", "b", ["M4 A.I. Drone Guardian|shotgun"]),
     ("fiocchi", "Fiocchi", "https://www.fiocchi.com", "Italy", "b", ["Anti-Drone 12 Gauge|shotgun"]),
-    ("login", "LOG.IN", "https://www.login-srl.com", "Italy", "s", []),
+    # domain taken over by a spam shop (checked in Chrome 23 Dec 2026): ("login", "LOG.IN", "https://www.login-srl.com", "Italy", "s", []),
     ("rheinmetallit", "Rheinmetall Italia", "https://www.rheinmetall.com", "Italy", "x", []),
     # Japan
     ("kawasaki", "Kawasaki Heavy Industries", "https://global.kawasaki.com", "Japan", "b", []),
@@ -211,16 +211,16 @@ CUAS = [
     # Germany
     ("aaronia", "Aaronia", "https://www.aaronia.com", "Germany", "b", ["AARTOS|rf,c2"]),
     ("argus", "Argus Interception", "https://argus-interception.com", "Germany", "s", []),
-    ("dcs", "Data Capture Systems", "https://dcs-tec.de", "Germany", "s", []),
+    ("dcs", "Data Capture Systems", "https://dcs-defence.com", "Germany", "s", []),
     ("diehl", "Diehl Defence", "https://www.diehl.com", "Germany", "b", ["HPEM SkyWolf|microwave"]),
     ("esg", "ESG", "https://esg.de", "Germany", "b", ["GUARDION|c2"]),
     ("hensoldt", "HENSOLDT", "https://www.hensoldt.net", "Germany", "b", ["Xpeller|c2", "SPEXER 2000|radar", "Elysion|c2"]),
     ("hpwust", "HP Wüst", "https://www.hp-jammer.de", "Germany", "s", []),
-    ("plath", "Plath", "https://www.plathgroup.com", "Germany", "b", []),
+    ("plath", "Plath", "https://www.plath.de", "Germany", "b", []),
     ("rohde", "Rohde & Schwarz", "https://www.rohde-schwarz.com", "Germany", "b", ["ARDRONIS|rf,jammer"]),
     ("secunet", "Secunet", "https://www.secunet.com", "Germany", "b", []),
     ("telespazio", "Telespazio Germany", "https://www.telespazio.de", "Germany", "b", []),
-    ("tytan", "TYTAN Technologies", "https://tytan-technologies.com", "Germany", "s", []),
+    ("tytan", "TYTAN Technologies", "https://www.tytan-technologies.com", "Germany", "s", []),
     ("unival", "unival group", "https://www.unival-group.com", "Germany", "s", []),
     # Ukraine
     ("bluebirdtech", "BlueBird Tech", "https://www.blue-bird.tech/en/", "Ukraine", "x", []),  # blocks GitHub; products are in scrape.py / pro_overrides.json
@@ -315,7 +315,7 @@ COMMERCIAL = [
     ("aerialtronics", "Aerialtronics", "https://www.aerialtronics.com", "Netherlands", "s", ["Altura Zenith|inspection|medium"]),
     ("atmos", "Atmos UAV", "https://atmosuav.com", "Netherlands", "s", ["Marlyn|mapping|medium"]),
     ("jouav", "JOUAV", "https://www.jouav.com", "China", "s", ["CW-15|mapping|large", "CW-25E|mapping|large", "PH-20|inspection|large"]),
-    ("mmc", "MMC (MicroMultiCopter)", "https://www.mmcuav.com", "China", "s", []),
+    # site hacked, product pages show casino spam (checked in Chrome 23 Dec 2026): ("mmc", "MMC (MicroMultiCopter)", "https://www.mmcuav.com", "China", "s", []),
     ("aee", "AEE Aviation Technology", "https://www.aee.com", "China", "s", []),
     ("ehang", "EHang", "https://www.ehang.com", "China", "b", []),
     ("powervision", "PowerVision", "https://www.powervision.me", "China", "s", ["PowerEgg X|consumer|small"]),

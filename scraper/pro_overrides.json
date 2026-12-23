@@ -285,6 +285,9 @@
     "security"
    ],
    "n": "DT46"
+  },
+  "https://www.adventatum.com/timofiy": {
+   "x": "HORAS EO/IR sensor and detection system fitted to an AZP S-60 anti-aircraft gun, built with the State Border Guard Service of Ukraine."
   }
  },
  "add": [
@@ -805,6 +808,816 @@
    ],
    "img": "https://www.mctech-jammers.com/img/p-bw.webp",
    "x": "Maritime reactive counter-drone system for ships and offshore sites."
+  },
+  {
+   "mode": "cuas",
+   "maker": "argus",
+   "n": "A1-Falke",
+   "u": "https://argus-interception.com/en/",
+   "sub": [
+    "interceptor",
+    "nets"
+   ],
+   "img": "https://argus-interception.com/wp-content/uploads/2026/02/Produkt-Image-1-1.jpg",
+   "x": "Autonomous interceptor drone that catches hostile drones with a net."
+  },
+  {
+   "mode": "cuas",
+   "maker": "exavision",
+   "n": "NEMOSYS-LR",
+   "u": "https://exavision.com/produit/nemosys-lrtm-3/",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://exavision.com/wp-content/uploads/2020/09/Nemosys-LR-2.jpg",
+   "x": "Long-range multi-sensor camera system for surveillance and tracking."
+  },
+  {
+   "mode": "cuas",
+   "maker": "exavision",
+   "n": "NEMOSYS-MR",
+   "u": "https://exavision.com/produit/nemosys-mrtm-3/",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://exavision.com/wp-content/uploads/2020/09/NEMOSYS-MR-2.jpg",
+   "x": "Medium-range multi-sensor camera system for surveillance and tracking."
+  },
+  {
+   "mode": "cuas",
+   "maker": "exavision",
+   "n": "NEMOSYS-XR-HD",
+   "u": "https://exavision.com/produit/nemosys-xr-hdtm-2/",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://exavision.com/wp-content/uploads/2020/09/NEMOSYS-XR-HD.jpg",
+   "x": "Extra-long-range HD multi-sensor camera system for surveillance and tracking."
+  },
+  {
+   "mode": "cuas",
+   "maker": "exavision",
+   "n": "NEMOSYS-XR",
+   "u": "https://exavision.com/produit/nemosys-xrtm-2/",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://exavision.com/wp-content/uploads/2020/09/NEMOSYS-XR-2.jpg",
+   "x": "Extra-long-range multi-sensor camera system for surveillance and tracking."
+  },
+  {
+   "mode": "cuas",
+   "maker": "exavision",
+   "n": "VIGISENS-Tracking",
+   "u": "https://exavision.com/produit/vigisens-tracking-3/",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://exavision.com/wp-content/uploads/2020/09/VIGISENS-Tracking-1.jpg",
+   "x": "Video tracking unit that locks on to and follows moving targets."
+  },
+  {
+   "mode": "cuas",
+   "maker": "datcon",
+   "n": "LYNX anti-drone system",
+   "u": "https://www.dat-con.com/defence/anti-drone-lynx/",
+   "sub": [
+    "radar",
+    "visual"
+   ],
+   "img": "https://www.dat-con.com/wp-content/uploads/2023/09/lynx_product_1.jpg",
+   "x": "Radar and camera system against drones. RF detection, GPS spoofer, weapon station or laser can be added as modules."
+  },
+  {
+   "mode": "cuas",
+   "maker": "arielphotonics",
+   "n": "Laser Kill Anti-UAV",
+   "u": "https://www.arielphotonics.com/laser-kill-anti-uav/",
+   "sub": [
+    "laser"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.u77FY_L9_37hhnWU9FmivgAAAA&w=500&h=400",
+   "x": "Laser system for use against small drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skapion",
+   "n": "Native Counter-Swarm Platform",
+   "u": "https://www.skapion.com/",
+   "sub": [
+    "interceptor",
+    "c2"
+   ],
+   "img": "https://cdn.prod.website-files.com/6a9a8e487ecd4610b9ba9932/6a9d1c96fd7908433406468e_solution-mobile-img%20(1).webp",
+   "x": "Kinetic interceptor platform built for drone swarms: detection, interceptor pod and command and control in one system."
+  },
+  {
+   "mode": "cuas",
+   "maker": "tytan",
+   "n": "METIS (TI-1)",
+   "u": "https://www.tytan-technologies.com/#metis",
+   "sub": [
+    "interceptor"
+   ],
+   "img": "https://cdn.prod.website-files.com/6996d79e266c823b7f487fca/699746f1d503a2eae49e9254_TYTAN1.avif",
+   "x": "High-speed interceptor drone built for low cost per engagement."
+  },
+  {
+   "mode": "cuas",
+   "maker": "tytan",
+   "n": "EOS (TI-2)",
+   "u": "https://www.tytan-technologies.com/#eos",
+   "sub": [
+    "interceptor"
+   ],
+   "img": "https://cdn.prod.website-files.com/6996d79e266c823b7f487fca/69fda2f2c7c37d65ad99f8ff_EOS%20Drone.png",
+   "x": "Long-endurance interceptor drone for deep-area defence: 375 km/h, 60 km range, up to 5,000 m altitude, 6 kg."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "SkyDefender",
+   "u": "https://skylocksys.com/our-solutions/#skydefender",
+   "sub": [
+    "radar",
+    "rf",
+    "visual",
+    "jammer"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/skydefender-H1-FRONT-.jpg",
+   "x": "Layered system that combines radar, RF detection, cameras and jamming."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "Portable Dome",
+   "u": "https://skylocksys.com/our-solutions/#portable-dome",
+   "sub": [
+    "jammer"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/11/output-onlinepngtools.png",
+   "x": "Portable all-round drone protection."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "Active Dome",
+   "u": "https://skylocksys.com/our-solutions/#active-dome",
+   "sub": [
+    "jammer"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/SPOOFER.png",
+   "x": "Fixed all-round drone protection."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "V-Dome",
+   "u": "https://skylocksys.com/our-solutions/#v-dome",
+   "sub": [
+    "jammer"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/V-dome.jpg",
+   "x": "Vehicle-mounted drone protection."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "Directional Jammer",
+   "u": "https://skylocksys.com/our-solutions/#directional-jammer",
+   "sub": [
+    "jammer"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/directional_jamer_3-removebg-preview-1.png",
+   "x": "Jammer that is aimed at the hostile drone."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "Counter-Drone Laser",
+   "u": "https://skylocksys.com/our-solutions/#laser",
+   "sub": [
+    "laser"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/laser-removebg-preview-e1761828075132.png",
+   "x": "Laser effector against drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "GNSS Spoofer",
+   "u": "https://skylocksys.com/our-solutions/#gnss-spoofer",
+   "sub": [
+    "cyber"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/gnss_spoofer-removebg-preview-e1763339969606.png",
+   "x": "Misleads the satellite navigation of hostile drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "Skybeam",
+   "u": "https://skylocksys.com/our-solutions/#skybeam",
+   "sub": [
+    "jammer"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/skybeam.png",
+   "x": "Handheld drone jammer."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "Sky Spotter PRO",
+   "u": "https://skylocksys.com/our-solutions/#sky-spotter-pro",
+   "sub": [
+    "rf"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/Copy-of-Copy-of-Skyspotter-pro-no-background.png",
+   "x": "Passive RF drone detector."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "Skybeam Omni",
+   "u": "https://skylocksys.com/our-solutions/#skybeam-omni",
+   "sub": [
+    "jammer"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/output-onlinepngtools-1.png",
+   "x": "All-round drone jammer."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "Wearable counter-drone system",
+   "u": "https://skylocksys.com/our-solutions/#wearable",
+   "sub": [
+    "rf",
+    "jammer"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2025/10/wearable.png",
+   "x": "Body-worn drone protection for soldiers and security teams."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skylock",
+   "n": "C4I command and control",
+   "u": "https://skylocksys.com/our-solutions/#c4i",
+   "sub": [
+    "c2"
+   ],
+   "img": "https://skylocksys.com/wp-content/uploads/2026/01/C4I_with-screens_02-1-1.jpg",
+   "x": "Command and control software that ties sensors and effectors together."
+  },
+  {
+   "mode": "cuas",
+   "maker": "dcs",
+   "n": "DCS Drone detection radar",
+   "u": "https://dcs-defence.com/products/radar/",
+   "sub": [
+    "radar"
+   ],
+   "x": "Radar for drone detection."
+  },
+  {
+   "mode": "cuas",
+   "maker": "dcs",
+   "n": "DCS Tracking camera",
+   "u": "https://dcs-defence.com/products/camera/",
+   "sub": [
+    "visual"
+   ],
+   "x": "Camera turret that follows and identifies drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "dcs",
+   "n": "DCS RF detector",
+   "u": "https://dcs-defence.com/products/rf/",
+   "sub": [
+    "rf"
+   ],
+   "x": "Passive RF sensor for drone detection."
+  },
+  {
+   "mode": "cuas",
+   "maker": "dcs",
+   "n": "DCS GNSS spoofer",
+   "u": "https://dcs-defence.com/products/spoofer/",
+   "sub": [
+    "cyber"
+   ],
+   "x": "Misleads the satellite navigation of hostile drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "dcs",
+   "n": "Digital Blackout Jammer",
+   "u": "https://dcs-defence.com/products/jammer/",
+   "sub": [
+    "jammer"
+   ],
+   "x": "Drone jammer with 8 outputs and 800 W, IP67, 22 kg."
+  },
+  {
+   "mode": "cuas",
+   "maker": "dcs",
+   "n": "DCS Interceptor drone",
+   "u": "https://dcs-defence.com/products/interceptor/",
+   "sub": [
+    "interceptor"
+   ],
+   "x": "Interceptor drone against hostile drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "dcs",
+   "n": "DCS command and control",
+   "u": "https://dcs-defence.com/products/c2/",
+   "sub": [
+    "c2"
+   ],
+   "x": "Command and control software that joins sensors and effectors."
+  },
+  {
+   "mode": "cuas",
+   "maker": "reutech",
+   "n": "RSR 610",
+   "u": "https://www.reutechradar.com/products/defence/3d-radar-rsr-610/",
+   "sub": [
+    "radar"
+   ],
+   "img": "https://www.reutechradar.com/wp-content/uploads/2025/11/RSR_610_brochure_illustration.jpg",
+   "x": "Drone acquisition radar for surveillance, drone detection and weapon control, with one or several fixed antennas."
+  },
+  {
+   "mode": "cuas",
+   "maker": "reutech",
+   "n": "RSR 650 / RSR 655",
+   "u": "https://www.reutechradar.com/products/defence/3d-radar-rsr650-rsr655/",
+   "sub": [
+    "radar"
+   ],
+   "img": "https://www.reutechradar.com/wp-content/uploads/2026/01/RSR-650-655-Multi-Function-Digital-Array-Radar.jpg",
+   "x": "Multi-function digital array radar. Tracks everything from fast missiles to small UAVs."
+  },
+  {
+   "mode": "cuas",
+   "maker": "airspace",
+   "n": "Airspace Authenticator",
+   "u": "https://www.airspace.co/products-authenticator",
+   "sub": [
+    "remoteid"
+   ],
+   "x": "Checks which drones are allowed to fly by reading their Remote ID."
+  },
+  {
+   "mode": "cuas",
+   "maker": "airspace",
+   "n": "Airspace Interceptor",
+   "u": "https://www.airspace.co/products-interceptor",
+   "sub": [
+    "interceptor",
+    "nets"
+   ],
+   "x": "Autonomous drone that captures hostile drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "airspace",
+   "n": "Airspace Spatial",
+   "u": "https://www.airspace.co/products-spatial",
+   "sub": [
+    "c2"
+   ],
+   "x": "3D airspace picture and command software."
+  },
+  {
+   "mode": "cuas",
+   "maker": "airmatrix",
+   "n": "Libra",
+   "u": "https://airmatrix.ai/products/libra",
+   "sub": [
+    "c2"
+   ],
+   "x": "Joins radar, RF, optical and security feeds in one air picture. AI classifies and tracks drones in real time."
+  },
+  {
+   "mode": "cuas",
+   "maker": "airmatrix",
+   "n": "Palladium",
+   "u": "https://airmatrix.ai/products/palladium",
+   "sub": [
+    "c2"
+   ],
+   "img": "https://cdn.prod.website-files.com/68dd2ca33843e5aee547c439/6904f86ec05360cb4b6b21ab_palladium.png",
+   "x": "Airspace security software from AirMatrix."
+  },
+  {
+   "mode": "cuas",
+   "maker": "snc",
+   "n": "SNC TRAX counter-sUAS system",
+   "u": "https://www.sncorp.com/what-we-do/mission-solutions/integrated-air-defense/counter-small-uas",
+   "sub": [
+    "rf",
+    "jammer",
+    "c2"
+   ],
+   "img": "https://cdn.prod.website-files.com/6a9832a0d0b02b3817cea503/6a9832a0d0b02b3817cea99a_TextBlock.avif",
+   "x": "Counter-drone system with RF detection and jamming, run from the TRAX command software."
+  },
+  {
+   "mode": "cuas",
+   "maker": "parsons",
+   "n": "DroneArmor",
+   "u": "https://www.parsons.com/cuas/",
+   "sub": [
+    "c2",
+    "rf",
+    "radar",
+    "visual"
+   ],
+   "img": "https://www.parsons.com/wp-content/uploads/2026/01/dronearmor_PR_graphic_2025_790x419_v2.jpg",
+   "x": "Command and control for counter-drone work that joins radar, RF and camera sensors with effectors."
+  },
+  {
+   "mode": "cuas",
+   "maker": "aimpoint",
+   "n": "Aimpoint FCS 15",
+   "u": "https://www.aimpoint.com/about-us/news/2026/one-sight-full-control-aimpoint-fcs-15/",
+   "sub": [
+    "40mm"
+   ],
+   "x": "Fire control sight for 40 mm grenade launchers such as the Rheinmetall SSW40, with counter-drone use as a key task."
+  },
+  {
+   "mode": "cuas",
+   "maker": "securiton",
+   "n": "SecuriDrone",
+   "u": "https://www.securiton.ch/de/produkt/securidrone",
+   "sub": [
+    "radar",
+    "rf",
+    "visual"
+   ],
+   "img": "https://www.securiton.ch/sites/default/files/2026-07/teaserbild-securidrone.jpg",
+   "x": "Modular drone security system, mobile or fixed, from detection and pilot location to countermeasures."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skysafe",
+   "n": "SkySafe drone detection",
+   "u": "https://www.skysafe.io/drone-detection",
+   "sub": [
+    "rf"
+   ],
+   "img": "https://framerusercontent.com/images/hFauWGviPo27ihfi7neacjU9qkE.png",
+   "x": "Cloud-based RF drone detection with live and historical airspace data."
+  },
+  {
+   "mode": "cuas",
+   "maker": "skeydrone",
+   "n": "SkeyDrone Drone Radar",
+   "u": "https://www.skeydrone.aero/drone-radar/",
+   "sub": [
+    "c2"
+   ],
+   "img": "https://www.skeydrone.aero/wp-content/uploads/2026/07/sd-2026-share-3280.jpg",
+   "x": "Live overview of drone activity in the airspace around a site."
+  },
+  {
+   "mode": "cuas",
+   "maker": "accipiter",
+   "n": "Accipiter S2I C-UAS system",
+   "u": "https://www.accipiterradar.com/solutions/systems/",
+   "sub": [
+    "radar",
+    "c2"
+   ],
+   "img": "https://www.accipiterradar.com/wp-content/uploads/2026/02/C-UAS-COP-1024x687.png",
+   "x": "Radar surveillance with one common picture for tracking small drones and birds."
+  },
+  {
+   "mode": "cuas",
+   "maker": "kirintec",
+   "n": "K-CEMA",
+   "u": "https://www.kirintec.com/solutions/",
+   "sub": [
+    "jammer"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.0O6subG5shzB10WJT7SWOQHaE8&w=500&h=400",
+   "x": "Modular family of electronic countermeasures for counter-drone and counter-IED work."
+  },
+  {
+   "mode": "cuas",
+   "maker": "plath",
+   "n": "EagleEye 320",
+   "u": "https://www.plath.de/en/portfolio/jamming-solutions",
+   "sub": [
+    "radar",
+    "rf",
+    "visual",
+    "jammer"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.fwA0UBg3HaqpMDvnx3u99gHaEX&w=500&h=400",
+   "x": "Transportable counter-UAV system, 30-6000 MHz: 3D radar, RF sensor, camera and an RF jammer against control link and GNSS."
+  },
+  {
+   "mode": "cuas",
+   "maker": "era",
+   "n": "VERA-NG",
+   "u": "https://www.era.aero/en/military-security/vera-ng",
+   "sub": [
+    "rf"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.VVjQGCZS2oZZn7BGy0EA7AHaE8&w=500&h=400",
+   "x": "Passive surveillance system that locates and tracks air, ground and naval targets, drones included, without sending anything out."
+  },
+  {
+   "mode": "cuas",
+   "maker": "era",
+   "n": "PLESS",
+   "u": "https://www.era.aero/en/military-security/pless",
+   "sub": [
+    "rf"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.mMgaGzmARPClAiCJyn-QlwAAAA&w=500&h=400",
+   "x": "Passive over-the-horizon direction finder that can also locate the ground control stations of drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "carmenta",
+   "n": "Carmenta C-UAS operations",
+   "u": "https://carmenta.com/cases/c-uas-operations",
+   "sub": [
+    "c2"
+   ],
+   "img": "https://carmenta.com/wp-content/uploads/2026/11/Carmenta_CUAS-usecase_VolumetricLineOfSight-1200x630.webp",
+   "x": "Map and terrain analysis software for counter-drone planning, for example line of sight for sensors."
+  },
+  {
+   "mode": "cuas",
+   "maker": "rebellion",
+   "n": "RBLN-OS",
+   "u": "https://rebelliondefense.com/",
+   "sub": [
+    "c2",
+    "radar"
+   ],
+   "x": "Protects critical sites by combining radar, AI sensor fusion and command software in one system."
+  },
+  {
+   "mode": "cuas",
+   "maker": "bel",
+   "n": "Anti Drone System, soft and hard kill",
+   "u": "https://bel-india.in/product/anti-drone-system-soft-hard-kill/",
+   "sub": [
+    "radar",
+    "rf",
+    "visual",
+    "jammer"
+   ],
+   "img": "https://bel-india.in/wp-content/uploads/2025/02/Anti-Drone-System-Soft-Hard-Kill-STD-Mobile.jpg",
+   "x": "Multi-sensor system that detects, tracks, identifies and stops drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "bel",
+   "n": "Drone Detection Radar (DDR)",
+   "u": "https://bel-india.in/product/drone-detection-radar-ddr/",
+   "sub": [
+    "radar"
+   ],
+   "img": "https://bel-india.in/wp-content/uploads/2022/12/DDR-System20221012140420699-1200x750.jpg",
+   "x": "FMCW radar with 360 degree coverage for mini and micro drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "bel",
+   "n": "CUAS with Hard Kill",
+   "u": "https://bel-india.in/product/counter-unmanned-aerial-systems-cuas-with-hard-kill/",
+   "sub": [
+    "radar",
+    "visual",
+    "guns"
+   ],
+   "img": "https://bel-india.in/wp-content/uploads/2022/12/CUAS-HK-Configuration20221012140114186-1200x750.jpg",
+   "x": "Multi-sensor system that detects, tracks and shoots down drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "bel",
+   "n": "ADFCR Atulya",
+   "u": "https://bel-india.in/product/air-defence-fire-control-radar-adfcr-atulya/",
+   "sub": [
+    "radar"
+   ],
+   "img": "https://bel-india.in/wp-content/uploads/2023/03/ADFCR-ATULYA20221012140812218-1200x750.jpg",
+   "x": "Fire control radar for anti-aircraft guns against aircraft, helicopters and UAVs at short range."
+  },
+  {
+   "mode": "cuas",
+   "maker": "bel",
+   "n": "Low Level Light Weight Radar Bharani",
+   "u": "https://bel-india.in/product/low-level-light-weight-radar-bharani/",
+   "sub": [
+    "radar"
+   ],
+   "img": "https://bel-india.in/wp-content/uploads/2022/12/Low-Level-Light-Weight-Radar-Bharani-1200x750.jpg",
+   "x": "Light, battery-powered L-band 2D radar that warns of low-flying UAVs, helicopters and aircraft."
+  },
+  {
+   "mode": "cuas",
+   "maker": "hanwha",
+   "n": "K30 BIHO",
+   "u": "https://www.hanwhaaerospace.com/eng/whatwedo/product/land.do#biho",
+   "sub": [
+    "guns"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.WLGIa6pS2On8j3oygOmsnwHaFG&w=500&h=400",
+   "x": "Tracked twin 30 mm anti-aircraft gun against low-flying targets."
+  },
+  {
+   "mode": "cuas",
+   "maker": "hanwha",
+   "n": "30mm AAGW",
+   "u": "https://www.hanwhaaerospace.com/eng/whatwedo/product/land.do#aagw",
+   "sub": [
+    "guns"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.N_vNBEL2Jl47sFD8h8SSHAHaE6&w=500&h=400",
+   "x": "Wheeled 30 mm anti-aircraft gun against low-flying targets."
+  },
+  {
+   "mode": "cuas",
+   "maker": "roke",
+   "n": "CORTEXA Guardian",
+   "u": "https://www.roke.co.uk/products/cortexa-guardian/",
+   "sub": [
+    "rf",
+    "radar",
+    "c2"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.cUKDkdbzPNv71FYLBAtKegHaE7&w=500&h=400",
+   "x": "Modular counter-UAS system to detect, track and identify drones."
+  },
+  {
+   "mode": "cuas",
+   "maker": "roke",
+   "n": "EM-Vis Deceive",
+   "u": "https://www.roke.co.uk/products/em-vis-deceive/",
+   "sub": [
+    "jammer"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.rjYsEYsiVRpdVzFbSDtjeQHaEK&w=500&h=400",
+   "x": "Modular, man-portable electronic attack system that disrupts communications."
+  },
+  {
+   "mode": "cuas",
+   "maker": "chess",
+   "n": "Hawkeye MS",
+   "u": "https://www.chess-dynamics.com/chess-dynamics-land-hawkeye-ms",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.wDEW0hujucpbuOm6wXiaUwHaFC&w=500&h=400",
+   "x": "Multi-sensor camera system for vehicles and fixed sites."
+  },
+  {
+   "mode": "cuas",
+   "maker": "chess",
+   "n": "Hawkeye EOSS-D",
+   "u": "https://www.chess-dynamics.com/chess-dynamics-land-hawkeye-eoss-d",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.tolvkKzsX5g6oyfJggfOugHaFC&w=500&h=400",
+   "x": "Digital electro-optical surveillance system for land use."
+  },
+  {
+   "mode": "cuas",
+   "maker": "chess",
+   "n": "Hawkeye AD",
+   "u": "https://www.chess-dynamics.com/chess-dynamics-land-hawkeye-ad",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.WDYwv-TbxY6OEEyJKfFjLgHaFC&w=500&h=400",
+   "x": "Electro-optical tracking system for air defence."
+  },
+  {
+   "mode": "cuas",
+   "maker": "chess",
+   "n": "SeaEagle FCEO-D",
+   "u": "https://www.chess-dynamics.com/chess-dynamics-maritime-seaeagle-fceo-d",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.44_WTIodUQWcovcJg5fQjwHaFC&w=500&h=400",
+   "x": "Digital electro-optical fire control for ships, made with drones in mind."
+  },
+  {
+   "mode": "cuas",
+   "maker": "chess",
+   "n": "SeaEagle FCEO-A",
+   "u": "https://www.chess-dynamics.com/chess-dynamics-maritime-seaeagle-fceo-a",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.v1_NetH52IvEjuyV5cpcNwHaFC&w=500&h=400",
+   "x": "Analogue electro-optical fire control for ships."
+  },
+  {
+   "mode": "cuas",
+   "maker": "chess",
+   "n": "SeaEagle EOSS-D",
+   "u": "https://www.chess-dynamics.com/chess-dynamics-maritime-seaeagle-eoss-d",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.tgL1n1yFbGG7WHJ318xv1AHaFC&w=500&h=400",
+   "x": "Digital electro-optical surveillance system for ships."
+  },
+  {
+   "mode": "cuas",
+   "maker": "chess",
+   "n": "SeaEagle EOTS",
+   "u": "https://www.chess-dynamics.com/chess-dynamics-maritime-seaeagle-eots",
+   "sub": [
+    "visual"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.QjLk-8v7-j4C8WH1EAJj8wHaFC&w=500&h=400",
+   "x": "Electro-optical targeting system for ships."
+  },
+  {
+   "mode": "cuas",
+   "maker": "chess",
+   "n": "SeaEagle FCRO",
+   "u": "https://www.chess-dynamics.com/chess-dynamics-maritime-seaeagle-fcro",
+   "sub": [
+    "radar",
+    "visual"
+   ],
+   "img": "https://ts2.mm.bing.net/th?id=OIP.U3MXJ-ab458N0KNVTrRy0QHaFC&w=500&h=400",
+   "x": "Radar and electro-optical fire control for ships."
+  },
+  {
+   "mode": "cuas",
+   "maker": "sign4l",
+   "n": "NavControl",
+   "u": "https://edgegroup.ae/solutions/navcontrol",
+   "sub": [
+    "jammer",
+    "cyber"
+   ],
+   "x": "GNSS jamming and spoofing against drones, with up to 50 km range."
+  },
+  {
+   "mode": "cuas",
+   "maker": "sign4l",
+   "n": "V-Protect",
+   "u": "https://edgegroup.ae/solutions/v-protect",
+   "sub": [
+    "jammer"
+   ],
+   "x": "Vehicle-mounted RF jammer covering 20-6000 MHz.",
+   "img": "https://ts2.mm.bing.net/th?id=OIP.2lyrmsd7RA81vp4DOOAA6QHaDQ&w=500&h=400"
+  },
+  {
+   "mode": "cam",
+   "maker": "ruko",
+   "n": "F11PRO 2",
+   "u": "https://www.rukotoy.com/params/camera-drones/F11PRO_2",
+   "cs": [
+    "consumer"
+   ],
+   "img": "https://www.rukotoy.com/images/drones/f11pro2.jpg",
+   "x": "Foldable GPS camera drone with gimbal, 357 g.",
+   "sz": "small"
+  },
+  {
+   "mode": "cam",
+   "maker": "ruko",
+   "n": "F11PRO 2 Plus",
+   "u": "https://www.rukotoy.com/params/camera-drones/F11PRO_2_Plus",
+   "cs": [
+    "consumer"
+   ],
+   "img": "https://www.rukotoy.com/images/drones/f11pro2.jpg",
+   "x": "Foldable GPS camera drone with gimbal, 360 g.",
+   "sz": "small"
+  },
+  {
+   "mode": "cam",
+   "maker": "ruko",
+   "n": "U11MINI 4K",
+   "u": "https://www.rukotoy.com/params/camera-drones/U11MINI_4K",
+   "cs": [
+    "consumer"
+   ],
+   "img": "https://www.rukotoy.com/images/drones/U11MINI_4K.jpg",
+   "x": "Foldable 4K camera drone under 250 g.",
+   "sz": "mini"
   }
  ],
  "drop": [
