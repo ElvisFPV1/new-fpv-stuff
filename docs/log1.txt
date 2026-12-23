@@ -1,0 +1,121 @@
+  speedybee: 78 product pages in sitemap, 0 read this run: 0 products, 0 not product pages (e.g. []), 0 failed []
+  hdzero: 57 product pages in sitemap, 0 read this run: 0 products, 0 not product pages (e.g. []), 0 failed []
+  tbs: 216 product pages in sitemap, 0 read this run: 0 products, 0 not product pages (e.g. []), 0 failed []
+  iflight: 504 product pages in sitemap, 0 read this run: 0 products, 0 not product pages (e.g. []), 0 failed []
+  flywoo: 349 product pages in sitemap, 0 read this run: 0 products, 0 not product pages (e.g. []), 0 failed []
+  fatshark: 60 product pages in sitemap, 11 read this run: 11 products, 0 not product pages (e.g. []), 0 failed []
+  siyi: 68 product pages in sitemap, 0 read this run: 0 products, 0 not product pages (e.g. []), 0 failed []
+  droneframes: 7 product pages in sitemap, 4 read this run: 0 products, 0 not product pages (e.g. []), 4 failed ['no name', 'no name']
+  ariadna: 36 product pages in sitemap, 20 read this run: 0 products, 4 not product pages (e.g. ['Чек-ліст: що потрібно перевіри', 'Основні етапи запуску інтернет']), 16 failed ['no name', 'no name']
+  eachine: 43 product pages in sitemap, 0 read this run: 0 products, 0 not product pages (e.g. []), 0 failed []
+  bravetech: 19 product pages in sitemap, 10 read this run: 0 products, 10 not product pages (e.g. ['Інформація про компанію «Brave', 'Інформація про компанію «Brave']), 0 failed []
+  difly: 133 product pages in sitemap, 10 read this run: 0 products, 10 not product pages (e.g. ['Інформація про компанію «DiFly', 'Інформація про компанію «DiFly']), 0 failed []
+  odv: 130 product pages in sitemap, 20 read this run: 0 products, 20 not product pages (e.g. ['Чуйка 3.0 — детектор FPV дроні', 'Франек — детектор FPV дронів б']), 0 failed []
+  vidik: 296 product pages in sitemap, 20 read this run: 0 products, 19 not product pages (e.g. ['Доставка та оплата в Мобінет У', 'Обмін і повернення']), 1 failed ['no name']
+  ismcomp: 32 product pages in sitemap, 20 read this run: 0 products, 20 not product pages (e.g. ['ISM Components – Elektronik & ', 'Каталог електроніки для БпЛА |']), 0 failed []
+  xrush4: 7 product pages in sitemap, 5 read this run: 0 products, 5 not product pages (e.g. ['Sample Page - xrush2024', 'XRush4 F4 V2 - Політний стек /']), 0 failed []
+elefun          100 items   11.2s  
+getfpv          100 items    8.0s  
+getfpv_p2       100 items    7.4s  
+pyrodrone        40 items    3.0s  
+racedayquads     40 items    0.3s  
+newbeedrone      40 items    0.8s  
+rotorriot        40 items    8.9s  
+rotorvillage     24 items    4.3s  
+fpv24            30 items    3.5s  
+hobbyrc          40 items    2.9s  
+hobbyrc_fpv       0 items    1.7s  RuntimeError: no product cards found
+unmanned         40 items    0.4s  
+banggood         27 items    4.0s  
+aliexpress        1 items    2.7s  
+betafpv         514 items   19.3s  
+iflight         504 items    1.0s  
+phaser           40 items    0.7s  
+tbs             216 items    1.0s  
+rushfpv         172 items    1.2s  
+foxeer          194 items   12.4s  
+hglrc           158 items    4.3s  
+speedybee        78 items    0.3s  
+darwinfpv       185 items    8.9s  
+dji              30 items    1.6s  
+caddx           215 items   10.0s  
+hdzero           57 items    0.2s  
+hdzero_us        52 items    3.6s  
+runcam          173 items    0.6s  
+emax            506 items   12.9s  
+fatshark         60 items    2.6s  
+immersionrc       0 items   10.1s  RuntimeError: shopify:HTTP 503; woo:HTTP 503; html:HTTP 503
+matek            51 items   10.4s  
+siyi             68 items    7.6s  
+flywoo          349 items    0.4s  
+flymod           20 items    3.1s  
+fpvua            20 items    4.3s  
+fpvkit           20 items    2.0s  
+rcstore           9 items    4.5s  
+hobbyt           20 items    5.8s  
+flasharmy        20 items    6.7s  
+inkas             0 items    8.5s  RuntimeError: shopify:HTTP 403; woo:HTTP 403; html:HTTP 403
+peakfpv           0 items   14.7s  RuntimeError: HTTP 403
+truerc          118 items    6.5s  
+s603700          25 items    7.1s  
+drono            11 items    0.0s  
+aspiryn           0 items    4.1s  RuntimeError: shopify:HTTP 520; woo:HTTP 520; html:HTTP 520; sitemap:no product urls in sitemap
+babai             0 items    3.0s  RuntimeError: shopify:HTTP 403; woo:HTTP 403; html:HTTP 403; sitemap:no product urls in sitemap
+itlspectrum       9 items    2.2s  
+ovatech           6 items    1.0s  
+dronebud         21 items    1.9s  
+aeronetix        24 items    2.5s  
+air3f            33 items    1.4s  
+ariadna          12 items    6.9s  
+bloomtech        16 items    3.1s  
+dronefpvracer    99 items    0.0s  
+eachine          43 items    6.8s  
+geprc           678 items    0.0s  
+akktek           59 items    0.0s  
+bluebird        109 items    0.0s  
+bravetech         9 items    7.4s  
+carrier           9 items    2.1s  
+contradrone       9 items   12.7s  
+dec1              3 items    0.6s  
+difly           123 items    8.2s  
+droneframes       5 items    3.8s  
+fiberform         5 items    2.0s  
+flytex            0 items    2.8s  RuntimeError: shopify:HTTP 403; woo:HTTP 403; html:HTTP 403; sitemap:no product urls in sitemap
+ftsystems        86 items   12.2s  
+inlab            28 items    4.9s  
+ismcomp           6 items   13.3s  
+karadag          24 items   11.5s  
+kiwi             16 items    0.0s  
+kseonics         19 items    1.3s  
+metalwings        1 items    1.1s  
+motorg            9 items    0.4s  
+odv              23 items    9.1s  
+propua           18 items    3.0s  
+radion           40 items    0.4s  
+scream          127 items    9.9s  
+seekuav           4 items    5.5s  
+sezam            39 items    3.6s  
+stingbee          0 items  127.0s  RuntimeError: Timeout: Failed to perform, curl: (28) Connection timed out after 40000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+udc              10 items    1.8s  
+victory           2 items    0.9s  
+vidik           238 items    9.8s  
+vyriy            13 items    0.0s  
+xrush4            2 items   91.6s  
+beastfpv         12 items    1.0s  
+fnsmart          30 items    1.9s  
+coptertime        7 items    4.6s  
+mydrone          30 items    4.9s  
+partsfpv         30 items    9.5s  
+dronedron        13 items   56.2s  
+quadrostore      30 items    6.8s  
+dronesrussia     20 items    7.8s  
+dronesrussia_g    8 items    3.0s  
+dronesrussia_j   20 items    5.5s  
+dronesrussia_v   15 items    6.7s  
+djirus           13 items    0.0s  
+airshop          40 items    7.5s  
+djistor          20 items    6.0s  
+launch dates: {'image': 1803, 'store': 4417, 'seen': 452}
+English names: 0 machine-translated this run, 10 still in the original language
+pictures: 0 found by image search, 0 products still without one
+TOTAL 6647 items, 88/95 sources, rates from Norges Bank
