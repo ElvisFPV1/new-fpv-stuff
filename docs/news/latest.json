@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T18:51:40Z",
+"updated": "2026-12-23T19:51:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 32
+"n": 34
 },
 {
 "name": "Breaking Defense",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Drone safety reporting: Here’s how you can make the skies safer",
+"u": "https://www.suasnews.com/2026/12/drone-safety-reporting-heres-how-you-can-make-the-skies-safer/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798052028
+},
 {
 "t": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
 "u": "https://dronexl.co/2026/12/23/usdot-diig-drone-inspection-grants-open-15-awards-february-2027/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797516480
-},
-{
-"t": "\"A lot of things just go to dust.\" The Ministry of Defense launched \"SAP Exchange\" to transfer drones between units",
-"u": "https://dev.ua/en/news/sap-obmin-dronamy-1797514204",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797515400
 }
 ],
 "nodate": [
