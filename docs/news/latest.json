@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T10:05:24Z",
+"updated": "2026-12-23T11:13:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,34 @@
 }
 ],
 "items": [
+{
+"t": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
+"u": "https://dronexl.co/2026/12/23/quantum-systems-11-billion-valuation-series-d-extension/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798023480
+},
+{
+"t": "Virginia State Police Ask Drone Pilots to Stay Clear of I-64 Rockslide",
+"u": "https://dronexl.co/2026/12/23/virginia-state-police-drone-warning-i-64-rockslide/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798021800
+},
+{
+"t": "Poland Buys 2,000 Interceptor Drones Sentries Can Launch by Hand",
+"u": "https://dronexl.co/2026/12/23/poland-maly-lowik-k-crusher-hand-launched-interceptor-order/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798020960
+},
+{
+"t": "Ukraine's F-16s Fly Through the Debris of the Drones They Kill",
+"u": "https://dronexl.co/2026/12/23/ukraine-f-16-drone-debris-damage-belgium-sabena/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798020120
+},
 {
 "t": "Rheinmetall secures Swiss contract for eight Skyranger 35 counter-drone systems",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-swiss-contract-for-eight-skyranger-35-counter-drone-systems/",
@@ -1899,34 +1927,6 @@
 "s": "Militarnyi",
 "c": "Norden",
 "ts": 1797454030
-},
-{
-"t": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
-"u": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
-"s": "Defense News",
-"c": "Resten av verden",
-"ts": 1797451817
-},
-{
-"t": "Domestic Drones Instead of Imports: Greece Opens Its First Unmanned Systems Factory",
-"u": "https://militarnyi.com/en/news/domestic-drones-instead-of-imports-greece-opens-its-first-unmanned-systems-factory/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797447653
-},
-{
-"t": "BRINC Announces RoboSwap Nest for Responder Drone, Removing the Need to Charge your DFR Drone",
-"u": "https://www.suasnews.com/2026/12/brinc-announces-roboswap-nest-for-responder-drone-removing-the-need-to-charge-your-dfr-drone/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797446035
-},
-{
-"t": "WINFLY introduces STR 17 heavy quadcopter with 3 km working altitude and Starlink control",
-"u": "https://www.suasnews.com/2026/12/winfly-introduces-str-17-heavy-quadcopter-with-3-km-working-altitude-and-starlink-control/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797442593
 }
 ],
 "nodate": [
