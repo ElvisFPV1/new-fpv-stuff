@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T09:51:03Z",
+"updated": "2026-12-23T10:05:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Rheinmetall secures Swiss contract for eight Skyranger 35 counter-drone systems",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-swiss-contract-for-eight-skyranger-35-counter-drone-systems/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1798019839
+},
 {
 "t": "EOS targets further counter-drone expansion as order book reaches record level",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/eos-targets-further-counter-drone-expansion-as-order-book-reaches-record-level/",
@@ -1920,13 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797442593
-},
-{
-"t": "Hidden Level secures contract for drone monitoring at Alabama manufacturing campus",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/hidden-level-secures-contract-for-drone-monitoring-at-alabama-manufacturing-campus/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797440490
 }
 ],
 "nodate": [
