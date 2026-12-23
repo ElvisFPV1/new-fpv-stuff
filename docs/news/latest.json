@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T12:15:07Z",
+"updated": "2026-12-23T12:31:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "BRINC promises 96% uptime with new Responder drone upgrade",
+"u": "https://dronedj.com/2026/12/23/brinc-battery-swapping-dfr-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1798029080
+},
 {
 "t": "Russia suspected of drone attack on factory in Serbia. Moscow wants to join investigation",
 "u": "https://dev.ua/en/news/rosiia-bombyla-serbskyi-zavod-dronamy-1798026030",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797489044
-},
-{
-"t": "Droneshow i Norge: dette kreves for å få tillatelse",
-"u": "https://droneavisa.no/droneshow-i-norge-tillatelse/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1797489000
 }
 ],
 "nodate": [
