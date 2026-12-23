@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T06:51:42Z",
+"updated": "2026-12-23T07:42:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Analog FPV on DJI Goggles 3 for Free: Tinkerglass Review",
+"u": "https://www.firstquadcopter.com/reviews/analog-fpv-on-dji-goggles-3-tinkerglass-review/",
+"s": "First Quadcopter",
+"c": "Hobby og FPV",
+"ts": 1798011488
+},
 {
 "t": "A Danish startup is developing a passive sensor network for drone detection. It will be tested in Ukraine in a few months. How it works",
 "u": "https://dev.ua/en/news/danskyi-startap-rozrobliaie-pasyvnu-sensornu-merezhu-dlia-vyiavlennia-droniv-vzhe-za-kilka-misiatsiv-ii-vyprobuiut-v-ukraini-yak-vona-pratsiuie-1797963744",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797438318
-},
-{
-"t": "Google Patent Application Describes 3D Flight Maps Built From LiDAR Scans",
-"u": "https://dronelife.com/2026/12/16/google-patent-application-describes-3d-flight-maps-built-from-lidar-scans/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797437615
 }
 ],
 "nodate": [
