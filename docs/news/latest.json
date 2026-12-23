@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:13:19Z",
+"updated": "2026-12-23T14:33:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "When Mountains Move: Mapping Alaska with Uncrewed Aircraft",
+"u": "https://www.commercialuavnews.com/when-mountains-move-mapping-alaska-with-uncrewed-aircraft",
+"s": "Commercial UAV News",
+"c": "Resten av verden",
+"ts": 1798035960
+},
 {
 "t": "Dubuque Approves Axon Drone Deal 4-3 the Night Ankeny Said No",
 "u": "https://dronexl.co/2026/12/23/dubuque-axon-drone-contract-4-3-vote-ankeny/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797501539
-},
-{
-"t": "UK military gets new powers to counter hostile drones",
-"u": "https://cuashub.com/en/content/uk-military-gets-new-powers-to-counter-hostile-drones/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797500565
 }
 ],
 "nodate": [
