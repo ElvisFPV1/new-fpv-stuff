@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T21:02:09Z",
+"updated": "2026-12-23T21:20:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -179,11 +179,25 @@
 ],
 "items": [
 {
+"t": "IRGC Claims 13th US MQM-170 Drone, Its Eighth for the Aerospace Force",
+"u": "https://dronexl.co/2026/12/23/irgc-claims-13th-us-mqm-170-drone-qeshm/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798059480
+},
+{
 "t": "Happy Holidays from Commercial UAV News",
 "u": "https://www.commercialuavnews.com/happy-holidays-from-commercial-uav-news",
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1798059153
+},
+{
+"t": "Tennessee Bill Would Make Prison Drone Flights a Felony",
+"u": "https://dronexl.co/2026/12/23/tennessee-sb-33-prison-drone-felony-hatcher/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798058700
 },
 {
 "t": "Germany Holds 2 Latvians In Alleged Arson Plot On Drone Parts Maker",
@@ -1913,20 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Norden",
 "ts": 1797521689
-},
-{
-"t": "Russian Clip Claims Intercept of Schmidt's Hornet Drone on a Balloon",
-"u": "https://dronexl.co/2026/12/17/russia-intercepts-hornet-drone-starlink-balloon/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1797519480
-},
-{
-"t": "Ukraine and EU Expand Drone Deal & Launch Strategic Defense Industry Partnership",
-"u": "https://militarnyi.com/en/news/ukraine-eu-defense-industry-partnership/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797519457
 }
 ],
 "nodate": [
