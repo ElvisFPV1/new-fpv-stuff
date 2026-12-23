@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T07:42:34Z",
+"updated": "2026-12-23T08:37:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,27 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian Heavy-Lifter Goes Stateside: Vampire K2 Wins Pentagon’s Gauntlet 2.5, Production Headed to Michigan",
+"u": "https://www.suasnews.com/2026/12/ukrainian-heavy-lifter-goes-stateside-vampire-k2-wins-pentagons-gauntlet-2-5-production-headed-to-michigan/",
+"s": "sUAS News",
+"c": "Krigen i Ukraina",
+"ts": 1798013454
+},
+{
+"t": "Western Intelligence Suspects Russian Drone Attack Behind Explosions Near Belgrade",
+"u": "https://militarnyi.com/en/news/western-intelligence-suspects-russian-drone-attack-behind-explosions-near-belgrade/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798012798
+},
+{
+"t": "Trump’s Transportation Department Launches Drone Program to Modernize Infrastructure Inspections",
+"u": "https://www.suasnews.com/2026/12/trumps-transportation-department-launches-drone-program-to-modernize-infrastructure-inspections/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798012485
+},
 {
 "t": "Analog FPV on DJI Goggles 3 for Free: Tinkerglass Review",
 "u": "https://www.firstquadcopter.com/reviews/analog-fpv-on-dji-goggles-3-tinkerglass-review/",
@@ -1906,27 +1927,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797440354
-},
-{
-"t": "ePropelled Appoints Paul Ginsburg as Vice President of Customer Success to Lead New Rapid Prototyping and Customer Engineering Initiatives",
-"u": "https://www.suasnews.com/2026/12/epropelled-appoints-paul-ginsburg-as-vice-president-of-customer-success-to-lead-new-rapid-prototyping-and-customer-engineering-initiatives/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797439861
-},
-{
-"t": "Global Ordnance Holdings Acquires AG3 Labs",
-"u": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797438587
-},
-{
-"t": "Where the Money Is Going: What December’s Drone Investments Tell Us About 2027",
-"u": "https://dronelife.com/2026/12/16/drone-industry-investment-outlook-2027/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797438318
 }
 ],
 "nodate": [
