@@ -6,6 +6,10 @@
 <meta name="theme-color" content="#eceef1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
 <title>DRONES, CUAS AND NEWS</title>
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Drones">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=Silkscreen&display=swap" rel="stylesheet">
@@ -106,6 +110,33 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 .empty{grid-column:1/-1;padding:56px 0;color:var(--mute)}
 .more{display:block;margin:24px 0 0;height:44px;padding:0 18px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
 
+/* product sheet: look at a product without leaving the page */
+.sheet{width:min(920px,calc(100vw - 48px));max-width:none;max-height:min(88vh,760px);padding:0;border:0;border-radius:6px;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.sheet::backdrop{background:rgba(10,12,15,.62)}
+html:has(.sheet[open]){overflow:hidden}
+.sh-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:4px;padding:6px 8px 6px 20px;background:var(--bg);border-bottom:1px solid var(--line);font:400 13px/1.4 var(--pix);color:var(--mute)}
+.sh-bar span{margin-right:auto}
+.sh-bar button{min-width:44px;height:44px;border:0;border-radius:6px;background:none;color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer;padding:0 10px}
+.sh-bar button:hover{background:var(--field)}
+.sh-bar button:disabled{color:var(--mute);opacity:.45;cursor:default;background:none}
+.sh-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:20px}
+.sh-in .pic{aspect-ratio:1;align-self:start}
+.sh-in h2{margin:2px 0 0;font:650 24px/1.2 Archivo,sans-serif;font-variation-settings:"wdth" 92;overflow-wrap:anywhere}
+.sh-in .n0{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.sh-in .specs{font-size:15px;margin-top:8px}
+.sh-in .x{margin:14px 0 0;font-size:16px;line-height:1.55}
+.sh-shops{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line)}
+.sh-shops a{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.sh-shops a:hover b{text-decoration:underline;text-underline-offset:3px}
+.sh-shops b{font-weight:600;margin-right:auto}
+.sh-shops .price,.sh-shops .orig{margin:0}
+.sh-note{margin:12px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:600px){
+  .sheet{width:100vw;margin:auto 0 0;max-height:92dvh;border-radius:12px 12px 0 0}
+  .sh-in{grid-template-columns:1fr;gap:14px;padding:14px 16px calc(24px + env(safe-area-inset-bottom))}
+  .sh-in .pic{aspect-ratio:4/3}.sh-in h2{font-size:21px}.sh-bar{padding-left:16px}
+}
+
 /* about + sources */
 #about{max-width:720px;padding-top:24px;padding-bottom:56px}
 #about h2{font:600 24px/1.25 Archivo,sans-serif;margin:24px 0 8px}
@@ -172,10 +203,12 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 .nw-arch small{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
 
 @media(max-width:600px){
-  .mast{grid-template-columns:1fr}.nav{order:-1;justify-self:stretch;margin:-14px -16px -6px;padding:0 6px;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{flex:none;padding:0 9px}.nav .l{display:none}.nav .s{display:inline}
+  .mast{grid-template-columns:1fr}.nav{order:-1;justify-self:stretch;margin:-14px -16px 2px;padding:0 6px;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{flex:none;padding:0 9px}.nav .l{display:none}.nav .s{display:inline}
   .row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none;font-size:14px}.region summary{font-size:14px;padding:0 24px 0 8px}.region summary::after{right:9px}.region summary .l{display:none}.region summary .s{display:inline}.region{flex:none}.regmenu{left:auto}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
-  .card h2{font-size:14px}.lede{font-size:16px}
+  .card h2{font-size:14px}.lede{font-size:15px;line-height:1.45;margin-top:6px}.osd{font-size:12px;gap:2px 14px}
+  .bar{top:-106px}/* search and menus scroll away; the category row stays */
+  #store{flex:1.35}
   .facet>span{width:auto;padding-right:8px}
 }
 </style>
@@ -184,7 +217,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 <header class="wrap mast">
   <h1>DRONES, CUAS AND NEWS</h1>
   <nav class="nav" aria-label="Views"><a href="#fpv" id="nav-feed">FPV</a><a href="#drones" id="nav-cam"><span class="l">Camera drones</span><span class="s">Drones</span></a><a href="#cuas" id="nav-cuas">C-UAS</a><a href="#news" id="nav-news" aria-current="page">News</a><a href="#about" id="nav-about">About</a></nav>
-  <p class="lede" id="lede">New FPV gear from shops and manufacturers, newest first, on one page. Prices are in NOK before shipping, VAT and customs. Tap a product to buy it at the store.</p>
+  <p class="lede" id="lede">New FPV gear from shops and makers, newest first. Prices in NOK before shipping, VAT and customs.</p>
   <p class="osd" id="osd" aria-label="Status"><span><b id="osd-st">--/--</b> <span id="osd-w">stores</span> read</span><span><b id="osd-n">---</b> items</span><span>updated <b id="ago">--</b></span></p>
   <p class="status" id="meta">Loading the product list…</p>
 </header>
@@ -216,6 +249,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
   <h2>How this page works</h2>
   <p>The page has three product tabs. <b>FPV</b> lists new FPV gear from shops and makers. <b>Camera drones</b> lists ready-to-fly camera drones for consumers, industry, mapping, film, farming and public safety. <b>C-UAS</b> lists counter-drone products: everything that finds drones and everything that stops them. A product is only shown on one tab, and only once: when several stores or makers have the same product, the others are listed under "Also at".</p>
   <p>A script visits every source listed below, collects the newest products with picture and price, converts prices to NOK with that day's exchange rate from Norges Bank, and rebuilds this page. FPV shops are read every 10 minutes; the camera-drone and C-UAS makers about once an hour. The page loads the newest lists each time you open it.</p>
+  <p>Tap a picture or a name to look at a product here, with every store that has it and what it costs there. Arrow keys or Previous and Next go through the list. The store name on a card goes straight to the store. On iPhone, Share and then "Add to Home Screen" gives the site its own icon.</p>
   <h2>FPV</h2>
   <p>Products are sorted by launch date: the date the store published the product when the store tells us, otherwise the date the store uploaded the product picture. When neither exists, the card says "Spotted" with the day this site first saw it. The default view is the last 30 days.</p>
   <p>Band, protocol and output power for VTX, VRX and radio gear are read from the product name, so check the store page before you buy. Jammers and drone detectors sold in FPV shops are shown on the C-UAS tab, and camera drones such as DJI Mini, Air and Mavic on the Camera drones tab. Some stores block scripts and can't be read on some days; they show in grey below.</p>
@@ -224,7 +258,7 @@ main.wrap{padding-top:16px;padding-bottom:48px}
   <h2>Camera drones</h2>
   <p>Drones from the makers' own sites (and camera drones found in the FPV shops). The category row sorts them by use: consumer and hobby, inspection and industrial, mapping and surveying, cinema and broadcast, public safety and security, agriculture, and delivery and heavy lift. Under each use you can pick a size by take-off weight: mini (under 250 g), small (0.25–2 kg), medium (2–9 kg), large (9–25 kg) and heavy (over 25 kg). The country menu in the toolbar shows makers from the countries you tick. Use and size are read from the maker's page, so they are a guide, not a spec sheet.</p>
   <h2>C-UAS</h2>
-  <p>Counter-drone products are split into <b>Detection</b> (radar, acoustic, RF, visual EO/IR and Remote ID receivers; RF is split again into analog video scanners, the small detectors that look for FPV video signals, and other RF sensors) and <b>Countermeasures</b> (jammers, interceptor drones, shotguns and anti-drone shot, laser, microwave, 40 mm, guns and cannons, missiles and rockets, nets and capture, and takeover and spoofing). Systems that do both, and command-and-control software, are also under <b>Command &amp; control</b>. Pick a category and then a type in the row below it. Jammers can also be filtered and sorted by frequency band.</p>
+  <p>Counter-drone products are split into <b>Detection</b> (radar, acoustic, RF, visual EO/IR and Remote ID receivers; RF is split again into analog video scanners, the small detectors that look for FPV video signals, and other RF sensors) and <b>Countermeasures</b> (jammers, interceptor drones, shotguns and anti-drone shot, laser, microwave, 40 mm, guns and cannons, missiles and rockets, nets and capture, and takeover and spoofing). Systems that do both, and command-and-control software, are also under <b>Command &amp; control</b>. Antennas, mounts, cables and other extras for jammers and detectors are under <b>Accessories</b>. Pick a category and then a type in the row below it. Jammers can also be filtered and sorted by frequency band.</p>
   <p>Most of these makers don't sell online and don't publish prices, so most cards say "Price on request" and link to the maker's product page. New products are found in the makers' sitemaps and product pages; a product that couldn't be matched to its own page links to the maker's home page. When a maker's page has no picture of a product, the picture comes from an image search, so now and then it may show a similar product. Russian makers are listed as Orcs in the country menu.</p>
   <p id="about-meta"></p>
   <h2>Sources</h2>
@@ -249,26 +283,33 @@ main.wrap{padding-top:16px;padding-bottom:48px}
   <p>Exchange rates today: <span id="rates"></span>. Grey stores couldn't be read on the latest run, so their newest products may be missing.</p>
 </footer>
 
+<dialog class="sheet" id="sheet" aria-labelledby="sh-name"><div class="sh-bar"><span id="sh-pos"></span><button type="button" id="sh-prev">Previous</button><button type="button" id="sh-next">Next</button><button type="button" id="sh-x" aria-label="Close">✕</button></div><div class="sh-in" id="sh-in"></div></dialog>
 <button type="button" id="fresh" class="fresh" hidden></button>
 <script>
 {
 const FPV_CATS=[
- ['jammer','Jammers',/^(?!.*(indicator|tester|detector|detection|electronic support|analy[sz]|scanner|noise|capacitor|filter|індикатор|тестер|детектор)).*(jamm|suppressor|suppression|\bew\b|\breb\b|electronic warfare|counter[- ]?(uav|drone)|anti-?(drone|uav)|drone (shield|dome|blocker)|глушилк|глушител|подавител|подавлен|придушувач|(^|[^а-яёіїєґa-z])р[еэ]б([^а-яёіїєґa-z]|$)|радиоэлектронн|радіоелектронн|протидії|противодейств|антидрон)/],
- ['detector','Drone detectors',/\bew\b.*(indicator|tester)|(indicator|tester).*\bew\b|detector|detection|детектор|виявлен|chuika|chuyka|чуйка|reconnaissance|розвідк|arrakis|dzyha|spectrum analy|сканер част|радар|radar/],
- ['charger','Chargers & power',/charger|power supply|\blader\b|powerstage|power adapter|зарядн|блок живлення|перетворювач/],
- ['frame','Frames',/frame|canopy|(^|\s)рама(\s|$)/],
- ['prop','Props',/\bprops?\b|propell|juicy|hurricane|fury \d|\d-?blade|пропелер/],
- ['motor','Motors',/motor|\d{3,5} ?kv\b|мотор|двигун/],
- ['battery','Batteries',/mah|lipo|li-?ion|lihv|battery|batteri|акумулятор|батаре|батка/],
- ['drone','Drones & kits',/\b(bnf|pnp|rtf)\b|quadcopter|whoop|cinewhoop|\bdrone\b|flying wing|airplane|glider|titan x\d|helion|chimera|specter|nazgul|tinyhawk|mobula|meteor ?\d+ pro ii (elrs|brushless|developer)|aquila|antigravity|avata|elegant50|tinygo|corsair|flylens|manta|curve micro p18|soccer|mojito gt|fpv kit|дрон|квадрокоптер|коптер|mavic|matrice|dji mini/],
- ['antenna','Antennas',/antenna|antenne|matchstick|singularity|x-21|stubby|bardpole|lollipop|pagoda|patch|антен/],
- ['fc','FC, ESC & GPS',/flight controller|\besc\b|\bstack\b|\baio\b|pixhawk|\bgps\b|\bbec\b|power module|baseboard|rtk|airspeed|4 ?in ?1|4-in-1|польотн|контрол\S* польоту|стек|регулятор|gps модуль/],
- ['goggles','Goggles & monitors',/goggle|monitor|\bvr0\d|headset|videobriller|skyviz|dominator|\bhdo\b|\bhdo\+|окуляри|монітор|шолом/],
- ['vtx','VTX',/^(?!.*(filter|\blens|programmer|mount|antenna|cable|case|\bnd ?\d)).*(\bvtx\b|video transmitter|air unit|fpv transmitte|vtx\/camera|lite kit|\bunify\b|\bmaten\b|\bvista\b|відеопередавач)/],
- ['vrx','VRX',/\bvrx\b|video receiver|rx port|receiver module|fpv receiver|analog receiver|5[.,]8 ?g\w* .*receiver|rapidfire|steadyview|sphere link|відеоприймач/],
- ['radio','Radio transmitters',/^(?!.*(\bcase\b|\bbag\b|strap|lanyard|bracket|button|plug set|screw|airflow|cover|shell|screen|cnc parts|glove|holder|stand)).*(transmitter|literadio|tandem|\bnx\d+|ecos|ex14|velox|x14rs|x-lite|gx1\d|tx16s|nexradio|\bt1[45]\b|remote controller|tx module|jr module|nano tx|micro tx|\bradio\b|zorro|boxer|pocket|sender|пульт|апаратур)/],
+ ['jammer','Jammers',/^(?!.*(indicator|tester|detector|detection|electronic support|analy[sz]|scanner|noise|capacitor|filter|індикатор|тестер|детектор)).*(jamm|suppressor|suppression|\bew\b|\breb\b|\bnet (?:gun|launcher)|interceptor drone|(?:uav|drone) interceptor|electronic warfare|radio-?electronic (?:countermeasure|warfare)|counter[- ]?(uav|drone)|anti-?(drone|uav)|drone (shield|dome|blocker)|глушилк|глушител|подавител|подавлен|придушувач|(^|[^а-яёіїєґa-z])р[еэ]б([^а-яёіїєґa-z]|$)|радиоэлектронн|радіоелектронн|протидії|противодейств|антидрон)/],
+ ['detector','Drone detectors',/\bew\b.*(indicator|tester)|(indicator|tester).*\bew\b|detector|detection|детектор|виявлен|chuika|chuyka|чуйка|reconnaissance (?!uav|drone)|arrakis|dzyha|spectrum analy|сканер част|радар|radar/],
+ ['merch','Clothing & bags',/^(?!.*(lipo|battery)).*(t-?shirts?\b|\btee\b|hoodie|\bsocks\b|\bhat\b|(?:unisex|baseball) cap|beanie|sweatshirt|jacket|lanyard|neck strap|sticker|transfer sheet|\bmug\b|backpack\b(?!.*(elrs|transmitter|module))|\bbags?\b|carrying case|storage case|keychain|bracelet)/],
+ ['optic','Fiber optic',/^(?!.*\bdrone\b).*(optical (extension|unwind|cable|patch|fib)|fib(er|re)[- ]?optic|media converter|unwinder|unwinding|g\.?657)/],
+ ['repeater','Repeaters & boosters',/repeater|signal (booster|amplifier|divider|splitter)|\bbooster\b(?!bee)|eurolink|hicom|\bgsm\b|\bamplifier\b/],
+ ['servo','Servos',/^(?!.*(receiver|cable|\bpdb\b)).*(\bservos?\b|\bsetvo\b)/],
+ ['parts','Spare parts',/^(?!.*(\d ?kv\b|mah\b|battery|antenna)).*(spare (part|arm|blade)|replacement|\bparts\b|repair component|(top|bottom|side) plate|hardware (kit|pack)|screws?\b|standoff|(?<!bee)\bcanopy|propell?er guard|prop guard|protection duct|\bskin\b|main board|landing pad|foam padding|faceplate)/],
+ ['cable','Cables & connectors',/^(?!.*(antenna|goggles? (x|l|n3)|smoke stopper|power supply)).*(\bcables?\b|pigtail|connectors?\b|\bplugs?\b|silicone wire|\bwire\b|\bawg\b|\bsma\b.*adapt[eo]r|adapt[eo]r.*\bsma\b|\bmmcx\b.*\bsma\b|coaxial)/],
+ ['charger','Chargers & power',/charger|charging station|power supply|\blader\b|powerstage|power adapter|зарядн|блок живлення|перетворювач/],
+ ['frame','Frames',/^(?!.*(full-frame|goggles?|lenses)).*(frame|canopy|(^|\s)рама(\s|$))/],
+ ['prop','Props',/^(?!.*(remover|wrench|\btool\b)).*(\bprops?\b|propell|juicy|hurricane|fury \d|\d-?blade|пропелер)/],
+ ['motor','Motors',/^(?!.*(\bbnf\b|\bpnp\b|power board|\bpdb\b|slipring|quadcopter)).*(motor|\d{3,5} ?kv\b|мотор|двигун|turbojet|\bengine\b)/],
+ ['battery','Batteries',/^(?!.*(\bcombo\b|buzzer|recorder|strap|holder|tester|quadcopter|t-shirt|goggles l|pocket)).*(mah|(?<!l)lipo|li-?ion|lihv|battery|batteri|акумулятор|батаре|батка)/],
+ ['drone','Drones & kits',/^(?!.*(\bvtx\b|\bvrx\b|\bmount\b|\btpu\b|\bcase\b|adapter|antenna|holder|transmitter|receiver|replacement|camera (?:cage|damping)|air unit pro \d|drop system|flight controller|\bstack\b)).*(\b(bnf|pnp|rtf)\b|quadcopter|whoop|cinewhoop|\bdrone\b|flying wing|airplane|glider|titan x\d|helion|chimera|himera|specter|nazgul|tinyhawk|mobula|meteor ?\d+ pro ii (elrs|brushless|developer)|aquila|antigravity|\bavata\b|elegant50|tinygo|corsair|flylens|manta|curve micro p18|soccer|mojito gt|fpv kit|crocodile|tern-lr|thinking p16|cinelog ?\d|darkstar ?\d|domain ?\d|vapor-[dx]\d|\bikun ?\d|\bbob\d\d|reconnaissance uav|\buav$|\bmoz7\b|long range fpv$|\bquad$|дрон|квадрокоптер|коптер|mavic|matrice|dji mini)/],
+ ['antenna','Antennas',/^(?!.*(\bwera\b|ratchet|wrench)).*(antenna|antenne|matchstick|singularity|\bx[²2]?-air\b|^core \d|em-vee|triumph|yagi|moxon|x-21|stubby|bardpole|lollipop|pagoda|\bpatch\b|антен)/],
+ ['fc','FC, ESC & GPS',/^(?!.*(camera|\bmount\b|led strip|smartaudio|tracker)).*(flight controller|\besc\b|\bstack\b|\baio\b|pixhawk|\bgps\b|\bu?bec\d*s?\b|power module|baseboard|rtk|airspeed|compass|magnetometer|4 ?in ?1|4-in-1|\bf(405|411|722|7[24]5)\b|\bh743\b|польотн|контрол\S* польоту|стек|регулятор|gps модуль)/],
+ ['goggles','Goggles & monitors',/goggle|monitor|\bvr0\d|headset|videobriller|skyviz|dominator|\bhdo\b|\bhdo\+|\bhdo2|\brecon v\d|attitude v\d|окуляри|монітор|шолом/],
+ ['vtx','VTX',/^(?!.*(filter|\blens|programmer|mount|antenna|cable|case|\bnd ?\d|ethernet|elrs radio|\bconverter)).*(\bvtx\b|video transmitter|air unit|fpv transmitte|vtx\/camera|lite kit|moonlight kit|avatar .*\bkit\b|\bunify\b|\bmaten\b|\bvista\b|відеопередавач)/],
+ ['vrx','VRX',/\bvrx\b|video receiver|digital hd receiver|rx port|receiver module|fpv receiver|analog receiver|5[.,]8 ?g\w* .*receiver|rapidfire|steadyview|sphere link|відеоприймач/],
+ ['radio','Radio transmitters',/^(?!.*(\bcase\b|\bbag\b|strap|lanyard|bracket|button|plug set|screw|airflow|cover|shell|screen|cnc parts|glove|holder|stand|radio tag|heatsink)).*(transmitter|literadio|tandem|\bnx\d+|ecos|ex14|velox|x14rs|x-lite|gx1\d|tx16s|nexradio|\bt1[45]\b|remote control|radio control|tx module|jr module|nano tx|micro tx|\bradio\b|zorro|boxer|pocket|sender|пульт|апаратур)/],
  ['rx','Radio receivers',/receiver|mottaker|\brx\b|lr\d\d|ghost hybrid|\ber\d+\b|\bep\d\b|crsf nano|tracer|приймач/],
- ['camera','Cameras & lenses',/camera|kamera|\blens\b|filter|gimbal|camlink|ratel|runcam|thumb|action cam|\bo4\b|камер/],
+ ['camera','Cameras & lenses',/camera|kamera|\blens(es)?\b|(\bnd|\buv|cpl|\bpl|unit|runcam|gopro|thumb).*filter|gimbal|camlink|ratel|runcam|thumb|action cam|\bo4\b|камер/],
  ['gear','Tools & gear',/./]];
 let CATS=FPV_CATS;
 const SPEC=new Set(['vtx','vrx','radio','rx']);
@@ -328,13 +369,31 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const okUrl=u=>/^https?:\/\//.test(u)?u:'#';
 const toks=n=>n.toLowerCase().replace(/caddxfpv|caddx fpv/g,'caddx').replace(/[()\[\],/&+"'″:–-]/g,' ').split(/\s+/).filter(t=>t&&!STOP.has(t)).map(t=>t.length>3&&!/\d/.test(t)?t.replace(/s$/,''):t);
+const sig=o=>{if(!o.T){o.T=new Set(o.t);o.D=o.t.filter(t=>/\d/.test(t))}return o};
 function same(a,b){
-  const da=a.t.filter(t=>/\d/.test(t)),db=b.t.filter(t=>/\d/.test(t));
-  const [sm,lg]=da.length<=db.length?[da,db]:[db,da];
-  if(!sm.every(t=>lg.includes(t))||!lg.every(t=>sm.includes(t)||/^\d+kv$/.test(t)))return false;
-  const A=new Set(a.t),B=new Set(b.t);let i=0;A.forEach(t=>B.has(t)&&i++);
+  sig(a);sig(b);const da=a.D,db=b.D,[sm,lg,S,L]=da.length<=db.length?[da,db,a.T,b.T]:[db,da,b.T,a.T];
+  if(!sm.every(t=>L.has(t))||!lg.every(t=>S.has(t)||/^\d+kv$/.test(t)))return false;
+  const A=a.T,B=b.T;let i=0;A.forEach(t=>B.has(t)&&i++);
   return i/(A.size+B.size-i)>=.6||(i===Math.min(A.size,B.size)&&i>=4);
 }
+// Finds the first product in a list that is the same as x without comparing x with all of them (6,800 products: 10 s before, 0.1 s now).
+// Two names that match share at least one of the rarest words of either name, so only products filed under those words are compared.
+function finder(items){
+  const freq=new Map();items.forEach(x=>new Set(x.t).forEach(t=>freq.set(t,(freq.get(t)||0)+1)));
+  const all=new Map(),rare=new Map(),put=(m,t,i)=>{const l=m.get(t);l?l.push(i):m.set(t,[i])};
+  const head=x=>{const l=[...sig(x).T].sort((a,b)=>freq.get(a)-freq.get(b)||(a<b?-1:1));return l.slice(0,Math.max(1,l.length-Math.ceil(.6*l.length)+1))};
+  return {add(x,i){sig(x).T.forEach(t=>put(all,t,i));head(x).forEach(t=>put(rare,t,i))},
+    find(x,out,ok){const c=new Set();head(x).forEach(t=>(all.get(t)||[]).forEach(i=>c.add(i)));sig(x).T.forEach(t=>(rare.get(t)||[]).forEach(i=>c.add(i)));
+      let best=-1;c.forEach(i=>{if((best<0||i<best)&&ok(out[i])&&same(out[i],x))best=i});return best}};
+}
+const BRANDS=/\b(akk|aos|axisflying|beastfpv|betafpv|caddx|cnhl|darwinfpv|diatone|difly|eachine|emax|ethix|flycolor|flywoo|foxeer|frsky|gemfan|geprc|gnb|happymodel|hglrc|hobbywing|holybro|hota|hqprop|iflight|jumper|lumenier|matek|newbeedrone|radiomaster|rcinpower|rushfpv|runcam|sequre|siyi|skyrc|skyzone|speedybee|t-motor|tattu|tbs|toolkitrc|truerc|vifly|walksnail)\b/g;
+const brandOf=o=>o.br===undefined?o.br=(o.n.toLowerCase().replace(/caddx ?fpv/g,'caddx').replace(/team ?black ?sheep/g,'tbs').replace(/fat ?shark/g,'').match(BRANDS)||[]):o.br;
+// words that tell two models apart: a Goggles X foam, a Nano or a Pro is another product
+const VARIANT=/\b(pro|lite|nano|micro|mini|standard|wide|ultra|plus|max|analog|tx|rx|skyzone|shark|foam|hook|bnf|pnp|rtf|crsf|pwm|left|right)\b/g;
+const varOf=o=>o.va===undefined?o.va=[...new Set(o.n.toLowerCase().match(VARIANT)||[])].sort().join():o.va;
+// "ND filter for the O4 Air Unit" is not the O4 Air Unit, and an iFlight tool bag is not a Flywoo tool bag
+const mayMatch=(a,b)=>{if(!a.cs&&!b.cs&&(a.c2!==b.c2||varOf(a)!==varOf(b)))return false;const x=brandOf(a),y=brandOf(b);return !x.length||!y.length||x.some(k=>y.includes(k))};
+const plain=n=>n.toLowerCase().replace(/[^a-z0-9а-яёіїєґ+]+/g,'');
 const catOf=n=>{const s=n.toLowerCase(),h=s.split(/\s(?:for|w\/|with|til|compatible|kompatibel)\s/)[0];const a=FPV_CATS.find(c=>c[2].test(h))[0];return a!=='gear'?a:FPV_CATS.find(c=>c[2].test(s))[0]};
 const FPV_REGS=['ua','no','other','ru'];let REGS=FPV_REGS,REG=new Set(REGS),PEND_ST='',SOURCES=[],ALL=[],BASE=[],SRC={},view=[],shown=0,cat='',sel={},PAGE=60,SINCE='';let NOW=Date.now();const DAY=864e5;
 function build(d){
@@ -342,16 +401,16 @@ function build(d){
   const by={};d.items.forEach(it=>{(by[it.s]=by[it.s]||[]).push(it)});
   const order=[],keys=d.sources.map(s=>s.k).filter(k=>by[k]);
   for(let i=0;keys.some(k=>by[k][i]);i++)keys.forEach(k=>by[k][i]&&order.push(by[k][i]));
-  const out=[];
-  order.forEach(it=>{
-    const x={...it,t:toks(it.n),also:[]};
-    const hit=out.find(o=>o.s!==x.s&&!o.also.some(a=>a.s===x.s)&&same(o,x));
-    if(hit){
-      if(x.s==='elefun'){const keep={...hit};Object.assign(hit,{...x,also:[...hit.also,keep].map(a=>({...a,also:[]}))})}else hit.also.push(x);
-      const f=[hit.f,x.f].sort()[0];hit.f=f}
-    else out.push(x);
+  const out=[],mine=new Map(),xs=order.map(it=>({...it,c2:it.c2||catOf(it.n),t:toks(it.n),also:[]})),F=finder(xs);
+  xs.forEach(x=>{
+    const id=x.s+'|'+plain(x.n),twin=mine.get(id);
+    if(twin){twin.vr=(twin.vr||1)+1;if(x.nok!=null&&(twin.nok==null||x.nok<twin.nok)){twin.nok=x.nok;twin.pr=x.pr;twin.c=x.c;twin.u=x.u}return}// colours and sizes listed as separate products
+    mine.set(id,x);
+    const h=F.find(x,out,o=>o.s!==x.s&&mayMatch(o,x)&&!o.also.some(a=>a.s===x.s));
+    if(h>=0){const hit=out[h],f=[hit.f,x.f].sort()[0];if(x.s==='elefun'){const keep={...hit,also:[]},also=[...hit.also,keep];Object.assign(hit,x,{also});F.add(hit,h)}else hit.also.push(x);hit.f=f}
+    else{F.add(x,out.length);out.push(x)}
   });
-  out.forEach((o,i)=>{o.c2=o.c2||catOf(o.n);o.i=i;o.k=(o.n+' '+(o.n0||'')+' '+(SRC[o.s]?.name||'')+' '+o.also.map(a=>(a.n0||a.n)+' '+SRC[a.s]?.name).join(' ')+' '+(o.x||'')+' '+(o.cn?cnName(o.cn):'')+' '+(o.sub||[]).map(x=>SUB[x]?.[0]||'').join(' ')+' '+(o.cs||[]).map(x=>CATNAME[x]||'').join(' ')).toLowerCase()});
+  out.forEach((o,i)=>{delete o.t;delete o.T;delete o.D;delete o.br;delete o.va;o.also.forEach(a=>{delete a.t;delete a.T;delete a.D;delete a.br;delete a.va});o.i=i;o.k=(o.n+' '+(o.n0||'')+' '+(SRC[o.s]?.name||'')+' '+o.also.map(a=>(a.n0||a.n)+' '+SRC[a.s]?.name).join(' ')+' '+(o.x||'')+' '+(o.cn?cnName(o.cn):'')+' '+(o.sub||[]).map(x=>SUB[x]?.[0]||'').join(' ')+' '+(o.cs||[]).map(x=>CATNAME[x]||'').join(' ')).toLowerCase()});
   SINCE=d.since||out.map(o=>o.f).sort()[0]||'';
   const when=o=>o.d?{t:Date.parse(o.d),q:o.dq||'store'}:(o.f&&o.f>SINCE?{t:Date.parse(o.f+'T06:00:00'),q:'seen'}:null);
   out.forEach(o=>{const ks=[o,...o.also].map(when).filter(w=>w&&!isNaN(w.t));const w=ks.sort((a,b)=>a.t-b.t)[0];o.t0=w?w.t:null;o.tq=w?w.q:'unknown'});
@@ -360,7 +419,8 @@ function build(d){
 // Camera drones and C-UAS tabs (14 Dec 2026): same toolbar as FPV, with countries instead of store regions.
 const SUB={radar:['Radar','detect',1],acoustic:['Acoustic','detect',2],rf:['RF','detect',3],visual:['Visual (EO/IR)','detect',4],remoteid:['Remote ID','detect',5],
  jammer:['Jammers','counter',1],interceptor:['Interceptor drones','counter',2],shotgun:['Shotguns & anti-drone shot','counter',3],laser:['Laser','counter',4],microwave:['Microwave','counter',5],'40mm':['40 mm','counter',6],guns:['Guns & cannons','counter',7],missiles:['Missiles & rockets','counter',8],nets:['Nets & capture','counter',9],cyber:['Takeover & spoofing','counter',10]};
-const CUAS_CATS=[['counter','Countermeasures'],['detect','Detection'],['c2','Command & control']];
+const CUAS_CATS=[['counter','Countermeasures'],['detect','Detection'],['c2','Command & control'],['extra','Accessories']];
+const CUAS_EXTRA=/\b(antennas?|enclosure|holder|mount|bracket|pouch|cable|control panel|remote control unit|control block|starter|simulator)\b/i;
 const CAM_CATS=[['consumer','Consumer & hobby'],['inspection','Inspection & industrial'],['mapping','Mapping & surveying'],['cinema','Cinema & broadcast'],['security','Public safety & security'],['agri','Agriculture'],['cargo','Delivery & heavy lift']];
 const CATNAME=Object.fromEntries([...CUAS_CATS,...CAM_CATS]);
 const SIZE={mini:['Mini, under 250 g',1],small:['Small, 0.25–2 kg',2],medium:['Medium, 2–9 kg',3],large:['Large, 9–25 kg',4],xl:['Heavy, over 25 kg',5]};
@@ -368,7 +428,7 @@ const subF={id:'sub',label:'Type',get:o=>(o.sub||[]).filter(x=>SUB[x]&&SUB[x][1]
 const sizeF={id:'size',label:'Size',get:o=>o.sz?[o.sz]:[],name:k=>SIZE[k]?.[0]||k,ord:k=>SIZE[k]?.[1]||9};
 // RF detectors split in two: cheap analog FPV video scanners, and everything else
 const AVS=/video|відео|видео|analog|аналог|5[.,]8 ?g|1[.,]2 ?g|\bfpv\b|chuika|chuyka|чуйка|obri[iy]|обрій|wideband|широкосмуг|indicator|індикатор|индикатор|tester|тестер|scanner|сканер|\bvrx\b|frequency (meter|counter)|частотомер/i;
-const rfType=o=>AVS.test(o.n+' '+(o.n0||'')+' '+(o.x||''))||(!String(o.s).startsWith('x-')&&o.nok!=null&&o.nok<15000)?'avs':'other';
+const rfType=o=>o.rt||(o.rt=AVS.test(o.n+' '+(o.n0||'')+' '+(o.x||''))||(!String(o.s).startsWith('x-')&&o.nok!=null&&o.nok<15000)?'avs':'other');
 const rfF={id:'rft',label:'RF type',get:o=>sel.sub==='rf'&&(o.sub||[]).includes('rf')?[rfType(o)]:[],name:k=>({avs:'Analog video scanners',other:'Other RF'})[k]||k,ord:k=>k==='avs'?1:2};
 const CUAS_FACETS={detect:[subF,rfF],counter:[subF,bandF]};
 const CAM_FACETS=Object.fromEntries([['',[sizeF]],...CAM_CATS.map(c=>[c[0],[sizeF]])]);
@@ -380,14 +440,14 @@ const shopCn=s=>s.region==='ua'?'Ukraine':s.region==='ru'?'Russia':s.region==='n
 const CAMRX=/mavic|dji (mini|air|neo|flip)|\bneo 2\b|matrice|inspire \d|agras|autel|\bevo (lite|nano|ii|max)|anafi|skydio|potensic|hover ?air|holy ?stone|\bzino\b|fimi x8/i;
 function fpvCam(n){const s=n.toLowerCase(),u=/agras/.test(s)?'agri':/inspire/.test(s)?'cinema':/matrice|enterprise|thermal|\b[34]t\b|dock/.test(s)?'inspection':'consumer';
   return {c2:u,cs:[u],sz:/mini|neo|flip|nano|x8 mini|atom/.test(s)?'mini':/matrice 4|mavic|air \d|evo|anafi|zino/.test(s)?'small':/inspire/.test(s)?'medium':/matrice/.test(s)?'large':/agras/.test(s)?'xl':null}}
-function fpvCuas(n,c){return c==='jammer'?{c2:'counter',cs:['counter'],sub:['jammer']}:{c2:'detect',cs:['detect'],sub:[/radar|радар/i.test(n)?'radar':'rf']}}
+function fpvCuas(n,c){return CUAS_EXTRA.test(n.split(/ with /i)[0])?{c2:'extra',cs:['extra'],sub:[]}:c==='jammer'?{c2:'counter',cs:['counter'],sub:[/\bnet (gun|launcher)/i.test(n)?'nets':/interceptor/i.test(n)?'interceptor':'jammer']}:{c2:'detect',cs:['detect'],sub:[/radar|радар/i.test(n)?'radar':'rf']}}
 const MODES={
  fpv:{ls:'nfs',when:'30',ph:'Search motors, O4, ELRS…',who:'stores',all:'All stores',none:'Price on store page',title:'FPV – DRONES, CUAS AND NEWS',
-  lede:'New FPV gear from shops and manufacturers, newest first, on one page. Prices are in NOK before shipping, VAT and customs. Tap a product to buy it at the store.'},
+  lede:'New FPV gear from shops and makers, newest first. Prices in NOK before shipping, VAT and customs.'},
  cam:{ls:'nfs-cam',when:'100000',ph:'Search Mavic, thermal, VTOL…',who:'makers',all:'All makers',none:'Price on request',title:'Camera drones – DRONES, CUAS AND NEWS',
-  lede:'Camera drones from the makers and shops, newest first: consumer, inspection, mapping, cinema, public safety, farming and heavy lift. Prices in NOK where the drone is sold online. Tap a drone to open the maker’s page.'},
+  lede:'Ready-to-fly camera drones, from pocket size to heavy lift. Prices in NOK where the drone is sold online.'},
  cuas:{ls:'nfs-cuas',when:'100000',ph:'Search radar, jammer, DroneGun…',who:'makers',all:'All makers',none:'Price on request',title:'C-UAS – DRONES, CUAS AND NEWS',
-  lede:'Counter-drone products from makers around the world. Detection: radar, acoustic, RF, visual and Remote ID. Countermeasures: jammers, interceptor drones, shotguns, lasers, microwave, 40 mm and more. Most makers don’t publish prices.'}};
+  lede:'Everything that finds drones and everything that stops them. Most makers don’t publish prices.'}};
 let MODE='fpv',UPDS='';const ST={};
 const regName=r=>MODE==='fpv'?({ua:'Ukrainian',no:'Norway',other:'Other',ru:'Orcs'})[r]||r:cnName(r);
 function saveMode(){if(!ST[MODE])return;Object.assign(ST[MODE],{ALL,SRC,SOURCES,REGS,REG,cat,sel,SINCE,q:$('q').value,st:$('store').value||PEND_ST,so:$('sort').value,wh:$('when').value})}
@@ -404,23 +464,48 @@ function regBuild(){const fp=MODE==='fpv';$('regmenu').setAttribute('aria-label'
   $('regmenu').innerHTML='<label><input type="checkbox" value="all">All<small data-rc="all"></small></label><hr>'+REGS.map(r=>`<label><input type="checkbox" value="${esc(r)}">${esc(regName(r))}<small data-rc="${esc(r)}"></small></label>`).join('')}
 const kr=v=>v==null?'':'kr\u00a0'+Math.round(v).toLocaleString('nb-NO').replace(/\u00a0/g,'\u202f');
 const orig=o=>{if(o.pr==null||o.c==='NOK')return '';const v=(+o.pr).toLocaleString('en-US',{minimumFractionDigits:o.pr>=1000?0:2,maximumFractionDigits:o.pr>=1000?0:2});return o.c==='USD'?'$'+v:o.c==='GBP'?'£'+v:o.c==='EUR'?'€'+v:o.c==='UAH'?v+' ₴':o.c+' '+v};
+function specsOf(o){
+  return MODE==='cuas'?[...(o.sub||[]).map(x=>x==='rf'&&rfType(o)==='avs'?'RF, analog video scanner':SUB[x]?.[0]),!(o.sub||[]).length&&catHas(o,'c2')?'Command & control':'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw?fmtPw(o.pw):''].filter(Boolean)
+   :MODE==='cam'?[...(o.cs||[]).map(x=>CATNAME[x]),o.sz?SIZE[o.sz]?.[0]:''].filter(Boolean)
+   :SPEC.has(o.c2)?[o.c2==='rx'&&protoOf(o)!=='other'?protoF.name(protoOf(o)):'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw&&o.c2!=='vrx'?fmtPw(o.pw):''].filter(Boolean):[];}
 function card(o){
   const s=SRC[o.s]||{name:o.s},u=esc(okUrl(o.u));
-  const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]||ICON.drone}</svg></div>`;
+  const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]||(MODE==='fpv'?ICON.gear:ICON.drone)}</svg></div>`;
   const img=o.img?`<img src="${esc(okUrl(o.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const p=this.parentNode;this.remove();p&&(p.querySelector('.tile').hidden=false)">`:'';
   const price=o.nok!=null?`<span><span class="price">${kr(o.nok)}</span>${o.c!=='NOK'?`<span class="orig">${esc(orig(o))}</span>`:''}</span>`:`<span class="price none">${MODES[MODE].none}</span>`;
   const today=o.t0!=null&&NOW-o.t0<DAY;
   const when=o.t0!=null?`<span class="${today?'today':''}" title="${o.tq==='seen'?'First seen by this site':o.tq==='image'?'Picture uploaded by the store':'Published by the store'}">${o.tq==='seen'?'Spotted':'Launched'} ${rel(o.t0)}</span>`:'';
   const n=o.also.length+1;
-  const specs=MODE==='cuas'?[...(o.sub||[]).map(x=>x==='rf'&&rfType(o)==='avs'?'RF, analog video scanner':SUB[x]?.[0]),!(o.sub||[]).length&&catHas(o,'c2')?'Command & control':'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw?fmtPw(o.pw):''].filter(Boolean)
-   :MODE==='cam'?[...(o.cs||[]).map(x=>CATNAME[x]),o.sz?SIZE[o.sz]?.[0]:''].filter(Boolean)
-   :SPEC.has(o.c2)?[o.c2==='rx'&&protoOf(o)!=='other'?protoF.name(protoOf(o)):'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw&&o.c2!=='vrx'?fmtPw(o.pw):''].filter(Boolean):[];
+  const specs=specsOf(o);
   const also=o.also.length?`<p class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}</a>${a.nok!=null?' '+kr(a.nok):''}`).join(', ')}</p>`:'';
-  return `<article class="card"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}${glyph}</a><div class="body">
-  <p class="top">${MODE!=='fpv'?`<span class="cn">${esc(cnName(o.cn||regOf(o.s)))}</span>`:''}${when}${n>1?`<span>${n} ${MODE==='fpv'?'stores':'sources'}</span>`:''}</p>
+  return `<article class="card" data-i="${o.i}"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}${glyph}</a><div class="body">
+  <p class="top">${MODE!=='fpv'?`<span class="cn">${esc(cnName(o.cn||regOf(o.s)))}</span>`:''}${when}${n>1?`<span>${n} ${MODE==='fpv'?'stores':'sources'}</span>`:''}${o.vr?`<span>${o.vr} versions</span>`:''}</p>
   <h2><a href="${u}" target="_blank" rel="noopener"${o.n0?` title="${esc(o.n0)}" lang="en"`:''}>${esc(o.n)}</a></h2>${specs.length?`<p class="specs">${specs.map(esc).join(' / ')}</p>`:''}
   <p class="foot">${price}<a class="go" href="${u}" target="_blank" rel="noopener" aria-label="Open ${esc(o.n)} at ${esc(s.name)} (new tab)">${esc(s.name)} ↗</a></p>${also}</div></article>`;
 }
+// The product sheet: bigger picture, description, all stores by price. The Back button (or swipe) closes it.
+let SHI=-1;
+function sheetDraw(){const o=view[SHI];if(!o)return;
+  const shops=[o,...o.also].sort((a,b)=>(a.nok==null)-(b.nok==null)||(a.nok||0)-(b.nok||0)),src=k=>SRC[k]||{name:k};
+  const when=o.t0!=null?`${o.tq==='seen'?'First seen here':o.tq==='image'?'Picture uploaded by the store':MODE==='fpv'?'Published by the store':'Page published by the maker'} ${new Date(o.t0).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}. `:'';
+  const sp=specsOf(o);
+  $('sh-in').innerHTML=`<div class="pic">${o.img?`<img src="${esc(okUrl(o.img))}" alt="" referrerpolicy="no-referrer" onerror="const p=this.parentNode;this.remove();p&&(p.querySelector('.tile').hidden=false)">`:''}<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]||(MODE==='fpv'?ICON.gear:ICON.drone)}</svg></div></div>
+  <div><p class="top">${MODE!=='fpv'?`<span class="cn">${esc(cnName(o.cn||regOf(o.s)))}</span>`:`<span>${esc(CATS.find(c=>c[0]===o.c2)?.[1]||'')}</span>`}${o.vr?`<span>${o.vr} versions</span>`:''}</p>
+  <h2 id="sh-name">${esc(o.n)}</h2>${o.n0?`<p class="n0">${esc(o.n0)}</p>`:''}${sp.length?`<p class="specs">${sp.map(esc).join(' / ')}</p>`:''}${o.x?`<p class="x">${esc(o.x.length>=395?o.x.replace(/\s+\S*$/,'')+'…':o.x)}</p>`:''}
+  <ul class="sh-shops">${shops.map(a=>`<li><a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener"><b>${esc(src(a.s).name)} ↗</b>${a.c!=='NOK'&&a.nok!=null?`<span class="orig">${esc(orig(a))}</span>`:''}${a.nok!=null?`<span class="price">${kr(a.nok)}</span>`:`<span class="price none">${MODES[MODE].none}</span>`}</a></li>`).join('')}</ul>
+  <p class="sh-note">${when}${shops.some(a=>a.nok!=null)?'Prices are before shipping, VAT and customs. ':''}${o.ims?'The picture is from an image search and may show a similar product.':''}</p></div>`;
+  $('sh-pos').textContent=(SHI+1)+' / '+view.length;$('sh-prev').disabled=SHI<=0;$('sh-next').disabled=SHI>=view.length-1;$('sheet').scrollTop=0}
+function sheetOpen(i){SHI=i;sheetDraw();if(!$('sheet').open){history.pushState({sheet:1},'');$('sheet').showModal();$('sh-x').focus({preventScroll:true})}}
+function sheetGo(d){const n=SHI+d;if(n<0||n>=view.length)return;SHI=n;while(shown<=n&&shown<view.length)apply(false);sheetDraw()}
+function sheetShut(){if(history.state&&history.state.sheet)history.back();else $('sheet').close()}
+$('grid').addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const a=e.target.closest('.pic,.card h2 a');if(!a)return;
+  const k=+a.closest('.card').dataset.i,i=view.findIndex(o=>o.i===k);if(i<0)return;e.preventDefault();sheetOpen(i)});
+$('sh-prev').addEventListener('click',()=>sheetGo(-1));$('sh-next').addEventListener('click',()=>sheetGo(1));$('sh-x').addEventListener('click',sheetShut);
+$('sheet').addEventListener('cancel',e=>{e.preventDefault();sheetShut()});
+$('sheet').addEventListener('click',e=>{if(e.target===$('sheet'))sheetShut()});
+$('sheet').addEventListener('keydown',e=>{if(e.key==='ArrowRight')sheetGo(1);else if(e.key==='ArrowLeft')sheetGo(-1)});
+$('sheet').addEventListener('close',()=>{const o=view[SHI],c=o&&$('grid').querySelector(`[data-i="${o.i}"]`);if(c){c.scrollIntoView({block:'nearest'});c.querySelector('h2 a').focus({preventScroll:true})}});
+addEventListener('popstate',()=>{if($('sheet').open)$('sheet').close()});
 const regOf=k=>{const s=SRC[k]||{};return s.region||(MODE!=='fpv'?'Other shops':s.ua?'ua':k==='elefun'?'no':'other')};
 const regOk=o=>REG.size===REGS.length||[o,...o.also].some(x=>REG.has(regOf(x.s)));
 const inBase=o=>inTime(o)&&regOk(o);
@@ -578,14 +663,15 @@ function route(){const h=location.hash,ab=h==='#about',nw=h===''||h==='#'||h==='
     if(m!==MODE){if(ST[m]){saveMode();loadMode(m);chips();apply();window.scrollTo(0,0)}else MODE=m}}
   else if(!nw){document.title='DRONES, CUAS AND NEWS';$('lede').textContent='New FPV gear, camera drones and counter-drone (C-UAS) products from shops and makers, newest first, on one page. Prices are in NOK before shipping, VAT and customs.'}
   if(nw){showNews(h.slice(6));window.scrollTo(0,0)}else if(ab)window.scrollTo(0,0)}
-window.addEventListener('hashchange',route);route();
+let LOADED=null;// set once the lists may be loaded
+window.addEventListener('hashchange',()=>{route();if(LOADED)LOADED()});route();
 let UPD=0,busy=false;
 function stampOf(d){if(!d)return {t:0,s:''};const t=Date.parse(d.updatedUtc||'');const u=!isNaN(t)?t:Date.parse((d.updated||'').replace(' ','T'));
   const dt=new Date(u);return {t:u,s:isNaN(dt)?(d.updated||''):dt.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', '+dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}}
 function ago(){if(!UPD||isNaN(UPD))return '';const m=Math.max(0,Math.round((Date.now()-UPD)/6e4));return m<1?'just now':m<60?m+' min ago':m<1440?Math.floor(m/60)+' h '+(m%60)+' min ago':Math.floor(m/1440)+' days ago'}
 setInterval(()=>{const a=$('ago');if(a)a.textContent=ago()},30e3);
 const FILES={fpv:'products.json',cuas:'cuas.json',cam:'commercial.json'};
-function getAll(){return Promise.all(Object.entries(FILES).map(([k,f])=>fetch(f+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>[k,d]).catch(e=>{if(k==='fpv')throw e;return [k,null]}))).then(Object.fromEntries)}
+function getAll(){return Promise.all(Object.entries(FILES).map(([k,f])=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>[k,d]).catch(e=>{if(k==='fpv')throw e;return [k,null]}))).then(Object.fromEntries)}
 const stamps=D=>Object.keys(FILES).map(k=>D[k]?(D[k].updatedUtc||D[k].updated):'').join('|');
 const byName=(a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'});
 // One FPV list is split three ways: jammers and detectors go to C-UAS, camera drones (DJI Mini/Air/Mavic…) to Camera drones.
@@ -601,7 +687,7 @@ function prepare(D,first){
     sets[m]={...d,sources:[...mk,...shops].sort(byName),items:[...d.items,...parts[m]]}}
   for(const m of ['fpv','cuas','cam']){
     const d=sets[m],old=ST[m]||{};SRC={};SINCE='';let all=build(d);
-    if(m==='cam'){const fp=ST.fpv.ALL;all=all.filter(o=>!/^d-(iflightcine|geprccine|betafpvcine|lumenier|shendrones|catalyst|rotorriotcine|flywoo)$/.test(o.s)||!fp.some(f=>same(f,o)))}
+    if(m==='cam'){const fp=ST.fpv.ALL;const w=o=>({t:toks(o.n)}),F=fp.map(w);all=all.filter(o=>{if(!/^d-(iflightcine|geprccine|betafpvcine|lumenier|shendrones|catalyst|rotorriotcine|flywoo)$/.test(o.s))return true;const x=w(o);return !F.some(f=>same(f,x))})}
     const regs=m==='fpv'?FPV_REGS:[...new Set(all.flatMap(o=>[o,...o.also].map(x=>(SRC[x.s]||{}).region||'Other shops')))].sort((a,b)=>cnName(a).localeCompare(cnName(b)));
     let reg=old.REG?new Set([...old.REG].filter(r=>regs.includes(r))):new Set(regs);if(old.REGS&&old.REG&&old.REG.size===old.REGS.length)reg=new Set(regs);if(!reg.size)reg=new Set(regs);
     const st=stampOf(D[m]||dF);
@@ -623,11 +709,14 @@ function restore(m){try{const s=ST[m],M=JSON.parse(localStorage.getItem(MODES[m]
   if(Array.isArray(M.rg)){const r=M.rg.filter(x=>s.REGS.includes(x));if(m==='fpv'&&!M.v2&&['ua','no','other'].every(x=>r.includes(x)))r.push('ru');if(r.length)s.REG=new Set(r)}else if(m==='fpv'&&M.ua===false)s.REG=new Set(['no','other']);
   if(M.st&&s.SOURCES.some(x=>x.k===M.st&&s.REG.has(x.region||(m==='fpv'?regOfSrc(x):''))))s.st=M.st}catch(e){}}
 const regOfSrc=x=>x.region||(x.ua?'ua':x.k==='elefun'?'no':'other');
-getAll().then(D=>prepare(D,true)).catch(err=>{$('meta').textContent='Couldn’t load the product list right now. Reload the page to try again.'});
+// Opening on News: the news comes first and the product lists load right after it, or at once when a product tab is opened.
+let going=false;const go=()=>{if(going)return;going=true;getAll().then(D=>prepare(D,true)).catch(err=>{going=false;$('meta').textContent='Couldn’t load the product list right now. Reload the page to try again.'})};
+LOADED=()=>{if($('news').hidden){if(!going)go();else if(UPDS&&Date.now()-lastCheck>12e4)check()}};
+if($('news').hidden)go();else setTimeout(go,1500);
 // Look for newer lists while the page is open, and whenever it comes back to the screen.
 let PENDING=null,lastCheck=Date.now();
 function check(){
-  if(busy||document.hidden||!UPDS)return;busy=true;lastCheck=Date.now();
+  if(busy||document.hidden||!UPDS||!$('news').hidden||$('sheet').open)return;busy=true;lastCheck=Date.now();
   getAll().then(D=>{
     if(stamps(D)===UPDS)return;
     const known=new Set(Object.values(ST).flatMap(s=>s.ALL.flatMap(o=>[o.u,...o.also.map(a=>a.u)])));
@@ -641,7 +730,7 @@ function check(){
 setInterval(check,2*6e4);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastCheck>3e4)check()});
 addEventListener('pageshow',e=>{if(e.persisted)check()});
-addEventListener('scroll',()=>{if(PENDING&&scrollY<300&&!$('feed').hidden&&!$('q').value){const d=PENDING;PENDING=null;prepare(d,false)}},{passive:true});
+addEventListener('scroll',()=>{if(PENDING&&scrollY<300&&!$('feed').hidden&&!$('q').value&&!$('sheet').open){const d=PENDING;PENDING=null;prepare(d,false)}},{passive:true});
 }
 </script>
 </body>

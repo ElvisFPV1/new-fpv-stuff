@@ -46,13 +46,13 @@ CUAS = [
     ("resourceind", "Resource Industries", "https://resource-industries.com", "UAE", "s", []),
     ("sign4l", "SIGN4L", "https://edgegroup.ae/entities/sign4l", "UAE", "b", []),
     # Estonia
-    ("defsecintel", "DefSecIntel", "https://defsecintel.com", "Estonia", "s", []),
+    ("defsecintel", "DefSecIntel", "https://defsecintel.com", "Estonia", "s", ["EIRSHIELD|radar,visual,jammer,interceptor", "DroneHive|interceptor"]),
     ("frankenburg", "Frankenburg Technologies", "https://frankenburg.tech", "Estonia", "s", ["Mark I|missiles"]),
     ("marduk", "Marduk Technologies", "https://marduk.ee", "Estonia", "s", ["Shark|visual"]),
     ("perfsol", "Perfsol", "https://perfsol.tech", "Estonia", "s", []),
     ("rantelon", "Rantelon", "https://rantelon.ee", "Estonia", "s", []),
     # Finland
-    ("patria", "Patria", "https://www.patriagroup.com", "Finland", "b", []),
+    ("patria", "Patria", "https://www.patriagroup.com", "Finland", "b", ["MUSCL passive radar|radar|https://www.patriagroup.com/products-and-services/battlefield-and-critical-systems/intelligence-and-surveillance/patria-muscl"]),
     ("sensofusion", "Sensofusion", "https://www.sensofusion.com", "Finland", "s", ["AIRFENCE|rf,cyber,c2"]),
     # France
     ("altaares", "Alta Ares", "https://alta-ares.com", "France", "s", []),
@@ -66,7 +66,7 @@ CUAS = [
     ("hgh", "HGH Infrared Systems", "https://www.hgh-infrared.com", "France", "b", ["SPYNEL|visual"]),
     ("mbda", "MBDA", "https://www.mbda-systems.com", "France", "b", ["Sky Warden|c2", "Mistral|missiles"]),
     ("mc2", "MC2 Technologies", "https://www.mc2-technologies.com", "France", "s", []),
-    ("safran", "Safran Electronics & Defense", "https://www.safran-group.com", "France", "b", []),
+    ("safran", "Safran Electronics & Defense", "https://www.safran-group.com", "France", "b", ["Skyjacker|cyber|https://www.safran-group.com/pressroom/safran-launches-skyjacker-counter-drone-system-2024-06-18"]),
     ("thales", "Thales Group", "https://www.thalesgroup.com", "France", "b", ["EagleSHIELD|c2"]),
     # India
     ("adani", "Adani Defence & Aerospace", "https://www.adanidefence.com", "India", "b", []),
@@ -76,7 +76,7 @@ CUAS = [
     ("grene", "Grene Robotics", "https://grenerobotics.com", "India", "s", ["Indrajaal|c2"]),
     ("paras", "Paras Defence", "https://www.parasdefence.com", "India", "b", []),
     ("rrp", "RRP Defense", "https://rrpdefense.com", "India", "s", []),
-    ("zen", "Zen Technologies", "https://www.zentechnologies.com", "India", "b", []),
+    ("zen", "Zen Technologies", "https://www.zentechnologies.com", "India", "b", ["Zen Anti-Drone System (ZADS)|rf,visual,jammer"]),
     # Israel
     ("apolloshield", "ApolloShield", "https://www.apolloshield.com", "Israel", "s", []),
     ("arielphotonics", "Ariel Photonics", "https://www.arielphotonics.com", "Israel", "s", []),
@@ -125,7 +125,7 @@ CUAS = [
     # Netherlands
     ("42solutions", "42 Solutions", "https://www.42solutions.nl", "Netherlands", "s", []),
     # domain gone (checked 19 Dec 2026): ("aecskyline", "AEC Skyline", "https://www.aecskyline.com", "Netherlands", "s", []),
-    ("destinus", "Destinus", "https://destinus.com", "Netherlands", "b", []),
+    ("destinus", "Destinus", "https://destinus.com", "Netherlands", "b", ["Hornet|interceptor"]),
     ("microflown", "Microflown AVISA", "https://www.microflown-avisa.com", "Netherlands", "s", []),
     ("robinradar", "Robin Radar Systems", "https://www.robinradar.com", "Netherlands", "s", ["IRIS|radar", "ELVIRA|radar"]),
     ("tno", "TNO", "https://www.tno.nl", "Netherlands", "b", []),
@@ -224,7 +224,7 @@ CUAS = [
     ("unival", "unival group", "https://www.unival-group.com", "Germany", "s", []),
     # Ukraine
     ("bluebirdtech", "BlueBird Tech", "https://www.blue-bird.tech/en/", "Ukraine", "x", []),  # blocks GitHub; products are in scrape.py / pro_overrides.json
-    ("generalcherry", "General Cherry", "https://generalcherry.com", "Ukraine", "s", []),
+    ("generalcherry", "General Cherry", "https://generalcherry.com", "Ukraine", "s", ["Bullet|interceptor", "Strix|interceptor"]),
     ("kvertus", "Kvertus", "https://kvertus.ua/en/", "Ukraine", "s", []),
     ("piranha", "Piranha Tech", "https://piranha-tech.com", "Ukraine", "s", []),
     # domain gone (checked 19 Dec 2026): ("skyfall", "SkyFall", "https://skyfall.ua", "Ukraine", "s", []),
@@ -310,7 +310,7 @@ COMMERCIAL = [
     ("airobotics", "Airobotics (Ondas)", "https://www.airoboticsdrones.com", "Israel", "s", ["Optimus|security|small"]),
     ("percepto", "Percepto", "https://percepto.co", "Israel", "s", ["Percepto Air|inspection|small"]),
     ("azurdrones", "Azur Drones", "https://www.azurdrones.com", "France", "s", ["Skeyetech|security|small"]),
-    ("sunflower", "Sunflower Labs", "https://sunflower-labs.com", "Switzerland", "s", []),
+    ("sunflower", "Sunflower Labs", "https://sunflower-labs.com", "Switzerland", "s", ["Bee|security"]),
     ("hexadrone", "Hexadrone", "https://www.hexadrone.fr", "France", "s", ["Tundra 2|inspection|medium"]),
     ("aerialtronics", "Aerialtronics", "https://www.aerialtronics.com", "Netherlands", "s", ["Altura Zenith|inspection|medium"]),
     ("atmos", "Atmos UAV", "https://atmosuav.com", "Netherlands", "s", ["Marlyn|mapping|medium"]),
@@ -327,8 +327,8 @@ COMMERCIAL = [
     ("aereo", "Aereo", "https://aereo.io", "India", "s", []),
     ("asteria", "Asteria Aerospace", "https://asteria.co.in", "India", "s", ["A200|mapping|small", "A410|security|small"]),
     ("doosan", "Doosan Mobility Innovation", "https://www.doosanmobility.com", "South Korea", "s", ["DS30W|inspection|medium"]),
-    ("preneu", "Preneu", "https://www.preneu.com", "South Korea", "s", []),
-    ("nearthlab", "Nearthlab", "https://www.nearthlab.com", "South Korea", "s", []),
+    ("preneu", "Preneu", "https://www.preneu.com", "South Korea", "s", ["MILVUS|mapping", "PANDION|mapping"]),
+    ("nearthlab", "Nearthlab", "https://www.nearthlab.com", "South Korea", "s", ["AiDEN|inspection"]),
     ("acsl", "ACSL", "https://www.acsl.co.jp", "Japan", "s", ["SOTEN|inspection|small"]),
     ("prodrone", "Prodrone", "https://www.prodrone.com", "Japan", "s", []),
     ("terradrone", "Terra Drone", "https://terra-drone.net", "Japan", "s", []),
@@ -356,7 +356,7 @@ COMMERCIAL = [
     ("trimble", "Trimble", "https://www.trimble.com", "United States", "b", []),
     ("appliedaero", "Applied Aeronautics", "https://www.appliedaeronautics.com", "United States", "s", ["Albatross|mapping|medium"]),
     ("event38", "Event 38", "https://event38.com", "United States", "s", ["E400|mapping|medium"]),
-    ("sentera", "Sentera", "https://sentera.com", "United States", "b", []),
+    ("sentera", "Sentera", "https://sentera.com", "United States", "b", ["PHX|mapping,agri"]),
     ("micasense", "MicaSense (AgEagle)", "https://ageagle.com/micasense", "United States", "b", []),
     ("slantrange", "SlantRange", "https://www.slantrange.com", "United States", "b", []),
     ("castral", "C-Astral", "https://www.c-astral.com", "Slovenia", "s", ["Bramor|mapping|medium"]),
@@ -370,7 +370,7 @@ COMMERCIAL = [
     ("geoscan", "Geoscan", "https://www.geoscan.aero", "Russia", "s", ["Geoscan Gemini|mapping|small", "Geoscan 201|mapping|medium"]),
     # 4. Cinema and broadcast (FPV products stay on the FPV tab)
     ("shotover", "Shotover", "https://shotover.com", "United States", "b", ["U1|cinema|xl"]),
-    ("xm2", "XM2", "https://xm2.com", "Australia", "s", []),
+    ("xm2", "XM2", "https://xm2.com", "Australia", "s", ["Tango|cinema|xl", "Sierra|cinema|xl"]),
     ("gryphon", "Gryphon Dynamics", "https://www.gryphondynamics.co.kr", "South Korea", "s", []),
     ("aeronavics", "Aeronavics", "https://aeronavics.com", "New Zealand", "s", ["Navi|inspection|medium"]),
     ("vulcan", "Vulcan UAV", "https://www.vulcanuav.com", "United Kingdom", "s", []),
