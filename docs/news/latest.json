@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T12:13:09Z",
+"updated": "2026-12-23T12:15:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -186,6 +186,13 @@
 "ts": 1798026840
 },
 {
+"t": "Operation Vivaldi: Third Assault Brigade Drone Severely Wounds Russian Major General, Commander of the 144th Division",
+"u": "https://militarnyi.com/en/news/operation-vivaldi-third-assault-brigade-drone-severely-wounds-russian-major-general-commander-of-the-144th-division/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798026727
+},
+{
 "t": "Russian Invading Forces Close Damaged Bridge Over Domuzla River in Zaporizhzhia Region Following Drone Attack",
 "u": "https://militarnyi.com/en/news/russian-invading-forces-close-damaged-bridge-over-domuzla-river-in-zaporizhzhia-region-following-drone-attack/",
 "s": "Militarnyi",
@@ -198,6 +205,13 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798023480
+},
+{
+"t": "Intelic and defense partners test integrated counter-drone systems in the Netherlands",
+"u": "https://cuashub.com/en/content/intelic-and-defense-partners-test-integrated-counter-drone-systems-in-the-netherlands/",
+"s": "CUAS Hub",
+"c": "Europa",
+"ts": 1798022059
 },
 {
 "t": "Virginia State Police Ask Drone Pilots to Stay Clear of I-64 Rockslide",
@@ -1913,20 +1927,6 @@
 "s": "Droneavisa",
 "c": "Norge",
 "ts": 1797489000
-},
-{
-"t": "Chinese Student Filmed Drone Defences Near Putin’s Daughter’s Office",
-"u": "https://www.uasvision.com/2026/12/17/chinese-student-filmed-drone-defences-near-putins-daughters-one-office/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797488109
-},
-{
-"t": "Rheinmetall secures new international customer for Skyranger 35 air defence system",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-new-international-customer-for-skyranger-35-air-defence-system/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797482493
 }
 ],
 "nodate": [
