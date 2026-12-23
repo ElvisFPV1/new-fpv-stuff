@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T13:15:11Z",
+"updated": "2026-12-23T14:11:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -179,11 +179,32 @@
 ],
 "items": [
 {
+"t": "Dubuque Approves Axon Drone Deal 4-3 the Night Ankeny Said No",
+"u": "https://dronexl.co/2026/12/23/dubuque-axon-drone-contract-4-3-vote-ankeny/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798033440
+},
+{
+"t": "Ankeny, Iowa Votes 5-0 Against $10.4M Axon Deal That Bundled Drones",
+"u": "https://dronexl.co/2026/12/23/ankeny-iowa-rejects-10-4m-axon-drone-first-responder-deal/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798032540
+},
+{
 "t": "Nvidia Chips Powered Iranian Drones that Attacked U.S. Forces",
 "u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/",
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1798030942
+},
+{
+"t": "U.S. Weighs Hitting Cuba's Reported Russian and Iranian Drones",
+"u": "https://dronexl.co/2026/12/23/us-cuba-strike-planning-drones-russia-iran-nyt/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798030920
 },
 {
 "t": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
@@ -1906,27 +1927,6 @@
 "s": "CUAS Hub",
 "c": "Europa",
 "ts": 1797500565
-},
-{
-"t": "Drones Reportedly Strike Railway Traction Substation in Russia’s Ryazan",
-"u": "https://militarnyi.com/en/news/drones-strike-ryazan-traction-substation/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797498450
-},
-{
-"t": "Two Companies Partnering with Ukrainian Tech Firms Win U.S. Drone Bomber Competition",
-"u": "https://militarnyi.com/en/news/u-s-drone-bomber-competition-winners/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797498051
-},
-{
-"t": "Ukraine’s WINFLY Unveils STR 17, an Aerial Platform for Carrying Interceptor Drones",
-"u": "https://militarnyi.com/en/news/winfly-unveils-str-17-carrying-interceptors/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797495735
 }
 ],
 "nodate": [
