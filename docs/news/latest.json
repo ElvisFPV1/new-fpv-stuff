@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T09:13:55Z",
+"updated": "2026-12-23T09:21:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -184,6 +184,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1798016964
+},
+{
+"t": "‘The government provided the drones, but not the resources to operate them’ – Klym Khvostenko on the gaps that foundations are filling",
+"u": "https://militarnyi.com/en/articles/the-government-provided-the-drones-but-not-the-resources-to-operate-them-klym-khvostenko-on-the-gaps-that-foundations-are-filling/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798016943
 },
 {
 "t": "Ukrainian Heavy-Lifter Goes Stateside: Vampire K2 Wins Pentagon’s Gauntlet 2.5, Production Headed to Michigan",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797440400
-},
-{
-"t": "Pentagon announces $4.9 billion for C-UAS under expanded Drone Dominance initiative",
-"u": "https://cuashub.com/en/content/pentagon-announces-4-9-billion-for-c-uas-under-expanded-drone-dominance-initiative/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797440383
 }
 ],
 "nodate": [
