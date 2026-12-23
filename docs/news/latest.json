@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T11:31:57Z",
+"updated": "2026-12-23T11:43:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Russian Invading Forces Close Damaged Bridge Over Domuzla River in Zaporizhzhia Region Following Drone Attack",
+"u": "https://militarnyi.com/en/news/russian-invading-forces-close-damaged-bridge-over-domuzla-river-in-zaporizhzhia-region-following-drone-attack/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798025535
+},
 {
 "t": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
 "u": "https://dronexl.co/2026/12/23/quantum-systems-11-billion-valuation-series-d-extension/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797475082
-},
-{
-"t": "Tinkerglass: FREE Analog FPV Mod for DJI Goggles 3 – Better Than Visor?",
-"u": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797465625
 }
 ],
 "nodate": [
