@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-23",
+  "title": "Hackere stjal data fra Frankrikes droneregister – og Ukraina kjøpte fem ganger så mange avskjæringsdroner i 2026",
+  "intro": "Ingen ferske dronesaker fra Norge eller Norden det siste døgnet, så vi starter i Europa: Frankrikes offisielle droneregister er hacket, Romania får allierte dronejammere innen januar, og Polen bestiller 2000 billige avskjæringsdroner. Tyske Quantum Systems er nå verdsatt til 11 milliarder dollar. Lenger ute: en drone traff Chainsmokers-vokalisten i hodet midt i en konsert i India, og T-Motors nye motor med innebygd ESC havner i et sanksjonsspørsmål. Til slutt: Ukrainas innkjøpstall for hele 2026 og en bakkerobot som fanget en FPV-drone med nett.",
+  "sections": [
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Hackere stjal persondata fra Frankrikes offisielle droneregister",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-mavic-3-pro-drone-white-background.webp",
+          "imageCredit": "A.BourgeoisP, CC BY 4.0, via DroneXL",
+          "imageAlt": "Arkivbilde av en DJI Mavic 3 Pro mot hvit bakgrunn",
+          "paras": [
+            "I Frankrike må droneeiere registrere seg og dronene sine i den statlige portalen AlphaTango. Sent mandag 21. desember fikk brukerne beskjed fra luftfartstilsynets sikkerhetsdirektorat (DSAC) om at hackere har hentet ut personopplysninger fra portalen. Tjenesten er stengt inntil videre som et føre var-tiltak.",
+            "En gruppe som kaller seg BoredBadKids tok på seg innbruddet 17. desember. Kontoen FrenchBreaches, som har analysert filene, teller drøyt 1,7 millioner oppføringer med nesten 23 000 ulike e-postadresser. Myndighetene har ikke bekreftet tallene.",
+            "Ifølge DSAC kan lekkasjen omfatte navn, hjemmeadresse, fødselsdato, telefonnummer, dronenes serienumre og oppgitte flysteder med koordinater – opplysninger direktoratet selv sier kan bli misbrukt. Franske dronepiloter bør derfor være ekstra på vakt mot svindelforsøk på e-post og telefon. Det er også verdt å merke seg at DSACs betalingsside for gebyrer ble angrepet i november, men myndighetene har ikke koblet de to hendelsene."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/22/france-alphatango-drone-registry-cyberattack-data-stolen/"
+            }
+          ]
+        },
+        {
+          "title": "Romania får allierte dronejammere og avskjærere på plass innen januar",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/romanian-air-force-f-16-landing-borcea.webp",
+          "imageCredit": "U.S. Air Force / Capt. Andrew Layton, via DroneXL",
+          "imageAlt": "Rumensk F-16 lander på Borcea flybase",
+          "paras": [
+            "Allierte land har de siste ukene utplassert antidroneutstyr i Romania, og systemene – både jamming og avskjæringsdroner – skal være i drift innen januar. Det sier en rumensk regjeringskilde til Reuters. Leveransene startet for rundt to uker siden.",
+            "Bakgrunnen er en rekke droneangrep på handelsskip i og like utenfor rumensk farvann. Fredag 18. desember ble tre skip truffet nær Sulina ved Svartehavskysten. Ifølge president Nicusor Dan ble dronene sendt ut av Russland fra okkuperte Krim. Russland har ikke kommentert saken. Flere titalls sjøfolk er døde eller savnet etter angrep utenfor Romania og Bulgaria.",
+            "Romania har skutt ned minst sju droner i år. De tre første, i juli, ble tatt med missiler som kostet rundt 400 000 dollar stykket – mot droner av Shahed-typen som anslås å koste Russland mellom 20 000 og 50 000 dollar. Regnestykket forklarer hvorfor billigere jammere og avskjærere nå prioriteres."
+          ],
+          "links": [
+            {
+              "name": "Forsvarets forum (NTB)",
+              "url": "https://www.forsvaretsforum.no/droner-nato-romania/reuters-nato-land-med-antidronevapen-i-romania/539976"
+            },
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/22/romania-nato-counter-drone-jammers-interceptors-january/"
+            }
+          ]
+        },
+        {
+          "title": "Polen bestiller 2000 K-Crusher-avskjærere som rammer dronene ned",
+          "image": "https://s.militarnyi.com/v1MOBRV8wMdYbzNO/i/1200x630/p/d/8c/11d5a22abfcf62a94dcb22bc9a7b08cd.jpg",
+          "imageCredit": "Wojsko Polskie, via Militarnyi",
+          "imageAlt": "K-Crusher avskjæringsdrone",
+          "paras": [
+            "Det polske forsvarsmateriellbyrået har bestilt 2000 avskjæringsdroner av typen K-Crusher fra selskapet REAKTO Drone Services. Dronene inngår i antidronesystemet Mały Łowik. Kontrakten er verdt rundt 40 millioner zloty, omtrent 10 millioner dollar, og leveransene skjer i 2027.",
+            "K-Crusher veier 800–900 gram og kan fly i opptil 160 km/t. Den skytes ut fra en egen utskytingsrampe eller kastes for hånd. I grunnversjonen har den ikke stridshode – den ødelegger målet ved å kollidere med det i lufta."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/poland-ordered-2000-k-crusher-interceptor-drones-as-part-of-the-maly-lowik-system/"
+            }
+          ]
+        },
+        {
+          "title": "Quantum Systems er nå verdsatt til 11 milliarder dollar",
+          "image": "https://s.militarnyi.com/PAGg6rJg38LgQvK2/i/1200x630/p/f/71/c5b8b0fa389d39348b9cf876ecb4771f.jpg",
+          "imageCredit": "Quantum Systems, via Militarnyi",
+          "imageAlt": "Rekognoseringsdronen Twister fra Quantum Systems",
+          "paras": [
+            "Den tyske dronebyggeren Quantum Systems har hentet mer penger i en utvidelse av sin Series D-runde, og selskapet er nå verdsatt til 11 milliarder dollar – rundt tre ganger så mye som for ett år siden. Hvor mye som ble hentet inn, er ikke oppgitt.",
+            "Pengene skal gå til å skalere opp produksjonen og til utvikling av KI og autonome plattformer for luft, land og sjø. Saken er omtalt av blant andre Militarnyi, sUAS News, DroneLife og dev.ua, og gjør Quantum Systems til et av Europas mest verdifulle forsvarsteknologiselskaper."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/new-investments-raise-quantum-systems-valuation-to-11-billion-the-company-to-scale-up-drone-production/"
+            },
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/22/quantum-systems-11-billion-valuation/"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/drone-maker-quantum-systems-reaches-11-billion-valuation-triples-last-year"
+            }
+          ]
+        },
+        {
+          "title": "Dronevarsel på innflygningen til Heathrow – men flyene fortsatte å lande",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/heathrow-runway-27l.webp",
+          "imageCredit": "Ian S / Wikimedia Commons, CC BY-SA 2.0, via DroneXL",
+          "imageAlt": "Rullebane 27L på Heathrow",
+          "paras": [
+            "Mandag formiddag 21. desember varslet Heathrows automatiske informasjonssending om en uautorisert drone rapportert ti nautiske mil ut på innflygningen til rullebane 27L, i 3500 fots høyde. Flyene fortsatte å lande på banen, og varselet lå ute i over en halvtime.",
+            "Hvem som meldte fra om dronen, og hva de så, er ikke kjent. Heathrow har ikke kommentert hendelsen. Mannskapet på en British Airways-flight fra Hannover spurte underveis om det var trygt å fortsette – men de videreformidlet bare varselet, de hadde ikke sett noen drone selv."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/22/heathrow-27l-drone-report-ba923-unconfirmed/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Drone traff Chainsmokers-vokalist i hodet under konsert i India",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/chainsmokers-drew-taggart-performing-veld.webp",
+          "imageCredit": "The Come Up Show / Wikimedia Commons, CC BY 2.0, via DroneXL",
+          "imageAlt": "Arkivbilde av Drew Taggart på scenen i 2016",
+          "paras": [
+            "En drone traff Drew Taggart i The Chainsmokers i bakhodet lørdag 19. desember, midt i bandets konsert på Indian Sneaker Festival i Gurugram utenfor Delhi. Taggart sang videre og fullførte konserten. Han sa at smellet rystet ham litt, men ingen skade er rapportert.",
+            "Festivalen har beklaget og sier at dronen ikke ble flydd av arrangørens eget team eller det offisielle innholdsteamet. Både dronen og piloten ble tatt hånd om. Ifølge DroneXL er det andre gang på under en måned at en drone treffer en artist på scenen i India."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/22/chainsmokers-drew-taggart-drone-hit-head-gurugram-india/"
+            }
+          ]
+        },
+        {
+          "title": "Canada tester billige droner som skal finne mål for artilleriet",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/dji-drone-lineup-hero.webp",
+          "imageCredit": "DroneXL",
+          "imageAlt": "Illustrasjonsbilde av flere droner",
+          "paras": [
+            "Fem kanadiske selskaper – Draganfly, Pegasus Aeronautics, Spiri, TACTIQL og Vozwin Aerospace – testet 1.–4. desember billige droner for artilleriet ved Garrison Petawawa i Ontario, sammen med 2nd Regiment, Royal Canadian Horse Artillery.",
+            "Målet er en laseravstandsmåler som treffer innenfor to meter på et kjøretøystort mål én kilometer unna, som beveger seg i 10 m/s. Drone og nyttelast skal til sammen veie maks 25 kilo. Konkurransen har inntil 2,1 millioner kanadiske dollar i utviklingsmidler, og prototyper skal leveres i mai 2027.",
+            "Uavhengig av dette har Ottawa nettopp bestilt 840 FPV-droner fra selskapet AVSS for 7,6 millioner kanadiske dollar."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/22/canada-minerva-true-north-precision-sandbox-petawawa/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "T-Motors nye motor med innebygd ESC – og et sanksjonsspørsmål",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/t-motor-m4-integrated-motor-esc.webp",
+          "imageCredit": "T-Motor, via DroneXL",
+          "imageAlt": "T-Motor M4, motor med integrert ESC",
+          "paras": [
+            "T-Motor har lansert M-serien, der motor og ESC er bygget sammen i én enhet. Serien består av fire modeller til mellom 176,90 og 479,90 dollar stykket, med vekt fra 186 til 660 gram. Integrerte løsninger som dette sparer kabler og plass, men gjør det dyrere å bytte ut én del om noe ryker.",
+            "DroneXL peker på at sanksjonslisten til det amerikanske finansdepartementet oppfører «T MOTOR» som et såkalt svakt alias for selskapet Jiangxi Xintuo, som har vært sanksjonert siden 15. januar 2025. Ifølge det amerikanske utenriksdepartementet sendte Xintuo varer for over 9 millioner dollar til Russland mellom januar 2023 og februar 2024.",
+            "Bildet er likevel uklart: analysefirmaet Kharon knytter T-Motor-merket til et annet selskap, Nanchang Sanrui, som ikke står på listen. Én T-Motor-butikk viser enhetene som tilgjengelige, mens en annen viser alle fire som utsolgt."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/22/t-motor-m-series-motor-esc-us-sanctions/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Ukraina kjøpte 2,3 ganger så mange droner i 2026 – fem ganger så mange avskjærere",
+          "image": "https://storage.united24media.com/og/a/c4/7aa32e09be6fffb076b0ee41b82c8c4a.jpg",
+          "imageCredit": "United24 Media",
+          "imageAlt": "Illustrasjonsbilde fra United24 Media",
+          "paras": [
+            "Ukrainas forsvarsdepartement oppsummerte 22. desember årets droneinnkjøp: Forsvarets innkjøpsbyrå kontraherte mer enn 2,3 ganger så mange droner i 2026 som i 2025.",
+            "Størst er økningen for avskjæringsdroner, som ble femdoblet. Bombedroner ble tredoblet, FPV-droner doblet, og kontraktene på fiberoptiske FPV-droner økte 3,3 ganger. Innkjøpene av ubemannede bakkekjøretøy ble tredoblet, og det samme gjaldt omtrent for elektronisk krigføring. Langtrekkende angrepsdroner økte 1,5 ganger.",
+            "Tallene viser tydelig hvor krigen går: flere billige avskjærere mot Shahed-dronene, mer fiber som ikke kan jammes, og flere roboter på bakken."
+          ],
+          "links": [
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/war-in-ukraine/ukraines-unmanned-arsenal-is-growing-fast-and-its-2026-procurement-figures-show-by-how-much-25441"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/the-ministry-of-defense-contracted-23-times-more-drones-in-2026-the-number-of-interceptors-increased-fivefold"
+            }
+          ]
+        },
+        {
+          "title": "Ukrainsk bakkerobot fanget russisk FPV-drone med nett",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/ukrainian-ugv-drone-carrier-with-quadcopter.webp",
+          "imageCredit": "Ukrainas generalstab / Wikimedia Commons, CC BY 4.0, via DroneXL",
+          "imageAlt": "Arkivbilde av en ukrainsk bakkerobot som bærer en liten FPV-drone",
+          "paras": [
+            "En fjernstyrt bakkerobot fra Signum-bataljonen fanget en russisk FPV-drone med en nettkaster på en snødekt forsyningsvei. Dronen hadde smettet inn under antidronenettene over veien. Signum la ut en 51 sekunder lang video 21. desember og sier dronen ble ødelagt.",
+            "Den kjente ukrainske radioeksperten Serhij «Flash» Beskrestnov skriver at det var en fiberoptisk drone – en type som ikke kan jammes, og der et fysisk nett er et av få mottiltak. Signum kaller den bare en FPV-drone, og videoen er ikke uavhengig bekreftet.",
+            "Bakkerobotene gjør stadig mer av jobben: Ifølge forsvarsdepartementet gjennomførte de 203 019 logistikk- og evakueringsoppdrag de første elleve månedene av 2026, med rekord på 31 769 i november."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/22/ukraine-ground-robot-net-gun-fiber-optic-fpv-drone-signum/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig."
+}
