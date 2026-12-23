@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T17:19:32Z",
+"updated": "2026-12-23T18:32:03Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "SpaceX Restricts Starlink Use in Ukraine Over “Unauthorized” Deployment of Terminals on Drones",
+"u": "https://militarnyi.com/en/news/spacex-restricts-starlink-use-in-ukraine-over-unauthorized-deployment-of-terminals-on-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798049381
+},
 {
 "t": "Anduril Is Hiring a Radar Engineer for Air Defense in Irvine",
 "u": "https://dronexl.co/2026/12/23/anduril-is-hiring-a-radar-engineer-for-air-defense-in-irvine/",
@@ -1920,13 +1927,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797514190
-},
-{
-"t": "State Department's $61.5M Quantum Systems Drone Deal Reaches Pakistan",
-"u": "https://dronexl.co/2026/12/17/state-department-quantum-systems-vector-drones-pakistan-inl/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1797514080
 }
 ],
 "nodate": [
