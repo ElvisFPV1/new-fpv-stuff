@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T15:51:46Z",
+"updated": "2026-12-23T16:31:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian Air Defenses Intercepted 92% of Cruise Missiles and 84% of Jet-Powered Shahed Drones During Russian Attack on December 22-23",
+"u": "https://militarnyi.com/en/news/ukrainian-air-defenses-intercepted-92-of-cruise-missiles-and-84-of-jet-powered-shahed-drones-during-russian-attack-on-december-22-23/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798041859
+},
 {
 "t": "Ukrainian PG Robotics has created a technology for producing FPV drones in three sea containers",
 "u": "https://dev.ua/en/news/drony-z-konteineriv-pg-robotics-1798040229",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797513480
-},
-{
-"t": "Rajant Says One Operator Flew 71 Drones at Once in Kentucky",
-"u": "https://dronexl.co/2026/12/17/rajant-71-drones-three-autonomous-missions-one-operator-kentucky/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797511440
 }
 ],
 "nodate": [
