@@ -1267,7 +1267,7 @@ JUNK = re.compile(r"zigbee|sonoff|tuya|ewelink|розумн\w* (автомат|�
                   r"|(?<![.\d])[234]g\b.*(?:repeater|booster|amplifier|signal)|\bgsm\b|repeater installation|gift card|\bbanner\b"
                   r"|^(?:оборудование для fpv|fpv-комплекты готовые|fpv-дроны и комплекты|цифровой видеопротокол$|зарядка для аккумуляторов$)"  # category tiles
                   r"|price difference|make up the difference|free shipping info|enjoy the fun of play"
-                  r"|\(return\)|testing of paid|\btest product|item customi[sz]ation|special order link|free gps tracking"
+                  r"|\(return\)|testing of paid|тестування прод|\btest product|item customi[sz]ation|special order link|free gps tracking"
                   r"|creality|prusa|anycubic|elegoo|flashforge|\bqidi\b|\bresin\b|фотополимер", re.I)
 FLASHARMY_KEEP = re.compile(r"drone|дрон|fpv|detector|детектор|chuika|чуйка|antenna|антен|reconnaissance|розвідк|mhz|ghz|arrakis|dzyha", re.I)
 
