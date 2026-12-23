@@ -1266,7 +1266,7 @@ JUNK = re.compile(r"zigbee|sonoff|tuya|ewelink|розумн\w* (автомат|�
                   r"|teltonika|bitrek|wialon|\btrimble\b|teejet|agroline|fuel (?:level|consumption)|\btractor|towed equipment|gps (?:monitoring|tracker)|eurolink|hicom|cel-fi|hitech dcs"
                   r"|(?<![.\d])[234]g\b.*(?:repeater|booster|amplifier|signal)|\bgsm\b|repeater installation|gift card|\bbanner\b"
                   r"|^(?:оборудование для fpv|fpv-комплекты готовые|fpv-дроны и комплекты|цифровой видеопротокол$|зарядка для аккумуляторов$)"  # category tiles
-                  r"|price difference|make up the difference|free shipping info"
+                  r"|price difference|make up the difference|free shipping info|enjoy the fun of play"
                   r"|\(return\)|testing of paid|\btest product|item customi[sz]ation|special order link|free gps tracking"
                   r"|creality|prusa|anycubic|elegoo|flashforge|\bqidi\b|\bresin\b|фотополимер", re.I)
 FLASHARMY_KEEP = re.compile(r"drone|дрон|fpv|detector|детектор|chuika|чуйка|antenna|антен|reconnaissance|розвідк|mhz|ghz|arrakis|dzyha", re.I)
@@ -1349,9 +1349,16 @@ def pick_image(page, name):
 
 def missing_pictures(items, prev, limit=60):
     """Products whose store has no picture get the first Bing image result for their name (kept between runs)."""
+    try:
+        chosen = json.load(open(os.path.join(os.path.dirname(TR_FILE), "pictures.json"), encoding="utf-8"))
+    except Exception:
+        chosen = {}
     todo = []
     for r in items:
         if r.get("img") and not NO_PIC.search(r["img"]):
+            continue
+        if chosen.get(r["s"] + "|" + r["n"]):  # checked by eye
+            r["img"], r["ims"], r["imv"] = chosen[r["s"] + "|" + r["n"]], 1, 1
             continue
         o = prev.get(r["u"]) or {}
         if o.get("imv") and o.get("img"):
