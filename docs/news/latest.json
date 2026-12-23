@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T15:11:08Z",
+"updated": "2026-12-23T15:22:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
+"u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798038848
+},
 {
 "t": "Behind the Scenes of a Drone Light Show",
 "u": "https://www.commercialuavnews.com/behind-the-scenes-of-a-drone-light-show",
@@ -1920,13 +1927,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1797504813
-},
-{
-"t": "Detect, track, mitigate: Understanding US local law enforcement’s new counter-drone authority",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/detect-track-mitigate-understanding-us-local-law-enforcements-new-counter-drone-authority/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797503361
 }
 ],
 "nodate": [
