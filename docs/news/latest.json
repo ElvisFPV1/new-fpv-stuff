@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T09:21:52Z",
+"updated": "2026-12-23T09:42:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "EOS targets further counter-drone expansion as order book reaches record level",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/eos-targets-further-counter-drone-expansion-as-order-book-reaches-record-level/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798018705
+},
 {
 "t": "Vigilant Aerospace launches FlightHorizon TEMPO 3.0 at Oklahoma spaceport",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/vigilant-aerospace-launches-flighthorizon-tempo-3-0-at-oklahoma-spaceport/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797440490
-},
-{
-"t": "Shield AI Is Hiring a Senior Engineer for AI Governance",
-"u": "https://dronexl.co/2026/12/16/shield-ai-is-hiring-a-senior-engineer-for-ai-governance/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797440400
 }
 ],
 "nodate": [
