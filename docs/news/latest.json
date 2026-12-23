@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T03:22:12Z",
+"updated": "2026-12-23T06:13:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -2015,6 +2015,7 @@
 "https://www.commercialuavnews.com/infrastructure-transport",
 "https://www.commercialuavnews.com/news/infrastructure-transport",
 "https://www.commercialuavnews.com/news/public-safety-emergency-services",
+"https://www.commercialuavnews.com/podcast/a-look-back-at-2026-december-industry-news",
 "https://www.commercialuavnews.com/public-safety-emergency-services",
 "https://www.commercialuavnews.com/subscribe",
 "https://www.commercialuavnews.com/vertipuertos-earn-revenue-vertiports-before-evtols-fly"
