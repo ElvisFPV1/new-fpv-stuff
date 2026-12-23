@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T21:20:07Z",
+"updated": "2026-12-23T22:18:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -84,7 +84,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 34
+"n": 35
 },
 {
 "name": "Breaking Defense",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Dutch Province Caps New Drone Airport at 357 Flights a Year",
+"u": "https://dronexl.co/2026/12/23/dutch-drone-airport-katwijk-357-flights-bvlos-north-sea/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798060800
+},
 {
 "t": "IRGC Claims 13th US MQM-170 Drone, Its Eighth for the Aerospace Force",
 "u": "https://dronexl.co/2026/12/23/irgc-claims-13th-us-mqm-170-drone-qeshm/",
@@ -1920,13 +1927,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1797521825
-},
-{
-"t": "Sweden’s RISE expands drone testing capabilities with mobile laboratory",
-"u": "https://www.unmannedairspace.info/civilmilitary-integration/swedens-rise-expands-drone-testing-capabilities-with-mobile-laboratory/",
-"s": "Unmanned Airspace",
-"c": "Norden",
-"ts": 1797521689
 }
 ],
 "nodate": [
