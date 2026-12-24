@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T19:03:10Z",
+"updated": "2026-12-24T21:20:01Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 35
+"n": 33
 },
 {
 "name": "Breaking Defense",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 14
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -213,6 +213,21 @@
 ]
 },
 {
+"t": "Vigilant's Spaceport Drone Software Now Warns When a Radar Goes Dark",
+"c": "Resten av verden",
+"ts": 1798145820,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/24/vigilant-aerospace-flighthorizon-tempo-3-0-oklahoma-infinity-one-spaceport/"
+},
+{
+"s": "Unmanned Airspace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/vigilant-aerospace-launches-flighthorizon-tempo-3-0-at-oklahoma-spaceport/"
+}
+]
+},
+{
 "t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
 "c": "Krigen i Ukraina",
 "ts": 1798111739,
@@ -256,24 +271,23 @@
 "u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/"
 }
 ]
-},
-{
-"t": "Serbia Blast That Killed 20 Tied to Suspected GRU Drone Attack: NYT",
-"c": "Resten av verden",
-"ts": 1798047900,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/23/serbia-prva-iskra-explosion-drone-attack-russia-gru-nyt/"
-},
-{
-"s": "dev.ua",
-"u": "https://dev.ua/en/news/rosiia-bombyla-serbskyi-zavod-dronamy-1798026030"
-}
-]
 }
 ],
 "items": [
+{
+"t": "Vigilant's Spaceport Drone Software Now Warns When a Radar Goes Dark",
+"u": "https://dronexl.co/2026/12/24/vigilant-aerospace-flighthorizon-tempo-3-0-oklahoma-infinity-one-spaceport/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798145820
+},
+{
+"t": "Colorado DOT and CAIC Watch a Drone Avalanche Demo at A-Basin",
+"u": "https://dronexl.co/2026/12/24/colorado-dot-caic-drone-avalanche-mitigation-demo-arapahoe-basin/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798142580
+},
 {
 "t": "Air Force Drone Cell Gets Budget Role, Acquisition Link 'Complicated'",
 "u": "https://dronexl.co/2026/12/24/air-force-autonomous-warfare-integration-cell-awic-drone-robotics/",
@@ -2009,20 +2023,6 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1797591838
-},
-{
-"t": "Disaster relief drones fly in Tokyo archipelago exercise",
-"u": "https://www.unmannedairspace.info/uncategorized/disaster-relief-drones-fly-in-tokyo-archipelago-exercise/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797591263
-},
-{
-"t": "US Army awards Epirus contract expansion deal for mobile Leonidas systems",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-army-awards-epirus-contract-expansion-deal-for-mobile-leonidas-systems/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797589272
 }
 ],
 "nodate": [
