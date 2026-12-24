@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T07:31:41Z",
+"updated": "2026-12-24T08:24:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Poland will spend about $55 million on a drone detection system on the border with Ukraine, the Russian Federation and Belarus",
+"u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798099920
+},
 {
 "t": "Armed Man Fatally Shot by Police After Aiming Rifle at Colorado Springs DFR Drone",
 "u": "https://www.suasnews.com/2026/12/armed-man-fatally-shot-by-police-after-aiming-rifle-at-colorado-springs-dfr-drone/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Norden",
 "ts": 1797526677
-},
-{
-"t": "Israel Increases Export Licenses for Anti-Drone Systems to Ukraine",
-"u": "https://militarnyi.com/en/news/israel-export-licenses-anti-drone-systems-ukraine/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797526529
 }
 ],
 "nodate": [
