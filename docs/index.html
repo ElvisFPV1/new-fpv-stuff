@@ -110,6 +110,36 @@ main.wrap{padding-top:16px;padding-bottom:48px}
 .empty{grid-column:1/-1;padding:56px 0;color:var(--mute)}
 .more{display:block;margin:24px 0 0;height:44px;padding:0 18px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
 
+/* save star, price drops, stock */
+.card{position:relative}
+.br{display:none}
+.star{position:absolute;top:0;right:0;z-index:1;width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer;color:#121417}
+.star svg{width:22px;height:22px;fill:rgba(255,255,255,.85);stroke:#575d66;stroke-width:1.8;stroke-linejoin:round}
+.star:hover svg{stroke:#121417}
+.star[aria-pressed=true] svg{fill:var(--acc);stroke:var(--acc)}
+.was{font-size:13px;color:var(--acctext);white-space:nowrap}
+.was s{color:var(--mute);margin-right:4px}
+.out{color:var(--mute);font-weight:600}
+.else{margin:-8px 0 14px;font-size:14px;color:var(--mute)}
+.else button,.sv button{border:0;background:none;padding:0 2px;min-height:36px;color:var(--ink);font:600 14px Archivo,sans-serif;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;cursor:pointer}
+.else button+button,.sv button+button{margin-left:14px}
+.sv{margin:0 0 18px}
+.sv p{margin:0 0 2px}
+.sv form{display:flex;gap:8px;margin-top:8px;max-width:520px}
+.sv input{flex:1;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:16px Archivo,sans-serif;padding:0 12px}
+.sv form button,.sh-act button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:600 15px Archivo,sans-serif;text-decoration:none;cursor:pointer}
+.fltnum{display:flex;align-items:center;gap:8px;padding:8px 14px;font:15px Archivo,sans-serif}
+.fltnum input{width:84px;height:40px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:16px Archivo,sans-serif;padding:0 8px}
+.regmenu .clr{display:block;width:100%;min-height:42px;border:0;background:none;color:var(--ink);font:600 15px Archivo,sans-serif;text-align:left;padding:0 14px;cursor:pointer}
+body[data-mode=sav] #region,body[data-mode=sav] #when{display:none}
+.sh-act{display:flex;gap:8px;margin:16px 0 0}
+.sh-act button[aria-pressed=true]{border-color:var(--acc)}
+.sh-in h3{margin:20px 0 4px;font:600 15px Archivo,sans-serif}
+.sh-list{list-style:none;margin:0;padding:0;font-size:14px}
+.sh-list li{padding:6px 0;border-bottom:1px solid var(--line)}
+.sh-list.ph li{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+.sh-list small{display:block;color:var(--mute);font-size:12px}
+
 /* product sheet: look at a product without leaving the page */
 .sheet{width:min(920px,calc(100vw - 48px));max-width:none;max-height:min(88vh,760px);padding:0;border:0;border-radius:6px;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,12,15,.62)}
@@ -202,10 +232,10 @@ html:has(.sheet[open]){overflow:hidden}
 .nw-arch a[aria-current=page]{font-weight:650}
 .nw-arch small{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
 
-@media(max-width:900px){.row{flex-wrap:wrap}.search{flex:1 1 100%}#store,#sort{flex:1}select{max-width:none}}
+@media(max-width:900px){.row{flex-wrap:wrap}.br{display:block;flex:0 0 100%;height:8px}.row{row-gap:0}.search{flex:1 1 0}#store,#sort{flex:1}select{max-width:none}}
 @media(max-width:600px){
-  .mast{grid-template-columns:1fr}.nav{order:-1;justify-self:stretch;margin:-14px -16px 2px;padding:0 6px;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{flex:none;padding:0 9px}.nav .l{display:none}.nav .s{display:inline}
-  .row{flex-wrap:wrap}.search{flex:1 1 100%}select{flex:1;max-width:none;font-size:14px}.region summary{font-size:14px;padding:0 24px 0 8px}.region summary::after{right:9px}.region summary .l{display:none}.region summary .s{display:inline}.region{flex:none}.regmenu{left:auto}
+  .mast{grid-template-columns:1fr}.nav{order:-1;justify-self:stretch;margin:-14px -16px 2px;padding:0 6px;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{flex:none;padding:0 6.5px;font-size:15px}.nav .l{display:none}.nav .s{display:inline}
+  .row{flex-wrap:wrap}.search{flex:1 1 0}select{flex:1;max-width:none;font-size:14px}.region summary{font-size:14px;padding:0 24px 0 8px}.region summary::after{right:9px}.region summary .l{display:none}.region summary .s{display:inline}.region{flex:none}.regmenu{left:auto}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
   .card h2{font-size:14px}.lede{font-size:15px;line-height:1.45;margin-top:6px}.osd{font-size:12px;gap:2px 14px}
   .bar{top:-106px}/* search and menus scroll away; the category row stays */
@@ -217,7 +247,7 @@ html:has(.sheet[open]){overflow:hidden}
 <body>
 <header class="wrap mast">
   <h1>DRONES, CUAS AND NEWS</h1>
-  <nav class="nav" aria-label="Views"><a href="#fpv" id="nav-feed">FPV</a><a href="#drones" id="nav-cam"><span class="l">Camera drones</span><span class="s">Drones</span></a><a href="#cuas" id="nav-cuas">C-UAS</a><a href="#news" id="nav-news" aria-current="page">News</a><a href="#about" id="nav-about">About</a></nav>
+  <nav class="nav" aria-label="Views"><a href="#fpv" id="nav-feed">FPV</a><a href="#drones" id="nav-cam"><span class="l">Camera drones</span><span class="s">Drones</span></a><a href="#cuas" id="nav-cuas">C-UAS</a><a href="#news" id="nav-news" aria-current="page">News</a><a href="#saved" id="nav-sav">Saved</a><a href="#about" id="nav-about">About</a></nav>
   <p class="lede" id="lede">New FPV gear from shops and makers, newest first. Prices in NOK before shipping, VAT and customs.</p>
   <p class="osd" id="osd" aria-label="Status"><span><b id="osd-st">--/--</b> <span id="osd-w">stores</span> read</span><span><b id="osd-n">---</b> items</span><span>updated <b id="ago">--</b></span></p>
   <p class="status" id="meta">Loading the product list…</p>
@@ -228,11 +258,12 @@ html:has(.sheet[open]){overflow:hidden}
     <div class="row">
       <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
         <input id="q" type="search" placeholder="Search motors, O4, ELRS…" aria-label="Search products" autocomplete="off"></label>
+      <details class="region" id="flt"><summary id="fltsum">Filters</summary><div class="regmenu" id="fltmenu" role="group" aria-label="More filters"></div></details><i class="br"></i>
       <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
-      <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="90">3 months</option><option value="7">7 days</option><option value="1">24 hours</option><option value="100000">All time</option></select>
+      <select id="when" aria-label="Time window"><option value="30">30 days</option><option value="90">3 months</option><option value="7">7 days</option><option value="1">24 hours</option><option value="lv" id="lvopt" hidden disabled>Since last visit</option><option value="100000">All time</option></select>
       <details class="region" id="region"><summary id="regsum" aria-label="Choose which countries' stores to show">All regions</summary>
         <div class="regmenu" id="regmenu" role="group" aria-label="Store regions"></div></details>
-      <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option><option value="pwh" data-spec="pw">Power, high to low</option><option value="pwl" data-spec="pw">Power, low to high</option><option value="fqh" data-spec="fq">Frequency, high to low</option><option value="fql" data-spec="fq">Frequency, low to high</option></select>
+      <select id="sort" aria-label="Sort"><option value="">Newest</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option><option value="dr" data-spec="dr">Biggest price drop</option><option value="pwh" data-spec="pw">Power, high to low</option><option value="pwl" data-spec="pw">Power, low to high</option><option value="fqh" data-spec="fq">Frequency, high to low</option><option value="fql" data-spec="fq">Frequency, low to high</option></select>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Category"></div>
     <div class="facets" id="bands" hidden></div>
@@ -251,6 +282,9 @@ html:has(.sheet[open]){overflow:hidden}
   <p>The page has three product tabs. <b>FPV</b> lists new FPV gear from shops and makers. <b>Camera drones</b> lists ready-to-fly camera drones for consumers, industry, mapping, film, farming and public safety. <b>C-UAS</b> lists counter-drone products: everything that finds drones and everything that stops them. A product is only shown on one tab, and only once: when several stores or makers have the same product, the others are listed under "Also at".</p>
   <p>A script visits every source listed below, collects the newest products with picture and price, converts prices to NOK with that day's exchange rate from Norges Bank, and rebuilds this page. FPV shops are read every 10 minutes; the camera-drone and C-UAS makers about once an hour. The page loads the newest lists each time you open it.</p>
   <p>Tap a picture or a name to look at a product here, with every store that has it and what it costs there. Arrow keys or Previous and Next go through the list. The store name on a card goes straight to the store. On iPhone, Share and then "Add to Home Screen" gives the site its own icon.</p>
+  <p>The star on a card saves the product under <b>Saved</b>, on this device only. "Send to another device" there makes a link that adds the same list on your Mac or iPhone. A saved product stays on the list even if the store takes it down.</p>
+  <p>Prices are checked on every run. When a store lowers a price, the card shows the old price and the drop in percent for 30 days, and the product itself shows the price history (from 13 December 2026). Changes under 3 % are left out, since some stores convert currencies and move a little every day. "Sold out" is shown when the store says so; many stores don't tell, and then the card says nothing.</p>
+  <p>Search looks in the tab you are on, and tells you when the other tabs or an older time window have more. On a Mac, press / to search and S to save the product you are looking at. The page also opens without a connection, with the lists from the last time you were online.</p>
   <h2>FPV</h2>
   <p>Products are sorted by launch date: the date the store published the product when the store tells us, otherwise the date the store uploaded the product picture. When neither exists, the card says "Spotted" with the day this site first saw it. The default view is the last 30 days.</p>
   <p>Band, protocol and output power for VTX, VRX and radio gear are read from the product name, so check the store page before you buy. Jammers and drone detectors sold in FPV shops are shown on the C-UAS tab, and camera drones such as DJI Mini, Air and Mavic on the Camera drones tab. Some stores block scripts and can't be read on some days; they show in grey below.</p>
@@ -272,7 +306,9 @@ html:has(.sheet[open]){overflow:hidden}
 </section>
 
 <main class="wrap" id="feed">
+  <div class="sv" id="sv" hidden></div>
   <p class="count" id="count" aria-live="polite"></p>
+  <p class="else" id="else" hidden></p>
   <div class="grid" id="grid"></div>
   <div id="sentinel" aria-hidden="true" style="height:1px"></div>
   <button class="more" id="more" hidden>Show more</button>
@@ -405,7 +441,10 @@ function build(d){
   const out=[],mine=new Map(),xs=order.map(it=>({...it,c2:it.c2||catOf(it.n),t:toks(it.n),also:[]})),F=finder(xs);
   xs.forEach(x=>{
     const id=x.s+'|'+plain(x.n),twin=mine.get(id);
-    if(twin){twin.vr=(twin.vr||1)+1;if(x.nok!=null&&(twin.nok==null||x.nok<twin.nok)){twin.nok=x.nok;twin.pr=x.pr;twin.c=x.c;twin.u=x.u}return}// colours and sizes listed as separate products
+    if(twin){twin.vr=(twin.vr||1)+1;(twin.vu=twin.vu||[]).push(x.u);
+      // show the cheapest version that is in stock; sold out only when every version is
+      const better=!!twin.oos!==!!x.oos?!x.oos:x.nok!=null&&(twin.nok==null||x.nok<twin.nok);
+      if(better){twin.vu.push(twin.u);for(const k of ['nok','pr','c','u','ph','oos'])twin[k]=x[k]}return}// colours and sizes listed as separate products
     mine.set(id,x);
     const h=F.find(x,out,o=>o.s!==x.s&&mayMatch(o,x)&&!o.also.some(a=>a.s===x.s));
     if(h>=0){const hit=out[h],f=[hit.f,x.f].sort()[0];if(x.s==='elefun'){const keep={...hit,also:[]},also=[...hit.also,keep];Object.assign(hit,x,{also});F.add(hit,h)}else hit.also.push(x);hit.f=f}
@@ -417,6 +456,94 @@ function build(d){
   out.forEach(o=>{const ks=[o,...o.also].map(when).filter(w=>w&&!isNaN(w.t));const w=ks.sort((a,b)=>a.t-b.t)[0];o.t0=w?w.t:null;o.tq=w?w.q:'unknown'});
   return out;
 }
+// ---- Added 24 Dec 2026: price drops, stock, filters, saved products, search in other tabs, maker news ----
+const kv=v=>{try{return JSON.parse(localStorage.getItem(v)||'null')}catch(e){return null}},kp=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
+// "Since last visit": a visit ends when the page has not been open for four hours.
+let LV='';{const osl=t=>new Date(t).toLocaleDateString('sv-SE',{timeZone:'Europe/Oslo'}),v=kv('nfs-visit')||{},t=Date.now();
+  const n=v.cur&&t-v.cur>4*36e5?{prev:v.cur,cur:t}:{prev:v.prev,cur:t};kp('nfs-visit',n);
+  if(n.prev){LV=osl(n.prev);const o=document.getElementById('lvopt');o.hidden=o.disabled=false;o.textContent='Since last visit ('+new Date(n.prev).toLocaleDateString('en-GB',{day:'numeric',month:'short'})+')'}
+  setInterval(()=>{if(!document.hidden)kp('nfs-visit',{prev:n.prev,cur:Date.now()})},6e4)}
+// A drop = the price went down in the last 30 days, compared with the price the product had for most of the time before that.
+// A short price rise that goes back again is not a drop.
+function dropOf(a){if(a.dr!==undefined)return a.dr;a.dr=null;const h=a.ph;if(!h||h.length<2||a.nok==null||!a.pr)return null;
+  const last=h[h.length-1],T=d=>Date.parse(d+'T12:00:00Z');if(NOW-T(last[0])>30*DAY)return null;
+  const by=[];for(let i=0;i<h.length-1;i++){const days=Math.max(1,(T(h[i+1][0])-T(h[i][0]))/DAY),x=by.find(b=>Math.abs(b.p-h[i][1])<.03*b.p);x?x.d+=days:by.push({p:h[i][1],d:days})}
+  const ref=by.sort((x,y)=>y.d-x.d)[0].p,pc=Math.round(100*(1-a.pr/ref));
+  return pc<3?null:a.dr={pc,ref,nok:ref*a.nok/a.pr,day:last[0]}}
+const wasTxt=a=>{const d=dropOf(a);return d?` <span class="was"><s>${kr(d.nok)}</s>−${d.pc} %</span>`:''};
+const allOut=o=>!!o.oos&&o.also.every(a=>a.oos);
+function histHtml(shops){const l=shops.filter(a=>a.ph&&a.ph.length>1&&a.nok!=null&&a.pr);if(!l.length)return '';const f=d=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+  return '<h3>Price history</h3>'+l.map(a=>`${shops.length>1?`<p class="sh-note">${esc(SRC[a.s]?.name||a.s)}</p>`:''}<ul class="sh-list ph">${a.ph.slice(-6).reverse().map(([d,p])=>`<li><span>From ${esc(f(d))}</span><span>${kr(p*a.nok/a.pr)}</span></li>`).join('')}</ul>`).join('')}
+// Filters menu: only the choices that make sense on the tab.
+let FLT={};
+const FLTS={drop:['Price drops',o=>[o,...o.also].some(a=>dropOf(a))],stock:['Hide sold out',o=>!allOut(o)],multi:['In several stores',o=>o.also.length>0],priced:['Has a price',o=>[o,...o.also].some(a=>a.nok!=null)]};
+const FLTM={fpv:['drop','stock','multi'],cam:['priced','multi'],cuas:['priced','multi'],sav:['drop','stock']};
+const lowest=o=>Math.min(...[o,...o.also].map(a=>a.nok??Infinity));
+const fltN=()=>FLTM[MODE].filter(k=>FLT[k]).length+(FLT.lo||FLT.hi?1:0);
+function fltOk(o){for(const k of FLTM[MODE])if(FLT[k]&&!FLTS[k][1](o))return false;
+  if(FLT.lo||FLT.hi){const p=lowest(o);if(p===Infinity||(FLT.lo&&p<FLT.lo)||(FLT.hi&&p>FLT.hi))return false}return true}
+function fltSum(){const n=fltN();$('fltsum').textContent=n?`Filters (${n})`:'Filters'}
+function fltBuild(){$('fltmenu').innerHTML=FLTM[MODE].map(k=>`<label><input type="checkbox" value="${k}"${FLT[k]?' checked':''}>${FLTS[k][0]}</label>`).join('')+`<hr><div class="fltnum"><span>kr</span><input type="number" inputmode="numeric" min="0" id="flt-lo" placeholder="from" aria-label="Lowest price in NOK" value="${esc(FLT.lo||'')}"><span>to</span><input type="number" inputmode="numeric" min="0" id="flt-hi" placeholder="to" aria-label="Highest price in NOK" value="${esc(FLT.hi||'')}"></div><hr><button type="button" class="clr" id="flt-clr">Clear filters</button>`;fltSum()}
+$('fltmenu').addEventListener('change',e=>{const i=e.target;if(i.type==='checkbox'){if(i.checked)FLT[i.value]=1;else delete FLT[i.value]}else{const k=i.id==='flt-lo'?'lo':'hi',v=+i.value;if(v>0)FLT[k]=v;else delete FLT[k]}fltSum();chips();apply()});
+$('fltmenu').addEventListener('click',e=>{if(e.target.id!=='flt-clr')return;FLT={};fltBuild();$('flt').open=false;chips();apply()});
+// Search: say when another tab, or an older time window, has more.
+function elsewhere(q){const el=$('else');el.hidden=true;if(!q.length||MODE==='sav')return;const hit=o=>q.every(w=>o.k.includes(w)),b=[];
+  if(!cat&&!$('store').value&&!Object.keys(sel).length&&$('when').value!=='100000'){const n=ALL.filter(o=>hit(o)&&regOk(o)&&fltOk(o)).length-view.length;if(n>0)b.push(`<button type="button" data-e="old">${n} older</button>`)}
+  for(const [m,l] of SAV_CATS){if(m===MODE||!ST[m]||!ST[m].ALL)continue;const n=ST[m].ALL.filter(hit).length;if(n)b.push(`<button type="button" data-e="${m}">${n} in ${l}</button>`)}
+  if(b.length){el.innerHTML='Also: '+b.join('');el.hidden=false}}
+$('else').addEventListener('click',e=>{const k=e.target.dataset?.e;if(!k)return;if(k==='old'){$('when').value='100000';chips();apply();return}
+  Object.assign(ST[k],{q:$('q').value,cat:'',sel:{},st:'',wh:'100000',FLT:{},REG:new Set(ST[k].REGS)});location.hash=k==='cam'?'#drones':'#'+k});
+// Saved products: kept in this browser with enough to show them after a store takes them down.
+let SAVED=[],SAVU=new Set(),SAVDIRTY=false;
+const urlsOf=o=>[o.u,...(o.vu||[]),...(o.also||[]).flatMap(a=>[a.u,...(a.vu||[])])];
+function savLoad(){const l=kv('nfs-saved');SAVED=(Array.isArray(l)?l:[]).filter(x=>x&&x.n&&Array.isArray(x.us));SAVU=new Set(SAVED.flatMap(x=>x.us))}savLoad();
+const isSaved=o=>urlsOf(o).some(u=>SAVU.has(u));
+const snap=o=>({us:urlsOf(o),n:o.n,img:o.img||'',s:o.s,sn:SRC[o.s]?.name||ST[o.m]?.SRC?.[o.s]?.name||o.s,cn:o.cn||'',m:mo(o),c2:o.c2,nok:o.nok??null,pr:o.pr??null,c:o.c,at:Date.now()});
+function savToggle(o){savLoad();const us=new Set(urlsOf(o));if(isSaved(o))SAVED=SAVED.filter(x=>!x.us.some(u=>us.has(u)));else SAVED.unshift(o.sv||snap(o));
+  if(!kp('nfs-saved',SAVED))alert0('This browser doesn’t let the page keep a saved list (private window or full storage).');savLoad()}
+const starBtn=o=>{const on=isSaved(o);return `<button type="button" class="star" aria-pressed="${on}" aria-label="${on?'Remove from saved':'Save'}: ${esc(o.n)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg></button>`};
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.star');if(!b)return;const k=+b.closest('.card').dataset.i,o=view.find(x=>x.i===k);if(!o)return;savToggle(o);const on=isSaved(o);
+  b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',(on?'Remove from saved: ':'Save: ')+o.n);if(MODE==='sav')savTop()});
+$('sh-in').addEventListener('click',e=>{const o=view[SHI];if(!o)return;
+  if(e.target.id==='sh-save'){savToggle(o);const on=isSaved(o);e.target.setAttribute('aria-pressed',on);e.target.textContent=on?'★ Saved':'☆ Save';$('grid').querySelector(`[data-i="${o.i}"] .star`)?.setAttribute('aria-pressed',on);SAVDIRTY=true}
+  if(e.target.id==='sh-share')share(o.n,okUrl(o.u),e.target)});
+function share(title,url,btn){const said=btn.textContent,tell=t=>{btn.textContent=t;setTimeout(()=>btn.textContent=said,1800)};
+  const copy=()=>navigator.clipboard?navigator.clipboard.writeText(url).then(()=>tell('Link copied'),()=>prompt0(url)):prompt0(url);
+  if(navigator.share&&matchMedia('(pointer:coarse)').matches)navigator.share({title,url}).catch(e=>{if(e.name!=='AbortError')copy()});else copy()}
+let SAVMSG='';
+const alert0=t=>{SAVMSG=t;$('else').textContent=t;$('else').hidden=false};
+const prompt0=u=>alert0('Copy this link: '+u);
+// Saved tab: today's product when it is still listed, otherwise the copy made when it was saved.
+function savBuild(){savLoad();const by=new Map();for(const m of ['fpv','cam','cuas'])(ST[m]?.ALL||[]).forEach(o=>urlsOf(o).forEach(u=>{if(!by.has(u))by.set(u,o)}));
+  const src=Object.assign({},...['cuas','cam','fpv'].map(m=>ST[m]?.SRC||{})),seen=new Set(),all=[];
+  SAVED.forEach(x=>{const o=x.us.map(u=>by.get(u)).find(Boolean);if(o){if(!seen.has(o)){seen.add(o);all.push({...o,i:all.length,sv:x})}return}
+    if(!src[x.s])src[x.s]={k:x.s,name:x.sn||x.s};all.push({n:x.n,u:x.us[0],vu:x.us.slice(1),img:x.img,s:x.s,cn:x.cn,m:x.m,c2:x.c2,nok:x.nok,pr:x.pr,c:x.c,also:[],t0:null,gone:1,k:(x.n+' '+(x.sn||'')).toLowerCase(),i:all.length,sv:x})});
+  const old=ST.sav||{};ST.sav={...old,ALL:all,SRC:src,SOURCES:Object.values(src).sort((a,b)=>a.name.localeCompare(b.name)),REGS:[],REG:new Set(),cat:old.cat||'',sel:{},SINCE:'',wh:'100000',UPD:ST.fpv?.UPD};savTop()}
+function savTop(){const n=SAVED.length,ps=(ST.sav?.ALL||[]).filter(o=>isSaved(o)&&!o.gone).map(lowest).filter(p=>p<Infinity),sum=ps.reduce((a,b)=>a+b,0);
+  $('sv').innerHTML=`${n?`<p><b>${n} saved</b>${sum?`, ${kr(sum)} together at the lowest prices${ps.length<n?` (${ps.length} have a price)`:''}`:''}</p>`:''}<p>${n?'<button type="button" id="sv-send">Send to another device</button>':''}<button type="button" id="sv-add">Add from a link</button></p><form id="sv-form" hidden><input id="sv-in" type="text" placeholder="Paste the link here" aria-label="Link to a saved list" autocomplete="off"><button type="submit">Add</button></form>${SAVMSG?`<p role="status">${esc(SAVMSG)}</p>`:''}`}
+$('sv').addEventListener('click',e=>{if(e.target.id==='sv-send'){share('My saved drone gear',location.href.split('#')[0]+'#saved='+SAVED.map(x=>hid(x.us[0])).join('.'),e.target)}
+  if(e.target.id==='sv-add'){$('sv-form').hidden=!$('sv-form').hidden;if(!$('sv-form').hidden)$('sv-in').focus()}});
+$('sv').addEventListener('submit',e=>{e.preventDefault();const m=/#saved=([a-z0-9.]+)/.exec($('sv-in').value);if(!m){SAVMSG='That is not a link to a saved list. Use “Send to another device” on the other device to get one.';savTop();return}savTake(m[1])});
+// short id of an address (two 32-bit FNV-1a hashes), so a list of 50 products still makes a link that can be sent
+function hid(s){let a=0x811c9dc5,b=0x9747b28c;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,16777619);b=Math.imul(b^(c+i),16777619)}return (a>>>0).toString(36).padStart(7,'0')+(b>>>0).toString(36).slice(-3).padStart(3,'0')}
+function savTake(ids){savLoad();const want=new Set(ids.split('.').filter(Boolean)),got=new Set();let add=0;
+  for(const m of ['fpv','cam','cuas'])ST[m].ALL.forEach(o=>{const h=urlsOf(o).map(hid).filter(x=>want.has(x)&&!got.has(x));if(!h.length)return;h.forEach(x=>got.add(x));if(!isSaved(o)){const x=snap(o);x.sn=ST[m].SRC[o.s]?.name||o.s;SAVED.push(x);x.us.forEach(u=>SAVU.add(u));add++}});
+  const miss=want.size-got.size,ok=kp('nfs-saved',SAVED);SAVMSG=!ok?'This browser doesn’t let the page keep a saved list.':`${add?`Added ${add} product${add===1?'':'s'}.`:'You already had all of these.'}${miss>0?` ${miss} could not be added because no store lists ${miss===1?'it':'them'} now.`:''}`;
+  if(!add&&miss===want.size)SAVMSG='None of the products in that link are listed any more.';
+  savBuild();if(MODE==='sav'){loadMode('sav');chips();apply()}}
+function savImport(){const m=/^#saved=([a-z0-9.]+)/.exec(location.hash);if(!m)return;history.replaceState(null,'','#saved');savTake(m[1])}
+function sinceSaved(o){const x=o.sv;if(!x||!x.at)return '';const d=new Date(x.at).toLocaleDateString('en-GB',{day:'numeric',month:'short'}),a=[o,...o.also].find(y=>y.s===x.s&&y.c===x.c&&y.pr);
+  const df=!o.gone&&a&&x.pr?a.pr-x.pr:0,big=Math.abs(df)>=.03*(x.pr||1);return `<p class="also">Saved ${d}${big?`, ${kr(Math.abs(df)*a.nok/a.pr)} ${df<0?'cheaper':'dearer'} now`:''}</p>`}
+addEventListener('storage',e=>{if(e.key!=='nfs-saved'||!ST.fpv)return;savBuild();if(MODE==='sav'&&!$('sheet').open){loadMode('sav');chips();apply()}});
+// Headlines from the last week that name the maker (reads the News tab's list, never changes it).
+let HEADS=null;const NOTNAME=/^(Airspace|ART|Bee|Big|EDGE|Force|Indra|MARSS|TNO|SRC|RTX|FT|ERA|CILAS|STM|Aereo|Plath|Origin)$/;
+function makerNews(o,shops){if(mo(o)==='fpv')return;const names=[...new Set(shops.filter(a=>/^[xd]-/.test(a.s)).map(a=>(SRC[a.s]?.name||'').replace(/\s*[(/–].*$/,'').trim()))].filter(n=>n.length>2&&!NOTNAME.test(n));if(!names.length)return;const at=SHI;
+  (HEADS=HEADS||fetch('news/latest.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>d.items||[]).catch(()=>{HEADS=null;return []})).then(l=>{if(SHI!==at||view[SHI]!==o)return;
+    const rx=names.map(n=>new RegExp('(^|[^\\p{L}\\d])'+n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^\\p{L}\\d])','u')),hit=l.filter(x=>rx.some(r=>r.test(x.t))).slice(0,4),el=$('sh-news');if(!hit.length||!el)return;
+    el.innerHTML=`<h3>${esc(names[0])} in the news this week</h3><ul class="sh-list">${hit.map(x=>`<li><a href="${esc(okUrl(x.u))}" target="_blank" rel="noopener">${esc(x.t)} ↗</a><small>${esc(x.s)}, ${esc(rel(x.ts*1000))}</small></li>`).join('')}</ul>`})}
+// Offline: sw.js keeps the last page and lists.
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+const net=()=>{$('meta').textContent=navigator.onLine===false?'You are offline. These are the lists from the last time you were online.':''};addEventListener('online',net);addEventListener('offline',net);
 // Camera drones and C-UAS tabs (14 Dec 2026): same toolbar as FPV, with countries instead of store regions.
 const SUB={radar:['Radar','detect',1],acoustic:['Acoustic','detect',2],rf:['RF','detect',3],visual:['Visual (EO/IR)','detect',4],remoteid:['Remote ID','detect',5],
  jammer:['Jammers','counter',1],interceptor:['Interceptor drones','counter',2],shotgun:['Shotguns & anti-drone shot','counter',3],laser:['Laser','counter',4],microwave:['Microwave','counter',5],'40mm':['40 mm','counter',6],guns:['Guns & cannons','counter',7],missiles:['Missiles & rockets','counter',8],nets:['Nets & capture','counter',9],cyber:['Takeover & spoofing','counter',10]};
@@ -434,7 +561,9 @@ const rfF={id:'rft',label:'RF type',get:o=>sel.sub==='rf'&&(o.sub||[]).includes(
 const CUAS_FACETS={detect:[subF,rfF],counter:[subF,bandF]};
 const CAM_FACETS=Object.fromEntries([['',[sizeF]],...CAM_CATS.map(c=>[c[0],[sizeF]])]);
 const cnName=c=>c==='Russia'?'Orcs':c;
-const catHas=(o,c)=>(o.cs||[o.c2]).includes(c);
+const catsOf=o=>MODE==='sav'?[o.m]:o.cs||[o.c2];
+const catHas=(o,c)=>catsOf(o).includes(c);
+const SAV_CATS=[['fpv','FPV'],['cam','Camera drones'],['cuas','C-UAS']];
 // FPV shops' countries, for their jammers, detectors and camera drones on the other tabs
 const SHOP_CN={getfpv:'United States',pyrodrone:'United States',racedayquads:'United States',newbeedrone:'United States',rotorriot:'United States',rotorvillage:'Canada',truerc:'Canada',fpv24:'Germany',hobbyrc:'United Kingdom',unmanned:'United Kingdom',banggood:'China',aliexpress:'China',betafpv:'China',iflight:'China',phaser:'Australia',tbs:'China',rushfpv:'China',foxeer:'China',hglrc:'China',speedybee:'China',darwinfpv:'China',dji:'China',caddx:'China',runcam:'China',hdzero:'United States',emax:'United States',fatshark:'United States'};
 const shopCn=s=>s.region==='ua'?'Ukraine':s.region==='ru'?'Russia':s.region==='no'?'Norway':SHOP_CN[s.k]||'Other shops';
@@ -448,53 +577,59 @@ const MODES={
  cam:{ls:'nfs-cam',when:'100000',ph:'Search Mavic, thermal, VTOL…',who:'makers',all:'All makers',none:'Price on request',title:'Camera drones – DRONES, CUAS AND NEWS',
   lede:'Ready-to-fly camera drones, from pocket size to heavy lift. Prices in NOK where the drone is sold online.'},
  cuas:{ls:'nfs-cuas',when:'100000',ph:'Search radar, jammer, DroneGun…',who:'makers',all:'All makers',none:'Price on request',title:'C-UAS – DRONES, CUAS AND NEWS',
-  lede:'Everything that finds drones and everything that stops them. Most makers don’t publish prices.'}};
+  lede:'Everything that finds drones and everything that stops them. Most makers don’t publish prices.'},
+ sav:{ls:'nfs-sav',when:'100000',ph:'Search your saved products…',who:'stores',all:'All stores',none:'No price',title:'Saved – DRONES, CUAS AND NEWS',
+  lede:'Products you have starred, kept on this device.'}};
 let MODE='fpv',UPDS='';const ST={};
+const mo=o=>o.m||MODE;// the tab a product belongs to (the Saved tab mixes all three)
 const regName=r=>MODE==='fpv'?({ua:'Ukrainian',no:'Norway',other:'Other',ru:'Orcs'})[r]||r:cnName(r);
-function saveMode(){if(!ST[MODE])return;Object.assign(ST[MODE],{ALL,SRC,SOURCES,REGS,REG,cat,sel,SINCE,q:$('q').value,st:$('store').value||PEND_ST,so:$('sort').value,wh:$('when').value})}
-function loadMode(m){const s=ST[m];MODE=m;({ALL,SRC,SOURCES,REGS,REG,cat,sel,SINCE}=s);
-  CATS=m==='fpv'?FPV_CATS:m==='cuas'?CUAS_CATS:CAM_CATS;FACETS=m==='fpv'?FPV_FACETS:m==='cuas'?CUAS_FACETS:CAM_FACETS;
+function saveMode(){if(!ST[MODE])return;Object.assign(ST[MODE],{ALL,SRC,SOURCES,REGS,REG,cat,sel,SINCE,FLT,q:$('q').value,st:$('store').value||PEND_ST,so:$('sort').value,wh:$('when').value})}
+function loadMode(m){const s=ST[m];MODE=m;({ALL,SRC,SOURCES,REGS,REG,cat,sel,SINCE}=s);FLT=s.FLT||{};document.body.dataset.mode=m;
+  CATS=m==='fpv'?FPV_CATS:m==='cuas'?CUAS_CATS:m==='sav'?SAV_CATS:CAM_CATS;FACETS=m==='fpv'?FPV_FACETS:m==='cuas'?CUAS_FACETS:m==='sav'?{}:CAM_FACETS;
   PWC=m==='fpv'?FPV_PWC:m==='cuas'?new Set(['counter']):new Set();FQC=m==='fpv'?FPV_FQC:m==='cuas'?new Set(['counter']):new Set();
-  const M=MODES[m];$('q').value=s.q||'';$('q').placeholder=M.ph;$('when').value=s.wh||M.when;$('sort').value=s.so||'';if(!$('sort').value)$('sort').value='';PEND_ST=s.st||'';$('store').value='';
+  const M=MODES[m];$('q').value=s.q||'';$('q').placeholder=M.ph;$('when').value=s.wh||M.when;$('sort').value=s.so||'';if(!$('sort').value)$('sort').value='';if(!$('when').value||$('when').selectedOptions[0].disabled)$('when').value=M.when;PEND_ST=s.st||'';$('store').value='';
   $('store').setAttribute('aria-label',m==='fpv'?'Filter by store':'Filter by maker');$('osd-w').textContent=M.who;UPD=s.UPD||0;
   const ok=SOURCES.filter(x=>x.ok||x.count);$('osd-st').textContent=`${ok.length}/${SOURCES.length}`;$('osd-n').textContent=`${ALL.length}`;$('ago').textContent=ago();$('ago').parentNode.title='Updated '+(s.when||'');
   $('src').innerHTML=SOURCES.map(x=>`<li${x.ok?'':' class="off"'}><a href="${esc(okUrl(x.url))}" target="_blank" rel="noopener">${esc(x.name)}</a>${x.count?`<small>${esc(x.count)}</small>`:''}</li>`).join('');
   $('ledger').querySelector('h3').textContent=m==='fpv'?'Sources':'Makers and shops';
-  regBuild()}
+  regBuild();fltBuild()}
 function regBuild(){const fp=MODE==='fpv';$('regmenu').setAttribute('aria-label',fp?'Store regions':'Countries');$('regsum').setAttribute('aria-label',fp?'Choose which countries’ stores to show':'Choose countries');
   $('regmenu').innerHTML='<label><input type="checkbox" value="all">All<small data-rc="all"></small></label><hr>'+REGS.map(r=>`<label><input type="checkbox" value="${esc(r)}">${esc(regName(r))}<small data-rc="${esc(r)}"></small></label>`).join('')}
 const kr=v=>v==null?'':'kr\u00a0'+Math.round(v).toLocaleString('nb-NO').replace(/\u00a0/g,'\u202f');
 const orig=o=>{if(o.pr==null||o.c==='NOK')return '';const v=(+o.pr).toLocaleString('en-US',{minimumFractionDigits:o.pr>=1000?0:2,maximumFractionDigits:o.pr>=1000?0:2});return o.c==='USD'?'$'+v:o.c==='GBP'?'£'+v:o.c==='EUR'?'€'+v:o.c==='UAH'?v+' ₴':o.c+' '+v};
 function specsOf(o){
-  return MODE==='cuas'?[...(o.sub||[]).map(x=>x==='rf'&&rfType(o)==='avs'?'RF, analog video scanner':SUB[x]?.[0]),!(o.sub||[]).length&&catHas(o,'c2')?'Command & control':'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw?fmtPw(o.pw):''].filter(Boolean)
-   :MODE==='cam'?[...(o.cs||[]).map(x=>CATNAME[x]),o.sz?SIZE[o.sz]?.[0]:''].filter(Boolean)
+  return mo(o)==='cuas'?[...(o.sub||[]).map(x=>x==='rf'&&rfType(o)==='avs'?'RF, analog video scanner':SUB[x]?.[0]),!(o.sub||[]).length&&catHas(o,'c2')?'Command & control':'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw?fmtPw(o.pw):''].filter(Boolean)
+   :mo(o)==='cam'?[...(o.cs||[]).map(x=>CATNAME[x]),o.sz?SIZE[o.sz]?.[0]:''].filter(Boolean)
    :SPEC.has(o.c2)?[o.c2==='rx'&&protoOf(o)!=='other'?protoF.name(protoOf(o)):'',...(o.fb||[]).map(b=>BAND[b]?.[0]||b),o.pw&&o.c2!=='vrx'?fmtPw(o.pw):''].filter(Boolean):[];}
 function card(o){
   const s=SRC[o.s]||{name:o.s},u=esc(okUrl(o.u));
-  const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]||(MODE==='fpv'?ICON.gear:ICON.drone)}</svg></div>`;
+  const glyph=`<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]||(mo(o)==='fpv'?ICON.gear:ICON.drone)}</svg></div>`;
   const img=o.img?`<img src="${esc(okUrl(o.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const p=this.parentNode;this.remove();p&&(p.querySelector('.tile').hidden=false)">`:'';
-  const price=o.nok!=null?`<span><span class="price">${kr(o.nok)}</span>${o.c!=='NOK'?`<span class="orig">${esc(orig(o))}</span>`:''}</span>`:`<span class="price none">${MODES[MODE].none}</span>`;
+  const price=o.nok!=null?`<span><span class="price">${kr(o.nok)}</span>${o.c!=='NOK'?`<span class="orig">${esc(orig(o))}</span>`:''}${wasTxt(o)}</span>`:`<span class="price none">${MODES[mo(o)].none}</span>`;
   const today=o.t0!=null&&NOW-o.t0<DAY;
   const when=o.t0!=null?`<span class="${today?'today':''}" title="${o.tq==='seen'?'First seen by this site':o.tq==='image'?'Picture uploaded by the store':'Published by the store'}">${o.tq==='seen'?'Spotted':'Launched'} ${rel(o.t0)}</span>`:'';
   const n=o.also.length+1;
   const specs=specsOf(o);
-  const also=o.also.length?`<p class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}</a>${a.nok!=null?' '+kr(a.nok):''}`).join(', ')}</p>`:'';
-  return `<article class="card" data-i="${o.i}"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}${glyph}</a><div class="body">
-  <p class="top">${MODE!=='fpv'?`<span class="cn">${esc(cnName(o.cn||regOf(o.s)))}</span>`:''}${when}${n>1?`<span>${n} ${MODE==='fpv'?'stores':'sources'}</span>`:''}${o.vr?`<span>${o.vr} versions</span>`:''}</p>
+  const also=o.also.length?`<p class="also">Also at ${o.also.map(a=>`<a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener">${esc(SRC[a.s]?.name||a.s)}</a>${a.nok!=null?' '+kr(a.nok):''}${dropOf(a)?` (−${dropOf(a).pc} %)`:''}${a.oos?' (sold out)':''}`).join(', ')}</p>`:'';
+  return `<article class="card" data-i="${o.i}"><a class="pic" href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}${glyph}</a>${starBtn(o)}<div class="body">
+  <p class="top">${mo(o)!=='fpv'?`<span class="cn">${esc(cnName(o.cn||regOf(o.s)))}</span>`:''}${o.gone?'<span class="out">No longer listed</span>':''}${o.oos?`<span class="out">${allOut(o)?'Sold out':'Sold out at '+esc(s.name)}</span>`:''}${when}${n>1?`<span>${n} ${mo(o)==='fpv'?'stores':'sources'}</span>`:''}${o.vr?`<span>${o.vr} versions</span>`:''}</p>
   <h2><a href="${u}" target="_blank" rel="noopener"${o.n0?` title="${esc(o.n0)}" lang="en"`:''}>${esc(o.n)}</a></h2>${specs.length?`<p class="specs">${specs.map(esc).join(' / ')}</p>`:''}
-  <p class="foot">${price}<a class="go" href="${u}" target="_blank" rel="noopener" aria-label="Open ${esc(o.n)} at ${esc(s.name)} (new tab)">${esc(s.name)} ↗</a></p>${also}</div></article>`;
+  <p class="foot">${price}<a class="go" href="${u}" target="_blank" rel="noopener" aria-label="Open ${esc(o.n)} at ${esc(s.name)} (new tab)">${esc(s.name)} ↗</a></p>${also}${MODE==='sav'?sinceSaved(o):''}</div></article>`;
 }
 // The product sheet: bigger picture, description, all stores by price. The Back button (or swipe) closes it.
 let SHI=-1;
 function sheetDraw(){const o=view[SHI];if(!o)return;
   const shops=[o,...o.also].sort((a,b)=>(a.nok==null)-(b.nok==null)||(a.nok||0)-(b.nok||0)),src=k=>SRC[k]||{name:k};
-  const when=o.t0!=null?`${o.tq==='seen'?'First seen here':o.tq==='image'?'Picture uploaded by the store':MODE==='fpv'?'Published by the store':'Page published by the maker'} ${new Date(o.t0).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}. `:'';
+  const when=o.t0!=null?`${o.tq==='seen'?'First seen here':o.tq==='image'?'Picture uploaded by the store':mo(o)==='fpv'?'Published by the store':'Page published by the maker'} ${new Date(o.t0).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}. `:'';
   const sp=specsOf(o);
-  $('sh-in').innerHTML=`<div class="pic">${o.img?`<img src="${esc(okUrl(o.img))}" alt="" referrerpolicy="no-referrer" onerror="const p=this.parentNode;this.remove();p&&(p.querySelector('.tile').hidden=false)">`:''}<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]||(MODE==='fpv'?ICON.gear:ICON.drone)}</svg></div></div>
-  <div><p class="top">${MODE!=='fpv'?`<span class="cn">${esc(cnName(o.cn||regOf(o.s)))}</span>`:`<span>${esc(CATS.find(c=>c[0]===o.c2)?.[1]||'')}</span>`}${o.vr?`<span>${o.vr} versions</span>`:''}</p>
+  $('sh-in').innerHTML=`<div class="pic">${o.img?`<img src="${esc(okUrl(o.img))}" alt="" referrerpolicy="no-referrer" onerror="const p=this.parentNode;this.remove();p&&(p.querySelector('.tile').hidden=false)">`:''}<div class="tile"${o.img?' hidden':''}><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[o.c2]||(mo(o)==='fpv'?ICON.gear:ICON.drone)}</svg></div></div>
+  <div><p class="top">${mo(o)!=='fpv'?`<span class="cn">${esc(cnName(o.cn||regOf(o.s)))}</span>`:`<span>${esc(FPV_CATS.find(c=>c[0]===o.c2)?.[1]||'')}</span>`}${o.vr?`<span>${o.vr} versions</span>`:''}</p>
   <h2 id="sh-name">${esc(o.n)}</h2>${o.n0?`<p class="n0">${esc(o.n0)}</p>`:''}${sp.length?`<p class="specs">${sp.map(esc).join(' / ')}</p>`:''}${o.x?`<p class="x">${esc(o.x.length>=395?o.x.replace(/\s+\S*$/,'')+'…':o.x)}</p>`:''}
-  <ul class="sh-shops">${shops.map(a=>`<li><a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener"><b>${esc(src(a.s).name)} ↗</b>${a.c!=='NOK'&&a.nok!=null?`<span class="orig">${esc(orig(a))}</span>`:''}${a.nok!=null?`<span class="price">${kr(a.nok)}</span>`:`<span class="price none">${MODES[MODE].none}</span>`}</a></li>`).join('')}</ul>
+  <div class="sh-act"><button type="button" id="sh-save" aria-pressed="${isSaved(o)}">${isSaved(o)?'★ Saved':'☆ Save'}</button><button type="button" id="sh-share">Share</button></div>
+  <ul class="sh-shops">${shops.map(a=>`<li><a href="${esc(okUrl(a.u))}" target="_blank" rel="noopener"><b>${esc(src(a.s).name)} ↗${a.oos?' <span class="out">Sold out</span>':''}</b>${a.c!=='NOK'&&a.nok!=null?`<span class="orig">${esc(orig(a))}</span>`:''}${wasTxt(a)}${a.nok!=null?`<span class="price">${kr(a.nok)}</span>`:`<span class="price none">${MODES[mo(o)].none}</span>`}</a></li>`).join('')}</ul>
+  ${histHtml(shops)}<div id="sh-news"></div>
   <p class="sh-note">${when}${shops.some(a=>a.nok!=null)?'Prices are before shipping, VAT and customs. ':''}${o.ims?'The picture is from an image search and may show a similar product.':''}</p></div>`;
+  makerNews(o,shops);
   $('sh-pos').textContent=(SHI+1)+' / '+view.length;$('sh-prev').disabled=SHI<=0;$('sh-next').disabled=SHI>=view.length-1;$('sheet').scrollTop=0}
 function sheetOpen(i){SHI=i;sheetDraw();if(!$('sheet').open){history.pushState({sheet:1},'');$('sheet').showModal();$('sh-x').focus({preventScroll:true})}}
 function sheetGo(d){const n=SHI+d;if(n<0||n>=view.length)return;SHI=n;while(shown<=n&&shown<view.length)apply(false);sheetDraw()}
@@ -504,12 +639,12 @@ $('grid').addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.al
 $('sh-prev').addEventListener('click',()=>sheetGo(-1));$('sh-next').addEventListener('click',()=>sheetGo(1));$('sh-x').addEventListener('click',sheetShut);
 $('sheet').addEventListener('cancel',e=>{e.preventDefault();sheetShut()});
 $('sheet').addEventListener('click',e=>{if(e.target===$('sheet'))sheetShut()});
-$('sheet').addEventListener('keydown',e=>{if(e.key==='ArrowRight')sheetGo(1);else if(e.key==='ArrowLeft')sheetGo(-1)});
-$('sheet').addEventListener('close',()=>{const o=view[SHI],c=o&&$('grid').querySelector(`[data-i="${o.i}"]`);if(c){c.scrollIntoView({block:'nearest'});c.querySelector('h2 a').focus({preventScroll:true})}});
+$('sheet').addEventListener('keydown',e=>{if(e.key==='ArrowRight')sheetGo(1);else if(e.key==='ArrowLeft')sheetGo(-1);else if(e.key.toLowerCase()==='s'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)$('sh-save').click()});
+$('sheet').addEventListener('close',()=>{if(SAVDIRTY){SAVDIRTY=false;if(MODE==='sav'){const y=scrollY;savBuild();loadMode('sav');chips();apply();scrollTo(0,y);return}}const o=view[SHI],c=o&&$('grid').querySelector(`[data-i="${o.i}"]`);if(c){c.scrollIntoView({block:'nearest'});c.querySelector('h2 a').focus({preventScroll:true})}});
 addEventListener('popstate',()=>{if($('sheet').open)$('sheet').close()});
-const regOf=k=>{const s=SRC[k]||{};return s.region||(MODE!=='fpv'?'Other shops':s.ua?'ua':k==='elefun'?'no':'other')};
+const regOf=k=>{const s=SRC[k]||{};return s.region||(MODE!=='fpv'&&MODE!=='sav'?'Other shops':s.ua?'ua':k==='elefun'?'no':'other')};
 const regOk=o=>REG.size===REGS.length||[o,...o.also].some(x=>REG.has(regOf(x.s)));
-const inBase=o=>inTime(o)&&regOk(o);
+const inBase=o=>inTime(o)&&regOk(o)&&fltOk(o);
 function regUI(){
   const box=$('region'),fp=MODE==='fpv';box.querySelectorAll('input').forEach(i=>{i.checked=i.value==='all'?REG.size===REGS.length:REG.has(i.value)});
   const on=REGS.filter(r=>REG.has(r)),sh={ua:'UA',no:'NO',other:'Other',ru:'Orcs'};
@@ -518,35 +653,39 @@ function regUI(){
   const n={},pool=ALL.filter(inTime);pool.forEach(o=>{const rs=new Set([o,...o.also].map(x=>regOf(x.s)));rs.forEach(r=>n[r]=(n[r]||0)+1)});
   box.querySelectorAll('[data-rc]').forEach(e=>{const r=e.dataset.rc;e.textContent=r==='all'?pool.length:(n[r]||0)});
 }
-function inTime(o){const w=+$('when').value||30,cut=NOW-w*DAY;return o.t0!=null?o.t0>=cut:(w>=30&&Date.parse(SINCE+'T00:00:00')>=cut)}
+function inTime(o){if(MODE==='sav')return true;return inWin(o,$('when').value,SINCE)}
+function inWin(o,v,SINCE){if(v==='lv')return !!LV&&(o.f||'')>=LV&&(o.t0==null||NOW-o.t0<30*DAY);const w=+v||30,cut=NOW-w*DAY;return o.t0!=null?o.t0>=cut:(w>=30&&Date.parse(SINCE+'T00:00:00')>=cut)}
 function rel(t){const d=Math.floor((NOW-t)/DAY);return d<=0?'today':d===1?'yesterday':d<30?d+' days ago':new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}
 function apply(reset=true){
   if(reset)BASE=ALL.filter(inBase);
   const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),st=$('store').value;
   view=BASE.filter(o=>(!cat||catHas(o,cat))&&facetOk(o)&&(!st||o.s===st||o.also.some(a=>a.s===st))&&q.every(w=>o.k.includes(w)));
   const so=$('sort').value;
-  if(!so)view.sort((a,b)=>(b.t0??-1)-(a.t0??-1)||a.i-b.i);
+  if(!so&&MODE==='sav')view.sort((a,b)=>a.i-b.i);// last saved first
+  else if(!so)view.sort((a,b)=>(b.t0??-1)-(a.t0??-1)||a.i-b.i);
   else if(PWC.has(cat)&&(so==='pwh'||so==='pwl')){const d=so==='pwl'?1:-1;view.sort((a,b)=>(a.pw==null)-(b.pw==null)||d*((a.pw||0)-(b.pw||0)))}
   else if(FQC.has(cat)&&(so==='fqh'||so==='fql')){const d=so==='fql'?1:-1,f=o=>o.fb&&o.fb.length?Math[d>0?'min':'max'](...o.fb.map(b=>BAND[b]?.[1]||0)):null;view.sort((a,b)=>(f(a)==null)-(f(b)==null)||d*((f(a)||0)-(f(b)||0)))}
+  else if(so==='dr'){const d=o=>Math.max(0,...[o,...o.also].map(a=>dropOf(a)?.pc||0));view.sort((a,b)=>d(b)-d(a))}
   else if(so==='lo'||so==='hi'){const d=so==='lo'?1:-1;view.sort((a,b)=>(a.nok==null)-(b.nok==null)||d*((a.nok||0)-(b.nok||0)))}
   if(reset){shown=0;$('grid').innerHTML=''}
   const next=view.slice(shown,shown+PAGE);shown+=next.length;
   $('grid').insertAdjacentHTML('beforeend',next.map(card).join(''));
-  if(reset&&!so&&!q.length&&innerWidth>600)$('grid').firstElementChild?.classList.add('lead');
+  if(reset&&MODE!=='sav'&&!so&&!q.length&&innerWidth>600)$('grid').firstElementChild?.classList.add('lead');
   if(!view.length){
-    const older=st?ALL.filter(o=>(o.s===st||o.also.some(a=>a.s===st))&&(!cat||catHas(o,cat))).length:0,nm=st?(SRC[st]?.name||st):'';
-    const act=[cat&&CATS.find(c=>c[0]===cat)?.[1],...(FACETS[cat]||[]).filter(f=>sel[f.id]).map(f=>'“'+f.name(sel[f.id])+'”'),q.length&&('search “'+q.join(' ')+'”')].filter(Boolean);
-    $('grid').innerHTML=`<p class="empty">${older&&$('when').value!=='100000'?`${esc(nm)} has ${older} product${older===1?'':'s'} here, but none launched in this time window.<br><button type="button" class="more" id="widen">Show all ${older} from ${esc(nm)}</button>`:`Nothing matches${act.length?' with '+esc(act.join(' + ')):''}.`+(act.length?`<br><button type="button" class="more" id="clearf">Clear filters</button>`:'<br>Try a longer time window.')}</p>`;
-    $('clearf')?.addEventListener('click',()=>{cat='';sel={};$('q').value='';chips();apply()});
+    const older=st&&!fltN()?ALL.filter(o=>(o.s===st||o.also.some(a=>a.s===st))&&(!cat||catHas(o,cat))).length:0,nm=st?(SRC[st]?.name||st):'';
+    const act=[cat&&CATS.find(c=>c[0]===cat)?.[1],...(FACETS[cat]||[]).filter(f=>sel[f.id]).map(f=>'“'+f.name(sel[f.id])+'”'),q.length&&('search “'+q.join(' ')+'”'),fltN()&&'your filters'].filter(Boolean);
+    $('grid').innerHTML=MODE==='sav'&&!ALL.length?'<p class="empty">Nothing saved yet. Tap the star on a product to keep it here.</p>':`<p class="empty">${older&&$('when').value!=='100000'?`${esc(nm)} has ${older} product${older===1?'':'s'} here, but none launched in this time window.<br><button type="button" class="more" id="widen">Show all ${older} from ${esc(nm)}</button>`:`Nothing matches${act.length?' with '+esc(act.join(' + ')):''}.`+(act.length?`<br><button type="button" class="more" id="clearf">Clear filters</button>`:'<br>Try a longer time window.')}</p>`;
+    $('clearf')?.addEventListener('click',()=>{cat='';sel={};FLT={};fltBuild();$('q').value='';chips();apply()});
     $('widen')?.addEventListener('click',()=>{$('when').value='100000';chips();apply()});
   }
   $('count').textContent=`${view.length} product${view.length===1?'':'s'}${cat||st||q.length?' match':''}`;
+  if(reset)elsewhere(q);
   $('more').hidden=shown>=view.length||'IntersectionObserver' in window;
-  try{localStorage.setItem(MODES[MODE].ls,JSON.stringify({cat,st,so:$('sort').value,sel,wh:$('when').value,rg:[...REG],kn:REGS,v2:1}))}catch(e){}
+  try{localStorage.setItem(MODES[MODE].ls,JSON.stringify({cat,st,so:$('sort').value,sel,wh:$('when').value,rg:[...REG],kn:REGS,v2:1,fl:FLT}))}catch(e){}
 }
 function bandChips(){
   const el=$('bands'),FS=FACETS[cat];el.hidden=!FS;
-  document.querySelectorAll('#sort [data-spec]').forEach(o=>{const on=o.dataset.spec==='pw'?PWC.has(cat):FQC.has(cat);o.hidden=!on;o.disabled=!on});
+  document.querySelectorAll('#sort [data-spec]').forEach(o=>{const on=o.dataset.spec==='dr'?MODE==='fpv'||MODE==='sav':o.dataset.spec==='pw'?PWC.has(cat):FQC.has(cat);o.hidden=!on;o.disabled=!on});
   const sel0=$('sort').selectedOptions[0];if(sel0&&sel0.disabled)$('sort').value='';
   if(!FS){sel={};el.innerHTML='';return}
   el.hidden=false;
@@ -562,12 +701,12 @@ function bandChips(){
 }
 function storeOpts(){
   const el=$('store'),cur=el.value||PEND_ST,n={};PEND_ST='';BASE.forEach(o=>{n[o.s]=(n[o.s]||0)+1;o.also.forEach(a=>n[a.s]=(n[a.s]||0)+1)});
-  el.innerHTML=`<option value="">${MODES[MODE].all}</option>`+SOURCES.filter(s=>(s.ok||n[s.k])&&REG.has(regOf(s.k))).map(s=>`<option value="${esc(s.k)}">${esc(s.name)} (${n[s.k]||0})</option>`).join('');
+  el.innerHTML=`<option value="">${MODES[MODE].all}</option>`+SOURCES.filter(s=>MODE==='sav'?n[s.k]:(s.ok||n[s.k])&&REG.has(regOf(s.k))).map(s=>`<option value="${esc(s.k)}">${esc(s.name)} (${n[s.k]||0})</option>`).join('');
   el.value=cur;if(el.value!==cur)el.value='';
 }
 function chips(){if(cat&&!ALL.some(o=>catHas(o,cat)&&inBase(o)))cat='';
   BASE=ALL.filter(inBase);storeOpts();regUI();const st=$('store').value,pool=st?BASE.filter(o=>o.s===st||o.also.some(a=>a.s===st)):BASE;
-  const n={};pool.forEach(o=>(o.cs||[o.c2]).forEach(c=>n[c]=(n[c]||0)+1));if(cat&&!n[cat]){cat='';sel={}}
+  const n={};pool.forEach(o=>catsOf(o).forEach(c=>n[c]=(n[c]||0)+1));if(cat&&!n[cat]){cat='';sel={}}
   const list=[['','All',pool.length],...CATS.filter(c=>n[c[0]]).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'})).map(c=>[c[0],c[1],n[c[0]]])];
   bandChips();$('chips').innerHTML=list.map(([k,l,c])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(l)}<small>${c}</small></button>`).join('');
   const on=$('chips').querySelector('[aria-pressed=true]');if(on&&cat)$('chips').scrollLeft=on.offsetLeft-$('chips').offsetLeft-16;
@@ -582,8 +721,9 @@ $('region').addEventListener('change',e=>{const i=e.target;if(i.tagName!=='INPUT
   else if(i.checked)REG.add(i.value);
   else if(REG.size>1)REG.delete(i.value);
   chips();apply()});
-document.addEventListener('click',e=>{const b=$('region');if(b.open&&!b.contains(e.target))b.open=false});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')$('region').open=false});
+document.addEventListener('click',e=>{for(const b of [$('region'),$('flt')])if(b.open&&!b.contains(e.target))b.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('region').open=$('flt').open=false;
+  if(e.key==='/'&&!$('feed').hidden&&!$('sheet').open&&!/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName||'')&&!e.metaKey&&!e.ctrlKey){e.preventDefault();$('q').focus();$('q').select()}});
 $('region').addEventListener('toggle',()=>{if($('region').open)regUI()});
 function fill(){let n=0;while(n++<20&&shown<view.length&&!$('feed').hidden&&$('sentinel').getBoundingClientRect().top<innerHeight+1500)apply(false)}
 if('IntersectionObserver' in window){new IntersectionObserver(()=>fill(),{rootMargin:'1500px 0px'}).observe($('sentinel'))}
@@ -655,12 +795,13 @@ function showNews(want){
       $('nw-more').onclick=nwMore;nwApply();nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – DRONES, CUAS AND NEWS';nwFill()})})
   .catch(()=>{$('nw-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
 let nwT=0;addEventListener('scroll',()=>{if(!nwT)nwT=setTimeout(()=>{nwT=0;nwFill()},150)},{passive:true});
-function route(){const h=location.hash,ab=h==='#about',nw=h===''||h==='#'||h==='#news'||h.startsWith('#news/'),feed=!ab&&!nw,m=h==='#cuas'?'cuas':h==='#drones'?'cam':'fpv';
+function route(){const h=location.hash,ab=h==='#about',nw=h===''||h==='#'||h==='#news'||h.startsWith('#news/'),feed=!ab&&!nw,m=h==='#cuas'?'cuas':h==='#drones'?'cam':h==='#saved'||h.startsWith('#saved=')?'sav':'fpv';
   $('about').hidden=!ab;$('news').hidden=!nw;$('feed').hidden=ab||nw;$('barwrap').hidden=ab||nw;$('ledger').hidden=ab||nw;
   $('lede').hidden=nw;$('osd').hidden=nw;$('meta').hidden=nw;
   $('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-news').setAttribute('aria-current',nw?'page':'false');
-  [['fpv','nav-feed'],['cam','nav-cam'],['cuas','nav-cuas']].forEach(([k,id])=>$(id).setAttribute('aria-current',feed&&m===k?'page':'false'));
+  [['fpv','nav-feed'],['cam','nav-cam'],['cuas','nav-cuas'],['sav','nav-sav']].forEach(([k,id])=>$(id).setAttribute('aria-current',feed&&m===k?'page':'false'));
   if(feed){$('lede').textContent=MODES[m].lede;document.title=MODES[m].title;
+    $('sv').hidden=m!=='sav';$('osd').hidden=$('ledger').hidden=m==='sav';if(ST.fpv){if(m==='sav')savBuild();savImport()}
     if(m!==MODE){if(ST[m]){saveMode();loadMode(m);chips();apply();window.scrollTo(0,0)}else MODE=m}}
   else if(!nw){document.title='DRONES, CUAS AND NEWS';$('lede').textContent='New FPV gear, camera drones and counter-drone (C-UAS) products from shops and makers, newest first, on one page. Prices are in NOK before shipping, VAT and customs.'}
   if(nw){showNews(h.slice(6));window.scrollTo(0,0)}else if(ab)window.scrollTo(0,0)}
@@ -695,9 +836,11 @@ function prepare(D,first){
     ST[m]={...old,ALL:all,SRC,SOURCES:d.sources,REGS:regs,REG:reg,cat:old.cat||'',sel:old.sel||{},SINCE,UPD:st.t,when:st.s,wh:old.wh||MODES[m].when};
     if(first)restore(m);
   }
+  for(const m of ['fpv','cam','cuas'])ST[m].ALL.forEach(o=>o.m=m);
+  savBuild();if(first)restore('sav');savImport();
   UPDS=stamps(D);
   const s0=ST.fpv,ok=dF.sources.filter(s=>s.ok);
-  $('meta').textContent='';
+  net();
   if(D.fpv.rates)$('rates').textContent=['USD','EUR','GBP','CAD','AUD'].filter(c=>D.fpv.rates[c]).map(c=>`1 ${c} = ${(+D.fpv.rates[c]).toFixed(2)} NOK`).join(', ')+(D.fpv.rateSource?' ('+D.fpv.rateSource+')':'');
   $('about-meta').textContent=`Last update of the FPV list: ${s0.when}. ${s0.ALL.length} FPV products from ${ok.length} of ${dF.sources.length} sources; ${ST.cam.ALL.length} camera drones and ${ST.cuas.ALL.length} C-UAS products.`+(dF.rates?` Exchange rates (${dF.rateSource||''}): `+Object.entries(dF.rates).filter(([c])=>c!=='NOK').map(([c,v])=>`1 ${c} = ${(+v).toFixed(2)} NOK`).join(', ')+'.':'');
   $('about-src').innerHTML=dF.sources.map(s=>`<tr><td><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.region==='ua'||s.ua?' <small>UA</small>':s.region==='no'||s.k==='elefun'?' <small>NO</small>':s.region==='ru'?' <small>RU</small>':''}</td><td class="${s.ok?'st-ok':'st-off'}">${s.ok?'Read':'Not readable'}</td><td>${s.ok?esc(s.count):'–'}</td></tr>`).join('');
@@ -706,7 +849,7 @@ function prepare(D,first){
   loadMode(MODE);chips();apply();
 }
 function restore(m){try{const s=ST[m],M=JSON.parse(localStorage.getItem(MODES[m].ls)||'{}');
-  if(M.cat&&s.ALL.some(o=>catHas(o,M.cat)))s.cat=M.cat;if(M.so)s.so=M.so;if(M.wh)s.wh=M.wh;if(M.sel&&typeof M.sel==='object'&&!Array.isArray(M.sel))s.sel=M.sel;
+  if(M.cat&&s.ALL.some(o=>catHas(o,M.cat)))s.cat=M.cat;if(M.so)s.so=M.so;if(M.wh)s.wh=M.wh;if(M.fl&&typeof M.fl==='object')s.FLT=M.fl;if(M.sel&&typeof M.sel==='object'&&!Array.isArray(M.sel))s.sel=M.sel;
   if(Array.isArray(M.rg)){const r=M.rg.filter(x=>s.REGS.includes(x));if(m==='fpv'&&!M.v2&&['ua','no','other'].every(x=>r.includes(x)))r.push('ru');if(Array.isArray(M.kn))s.REGS.forEach(x=>{if(!M.kn.includes(x)&&M.kn.every(k=>M.rg.includes(k)))r.push(x)});else if(m!=='fpv'&&r.length>=s.REGS.length-4)r.push(...s.REGS);if(r.length)s.REG=new Set(r)}else if(m==='fpv'&&M.ua===false)s.REG=new Set(['no','other']);
   if(M.st&&s.SOURCES.some(x=>x.k===M.st&&s.REG.has(x.region||(m==='fpv'?regOfSrc(x):''))))s.st=M.st}catch(e){}}
 const regOfSrc=x=>x.region||(x.ua?'ua':x.k==='elefun'?'no':'other');
