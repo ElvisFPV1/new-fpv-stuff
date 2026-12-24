@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T22:18:50Z",
+"updated": "2026-12-24T03:22:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -53,8 +53,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -438,6 +438,13 @@
 "ts": 1798023480
 },
 {
+"t": "Best SD Cards for FPV Drones, Action Cameras, Goggles, Radios and Blackbox",
+"u": "https://oscarliang.com/sd-cards-fpv/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798022467
+},
+{
 "t": "Intelic and defense partners test integrated counter-drone systems in the Netherlands",
 "u": "https://cuashub.com/en/content/intelic-and-defense-partners-test-integrated-counter-drone-systems-in-the-netherlands/",
 "s": "CUAS Hub",
@@ -639,6 +646,13 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797963240
+},
+{
+"t": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
+"u": "https://oscarliang.com/analog-android-phone-fpvdroid/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797961547
 },
 {
 "t": "Romania Leans on F-16s With Allied Drone Jammers Due in January",
@@ -984,11 +998,11 @@
 "ts": 1797918258
 },
 {
-"t": "Best SD Cards for FPV Drones, Action Cameras, Goggles, Radios and Blackbox",
-"u": "https://oscarliang.com/sd-cards-fpv/",
+"t": "I Made A $3 FPV Goggles That Actually Works! This is Game Changer!",
+"u": "https://oscarliang.com/diy-fpv-goggles-phone/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1797897616
+"ts": 1797888368
 },
 {
 "t": "Navy Growler Jammer Shows Up With a Sidewinder and a Drone Kill Mark",
@@ -1003,13 +1017,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797885780
-},
-{
-"t": "I Made A $3 FPV Goggles That Actually Works! This is Game Changer!",
-"u": "https://oscarliang.com/diy-fpv-goggles-phone/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797885605
 },
 {
 "t": "Coventry Police's Week-Old $8,000 Drone Finds Missing Woman in Woods",
@@ -1425,11 +1432,18 @@
 "ts": 1797760980
 },
 {
-"t": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
-"u": "https://oscarliang.com/analog-android-phone-fpvdroid/",
+"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+"u": "https://oscarliang.com/dji-goggles-mods/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1797706389
+"ts": 1797718404
+},
+{
+"t": "Christmas Sale 2026: Top Discounted FPV Products on Banggood",
+"u": "https://oscarliang.com/december-sale-banggood-2026/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797718396
 },
 {
 "t": "Chaos Industries Hires an IT Support Specialist in Los Angeles",
@@ -1502,6 +1516,13 @@
 "ts": 1797670149
 },
 {
+"t": "Tinkerglass: FREE Analog FPV Mod for DJI Goggles 3 – Better Than Visor?",
+"u": "https://oscarliang.com/tinkerglass-mod-dji-goggles-3/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1797668372
+},
+{
 "t": "Drones Attack Rostvertol—One of Russia’s Largest Military Helicopter Manufacturers",
 "u": "https://militarnyi.com/en/news/drones-attack-rostvertol-one-of-russias-largest-military-helicopter-manufacturers/",
 "s": "Militarnyi",
@@ -1521,20 +1542,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1797663748
-},
-{
-"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
-"u": "https://oscarliang.com/dji-goggles-mods/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797638518
-},
-{
-"t": "Christmas Sale 2026: Top Discounted FPV Products on Banggood",
-"u": "https://oscarliang.com/december-sale-banggood-2026/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797638414
 },
 {
 "t": "The French Navy Forms Its First Squadron of Ship-Based Drones",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797525840
-},
-{
-"t": "Ukraine Lets Military Units Swap Unused Drones Through a Virtual Warehouse",
-"u": "https://united24media.com/defense-tech/ukraine-lets-military-units-swap-unused-drones-through-a-virtual-warehouse-25329",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797521825
 }
 ],
 "nodate": [
