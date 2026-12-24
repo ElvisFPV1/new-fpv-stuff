@@ -17,6 +17,8 @@ except Exception:  # pragma: no cover
     creq = None
 import requests
 
+from news_tools import hot
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "news", "latest.json")
 KEEP_DAYS = 7          # headlines older than this drop off the list
@@ -29,6 +31,9 @@ HEADERS = {"User-Agent": UA, "Accept": "application/rss+xml,application/atom+xml
 SOURCES = [
     ("Dronemagasinet", "https://www.dronemag.no/", "Norge", ["https://www.dronemag.no/feed/"]),
     ("Droneavisa", "https://droneavisa.no/", "Norge", ["https://droneavisa.no/feed/"]),
+    ("Forsvarets forum", "https://www.forsvaretsforum.no/tag/droner", "Norge", []),
+    ("Politiforum", "https://www.politiforum.no/emne/droner", "Norge", []),
+    ("NRK", "https://www.nrk.no/", "Norge", ["https://www.nrk.no/nyheter/siste.rss", "https://www.nrk.no/toppsaker.rss"]),
     ("CUAS Hub", "https://cuashub.com/en/", "Europa", ["https://cuashub.com/en/feed/", "https://cuashub.com/feed/"]),
     ("Unmanned Airspace", "https://www.unmannedairspace.info/", "Resten av verden", ["https://www.unmannedairspace.info/feed/"]),
     ("Defense Advancement", "https://www.defenseadvancement.com/news/section/counter-uas/", "Resten av verden",
@@ -70,6 +75,8 @@ SOURCES = [
 ]
 # Sites without a working feed: read the list page and pick article links by URL pattern.
 HTML_LISTS = {
+    "Forsvarets forum": ("https://www.forsvaretsforum.no/tag/droner", r"^https://www\.forsvaretsforum\.no/(?!tag/)[^?#]+/\d+/?$"),
+    "Politiforum": ("https://www.politiforum.no/emne/droner", r"^https://www\.politiforum\.no/(?!emne/)[^?#]+/\d+/?$"),
     "Militarnyi": ("https://militarnyi.com/en/tag/uav/", r"^https://militarnyi\.com/en/(news|articles|special-projects)/[^/?#]+/?$"),
     "Defense Express": ("https://en.defence-ua.com/", r"^https://en\.defence-ua\.com/(news|weapon_and_tech|industries|analysis|events)/[^/?#]+-\d+\.html$"),
     "United24 Media": ("https://united24media.com/defense-tech", r"^https://united24media\.com/(defense-tech|war-in-ukraine)/[a-z0-9-]+-\d+$"),
@@ -79,17 +86,17 @@ HTML_LISTS = {
     "Commercial UAV News": ("https://www.commercialuavnews.com/", r"^https://www\.commercialuavnews\.com/[a-z0-9-]+(/[a-z0-9-]+)?$"),
 }
 # Broad sources: keep only drone-related headlines.
-DRONE_ONLY = {"The War Zone", "Breaking Defense", "Defense News", "dev.ua", "United24 Media", "Militarnyi",
+DRONE_ONLY = {"Forsvarets forum", "Politiforum", "NRK", "The War Zone", "Breaking Defense", "Defense News", "dev.ua", "United24 Media", "Militarnyi",
               "Defense Express", "The Defender", "AIN Defense Tech", "Digital State UA", "Unmanned Systems Technology"}
 DRONE_RE = re.compile(r"\b(drone|drones|uav|uavs|uas|suas|unmanned|uncrewed|fpv|quadcopter|shahed|geran|interceptor|loitering|"
                       r"counter-uas|c-uas|counter-drone|anti-drone|robot|robotic|ugv|usv|dronebåt|drone\w*)\b", re.I)
 # Topics the project leaves out (action cameras, US rules, civil delivery, deals).
 SKIP_RE = re.compile(r"\b(osmo|action\s?\d|action cam|insta360|gopro|pocket\s?3|faa|fcc|part 10[78]|congress|ndaa|"
                      r"drone delivery|delivery drones?|zipline|wing aviation|manna|prime air|walmart|black friday|cyber monday|"
-                     r"amazon|discount|% off|\$\d+ off|coupon)\b", re.I)
+                     r"underwater|undersea|undervannsdrone\w*|happy holidays|posted a blog post|amazon|discount|% off|\$\d+ off|coupon)\b", re.I)
 NORWAY_RE = re.compile(r"\b(norway|norwegian|norge|norsk|oslo|bergen|trondheim|stavanger|tromsø|andøya|nammo|kongsberg)\b", re.I)
 NORDIC_RE = re.compile(r"\b(sweden|swedish|sverige|denmark|danish|danmark|finland|finnish|iceland|nordic|norden)\b", re.I)
-UKRAINE_RE = re.compile(r"\b(ukraine|ukrainian|ukraina|kyiv|kharkiv|odesa|zaporizhzhia|donetsk|crimea|russia|russian|shahed|geran)\b", re.I)
+UKRAINE_RE = re.compile(r"\b(ukraine|ukrainian|ukraina|ukrainsk\w*|russland|russisk\w*|kyiv|kharkiv|odesa|zaporizhzhia|donetsk|crimea|russia|russian|shahed|geran)\b", re.I)
 FPV_RE = re.compile(r"\b(fpv|betaflight|inav|expresslrs|elrs|edgetx|walksnail|hdzero|goggles|tinywhoop|whoop|freestyle|"
                     r"flight controller|esc\b|vtx|radiomaster|gyro|cinewhoop)\b", re.I)
 EUROPE_RE = re.compile(r"\b(europe|european|eu\b|nato|easa|uk\b|britain|british|germany|german|france|french|poland|polish|"
@@ -209,6 +216,8 @@ def category(name, default, title):
         return "Norge"
     if NORDIC_RE.search(title):
         return "Norden"
+    if name in ("NRK", "Forsvarets forum") and UKRAINE_RE.search(title):
+        return "Krigen i Ukraina"
     if default in ("Norge",):
         return default
     if UKRAINE_RE.search(title):
@@ -300,11 +309,12 @@ def main():
         items.append(it)
     items = items[:MAX_ITEMS]
     nodate = sorted(nodate)[-600:]
-    if [i["u"] for i in items] == [i["u"] for i in old.get("items", [])] and nodate == old.get("nodate", []):
+    talked = hot(items, now)
+    if talked == old.get("hot") and [i["u"] for i in items] == [i["u"] for i in old.get("items", [])] and nodate == old.get("nodate", []):
         print("No new headlines.")
         return
     data = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "sources": status, "items": items, "nodate": nodate}
+            "sources": status, "hot": talked, "items": items, "nodate": nodate}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=0)

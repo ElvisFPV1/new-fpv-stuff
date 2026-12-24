@@ -9,6 +9,7 @@
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Dronenyheter" href="news/feed.xml">
 <meta name="apple-mobile-web-app-title" content="Drones">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -231,6 +232,40 @@ html:has(.sheet[open]){overflow:hidden}
 .nw-arch a:hover span{text-decoration:underline;text-underline-offset:3px}
 .nw-arch a[aria-current=page]{font-weight:650}
 .nw-arch small{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.nw-arch b{font:400 12px/1 var(--pix);color:var(--acctext);margin-right:8px}
+/* news tools: search all editions, topics, saved stories, short view */
+.nw-tools{display:flex;gap:8px;align-items:center;margin:10px 0 0}
+.nw-tools .search input{padding-left:38px}
+.nw-tools button{flex:none;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font:15px Archivo,sans-serif;cursor:pointer;white-space:nowrap}
+.nw-tools button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 -3px 0 var(--acc);font-weight:600}
+.nw-topics button{min-height:44px;padding:0 11px}.nw-topics button:first-child{padding-left:0}
+.nw-topics button[aria-pressed=true]{color:var(--ink);font-weight:650;border-bottom-color:var(--acc)}
+.nw-unread{margin:16px 0 0;font-size:15px;color:var(--mute)}
+.nw-unread a{display:inline-block;padding:6px 0;margin-right:14px;color:var(--ink);font-weight:600;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px}
+.nw-story{scroll-margin-top:64px}
+.nw-act{display:flex;flex-wrap:wrap;gap:0 18px;margin:-4px 0 0}
+.nw-act button,.nw-act a{background:none;border:0;padding:0;min-height:44px;display:inline-flex;align-items:center;font:500 14px Archivo,sans-serif;color:var(--mute);cursor:pointer;text-decoration:none}
+.nw-act button:hover,.nw-act a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.nw-act button[aria-pressed=true]{color:var(--acctext);font-weight:650}
+.nw-act .nw-open{display:none;color:var(--ink)}
+#news .nw-rel{margin:0 0 6px;font-size:14px;line-height:1.5;color:var(--mute)}
+.nw-rel a{color:var(--ink);text-underline-offset:3px}
+.nw-short .nw-story:not(.open) :is(.nw-fig,.nw-src,.nw-rel,p:not(.nw-p1)){display:none}
+.nw-short .nw-story:not(.open) .nw-p1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:4px;font-size:16px}
+.nw-short .nw-story:not(.open) h3{font-size:19px;margin-bottom:6px}
+.nw-short .nw-story{margin-top:16px}.nw-short .nw-story+.nw-story{padding-top:16px}
+.nw-short .nw-act .nw-open{display:inline-flex}
+.nw-end{display:block}
+.nw-hot{margin:0 0 28px}
+#news .nw-hot h2+p{margin:6px 0 0}
+.nw-hot li small a{color:var(--mute);text-decoration:underline;text-underline-offset:2px}
+.nw-res ul{list-style:none;margin:14px 0 0;padding:0}
+.nw-res li{border-bottom:1px solid var(--line);padding:14px 0}
+.nw-res li>a{font:650 18px/1.3 Archivo,sans-serif;text-decoration:none}
+.nw-res li>a:hover{text-decoration:underline;text-underline-offset:3px}
+.nw-res p{margin:4px 0 0;font-size:15px;line-height:1.5}
+.nw-res small{display:block;margin-top:4px;color:var(--mute);font-size:13px}
+.nw-res .status{margin-top:16px}
 
 @media(max-width:900px){.row{flex-wrap:wrap}.br{display:block;flex:0 0 100%;height:8px}.row{row-gap:0}.search{flex:1 1 0}#store,#sort{flex:1}select{max-width:none}}
 @media(max-width:600px){
@@ -272,6 +307,12 @@ html:has(.sheet[open]){overflow:hidden}
 
 <section class="wrap" id="news" lang="nb" hidden>
   <div class="chips nw-filter" id="nw-filter" role="group" aria-label="Velg kategorier"></div>
+  <div class="nw-tools"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input id="nw-q" type="search" placeholder="Søk i alle saker" aria-label="Søk i alle saker" autocomplete="off" enterkeyhint="search"></label>
+    <button type="button" id="nw-short" aria-pressed="false">Kort</button><button type="button" id="nw-saved" aria-pressed="false">Lagret</button></div>
+  <div class="facet nw-topics" id="nw-topics" role="group" aria-label="Emner" hidden></div>
+  <p class="nw-unread" id="nw-unread" hidden></p>
+  <section class="nw-res" id="nw-res" aria-live="polite" hidden></section>
   <section class="nw-live" id="nw-live" aria-label="Siste nytt" hidden></section>
   <div id="nw-body" aria-live="polite"><p class="status">Laster dagens dronenyheter…</p></div>
   <nav class="nw-arch" id="nw-arch" aria-label="Tidligere utgaver" hidden></nav>
@@ -736,17 +777,25 @@ function noDate(s){const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');if(!m)return s|
 let NWIDX=null,NWSHOWN='';
 function newsIndex(){return NWIDX?Promise.resolve(NWIDX):fetch('news/index.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>NWIDX=d)}
 function nwFig(st){if(!st.image)return '';const u=esc(okUrl(st.links&&st.links[0]?st.links[0].url:''));return `<figure class="nw-fig"><a href="${u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(okUrl(st.image))}" alt="${esc(st.imageAlt||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>${st.imageCredit?`<figcaption>Foto: ${esc(st.imageCredit)}</figcaption>`:''}</figure>`}
-function nwStory(st){const links=(st.links||[]).map(l=>`<a href="${esc(okUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} ↗</a>`).join(' · ');
-  return `<article class="nw-story"><h3>${esc(st.title)}</h3>${nwFig(st)}${(st.paras||[]).map(t=>`<p>${esc(t)}</p>`).join('')}${links?`<p class="nw-src">Les mer: ${links}</p>`:''}</article>`}
+// Stable link name for a story. Must match slug() in scraper/news_tools.py.
+function nwSlug(t){return String(t).toLowerCase().replace(/æ/g,'ae').replace(/ø/g,'o').replace(/å/g,'a').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60).replace(/^-+|-+$/g,'')}
+function nwStory(st,d){const links=(st.links||[]).map(l=>`<a href="${esc(okUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} ↗</a>`).join(' · '),k=d+'/'+nwSlug(st.title),on=NWSAVED.some(x=>x.k===k);
+  return `<article class="nw-story" data-k="${esc(k)}"><h3>${esc(st.title)}</h3>${nwFig(st)}${(st.paras||[]).map((t,i)=>`<p${i?'':' class="nw-p1"'}>${esc(t)}</p>`).join('')}${links?`<p class="nw-src">Les mer: ${links}</p>`:''}<div class="nw-act"><button type="button" class="nw-open" aria-expanded="false">Vis hele saken</button><button type="button" class="nw-save" aria-pressed="${on}">${on?'Lagret':'Lagre'}</button><button type="button" class="nw-share">Del</button></div></article>`}
 function nwEdition(p,first){
   const secs=p.sections||[],d=esc(p.date);
   return `<article class="nw-ed${first?'':' nw-older'}" id="nw-${d}" aria-label="Dronenyheter ${esc(noDate(p.date))}">
   ${first?'':'<p class="nw-prev">Forrige utgave</p>'}
   <p class="nw-kick"><span>Dronenyheter</span><span><b>${esc(noDate(p.date))}</b></span></p>
   <h2>${esc(p.title)}</h2>${p.intro?`<p class="nw-intro">${esc(p.intro)}</p>`:''}
-  ${secs.map((s,i)=>`<div class="nw-group" data-cat="${esc(s.name)}"><h2 class="nw-sec" id="nw-${d}-s${i}">${esc(s.name)}</h2>${(s.stories||[]).map(nwStory).join('')}</div>`).join('')}
+  ${secs.map((s,i)=>`<div class="nw-group" data-cat="${esc(s.name)}"><h2 class="nw-sec" id="nw-${d}-s${i}">${esc(s.name)}</h2>${(s.stories||[]).map(x=>nwStory(x,p.date)).join('')}</div>`).join('')}
   <p class="nw-empty" hidden>Ingen saker i de valgte kategoriene i denne utgaven.</p>
-  ${p.outro?`<p class="nw-outro">${esc(p.outro)}</p>`:''}</article>`}
+  ${p.outro?`<p class="nw-outro">${esc(p.outro)}</p>`:''}<span class="nw-end" data-d="${d}"></span></article>`}
+// Small things remembered on this device only: saved stories, opened editions, short view.
+function lsGet(k,f){try{const v=JSON.parse(localStorage.getItem(k));return v==null?f:v}catch(e){return f}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+let NWSAVED=lsGet('nfs-news-saved',[]);if(!Array.isArray(NWSAVED))NWSAVED=[];
+let NWREAD=lsGet('nfs-news-read',null);if(!Array.isArray(NWREAD))NWREAD=null;
+let NWPOSTS=[],NWSEARCH=null,NWREL=null,NWVIEW='',NWFOCUS='';
 // Category filter: "Alle" or any combination of sections; remembered on this device.
 const NW_CATS=['Norge','Norden','Europa','Resten av verden','Hobby og FPV','Krigen i Ukraina'];
 let NWCAT=new Set();try{const m=JSON.parse(localStorage.getItem('nfs-news-cat')||'[]');if(Array.isArray(m))NWCAT=new Set(m.filter(x=>NW_CATS.includes(x)))}catch(e){}
@@ -757,15 +806,15 @@ function nwApply(){document.querySelectorAll('#nw-body .nw-ed').forEach(ed=>{let
 $('nw-filter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
   if(!k)NWCAT.clear();else{NWCAT.has(k)?NWCAT.delete(k):NWCAT.add(k);if(NWCAT.size===NW_CATS.length)NWCAT.clear()}
   try{localStorage.setItem('nfs-news-cat',JSON.stringify([...NWCAT]))}catch(e){}
-  nwFilterBar();nwApply();nwLiveDraw();nwFill()});
+  nwFilterBar();nwApply();nwLiveDraw();if(NWVIEW)nwResults();nwFill()});
 nwFilterBar();
 // "Siste nytt": headlines collected every 10 minutes by the site's GitHub job (news/latest.json), in the source's own language.
-let NWLIVE=null,NWLIVEN=8,NWLIVET=0;
+let NWLIVE=null,NWLIVEN=5,NWLIVET=0;
 function nwAgo(ts){const m=Math.max(0,Math.round((Date.now()/1e3-ts)/60));if(m<60)return m+' min';const h=Math.round(m/60);if(h<24)return h+' t';const d=Math.round(h/24);return d===1?'i går':d+' d'}
-function nwLiveDraw(){const box=$('nw-live');if(!NWLIVE){box.hidden=true;return}
+function nwLiveDraw(){const box=$('nw-live');if(!NWLIVE||NWVIEW||NWFOCUS){box.hidden=true;return}
   const all=(NWLIVE.items||[]).filter(x=>!NWCAT.size||NWCAT.has(x.c));box.hidden=false;
-  const list=all.slice(0,NWLIVEN);
-  box.innerHTML=`<h2><span>Siste nytt</span><small>Oppdateres hvert 10. minutt · overskrifter fra kildene</small></h2>`+
+  const list=all.slice(0,NWLIVEN),hot=(NWLIVE.hot||[]).filter(x=>!NWCAT.size||NWCAT.has(x.c)).slice(0,3);
+  box.innerHTML=(hot.length?`<div class="nw-hot"><h2><span>Mest omtalt</span><small>Saker flere kilder skriver om nå</small></h2><ul>${hot.map(x=>`<li><time>${esc(nwAgo(x.ts))}</time><div><a href="${esc(okUrl(x.l[0].u))}" target="_blank" rel="noopener">${esc(x.t)}</a><small>${x.l.map(l=>`<a href="${esc(okUrl(l.u))}" target="_blank" rel="noopener">${esc(l.s)}</a>`).join(' · ')}</small></div></li>`).join('')}</ul></div>`:'')+`<h2><span>Siste nytt</span><small>Oppdateres hvert 10. minutt · overskrifter fra kildene</small></h2>`+
     (list.length?`<ul>${list.map(x=>`<li><time>${esc(nwAgo(x.ts))}</time><div><a href="${esc(okUrl(x.u))}" target="_blank" rel="noopener">${esc(x.t)}</a><small>${esc(x.s)} · ${esc(x.c)}</small></div></li>`).join('')}</ul>`:'<p class="nw-empty">Ingen nye overskrifter i de valgte kategoriene akkurat nå.</p>')+
     (all.length>NWLIVEN?`<button type="button" class="more" id="nw-live-more">Vis flere overskrifter</button>`:'');
   const b=$('nw-live-more');if(b)b.onclick=()=>{NWLIVEN+=20;nwLiveDraw()}}
@@ -773,28 +822,89 @@ function nwLive(){if($('news').hidden||document.hidden)return;NWLIVET=Date.now()
   fetch('news/latest.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{NWLIVE=d;nwLiveDraw()}).catch(()=>{})}
 setInterval(nwLive,5*6e4);setInterval(()=>{if(NWLIVE)nwLiveDraw()},6e4);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-NWLIVET>6e4)nwLive()});
-function nwArch(posts,cur){const a=$('nw-arch');if(posts.length<2){a.hidden=true;return}a.hidden=false;
-  a.innerHTML=`<h3>Alle utgaver</h3><ul>${posts.map(x=>`<li><a href="#news/${esc(x.date)}"${x.date===cur?' aria-current="page"':''}><span>${esc(x.title)}</span><small>${esc(noDate(x.date))}</small></a></li>`).join('')}</ul>`}
+function nwArch(posts,cur){const a=$('nw-arch');NWPOSTS=posts;nwUnread(cur);if(NWVIEW||posts.length<2){a.hidden=true;return}a.hidden=false;
+  a.innerHTML=`<h3>Alle utgaver</h3><ul>${posts.map(x=>`<li><a href="#news/${esc(x.date)}"${x.date===cur?' aria-current="page"':''}><span>${NWREAD&&!NWREAD.includes(x.date)&&x.date!==cur?'<b>Ulest</b>':''}${esc(x.title)}</span><small>${esc(noDate(x.date))}</small></a></li>`).join('')}</ul>`}
 // Older editions load one at a time below the current one as the reader scrolls down.
 let NWQ=[],NWBUSY=false,NWRUN=0;
 function nwGet(d){return fetch('news/'+d+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})}
-function nwMore(){if(NWBUSY||!NWQ.length||$('news').hidden)return;NWBUSY=true;const run=NWRUN,d=NWQ.shift();
-  nwGet(d).then(p=>{if(run!==NWRUN)return;$('nw-list').insertAdjacentHTML('beforeend',nwEdition(p,false));nwApply()}).catch(()=>{})
+function nwMore(){if(NWBUSY||!NWQ.length||$('news').hidden||NWVIEW)return;NWBUSY=true;const run=NWRUN,d=NWQ.shift();
+  nwGet(d).then(p=>{if(run!==NWRUN)return;$('nw-list').insertAdjacentHTML('beforeend',nwEdition(p,false));nwApply();nwAfter()}).catch(()=>{})
   .finally(()=>{if(run!==NWRUN)return;NWBUSY=false;$('nw-more').hidden=!NWQ.length;nwFill()})}
-function nwFill(){const m=$('nw-more');if(m&&!m.hidden&&m.getBoundingClientRect().top<innerHeight+1200)nwMore()}
+function nwFill(){const m=$('nw-more');if(m&&!m.hidden&&!NWVIEW&&m.getBoundingClientRect().top<innerHeight+1200)nwMore()}
+// After an edition is drawn: links to earlier coverage, and notice when its end is reached (then it counts as read).
+const nwShortDate=s=>{const m=/^\d{4}-(\d\d)-(\d\d)$/.exec(s);return m?`${+m[2]}. ${NO_MON[m[1]-1].slice(0,3)}`:s};
+function nwSeen(){if($('news').hidden||NWVIEW)return;document.querySelectorAll('#nw-body .nw-end:not([data-o])').forEach(x=>{if(scrollY>0&&x.getBoundingClientRect().top<innerHeight){x.dataset.o=1;nwMarkRead(x.dataset.d)}})}
+function nwMarkRead(d){if(!NWREAD||NWREAD.includes(d))return;NWREAD.push(d);lsSet('nfs-news-read',NWREAD.slice().sort().slice(-400));nwUnread(NWSHOWN)}
+function nwAfter(){if(!NWREL){NWREL={};fetch('news/related.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{NWREL=d;nwRel()}).catch(()=>{})}else nwRel()}
+// Fetch the newest editions in the background, so sw.js has them when there is no connection on the way to work.
+let NWKEPT=false;function nwKeep(){if(NWKEPT||!navigator.serviceWorker||!navigator.serviceWorker.controller)return;NWKEPT=true;NWPOSTS.slice(0,5).forEach(x=>{if(x.date!==NWSHOWN)nwGet(x.date).catch(()=>{})});nwIndex().catch(()=>{})}
+setTimeout(nwKeep,6000);
+function nwRel(){document.querySelectorAll('#nw-body .nw-story:not([data-r])').forEach(a=>{const r=NWREL[a.dataset.k];if(!r)return;a.dataset.r=1;
+  a.querySelector('.nw-act').insertAdjacentHTML('beforebegin',`<p class="nw-rel">Tidligere om temaet: ${r.map(([d,t])=>`<a href="#news/${esc(d)}/${nwSlug(t)}">${esc(t)}</a> (${esc(nwShortDate(d))})`).join(' · ')}</p>`)})}
+function nwUnread(cur){const p=$('nw-unread');if(!NWREAD){if(!NWPOSTS.length)return;NWREAD=NWPOSTS.slice(1).map(x=>x.date);lsSet('nfs-news-read',NWREAD)}
+  const u=NWPOSTS.filter(x=>x.date!==cur&&!NWREAD.includes(x.date));p.hidden=!u.length||!!NWVIEW||!!NWFOCUS;
+  if(u.length)p.innerHTML=`Du har ${u.length} ${u.length===1?'ulest utgave':'uleste utgaver'}: `+u.slice(0,7).map(x=>`<a href="#news/${esc(x.date)}">${esc(noDate(x.date).replace(/ \d{4}$/,''))}</a>`).join(' ')}
+// Search, topics and saved stories share one result list. The address keeps the choice, so Back returns to it.
+function nwIndex(){return NWSEARCH?Promise.resolve(NWSEARCH):fetch('news/search.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>NWSEARCH=d)}
+let NWRESN=30;
+function nwTopicBar(){const t=NWVIEW.startsWith('emne/')?NWVIEW.slice(5):'';$('nw-topics').innerHTML=((NWSEARCH||{}).topics||[]).map(x=>`<button type="button" data-t="${esc(x)}" aria-pressed="${x===t}">${esc(x)}</button>`).join('')}
+function nwResults(){const v=NWVIEW,box=$('nw-res');
+  const draw=(head,all,none)=>{if(v!==NWVIEW)return;const L=all.filter(x=>!NWCAT.size||NWCAT.has(x.c));
+    box.innerHTML=`<h2>${esc(head)}</h2><p class="nw-kick"><span>${L.length} ${L.length===1?'sak':'saker'}${NWCAT.size?' i de valgte kategoriene':''}</span></p>`+(L.length?`<ul>${L.slice(0,NWRESN).map(x=>`<li><a href="#news/${esc(x.k||x.d+'/'+nwSlug(x.t))}">${esc(x.t)}</a><p>${esc(x.x)}</p><small>${esc(noDate(x.d))} · ${esc(x.c)}</small></li>`).join('')}</ul>`:`<p class="status">${esc(none)}</p>`)+(L.length>NWRESN?'<button type="button" class="more" id="nw-res-more">Vis flere</button>':'');
+    const b=$('nw-res-more');if(b)b.onclick=()=>{NWRESN+=30;nwResults()}};
+  if(v==='lagret'){draw('Lagrede saker',NWSAVED,'Trykk «Lagre» under en sak, så finner du den igjen her. Lista ligger bare på denne enheten.');return}
+  nwIndex().then(ix=>{nwTopicBar();
+    if(v.startsWith('emne/')){const t=v.slice(5);draw(t,ix.items.filter(x=>x.g.includes(t)),'Ingen saker om dette emnet ennå.');return}
+    const q=v.slice(4),ws=q.toLowerCase().split(/\s+/).filter(Boolean),hit=[];
+    ix.items.forEach(x=>{const t=x.t.toLowerCase(),r=(t+' '+x.x+' '+x.w+' '+x.s.join(' ')).toLowerCase();if(ws.every(w=>r.includes(w)))hit.push([ws.filter(w=>t.includes(w)).length,x])});
+    hit.sort((a,b)=>b[0]-a[0]||b[1].d.localeCompare(a[1].d));draw('Søk: '+q,hit.map(x=>x[1]),'Ingen treff. Prøv et kortere ord eller et produktnavn.')})
+  .catch(()=>{if(v===NWVIEW)box.innerHTML='<p class="status">Søket er ikke tilgjengelig akkurat nå. Prøv igjen om litt.</p>'})}
+function nwSetView(v){if(v!==NWVIEW)NWRESN=30;NWVIEW=v;const on=!!v;$('nw-res').hidden=!on;$('nw-body').hidden=on;
+  $('nw-saved').setAttribute('aria-pressed',v==='lagret');nwSavedLabel();
+  const q=$('nw-q');if(document.activeElement!==q)q.value=v.startsWith('sok/')?v.slice(4):'';
+  $('nw-topics').hidden=!(v.startsWith('emne/')||v.startsWith('sok/')||document.activeElement===q);nwTopicBar();
+  if(on)nwResults();nwLiveDraw()}
+function nwSavedLabel(){$('nw-saved').textContent='Lagret'+(NWSAVED.length?' '+NWSAVED.length:'')}
+// Going to a view without filling the history with one step per typed letter.
+function nwGo(h,replace){if(replace)history.replaceState(history.state,'',h);else history.pushState(null,'',h);showNews(h.slice(6))}
+let nwQT=0;$('nw-q').addEventListener('input',()=>{clearTimeout(nwQT);nwQT=setTimeout(()=>{const q=$('nw-q').value.trim();nwGo(q?'#news/sok/'+encodeURIComponent(q):'#news',NWVIEW.startsWith('sok/')||!q)},180)});
+$('nw-q').addEventListener('focus',()=>{$('nw-topics').hidden=false;nwIndex().then(nwTopicBar).catch(()=>{})});
+$('nw-q').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
+$('nw-topics').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const same=NWVIEW==='emne/'+b.dataset.t;$('nw-q').value='';nwGo(same?'#news':'#news/emne/'+encodeURIComponent(b.dataset.t))});
+$('nw-saved').onclick=()=>nwGo(NWVIEW==='lagret'?'#news':'#news/lagret');
+function nwShort(on){$('news').classList.toggle('nw-short',on);$('nw-short').setAttribute('aria-pressed',on)}
+nwShort(lsGet('nfs-news-short',false)===true);
+$('nw-short').onclick=()=>{const on=!$('news').classList.contains('nw-short');nwShort(on);lsSet('nfs-news-short',on);nwFill()};
+$('nw-body').addEventListener('click',e=>{const b=e.target.closest('.nw-act button');if(!b)return;const a=b.closest('.nw-story'),k=a.dataset.k,t=a.querySelector('h3').textContent;
+  if(b.classList.contains('nw-open')){const o=a.classList.toggle('open');b.textContent=o?'Vis mindre':'Vis hele saken';b.setAttribute('aria-expanded',o)}
+  else if(b.classList.contains('nw-save')){const i=NWSAVED.findIndex(x=>x.k===k);
+    if(i>=0)NWSAVED.splice(i,1);else{const p=a.querySelector('.nw-p1'),x=p?p.textContent:'';NWSAVED.unshift({k,d:k.slice(0,10),t,c:a.closest('.nw-group').dataset.cat,x:x.length>170?x.slice(0,170).replace(/\s\S*$/,'')+'…':x})}
+    lsSet('nfs-news-saved',NWSAVED);b.setAttribute('aria-pressed',i<0);b.textContent=i<0?'Lagret':'Lagre';nwSavedLabel()}
+  else{const url=location.origin+location.pathname+'#news/'+k,say=m=>{b.textContent=m;setTimeout(()=>b.textContent='Del',2000)};
+    if(navigator.share)navigator.share({title:t,url}).catch(()=>{});
+    else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>say('Lenke kopiert'),()=>say('Kunne ikke kopiere'));else prompt('Kopier lenken:',url)}});
+// Open one story from a link: show it in full, below the filter row.
+function nwJump(){if(!NWFOCUS)return;const a=[...document.querySelectorAll('#nw-body .nw-story')].find(x=>x.dataset.k===NWFOCUS);if(!a)return;
+  const g=a.closest('.nw-group');if(g.hidden)g.hidden=false;a.classList.add('open');const o=a.querySelector('.nw-open');o.textContent='Vis mindre';o.setAttribute('aria-expanded',true);
+  requestAnimationFrame(()=>a.scrollIntoView())}
 function showNews(want){
+  try{want=decodeURIComponent(want||'')}catch(e){want=''}
+  const view=/^(sok\/.+|emne\/.+|lagret$)/.test(want)?want:'';
+  NWFOCUS=!view&&/^\d{4}-\d\d-\d\d\/./.test(want)?want:'';nwSetView(view);
+  if(view){$('nw-arch').hidden=true;$('nw-unread').hidden=true;document.title='Dronenyheter – DRONES, CUAS AND NEWS';if(!NWPOSTS.length)newsIndex().then(i=>{NWPOSTS=i.posts||[]}).catch(()=>{});return}
+  want=want.slice(0,10);
   if(Date.now()-NWLIVET>6e4)nwLive();
   newsIndex().then(idx=>{const posts=(idx.posts||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
     if(!posts.length)throw new Error('empty');
     const i=Math.max(0,posts.findIndex(x=>x.date===want)),d=posts[i].date;
-    if(d===NWSHOWN){nwArch(posts,d);return}
+    if(d===NWSHOWN){nwArch(posts,d);nwJump();return}
     const run=++NWRUN;
     return nwGet(d).then(p=>{if(run!==NWRUN)return;NWSHOWN=d;NWBUSY=false;NWQ=posts.slice(i+1).map(x=>x.date);
       $('nw-body').innerHTML=`<div id="nw-list">${nwEdition(p,true)}</div><button type="button" class="more" id="nw-more"${NWQ.length?'':' hidden'}>Vis forrige utgave</button>
-      <p class="nw-note">Oppsummert og oversatt fra kildene som er lenket under hver sak. Bildene tilhører kildene og fotografene som er oppgitt. Gamle utgaver blir liggende, så du kan scrolle bakover og ta igjen det du har gått glipp av.</p>`;
-      $('nw-more').onclick=nwMore;nwApply();nwArch(posts,d);document.title='Dronenyheter '+noDate(d)+' – DRONES, CUAS AND NEWS';nwFill()})})
+      <p class="nw-note">Oppsummert og oversatt fra kildene som er lenket under hver sak. Bildene tilhører kildene og fotografene som er oppgitt. Gamle utgaver blir liggende, så du kan scrolle bakover og ta igjen det du har gått glipp av. Du kan også følge sakene i en <a href="news/feed.xml">RSS-leser</a>.</p>`;
+      $('nw-more').onclick=nwMore;nwApply();nwAfter();nwArch(posts,d);nwJump();document.title='Dronenyheter '+noDate(d)+' – DRONES, CUAS AND NEWS';nwFill()})})
   .catch(()=>{$('nw-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
-let nwT=0;addEventListener('scroll',()=>{if(!nwT)nwT=setTimeout(()=>{nwT=0;nwFill()},150)},{passive:true});
+let nwT=0;addEventListener('scroll',()=>{if(!nwT)nwT=setTimeout(()=>{nwT=0;nwSeen();nwFill()},150)},{passive:true});
 function route(){const h=location.hash,ab=h==='#about',nw=h===''||h==='#'||h==='#news'||h.startsWith('#news/'),feed=!ab&&!nw,m=h==='#cuas'?'cuas':h==='#drones'?'cam':h==='#saved'||h.startsWith('#saved=')?'sav':'fpv';
   $('about').hidden=!ab;$('news').hidden=!nw;$('feed').hidden=ab||nw;$('barwrap').hidden=ab||nw;$('ledger').hidden=ab||nw;
   $('lede').hidden=nw;$('osd').hidden=nw;$('meta').hidden=nw;
