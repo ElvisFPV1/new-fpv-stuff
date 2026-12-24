@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T05:11:50Z",
+"updated": "2026-12-24T07:31:41Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Armed Man Fatally Shot by Police After Aiming Rifle at Colorado Springs DFR Drone",
+"u": "https://www.suasnews.com/2026/12/armed-man-fatally-shot-by-police-after-aiming-rifle-at-colorado-springs-dfr-drone/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798094293
+},
 {
 "t": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
 "u": "https://oscarliang.com/betafpv-nexradio-14/",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797526529
-},
-{
-"t": "Defense startup Korven Systems has developed its own missiles to intercept drones",
-"u": "https://dev.ua/en/news/korven-systems-rozrobyv-vlasni-rakety-1797524752",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797525840
 }
 ],
 "nodate": [
