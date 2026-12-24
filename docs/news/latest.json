@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T11:12:27Z",
+"updated": "2026-12-24T11:31:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 13
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
+"u": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798111739
+},
 {
 "t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
 "u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/",
@@ -1920,13 +1927,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797541394
-},
-{
-"t": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
-"u": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1797540895
 }
 ],
 "nodate": [
