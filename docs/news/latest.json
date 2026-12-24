@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T10:00:02Z",
+"updated": "2026-12-24T11:12:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 13
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,41 @@
 }
 ],
 "items": [
+{
+"t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
+"u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798109880
+},
+{
+"t": "IDC: DJI Takes 73% of Handheld Cameras as Gimbals Surge 150%",
+"u": "https://dronexl.co/2026/12/24/dji-73-percent-handheld-camera-market-idc-q3-2026/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798109100
+},
+{
+"t": "CES 2027 Drones: Voice Missions, Rescue Swarms and a New Controller",
+"u": "https://dronexl.co/2026/12/24/ces-2027-drones-preview-innovation-awards-schaeffler/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798108200
+},
+{
+"t": "Denton's Figures Put All Three Drone Hubs Within 300 Feet of Housing",
+"u": "https://dronexl.co/2026/12/24/denton-drone-hubs-closer-than-300-foot-rule/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798107420
+},
+{
+"t": "Litchi Returns With 3D Planning for Mini 5 Pro and Mavic 4 Pro",
+"u": "https://dronexl.co/2026/12/24/litchi-hub-relaunch-plans/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798106580
+},
 {
 "t": "Oliver Hartley posted a blog post",
 "u": "https://diydrones.com/profiles/blogs/dedicated-grapheneos-pixel-field-ground-station-phone",
@@ -1892,41 +1927,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1797540895
-},
-{
-"t": "Powering America’s drone dominance starts with domestic battery manufacturing",
-"u": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
-"s": "Breaking Defense",
-"c": "Resten av verden",
-"ts": 1797538586
-},
-{
-"t": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
-"u": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
-"s": "Breaking Defense",
-"c": "Europa",
-"ts": 1797538111
-},
-{
-"t": "Airspace Link Is Hiring an Enterprise Account Manager",
-"u": "https://dronexl.co/2026/12/17/airspace-link-is-hiring-an-enterprise-account-manager/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797534060
-},
-{
-"t": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
-"u": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1797533242
-},
-{
-"t": "Production of K3 SCOUT Maritime Drones, Which Ukraine Uses to Attack the Russian Navy, Will Begin in the USA",
-"u": "https://militarnyi.com/en/news/k3-scout-ukraine-attack-russian-navy-in-usa/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797530038
 }
 ],
 "nodate": [
