@@ -301,6 +301,9 @@ def shopify(src):
         v = (p.get("variants") or [{}])[0]
         it = item(p["title"], f"{base}/products/{p['handle']}", parse_amount(v.get("price"), cur),
                   cur, img, p.get("created_at") or p.get("published_at") or None)
+        stock = [x.get("available") for x in p.get("variants") or []]
+        if stock and all(a is False for a in stock):  # every version sold out ("available" missing = not known)
+            it["oos"] = 1
         it["desc"] = BeautifulSoup(p.get("body_html") or "", "lxml").get_text(" ")[:1500] + " " + " ".join(p.get("tags") or [])
         out.append(it)
         if len(out) >= lim:
@@ -340,6 +343,8 @@ def woo(src):
         imgs = p.get("images") or []
         img = imgs[0].get("thumbnail") or imgs[0].get("src") if imgs else ""
         it = item(BeautifulSoup(p.get("name", ""), "lxml").get_text(), p.get("permalink"), price, c, img)
+        if p.get("is_in_stock") is False:
+            it["oos"] = 1
         it["desc"] = BeautifulSoup((p.get("short_description") or "") + " " + (p.get("description") or ""), "lxml").get_text(" ")[:1500]
         out.append(it)
     if not out:
@@ -903,7 +908,7 @@ def page_product(u, cur):
     """Name, picture and price from one product page: JSON-LD Product, else og/meta tags."""
     t = get(u, tries=2, timeout=30)
     soup = BeautifulSoup(t, "lxml")
-    name = img = ""; price = None; c = cur
+    name = img = ""; price = None; c = cur; oos = False
     for s in soup.find_all("script", type="application/ld+json"):
         try:
             data = json.loads(s.string or s.get_text() or "")
@@ -932,6 +937,7 @@ def page_product(u, cur):
                 if price is None and isinstance(offers, dict):
                     price = parse_amount(offers.get("price") or offers.get("lowPrice"), cur)
                     c = offers.get("priceCurrency") or c
+                    oos = bool(re.search(r"OutOfStock|SoldOut|Discontinued", str(offers.get("availability") or "")))
     meta = lambda *ks: next((m.get("content") for k in ks for m in [soup.find("meta", attrs={"property": k}) or soup.find("meta", attrs={"name": k})] if m and m.get("content")), "")
     name = name or meta("og:title") or (soup.title.get_text() if soup.title else "")
     name = re.sub(r"\s*[|–-]\s*[^|–-]{2,40}$", "", clean(name)) if not soup.find("script", type="application/ld+json") else clean(name)
@@ -942,9 +948,14 @@ def page_product(u, cur):
     if not name:
         raise RuntimeError("no name")
     it = item(name, u, price, (c or cur).upper(), urljoin(u, img) if img else "")
+    if oos:
+        it["oos"] = 1
     # a product page: JSON-LD or microdata Product, og:type product, or a price tag
     it["_ld"] = bool(re.search(r'"@type"\s*:\s*"Product|itemtype="https?://schema\.org/Product|og:type"\s+content="product|product:price:amount|itemprop="price"', t, re.I))
     return it
+
+
+REFRESH = 10  # known product pages read again per source and run
 
 
 def sitemap(src, conf=None):
@@ -957,11 +968,14 @@ def sitemap(src, conf=None):
     if not urls:
         raise RuntimeError("no product urls in sitemap")
     prev = _prev_items()
-    out, todo = [], []
+    out, todo, known = [], [], {}
     for u in urls:
         o = prev.get(u)
         if o and o.get("s") == ALIAS.get(key, key) and o.get("img"):
-            out.append(item(o.get("n0") or o["n"], u, o.get("pr"), o.get("c") or cur, o.get("img"), o.get("d") if o.get("dq") == "store" else None))
+            known[u] = item(o.get("n0") or o["n"], u, o.get("pr"), o.get("c") or cur, o.get("img"), o.get("d") if o.get("dq") == "store" else None)
+            if o.get("oos"):
+                known[u]["oos"] = 1
+            out.append(known[u])
         else:
             todo.append(u)
     if len(todo) > per_run:  # the rest in later runs; start somewhere new each run so pages that aren't products don't block the others
@@ -978,6 +992,19 @@ def sitemap(src, conf=None):
         got = [r for r in ex.map(one, todo) if r]
     keep = [r for r in got if r.pop("_ld", True) or not need_ld]
     out += keep
+    # Known products are read again a few at a time, so prices and stock stay right (before 24 Dec 2026 they were read once and never again).
+    ks = list(known)
+    k = (int(time.time() // 600) * REFRESH) % len(ks) if ks else 0
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        again = [r for r in ex.map(one, (ks[k:] + ks[:k])[:REFRESH]) if r]
+    for r in again:
+        o = known[r["u"]]
+        if r["pr"] and r["c"] == o["c"]:
+            o["pr"] = r["pr"]
+        if r["pr"] or r.get("oos"):  # a page that shows neither (a block page, an empty shell) says nothing about stock
+            o.pop("oos", None)
+            if r.get("oos"):
+                o["oos"] = 1
     print(f"  {key}: {len(urls)} product pages in sitemap, {len(todo)} read this run: {len(keep)} products, "
           f"{len(got) - len(keep)} not product pages (e.g. {[r['n'][:30] for r in got if r not in keep][:2]}), {len(errs)} failed {errs[:2]}")
     if not out:
@@ -1408,6 +1435,49 @@ def backfill_firstseen(items, prev, since, today):
         print(f"first seen: {n} undated products from whole catalogues marked as 'date unknown'")
 
 
+def price_history(items, prev, old_gone, rates, today):
+    """"ph" on an item = [[day, price], ...] in the store's own currency, oldest first, only when the price has changed.
+    Returns the histories of products that are off the lists right now, so they are not lost if the product comes back.
+    Changes under 3 % or 10 kr are left out: some stores convert their prices and wobble a little every day."""
+    try:
+        seed = json.load(open(os.path.join(os.path.dirname(TR_FILE), "price_seed.json"), encoding="utf-8"))
+    except Exception:
+        seed = {}
+    n = 0
+    for r in items:
+        old = prev.get(r["u"]) or {}
+        gone = old_gone.get(r["u"]) or {}
+        cur = r.get("c")
+        # a baseline for every price: the day we first saw this price is not known for old items, so use the first-seen day
+        h = [list(x) for x in (old.get("ph") or gone.get("ph") or seed.get(r["u"]) or [])]
+        if (old.get("c") or gone.get("c") or cur) != cur:
+            h = []
+        if not h and old.get("pr") and old.get("c") == cur:
+            h = [[old.get("f") or today, old["pr"]]]
+        if r.get("pr"):
+            if not h:
+                continue
+            last = h[-1][1]
+            if not 0.35 <= r["pr"] / last <= 2.8:  # not a sale: the price was read wrong before, or it is another version
+                continue
+            if abs(r["pr"] - last) >= 0.03 * last and abs(r["pr"] - last) * rates.get(cur, 1) >= 10:
+                if h[-1][0] == today and len(h) > 1:
+                    h.pop()
+                    if abs(r["pr"] - h[-1][1]) >= 0.03 * h[-1][1]:
+                        h.append([today, r["pr"]])
+                else:
+                    h.append([today, r["pr"]])
+        if len(h) > 1:
+            r["ph"] = h[-12:]
+            n += 1
+    here = {r["u"] for r in items}
+    limit = (datetime.date.fromisoformat(today) - datetime.timedelta(days=60)).isoformat()
+    left = {u: {"c": it.get("c"), "ph": it["ph"]} for u, it in prev.items() if it.get("ph")}
+    left = {u: g for u, g in {**old_gone, **left}.items() if u not in here and g["ph"][-1][0] >= limit}
+    print(f"price history: {n} products with a price change, {len(left)} kept for products off the lists")
+    return left
+
+
 def english_names(items, prev, limit=150):
     """Product names on the page are English: our own list first, then earlier runs, then MyMemory for new names.
     The original name is kept in "n0" (search uses both); the link still goes to the store's own page."""
@@ -1451,12 +1521,13 @@ def english_names(items, prev, limit=150):
 def main():
     only = set(sys.argv[1:])
     rates, rate_src = rates_nok()
-    prev, since, old_seen = {}, None, {}
+    prev, since, old_seen, old_gone = {}, None, {}, {}
     today = datetime.datetime.now(OSLO).date().isoformat()
     try:
         old = json.load(open(OUT, encoding="utf-8"))
         since = old.get("since")
         old_seen = old.get("seen") or {}
+        old_gone = old.get("phGone") or {}
         for it in old.get("items", []):
             prev[it["u"]] = it
             since = since or it.get("f")
@@ -1479,7 +1550,7 @@ def main():
         skey = ALIAS.get(key, key)
         print(f"{key:14s} {len(res):4d} items  {dt:5.1f}s  {err or ''}")
         if not res and err and key == skey and kept_from.get(skey):  # the site didn't answer this time: keep what we had
-            res = [{k: v for k, v in it.items() if k in ("n0", "n", "u", "pr", "c", "img", "d", "ims")} for it in kept_from[skey]]
+            res = [{k: v for k, v in it.items() if k in ("n0", "n", "u", "pr", "c", "img", "d", "ims", "oos")} for it in kept_from[skey]]
             for r in res:
                 if r.get("n0"):
                     r["n"] = r.pop("n0")
@@ -1511,13 +1582,22 @@ def main():
     english_names(uniq, prev)
     uniq = [r for r in uniq if not JUNK.search(r["n"])]  # again, now that the names are in English
     missing_pictures(uniq, prev)
+    try:
+        gone = price_history(uniq, prev, old_gone, rates, today)
+    except Exception as e:  # the product list matters more than the history
+        print("price history failed:", type(e).__name__, e)
+        gone = old_gone
+        for r in uniq:
+            h = (prev.get(r["u"]) or {}).get("ph")
+            if h:
+                r["ph"] = h
     data = {
         "since": since,
         "updated": datetime.datetime.now(OSLO).strftime("%Y-%m-%d %H:%M"),
         "updatedUtc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rates": {k: round(v, 4) for k, v in rates.items()}, "rateSource": rate_src,
         "sources": [r for r in report if r["k"] not in ALIAS],
-        "items": uniq,
+        "items": uniq, "phGone": gone,
         "seen": {k: v for k, v in first.items() if k not in now and v >= (datetime.datetime.now(OSLO).date() - datetime.timedelta(days=60)).isoformat()},
     }
     for main_k in set(ALIAS.values()):
