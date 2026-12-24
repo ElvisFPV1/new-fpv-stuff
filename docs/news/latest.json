@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T09:41:59Z",
+"updated": "2026-12-24T10:00:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Oliver Hartley posted a blog post",
+"u": "https://diydrones.com/profiles/blogs/dedicated-grapheneos-pixel-field-ground-station-phone",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1798105827
+},
 {
 "t": "Poland will spend about $55 million on a drone detection system on the border with Ukraine, the Russian Federation and Belarus",
 "u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069",
@@ -1920,13 +1927,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797530038
-},
-{
-"t": "Finnish Border Guard develops EUR 76 million counter-drone capability",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/finnish-border-guard-develops-eur-76-million-counter-drone-capability/",
-"s": "Unmanned Airspace",
-"c": "Norden",
-"ts": 1797526677
 }
 ],
 "nodate": [
