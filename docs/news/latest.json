@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T11:31:42Z",
+"updated": "2026-12-24T12:11:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -144,7 +144,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 14
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Despite the Christmas Truce, Russia Attacked Zaporizhzhia With Drone. Explosion Was Heard in City",
+"u": "https://militarnyi.com/en/news/despite-the-christmas-truce-russia-attacked-zaporizhzhia-with-drone-explosion-was-heard-in-city/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798113286
+},
 {
 "t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
 "u": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/",
@@ -1920,13 +1927,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1797544980
-},
-{
-"t": "Saab signs SEK 300 million air defence contract for Moldova",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/saab-signs-sek-300-million-air-defence-contract-for-moldova/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797541394
 }
 ],
 "nodate": [
