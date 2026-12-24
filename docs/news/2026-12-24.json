@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-24",
+  "title": "Droner mistenkes bak den dødelige eksplosjonen i Serbia – og SpaceX forklarer Starlink-bremsen for ukrainske droner",
+  "intro": "God julaften! Det har ikke kommet nye dronesaker fra Norge eller Norden det siste døgnet, så vi starter i Europa. Vestlig etterretning mistenker at russiske droner sto bak eksplosjonene ved en serbisk sprengstoffabrikk der minst 20 mennesker døde. I Tyskland er to latviske menn pågrepet for et påstått brannattentat mot en leverandør av dronedeler til Ukraina, og Sveits kjøper åtte Skyranger 35. Lenger ute: Nvidia-brikker er funnet i iranske angrepsdroner. For FPV-pilotene er det en ny radio fra BetaFPV og et gratis analog-mod til DJI Goggles 3. Til slutt: SpaceX forklarer fartsgrensen på Starlink i Ukraina, og en ukrainsk drone har hardt såret en russisk generalmajor.",
+  "sections": [
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Vestlig etterretning: Droner sto trolig bak eksplosjonen ved Prva Iskra i Serbia",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/baric-serbia-explosives-plant-sava-aerial.webp",
+          "imageCredit": "Bjoertvedt, CC BY-SA 4.0 via Wikimedia Commons, via DroneXL",
+          "imageAlt": "Flyfoto av tettstedet Barič ved elva Sava, der Prva Iskra-fabrikken ligger",
+          "paras": [
+            "Tidlig om morgenen 12. desember, rundt klokka 03.30, rystet en serie eksplosjoner sprengstoffabrikken Prva Iskra i Barič i Obrenovac kommune, omtrent 25 kilometer fra Beograd. Brannen som fulgte ble svært omfattende. Dødstallet ble nylig oppjustert fra 16 til 20, og mer enn 1700 mennesker er registrert skadet.",
+            "Nå melder New York Times, gjengitt av blant andre DroneXL, Militarnyi og dev.ua, at vestlig etterretning mener angrepet mest sannsynlig ble beordret av Russland og den militære etterretningstjenesten GRU. Ifølge opplysningene skal droner ha kommet inn i lagrene der fabrikken oppbevarte TNT. Etterforskerne vet foreløpig ikke hvem Russland eventuelt har rekruttert til å fly dronene, og vestlige tjenestemenn understreker at bevisene er foreløpige.",
+            "Det mest sannsynlige motivet er Serbias våpensalg. Landet har ikke sluttet seg til vestlige sanksjoner mot Russland, men har solgt våpen som har havnet i Ukraina via mellommenn i blant annet Tyrkia, Tsjekkia og Bulgaria. Ifølge dev.ua anslo president Aleksandar Vučić volumet i 2024 til over 800 millioner dollar, og Moskva har bedt Beograd stanse salget minst seks ganger siden 2023.",
+            "Kreml avviser all innblanding og kaller anklagene tomme. Serbisk påtalemyndighet sier at alle forklaringer fortsatt er åpne, og det er ikke slått fast noen offisiell årsak. Serbia vil invitere internasjonale eksperter til etterforskningen – og Russland har bedt om å få delta."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/23/serbia-prva-iskra-explosion-drone-attack-russia-gru-nyt/" },
+            { "name": "Militarnyi", "url": "https://militarnyi.com/en/news/western-intelligence-suspects-russian-drone-attack-behind-explosions-near-belgrade/" },
+            { "name": "dev.ua", "url": "https://dev.ua/en/news/rosiia-bombyla-serbskyi-zavod-dronamy-1798026030" }
+          ]
+        },
+        {
+          "title": "To latviere pågrepet for påstått brannattentat mot tysk leverandør av dronedeler",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/lka-baden-wuerttemberg-stuttgart-headquarters.webp",
+          "imageCredit": "Reise Reise, CC BY-SA 3.0 via Wikimedia Commons, via DroneXL",
+          "imageAlt": "Hovedkvarteret til delstatspolitiet LKA Baden-Württemberg i Stuttgart",
+          "paras": [
+            "Politiet i den tyske delstaten Baden-Württemberg pågrep søndag 20. desember to latviske menn på 26 og 34 år i nærheten av et ingeniørselskap i distriktet Breisgau-Hochschwarzwald. Ifølge påtalemyndigheten hadde de gjemt materialer til molotovcocktailer i området. En dommer i Stuttgart har varetektsfengslet dem, mistenkt for i fellesskap å ha forberedt en terrorhandling. Ingen av dem er tiltalt.",
+            "Delstatens innenriksminister Manuel Hagel sier selskapet lager deler til droner som settes sammen i Ukraina. Påtalemyndigheten omtaler det bare som et ingeniørselskap. Delstatspolitiet utelukker ikke at det står bakmenn i Russland bak, men det er uklart om de to handlet på vegne av en utenlandsk etterretningstjeneste.",
+            "Ifølge DroneXL er dette den tredje saken bare denne måneden der en tysk leverandør av droner eller dronedeler til Ukraina har vært mål."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/23/germany-latvians-arrested-arson-plot-drone-parts-firm/" }
+          ]
+        },
+        {
+          "title": "Sveits kjøper åtte Skyranger 35 for å beskytte kraftverk og flyplasser",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/rheinmetall-750x450.png",
+          "imageCredit": "Rheinmetall, via Unmanned Airspace",
+          "imageAlt": "Skyranger 35 luftvernsystem på lastebil",
+          "paras": [
+            "Rheinmetall har signert kontrakt med det sveitsiske innkjøpsbyrået armasuisse om åtte lastebilmonterte Skyranger 35 TM-enheter til de sveitsiske væpnede styrkene. Kontrakten ble signert 16. desember. Hver ildenhet får fire 35-millimeters revolverkanoner og en kommandopost.",
+            "Verdien oppgis til et «middels tresifret millionbeløp» i sveitsiske franc, og pakken inkluderer ammunisjon og logistikkstøtte. Systemene skal beskytte kraftverk, flyplasser og militære logistikksentre mot angrepsdroner, presisjonsvåpen og kryssermissiler. De første komponentene skal leveres i fjerde kvartal 2028, og alle åtte enhetene skal være på plass innen første kvartal 2030."
+          ],
+          "links": [
+            { "name": "Unmanned Airspace", "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-swiss-contract-for-eight-skyranger-35-counter-drone-systems/" }
+          ]
+        },
+        {
+          "title": "Tsjekkisk vippevinge-drone fløy autonomt fra vertikal start til flymodus",
+          "image": "https://dronelife.com/wp-content/uploads/2026/12/MiYalet3-scaled-e1797958410358.png",
+          "imageCredit": "VZLU Aerospace, via DroneLife",
+          "imageAlt": "Skalamodell av vippevinge-dronen MiYa i lufta",
+          "paras": [
+            "Forskere ved det tsjekkiske luftfartsinstituttet VZLU Aerospace har testet autonom flyging med en vippevinge-drone. Testflyet er en modell i skala 1:4 av konstruksjonen MiYa, med et vingespenn på 3,75 meter. Dronen tok av vertikalt, vippet deretter vingen og fortsatte i vanlig flymodus.",
+            "Prosjektleder Petr Raška beskriver overgangen fra sveving til fremdrift som noe av det mest krevende man kan gjøre innen feltet. Målet for en fullskala versjon er å frakte rundt 400 kilo last eller fire passasjerer opptil 300 kilometer, i om lag 300 km/t. Det er foreløpig utviklingsmål – ikke noe testmodellen har vist. Prosjektet får institusjonell støtte fra det tsjekkiske industri- og handelsdepartementet."
+          ],
+          "links": [
+            { "name": "DroneLife", "url": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Nvidia-brikker funnet i iranske droner som angrep amerikanske styrker",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nvidia-jetson-agx-thor-iranian-drones-cover.webp",
+          "imageCredit": "NVIDIA, via DroneXL",
+          "imageAlt": "Nvidia Jetson AGX Thor-modul og utviklersett",
+          "paras": [
+            "New York Times meldte tirsdag at amerikansk etterretning har funnet Nvidia-moduler av typen Jetson Orin og Jetson Thor i iransklagde droner som er brukt i angrep på amerikanske styrker i Midtøsten i år. Noen av dronene eksploderte ikke og ble berget delvis intakte i august.",
+            "Ifølge amerikanske forsvarskilder ble brikkene smuglet inn i Iran av mellommenn i år, til tross for et amerikansk handelsforbud som har stått siden 1995. Modulene er sporet gjennom Sørøst-Asia, blant annet Malaysia, og Kina før de havnet i Teheran. Avisen oppgir ikke hvilke baser som ble angrepet, eller om amerikanere ble skadet. Nvidia sier selskapet er imot at produktene brukes av fiendtlige militærstyrker.",
+            "DroneXL påpeker at Jetson Orin er den samme modulen nettstedet har funnet i russiske angrepsdroner siden juni 2025. Utviklersettene selges åpent – Orin Nano Super koster 399 dollar og Thor-settet 5499 dollar – og det gjør dem vanskelige å kontrollere. Det er også uklart om en ny amerikansk lov om eksportkontroll av brikker, som er skrevet med tanke på datasenterbrikker, i det hele tatt dekker Jetson-modulene."
+          ],
+          "links": [
+            { "name": "DroneXL", "url": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/" },
+            { "name": "UAS Vision", "url": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Første titt på BetaFPV NexRadio 14: EdgeTX, Gemini-X og to skjermer",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/BetaFPV-NexRadio-14-Beta-front.jpg",
+          "imageAlt": "BetaFPV NexRadio 14 sett forfra",
+          "imageCredit": "Oscar Liang",
+          "paras": [
+            "Oscar Liang har fått en forhåndsversjon av BetaFPVs nye radio NexRadio 14. Den kjører EdgeTX og har fullstørrelse kapasitive «DCS»-gimbaler som ifølge BetaFPV gir 13-bits oppløsning (8192 verdier per akse), adaptiv avlesning på opptil 1000 Hz og digital UART-utgang. Radioen har innebygd ExpressLRS 2,4 GHz med Gemini-X, to OLED-skjermer – den ene viser bare ELRS-innstillinger – og går på to 21700-batterier.",
+            "Beta-partiet ble solgt for 135,99 dollar og er utsolgt. Endelig pris er ikke bekreftet. Radioen er konstruert for 1 W per RF-bane, men Liang har hørt at produksjonsversjonen kan bli begrenset til 250 mW av eksporthensyn – det er heller ikke bekreftet. Gimbalene selges også separat og passer i enkelte RadioMaster-radioer som Boxer, TX15 og TX16. De går på 3,3 V, og Liang advarer om at 5 V ødelegger dem for godt.",
+            "Han trekker fram at radioen er baktung, at håndtaket bak er flatt og at kjøleribben er eksponert, men ser den som en mulig erstatter for T20S. Rådet hans: Skal du kjøpe ny radio nå, kan det lønne seg å vente på den fulle testen."
+          ],
+          "links": [
+            { "name": "Oscar Liang", "url": "https://oscarliang.com/betafpv-nexradio-14/" }
+          ]
+        },
+        {
+          "title": "Tinkerglass testet: Gratis analog FPV i DJI Goggles 3 – uten ekstern mottaker",
+          "image": "https://www.firstquadcopter.com/wp-content/uploads/2026/12/tinkerglass-free-analog-fpv-dji-goggles-3.jpg",
+          "imageCredit": "First Quadcopter",
+          "imageAlt": "DJI Goggles 3 sett forfra",
+          "paras": [
+            "First Quadcopter har testet Tinkerglass, en gratis modpakke med åpen kildekode (AGPL-3.0) for DJI Goggles 3, laget av grom-labs. Hovedattraksjonen er at brillene kan ta imot analog video på 5,8 GHz gjennom sin egen radio, uten ekstern mottaker. Funksjonen er fortsatt i beta og virker bare på fastvareversjon 01.00.1600.",
+            "Pakken har i dag åtte mods. I tillegg til analog-mottak kan du blant annet legge inn egne bakgrunnsbilder (skaleres til 1920×1080), bytte OSD-fonter, bruke brillene som PC-skjerm over USB med head tracking, endre lyder og strømme skjermbildet over nettverk. Testeren advarer om at nettverksstrømmen verken har passord eller kryptering, og at man bør endre standardpassordet på brillenes hotspot.",
+            "Installasjonen skjer i nettleseren på tinkerglass.org/app via USB-C. På Windows måtte testeren installere WinUSB-driveren med Zadig. Det finnes også et prøvevalg som bare gjelder til neste omstart. Som alltid gjelder: Modding skjer på egen risiko og kan ugyldiggjøre garantien, og testeren anbefaler å bli værende på fastvare 01.00.1600."
+          ],
+          "links": [
+            { "name": "First Quadcopter", "url": "https://www.firstquadcopter.com/reviews/analog-fpv-on-dji-goggles-3-tinkerglass-review/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "SpaceX forklarer fartsgrensen: Starlink-linjer ble brukt til å styre kampdroner",
+          "image": "https://s.militarnyi.com/okIizSI_4BnRo7pz/i/1200x630/p/2/2b/44271d81d9c55a5db0b2d6a36bff72b2.jpg",
+          "imageCredit": "BlueBird Tech, via Militarnyi",
+          "imageAlt": "Ukrainsk Bebradron 100-drone med Starlink Mini-terminal",
+          "paras": [
+            "SpaceX har for første gang forklart hvorfor Starlink-trafikken i Ukraina ble strupet i høst. Selskapet sier det i midten av oktober fikk vite at linjer levert til Ukraina kunne bli brukt til å styre kampdroner. Det gjelder rundt 3500 Starshield Roaming-linjer bestilt gjennom det amerikanske flyvåpenet, der kontrakten begrenser bruken til land og sjø og sier at tjenesten ikke er ment for luftfartøy.",
+            "SpaceX innførte derfor en fartsgrense på rundt 130 km/t (80 mph) for all Starlink-trafikk i Ukraina. Over den farten virker ikke forbindelsen – noe som rammer droner med Starlink Mini-terminaler, hvorav en stor andel ifølge Militarnyi er vanlige butikkjøpte enheter. Ukrainske militære kilder sier at begrensningene forstyrret kampdroner og tvang fram avlyste oppdrag. SpaceX sier selskapet aldri har gått med på å støtte slik bruk.",
+            "Grensen er nå fjernet for de militære linjene i ukrainskkontrollert område, men gjelder fortsatt i russiskokkuperte områder. Ifølge dev.ua er over 350 000 kommersielle terminaler lagt inn på en hviteliste i Ukraina. SpaceX venter at et nytt Starshield-basert nett, Space Data Network, skal være i drift i Ukraina i løpet av få uker."
+          ],
+          "links": [
+            { "name": "Militarnyi", "url": "https://militarnyi.com/en/news/spacex-restricts-starlink-use-in-ukraine-over-unauthorized-deployment-of-terminals-on-drones/" },
+            { "name": "dev.ua", "url": "https://dev.ua/en/news/starlink-1798049586" }
+          ]
+        },
+        {
+          "title": "Ukrainsk drone såret russisk generalmajor hardt – nestkommanderende drept",
+          "image": "https://s.militarnyi.com/G_Y7k3-d2qjMW0bK/i/1200x630/p/7/e9/2dffb769c11ef53deb04fcf70f327e97.jpg",
+          "imageCredit": "Third Army Corps, via Militarnyi",
+          "imageAlt": "Kjøretøyet til generalmajor Dmitrij Mikhajlov før det ble truffet av en ukrainsk drone",
+          "paras": [
+            "Ifølge Ukrainas Tredje armékorps er generalmajor Dmitrij Mikhajlov, sjef for Russlands 144. motoriserte infanteridivisjon, hardt såret i et droneangrep i Donetsk-regionen. Nestkommanderende hans ble drept, og generalen er evakuert til Moskva. Angrepet ble utført av mannskapet «Slayers» i dronebataljonen til 3. selvstendige angrepsbrigade.",
+            "Brigadegeneral Andrij Biletskyj, sjef for styrkegruppen «Senter», sier at Mikhajlov kjørte til landsbyen Terny for å sjekke fronten etter falske rapporter, i den tro at området lå trygt bak linjene. Fronten gikk allerede gjennom landsbyen.",
+            "Angrepet kom samtidig som korpset avsluttet femte fase av det de kaller Operasjon Vivaldi. Ifølge korpset ble rundt 100 kvadratkilometer tatt i denne fasen, og ledelsen i et russisk stridsvognregiment ble slått ut med en tung bombedrone. Til sammen oppgir korpset å ha frigjort om lag 400 kvadratkilometer."
+          ],
+          "links": [
+            { "name": "Militarnyi", "url": "https://militarnyi.com/en/news/operation-vivaldi-third-assault-brigade-drone-severely-wounds-russian-major-general-commander-of-the-144th-division/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. God jul! Neste utgave kommer i morgen tidlig."
+}
