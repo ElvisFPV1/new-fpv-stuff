@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T19:03:10Z",
+"updated": "2026-12-24T18:41:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 35
+"n": 36
 },
 {
 "name": "Breaking Defense",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 14
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -2140,7 +2140,6 @@
 "https://www.politiforum.no/agder-politidistrikt-droner-troms-politidistrikt/tre-politidistrikt-skal-teste-droner/152387",
 "https://www.politiforum.no/anti-drone-droner-emilie-enger-mehl/regjeringen-tar-ikke-droner-alvorlig/204934",
 "https://www.politiforum.no/anti-drone-droner/fikk-dronene-inndratt-men-slapp-boter/204955",
-"https://www.politiforum.no/astri-aas-hansen-droner-hakon-skulstad/nytt-pilotprosjekt-tar-i-bruk-droner/301231",
 "https://www.politiforum.no/drone-droner-pod/politiet-har-begrenset-evne-til-a-stanse-droner/229611",
 "https://www.politiforum.no/droner-espen-olsen-nyhet/her-bruker-politiet-droner-allerede/147344",
 "https://www.politiforum.no/droner-jan-otto-johansen-johnny-lian/slik-skal-politiet-mote-dronetrusselen/147308",
