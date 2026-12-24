@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T03:31:52Z",
+"updated": "2026-12-24T04:02:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -143,8 +143,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -178,6 +178,13 @@
 }
 ],
 "items": [
+{
+"t": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
+"u": "https://oscarliang.com/betafpv-nexradio-14/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798070439
+},
 {
 "t": "Dutch Province Caps New Drone Airport at 357 Flights a Year",
 "u": "https://dronexl.co/2026/12/23/dutch-drone-airport-katwijk-357-flights-bvlos-north-sea/",
@@ -1920,13 +1927,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797525840
-},
-{
-"t": "Ukraine Lets Military Units Swap Unused Drones Through a Virtual Warehouse",
-"u": "https://united24media.com/defense-tech/ukraine-lets-military-units-swap-unused-drones-through-a-virtual-warehouse-25329",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797521825
 }
 ],
 "nodate": [
