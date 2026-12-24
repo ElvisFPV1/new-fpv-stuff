@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T15:59:27Z",
+"updated": "2026-12-24T17:11:44Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,12 +99,12 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 34
+"n": 35
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -168,8 +168,8 @@
 },
 {
 "name": "The Defender",
-"ok": true,
-"n": 6
+"ok": false,
+"n": 0
 },
 {
 "name": "AIN Defense Tech",
@@ -193,25 +193,6 @@
 }
 ],
 "hot": [
-{
-"t": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
-"c": "Resten av verden",
-"ts": 1798038848,
-"l": [
-{
-"s": "DroneLife",
-"u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/"
-},
-{
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/trumps-transportation-department-launches-drone-program-to-modernize-infrastructure-inspections/"
-},
-{
-"s": "Commercial UAV News",
-"u": "https://www.commercialuavnews.com/the-human-infrastructure-behind-successful-drone-programs"
-}
-]
-},
 {
 "t": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
 "c": "Europa",
@@ -275,9 +256,31 @@
 "u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/"
 }
 ]
+},
+{
+"t": "Serbia Blast That Killed 20 Tied to Suspected GRU Drone Attack: NYT",
+"c": "Resten av verden",
+"ts": 1798047900,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/23/serbia-prva-iskra-explosion-drone-attack-russia-gru-nyt/"
+},
+{
+"s": "dev.ua",
+"u": "https://dev.ua/en/news/rosiia-bombyla-serbskyi-zavod-dronamy-1798026030"
+}
+]
 }
 ],
 "items": [
+{
+"t": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
+"u": "https://dronexl.co/2026/12/24/scout-ai-is-hiring-a-test-program-manager-in-sunnyvale/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798131600
+},
 {
 "t": "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers",
 "u": "https://dronexl.co/2026/12/24/iraq-tests-anti-drone-system-defence-industries-commission/",
@@ -2020,13 +2023,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797581160
-},
-{
-"t": "K-State to offer state’s first 3-year bachelor’s degree option",
-"u": "https://www.suasnews.com/2026/12/k-state-to-offer-states-first-3-year-bachelors-degree-option/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797580855
 }
 ],
 "nodate": [
