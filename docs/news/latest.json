@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:32:07Z",
+"updated": "2026-12-24T13:43:39Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -284,6 +284,13 @@
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1798118405
+},
+{
+"t": "UK Bans Drones Over 155 More Bases, but the Takedown Law Isn't Live",
+"u": "https://dronexl.co/2026/12/24/uk-no-drone-zones-155-bases-takedown-power/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798118160
 },
 {
 "t": "Pentagon Will Score Jet-Drone Interceptors on Cost Per Kill",
@@ -2020,13 +2027,6 @@
 "s": "UAS Vision",
 "c": "Krigen i Ukraina",
 "ts": 1797574550
-},
-{
-"t": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
-"u": "https://www.suasnews.com/2026/12/government-of-canada-to-acquire-and-test-840-canadian-made-drones-for-the-canadian-armed-forces/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797574177
 }
 ],
 "nodate": [
@@ -2125,6 +2125,7 @@
 "https://www.commercialuavnews.com/public-safety-emergency-services",
 "https://www.commercialuavnews.com/subscribe",
 "https://www.commercialuavnews.com/vertipuertos-earn-revenue-vertiports-before-evtols-fly",
+"https://www.forsvaretsforum.no/angrepsdroner-droner-forsvaret/haeren-i-dronekrig-pa-rena/533656",
 "https://www.forsvaretsforum.no/asia-droner-laservapen/skjot-ned-droner-med-laser/529353",
 "https://www.forsvaretsforum.no/donasjon-droner-materiell/kadetter-finansierte-flere-titalls-droner-til-ukraina/531237",
 "https://www.forsvaretsforum.no/drone-droner-forsvaret/ny-luftovervaking-i-finnmark-skal-oppdage-droner/530980",
@@ -2132,10 +2133,12 @@
 "https://www.forsvaretsforum.no/drone-droner-russland/russland-bygget-dronebase-pa-seks-uker/528555",
 "https://www.forsvaretsforum.no/droner-evakuering-krig/ukraina-har-evakuert-sarede-med-droner-for-forste-gang/530134",
 "https://www.forsvaretsforum.no/droner-jamming-materiell/slik-skal-russiske-droner-motsta-ukrainsk-jamming/530956",
+"https://www.forsvaretsforum.no/droner-kyiv-russland/ukraina-angriper-russiske-kontrollsentre-for-droner/531912",
 "https://www.forsvaretsforum.no/droner-luft-luftvern/nye-vapen-skal-styrke-luftvernet-mot-droner/528543",
 "https://www.forsvaretsforum.no/droner-materiell-overvakning/fuglelignende-drone-ble-ikke-oppdaget-under-ovelse-1/531296",
 "https://www.forsvaretsforum.no/droner-politikk-regjeringen/forsvaret-bruker-kinesiske-droner/529271",
 "https://www.forsvaretsforum.no/droner-politikk-stortinget/frolich-smuglet-droner-til-ukraina/529360",
+"https://www.forsvaretsforum.no/droner-russland-ukraina/hundrevis-av-droner-pa-vei-mot-moskva-skutt-ned/535093",
 "https://www.politiforum.no/17-mai-anti-drone-droner/politiet-aksjonerte-mot-droner-ved-slottet/204850",
 "https://www.politiforum.no/agder-politidistrikt-droner-troms-politidistrikt/tre-politidistrikt-skal-teste-droner/152387",
 "https://www.politiforum.no/anti-drone-droner-emilie-enger-mehl/regjeringen-tar-ikke-droner-alvorlig/204934",
