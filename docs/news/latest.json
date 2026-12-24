@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T12:11:58Z",
+"updated": "2026-12-24T13:20:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -10,6 +10,21 @@
 "name": "Droneavisa",
 "ok": true,
 "n": 10
+},
+{
+"name": "Forsvarets forum",
+"ok": true,
+"n": 30
+},
+{
+"name": "Politiforum",
+"ok": true,
+"n": 24
+},
+{
+"name": "NRK",
+"ok": true,
+"n": 20
 },
 {
 "name": "CUAS Hub",
@@ -144,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 14
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -177,7 +192,99 @@
 "n": 26
 }
 ],
+"hot": [
+{
+"t": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
+"c": "Resten av verden",
+"ts": 1798038848,
+"l": [
+{
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/"
+},
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/trumps-transportation-department-launches-drone-program-to-modernize-infrastructure-inspections/"
+},
+{
+"s": "Commercial UAV News",
+"u": "https://www.commercialuavnews.com/the-human-infrastructure-behind-successful-drone-programs"
+}
+]
+},
+{
+"t": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
+"c": "Europa",
+"ts": 1798023480,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/23/quantum-systems-11-billion-valuation-series-d-extension/"
+},
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/new-investments-raise-quantum-systems-valuation-to-11-billion-the-company-to-scale-up-drone-production/"
+},
+{
+"s": "dev.ua",
+"u": "https://dev.ua/en/news/drone-maker-quantum-systems-reaches-11-billion-valuation-triples-last-year"
+}
+]
+},
+{
+"t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
+"c": "Krigen i Ukraina",
+"ts": 1798111739,
+"l": [
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/"
+},
+{
+"s": "dev.ua",
+"u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069"
+}
+]
+},
+{
+"t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
+"c": "Krigen i Ukraina",
+"ts": 1798109880,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/"
+},
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/"
+}
+]
+},
+{
+"t": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
+"c": "Resten av verden",
+"ts": 1798049700,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/"
+},
+{
+"s": "UAS Vision",
+"u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/"
+}
+]
+}
+],
 "items": [
+{
+"t": "Air Bases With U.S. Aircraft and Nuclear Submarine Bases: Britain Has Banned Drone Flights Over More Than 150 Military Facilities",
+"u": "https://militarnyi.com/en/news/air-bases-with-us-aircraft-and-nuclear-submarine-bases-britain-has-banned-drone-flights-over-more-than-150-military-facilities/",
+"s": "Militarnyi",
+"c": "Europa",
+"ts": 1798118405
+},
 {
 "t": "Despite the Christmas Truce, Russia Attacked Zaporizhzhia With Drone. Explosion Was Heard in City",
 "u": "https://militarnyi.com/en/news/despite-the-christmas-truce-russia-attacked-zaporizhzhia-with-drone-explosion-was-heard-in-city/",
@@ -247,6 +354,13 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1798094293
+},
+{
+"t": "Har funnet missil eller drone som ble skutt ned i Finland",
+"u": "https://www.nrk.no/nyheter/har-funnet-missil-eller-drone-som-ble-skutt-ned-i-finland-1.18098247",
+"s": "NRK",
+"c": "Norden",
+"ts": 1798093066
 },
 {
 "t": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
@@ -1600,6 +1714,13 @@
 "ts": 1797663748
 },
 {
+"t": "Velger flere droner fremfor stridsvogner",
+"u": "https://www.forsvaretsforum.no/anskaffelser-danmark-droner/velger-flere-droner-fremfor-stridsvogner/537847",
+"s": "Forsvarets forum",
+"c": "Norge",
+"ts": 1797656400
+},
+{
 "t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
 "u": "https://oscarliang.com/dji-goggles-mods/",
 "s": "Oscar Liang",
@@ -1906,27 +2027,6 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797573693
-},
-{
-"t": "Vought F4U-2 Corsair – the 400mph Monster Japan Couldn’t See",
-"u": "https://www.uasvision.com/2026/12/18/vought-f4u-2-corsair-the-400mph-monster-japan-couldnt-see/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797573655
-},
-{
-"t": "Air Force Plans Drone Defense Crews of Up to 26 Airmen at 52 Bases",
-"u": "https://dronexl.co/2026/12/17/air-force-point-defense-52-bases-counter-drone-teams/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797546000
-},
-{
-"t": "NATO Trial Lead Says Arctic Cold Cuts Drone Battery Life to a Third",
-"u": "https://dronexl.co/2026/12/17/nato-task-force-x-arctic-drone-network-norway/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1797544980
 }
 ],
 "nodate": [
@@ -2024,6 +2124,23 @@
 "https://www.commercialuavnews.com/podcast/a-look-back-at-2026-december-industry-news",
 "https://www.commercialuavnews.com/public-safety-emergency-services",
 "https://www.commercialuavnews.com/subscribe",
-"https://www.commercialuavnews.com/vertipuertos-earn-revenue-vertiports-before-evtols-fly"
+"https://www.commercialuavnews.com/vertipuertos-earn-revenue-vertiports-before-evtols-fly",
+"https://www.forsvaretsforum.no/asia-droner-laservapen/skjot-ned-droner-med-laser/529353",
+"https://www.forsvaretsforum.no/donasjon-droner-materiell/kadetter-finansierte-flere-titalls-droner-til-ukraina/531237",
+"https://www.forsvaretsforum.no/drone-droner-forsvaret/ny-luftovervaking-i-finnmark-skal-oppdage-droner/530980",
+"https://www.forsvaretsforum.no/drone-droner-mark-rutte/romania-har-skutt-ned-seks-droner-sa-langt-i-ar/529309",
+"https://www.forsvaretsforum.no/drone-droner-russland/russland-bygget-dronebase-pa-seks-uker/528555",
+"https://www.forsvaretsforum.no/droner-evakuering-krig/ukraina-har-evakuert-sarede-med-droner-for-forste-gang/530134",
+"https://www.forsvaretsforum.no/droner-jamming-materiell/slik-skal-russiske-droner-motsta-ukrainsk-jamming/530956",
+"https://www.forsvaretsforum.no/droner-luft-luftvern/nye-vapen-skal-styrke-luftvernet-mot-droner/528543",
+"https://www.forsvaretsforum.no/droner-materiell-overvakning/fuglelignende-drone-ble-ikke-oppdaget-under-ovelse-1/531296",
+"https://www.forsvaretsforum.no/droner-politikk-regjeringen/forsvaret-bruker-kinesiske-droner/529271",
+"https://www.forsvaretsforum.no/droner-politikk-stortinget/frolich-smuglet-droner-til-ukraina/529360",
+"https://www.politiforum.no/17-mai-anti-drone-droner/politiet-aksjonerte-mot-droner-ved-slottet/204850",
+"https://www.politiforum.no/agder-politidistrikt-droner-troms-politidistrikt/tre-politidistrikt-skal-teste-droner/152387",
+"https://www.politiforum.no/anti-drone-droner-emilie-enger-mehl/regjeringen-tar-ikke-droner-alvorlig/204934",
+"https://www.politiforum.no/droner-espen-olsen-nyhet/her-bruker-politiet-droner-allerede/147344",
+"https://www.politiforum.no/droner-jan-otto-johansen-johnny-lian/slik-skal-politiet-mote-dronetrusselen/147308",
+"https://www.politiforum.no/droner/83-prosent-vil-at-politiet-skal-kunne-bruke-droner-i-tidlig-innsatsfase/201805"
 ]
 }
