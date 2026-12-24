@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T14:22:19Z",
+"updated": "2026-12-24T15:22:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -278,6 +278,34 @@
 }
 ],
 "items": [
+{
+"t": "Poland to Send Ukraine Two MiG-29s After Drone Swap Stalled",
+"u": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798125240
+},
+{
+"t": "Powerus Delivers 1,600 Drones to Unnamed Asia-Pacific Defense Buyer",
+"u": "https://dronexl.co/2026/12/24/powerus-1600-drones-asia-pacific-customer-2-75-million/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798124340
+},
+{
+"t": "Swarmer Unwinds Vataga Drone Deal 39 Days After Closing It",
+"u": "https://dronexl.co/2026/12/24/swarmer-unwinds-vataga-drone-deal-meta-bureau-fees-cut-sec-filings/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798123500
+},
+{
+"t": "Remote Aero Says Sweden Cleared Its Sub-250g Drone for BVLOS Over 4G",
+"u": "https://dronexl.co/2026/12/24/remote-aero-sweden-bvlos-approval-sub-250g-4g-gothenburg/",
+"s": "DroneXL",
+"c": "Norden",
+"ts": 1798122720
+},
 {
 "t": "Finnish F/A-18 Downs Drone or Missile, Minister Won't Rule Anyone Out",
 "u": "https://dronexl.co/2026/12/24/finland-f-18-hornet-shoots-down-drone-or-missile/",
@@ -1999,34 +2027,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797576474
-},
-{
-"t": "Pentagon Picks Four Companies to Build Reusable Bomber Drones",
-"u": "https://www.uasvision.com/2026/12/18/pentagon-picks-four-companies-to-build-reusable-bomber-drones/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797576351
-},
-{
-"t": "Expression of Interest UK – UAS Operator",
-"u": "https://www.suasnews.com/2026/12/expression-of-interest-uk-uas-operator/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1797576180
-},
-{
-"t": "Quantum Systems / Frontline Robotics Mass Produce 10,000 Drones for Ukraine in Germany Ahead of Schedule",
-"u": "https://www.uasvision.com/2026/12/18/quantum-systems-frontline-robotics-mass-produce-10000-drones-for-ukraine-in-germany-ahead-of-schedule/",
-"s": "UAS Vision",
-"c": "Krigen i Ukraina",
-"ts": 1797576009
-},
-{
-"t": "UK Priority Programme: National Security and Defence",
-"u": "https://www.suasnews.com/2026/12/uk-priority-programme-national-security-and-defence/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1797575531
 }
 ],
 "nodate": [
