@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T17:24:55Z",
+"updated": "2026-12-24T18:35:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,13 +18,13 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 20
 },
 {
 "name": "CUAS Hub",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 35
+"n": 36
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -2139,8 +2139,18 @@
 "https://www.politiforum.no/17-mai-anti-drone-droner/politiet-aksjonerte-mot-droner-ved-slottet/204850",
 "https://www.politiforum.no/agder-politidistrikt-droner-troms-politidistrikt/tre-politidistrikt-skal-teste-droner/152387",
 "https://www.politiforum.no/anti-drone-droner-emilie-enger-mehl/regjeringen-tar-ikke-droner-alvorlig/204934",
+"https://www.politiforum.no/anti-drone-droner/fikk-dronene-inndratt-men-slapp-boter/204955",
+"https://www.politiforum.no/drone-droner-pod/politiet-har-begrenset-evne-til-a-stanse-droner/229611",
 "https://www.politiforum.no/droner-espen-olsen-nyhet/her-bruker-politiet-droner-allerede/147344",
 "https://www.politiforum.no/droner-jan-otto-johansen-johnny-lian/slik-skal-politiet-mote-dronetrusselen/147308",
-"https://www.politiforum.no/droner/83-prosent-vil-at-politiet-skal-kunne-bruke-droner-i-tidlig-innsatsfase/201805"
+"https://www.politiforum.no/droner-jorgen-lunde-ronge/hobbybutikk-fra-grimstad-skal-levere-droner-til-politiet/221360",
+"https://www.politiforum.no/droner-jorgen-lunde-ronge/norsk-svensk-samarbeid-om-dronekjop---na-skal-politiet-utdanne-opptil-hundre-dronepiloter/212293",
+"https://www.politiforum.no/droner/83-prosent-vil-at-politiet-skal-kunne-bruke-droner-i-tidlig-innsatsfase/201805",
+"https://www.politiforum.no/droner/markerte-100-dronepiloter-i-politiet/231700",
+"https://www.politiforum.no/droner/na-far-alle-politidistrikter-sine-egne-dronepiloter-og-en-egen-dronebil/226839",
+"https://www.politiforum.no/droner/politiet-i-hele-landet-far-bruke-droner/207424",
+"https://www.politiforum.no/droner/politiet-trenger-rammer-for-a-jamme-droner/205080",
+"https://www.politiforum.no/droner/slik-skal-politiet-mote-trusselen-fra-droner/218542",
+"https://www.politiforum.no/droner/tidligere-gardesjef-advarer-mot-droner--problemet-oker/207762"
 ]
 }
