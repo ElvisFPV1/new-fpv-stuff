@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T18:35:50Z",
+"updated": "2026-12-24T18:41:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,41 @@
 }
 ],
 "items": [
+{
+"t": "Air Force Drone Cell Gets Budget Role, Acquisition Link 'Complicated'",
+"u": "https://dronexl.co/2026/12/24/air-force-autonomous-warfare-integration-cell-awic-drone-robotics/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798136880
+},
+{
+"t": "ParaZero Gets First German Order for Counter-Drone Net Pods",
+"u": "https://dronexl.co/2026/12/24/parazero-first-german-order-defendair-net-pods-homeland-security/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798136100
+},
+{
+"t": "NASA Tests Its Rocket Moon Drones' Software on a Commercial Drone",
+"u": "https://dronexl.co/2026/12/24/nasa-moonfall-lunar-drones-jpl-design-complete-field-tests-commercial-drone/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798135260
+},
+{
+"t": "Drone Maker Ondas Wins $60M European NATO Deal, No Drones Listed",
+"u": "https://dronexl.co/2026/12/24/ondas-bird-aerosystems-60-million-european-nato-contract/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798134360
+},
+{
+"t": "Air Force Reserve Evaluated Anti-Drone Lasers at Homestead for G20",
+"u": "https://dronexl.co/2026/12/24/482d-fighter-wing-homestead-counter-drone-g20/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798133580
+},
 {
 "t": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
 "u": "https://dronexl.co/2026/12/24/scout-ai-is-hiring-a-test-program-manager-in-sunnyvale/",
@@ -1988,41 +2023,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797589272
-},
-{
-"t": "Jacto receives software approval for Brazil’s UTM project",
-"u": "https://www.unmannedairspace.info/uncategorized/jacto-receives-software-approval-for-brazils-utm-project/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797588561
-},
-{
-"t": "New C-UAS policy to protect military sites becomes law in the UK",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/new-c-uas-policy-to-protect-military-sites-becomes-law-in-the-uk/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797586847
-},
-{
-"t": "Missiles and Drones Strike Railway Section of Crimean Bridge, Train Traffic Suspended",
-"u": "https://militarnyi.com/en/news/missiles-and-drones-strike-railway-section-of-crimean-bridge-train-traffic-suspended/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797584002
-},
-{
-"t": "Drones Attack Air Base in Lipetsk: Explosions Heard 5 km Away",
-"u": "https://militarnyi.com/en/news/drones-attack-air-base-in-lipetsk-explosions-heard-5-km-away/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797583188
-},
-{
-"t": "AVSS to Scale Made-in-Canada Flying Beehive Drone System for Canadian Armed Forces",
-"u": "https://www.suasnews.com/2026/12/avss-to-scale-made-in-canada-flying-beehive-drone-system-for-canadian-armed-forces/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797581160
 }
 ],
 "nodate": [
