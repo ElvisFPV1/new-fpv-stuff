@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T14:02:26Z",
+"updated": "2026-12-24T14:22:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Finnish F/A-18 Downs Drone or Missile, Minister Won't Rule Anyone Out",
+"u": "https://dronexl.co/2026/12/24/finland-f-18-hornet-shoots-down-drone-or-missile/",
+"s": "DroneXL",
+"c": "Norden",
+"ts": 1798120680
+},
 {
 "t": "Iraq Couldn't Export Oil, Official Says, After Drones Attack 3 Tankers",
 "u": "https://dronexl.co/2026/12/24/drones-hit-three-tankers-basra-iraq-halts-oil-exports/",
@@ -2020,13 +2027,6 @@
 "s": "sUAS News",
 "c": "Europa",
 "ts": 1797575531
-},
-{
-"t": "NASA and ANRA Advance Airspace Management for Electric Air Taxis",
-"u": "https://www.uasvision.com/2026/12/18/nasa-and-anra-advance-airspace-management-for-electric-air-taxis/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797575411
 }
 ],
 "nodate": [
