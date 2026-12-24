@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:43:39Z",
+"updated": "2026-12-24T14:02:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -278,6 +278,20 @@
 }
 ],
 "items": [
+{
+"t": "Iraq Couldn't Export Oil, Official Says, After Drones Attack 3 Tankers",
+"u": "https://dronexl.co/2026/12/24/drones-hit-three-tankers-basra-iraq-halts-oil-exports/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798119900
+},
+{
+"t": "Neros Says Bandit Interceptor Is Shipping to Ukraine, SOCOM, Marines",
+"u": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798119000
+},
 {
 "t": "Air Bases With U.S. Aircraft and Nuclear Submarine Bases: Britain Has Banned Drone Flights Over More Than 150 Military Facilities",
 "u": "https://militarnyi.com/en/news/air-bases-with-us-aircraft-and-nuclear-submarine-bases-britain-has-banned-drone-flights-over-more-than-150-military-facilities/",
@@ -2013,20 +2027,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797575411
-},
-{
-"t": "AirDodge vil ha U-space i Oslo-området",
-"u": "https://droneavisa.no/airdodge-u-space-oslo/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1797575400
-},
-{
-"t": "Russia Will Release Japanese Journalist if Terra Drone Closes Project in Ukraine",
-"u": "https://www.uasvision.com/2026/12/18/russia-will-release-japanese-journalist-if-terra-drone-closes-project-in-ukraine/",
-"s": "UAS Vision",
-"c": "Krigen i Ukraina",
-"ts": 1797574550
 }
 ],
 "nodate": [
