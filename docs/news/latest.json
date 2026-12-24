@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T15:22:08Z",
+"updated": "2026-12-24T15:59:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,12 +99,12 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 35
+"n": 34
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers",
+"u": "https://dronexl.co/2026/12/24/iraq-tests-anti-drone-system-defence-industries-commission/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798126020
+},
 {
 "t": "Poland to Send Ukraine Two MiG-29s After Drone Swap Stalled",
 "u": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense/",
@@ -2020,13 +2027,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797580855
-},
-{
-"t": "KrateoSky Emerges from Stealth to Build the American Leader in Autonomous Aerial Robotics",
-"u": "https://www.suasnews.com/2026/12/krateosky-emerges-from-stealth-to-build-the-american-leader-in-autonomous-aerial-robotics/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797576474
 }
 ],
 "nodate": [
