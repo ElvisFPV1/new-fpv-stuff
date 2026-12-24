@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T17:11:44Z",
+"updated": "2026-12-24T17:24:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,18 +18,18 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
-"ok": true,
-"n": 20
+"ok": false,
+"n": 0
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -2123,6 +2123,7 @@
 "https://www.commercialuavnews.com/vertipuertos-earn-revenue-vertiports-before-evtols-fly",
 "https://www.forsvaretsforum.no/angrepsdroner-droner-forsvaret/haeren-i-dronekrig-pa-rena/533656",
 "https://www.forsvaretsforum.no/asia-droner-laservapen/skjot-ned-droner-med-laser/529353",
+"https://www.forsvaretsforum.no/danmark-droner-ukraina/ukraina-skal-produsere-droner-i-danmark/539152",
 "https://www.forsvaretsforum.no/donasjon-droner-materiell/kadetter-finansierte-flere-titalls-droner-til-ukraina/531237",
 "https://www.forsvaretsforum.no/drone-droner-forsvaret/ny-luftovervaking-i-finnmark-skal-oppdage-droner/530980",
 "https://www.forsvaretsforum.no/drone-droner-mark-rutte/romania-har-skutt-ned-seks-droner-sa-langt-i-ar/529309",
