@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T14:51:51Z",
+"updated": "2026-12-25T15:12:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -1977,13 +1977,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797608245
-},
-{
-"t": "Around the Commercial Drone Industry: Kangaroo Sightings, Investment Outlook, Facility Monitoring",
-"u": "https://www.commercialuavnews.com/kangaroo-sightings-investment-outlook-facility-monitoring",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1797606258
 }
 ],
 "nodate": [
