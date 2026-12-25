@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-25",
+  "title": "Finsk kampfly skjøt ned ukjent drone eller missil – og ukrainske SkyFall vil erstatte DJI Mavic",
+  "intro": "God jul! Det har vært en stille julaften på dronefronten i Norge, men desto mer dramatisk i nabolandet: Et finsk F/A-18 Hornet skjøt ned et ukjent objekt over Midt-Finland – første gang flyvåpenet har skutt mot et fiendtlig mål over eget territorium siden 1944. I Sverige har Remote Aero fått klarsignal til å fly små droner under 250 gram utenfor synsvidde over 4G. Storbritannia stenger luftrommet over flere militærbaser, NASA tester programvaren til raketthoppende månedroner på en vanlig drone, og Irak sliter med droneangrep mot oljetankere. Til slutt: julevåpenhvilen i Ukraina, og SkyFalls nye rekognoseringsdrone Shrike SELENA, som skal ta over etter DJI Mavic og Matrice.",
+  "sections": [
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Finsk Hornet skjøt ned ukjent objekt – drone eller missil fra øst",
+          "image": "https://image.forsvaretsforum.no/540269.jpg?imageId=540269&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+          "imageCredit": "Ilmavoimat, AP, NTB, via Forsvarets forum",
+          "imageAlt": "Bilde tatt av piloten i det finske kampflyet av det nedskutte objektet",
+          "paras": [
+            "Onsdag 23. desember skjøt et F/A-18C Hornet fra det finske flyvåpenet ned et uidentifisert objekt over Midt-Finland. Radaren hadde sett objektet krysse den østlige grensen omtrent 35 minutter før nedskytingen. Flyvåpensjef Timo Herranen ga ordre om å skyte klokka 11.43, og et AIM-120 AMRAAM-missil traff ti minutter senere, ifølge tidslinjen den finske kringkasteren Yle har gjengitt. Objektet falt ned i et tynt befolket skogområde omtrent 20 kilometer nordøst for Pihtipudas. Ingen ble skadet.",
+            "Vrakrestene ble funnet tidlig torsdag morgen, og den finske grensevakten undersøker dem nå. Myndighetene har ennå ikke sagt om det var en drone eller et missil. Herranen sier at fordi objektet ble ødelagt, kan de heller ikke bekrefte om det hadde sprengstoff om bord.",
+            "Hvem som sendte det, er også uklart. Forsvarsminister Antti Häkkänen sier at ingen vet hvem som sto bak, og at ingen part kan utelukkes. Helsingin Sanomat skriver, med henvisning til en kilde, at Ukraina trolig var avsender, men dette er ikke bekreftet offisielt. Ukrainske droner har tidligere styrtet i Finland, Estland og Latvia og blitt skutt ned over Litauen, og Ukraina har forklart det med at russisk jamming har sendt dem ut av kurs. Samtidig var det missilvarsel i Tikhvin-området i Russland, og Russland hevdet senere å ha skutt ned et missil over Ladoga. Om dette henger sammen med objektet i Finland, er ukjent.",
+            "Hendelsen er historisk. Ifølge Helsingin Sanomat var det i 1944 sist det finske flyvåpenet skjøt mot et fiendtlig mål over eget territorium, og dette er første kjente luft-til-luft-nedskyting for de finske Hornet-flyene, som nå skal erstattes av F-35. President Alexander Stubb skrev at flyvåpenet handlet raskt og besluttsomt, og at det er krig i Finlands umiddelbare nærhet. Brigadegeneral Aki Heikkinen understreker at det ikke er noen militær trussel mot Finland. Finland har 1340 kilometer grense mot Russland."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/finland-f-18-hornet-shoots-down-drone-or-missile/"
+            },
+            {
+              "name": "Forsvarets forum",
+              "url": "https://www.forsvaretsforum.no/drone-finland-missil/skjot-ned-flygende-objekt-trolig-missil-eller-drone/540263"
+            },
+            {
+              "name": "NRK",
+              "url": "https://www.nrk.no/nyheter/har-funnet-missil-eller-drone-som-ble-skutt-ned-i-finland-1.18098247"
+            }
+          ]
+        },
+        {
+          "title": "Remote Aero: Sverige godkjenner BVLOS med droner under 250 gram over 4G",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/remote-aero-remote-1-sub-250g-fixed-wing-drone.webp",
+          "imageCredit": "Remote Aero, via DroneXL",
+          "imageAlt": "Den lille fastvingedronen Remote 1 fra Remote Aero",
+          "paras": [
+            "Det svenske oppstartsselskapet Remote Aero sier at Transportstyrelsen har godkjent planen deres om å fly droner under 250 gram utenfor synsvidde (BVLOS), styrt over det vanlige 4G-mobilnettet. Flygingene skal starte i januar 2027, først i Göteborg, og tillatelsen skal etter sigende gjelde områder med alle typer befolkningstetthet.",
+            "Gründer Alexander Sandström skriver på LinkedIn at tillatelsen ikke er knyttet til noen bestemt infrastruktur og ikke krever segregert luftrom. Flyet er Remote 1, en liten fastvinge med to kameraer på 12 megapiksler. Selskapet oppgir inntil 120 minutters flytid, 100 kilometer rekkevidde og 90 km/t toppfart – tall som ikke er testet uavhengig.",
+            "DroneXL påpeker at selve tillatelsen ikke er publisert, og at de ikke har funnet noen kunngjøring fra Transportstyrelsen. De minner også om at BVLOS-flyging tar operasjonen ut av den åpne kategorien, så vekten under 250 gram alene er ikke nok. En kommentator spurte hvordan dronen håndterer hull i mobildekningen og tapt forbindelse – uten at selskapet hadde svart."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/remote-aero-sweden-bvlos-approval-sub-250g-4g-gothenburg/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Storbritannia stenger luftrommet for droner over rundt 155 flere militæranlegg",
+          "paras": [
+            "Fra julaften gjelder nye restriksjonsområder bare for droner rundt steder som er utpekt som «prohibited places» etter den britiske National Security Act. Ifølge DroneXL og Militarnyi omfatter endringen rundt 155 flere militæranlegg, blant dem flybaser som brukes av amerikanske fly og baser for atomubåter.",
+            "Regelverket ligger i en ny forskrift, SI 2026/1362, som erstatter den tidligere SI 2026/64, og områdene er publisert i det britiske luftfartshåndboken (AIP ENR 5.1). Operatører som trenger å fly innenfor sonene, må søke via CAA sin kundeportal, og eventuelle unntak gis av myndigheten for de forbudte stedene.",
+            "DroneXL peker på et hull: Selv om flyforbudet nå gjelder, er den nye fullmakten til å faktisk ta ned droner over basene ennå ikke trådt i kraft."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/drone-only-additional-restricted-airspace-national-security-act-prohibited-places-effective-from-24-december-2026/"
+            },
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/uk-no-drone-zones-155-bases-takedown-power/"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/air-bases-with-us-aircraft-and-nuclear-submarine-bases-britain-has-banned-drone-flights-over-more-than-150-military-facilities/"
+            }
+          ]
+        },
+        {
+          "title": "Project ORION: Britisk KI skal vurdere om en drone faktisk er en trussel",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/wire-card-drone-defence-20261222.webp",
+          "imageCredit": "DroneXL Wire, logo fra Drone Defence, via DroneXL",
+          "imageAlt": "Pressemeldingskort med logoen til Drone Defence",
+          "paras": [
+            "Det britiske luftromssikkerhetsselskapet Drone Defence fra Retford i Nottinghamshire har startet Project ORION, et tolv måneders forskningsprogram støttet av Innovate UK og gjennomført sammen med Cranfield University. Advokatfirmaet Orwins står for den juridiske kvalitetssikringen.",
+            "Målet er en kunstig intelligens som forklarer hva en oppdaget drone gjør, og om den utgjør en risiko. Systemet skal veie dronens oppførsel mot omgivelsene, tidligere flymønstre, luftromsrestriksjoner og lovverket som gjelder for den aktuelle virksomheten. En skole, et stadion og en flyplass kan se nøyaktig samme droneaktivitet, men ha helt ulike plikter.",
+            "Svaret skal komme på vanlig språk, med vurderinger av risiko som inntrenging eller brudd på personvern og forslag som å fortsette overvåkingen, undersøke, sikre bevis, varsle ansatte eller kontakte myndighetene. Ofte vil riktig svar være å ikke gjøre noe. Selskapet er tydelig på at ORION bare gir råd og ikke handler selv. Administrerende direktør Richard Gill sier at ikke alle droner er en trussel, og ikke alle deteksjoner krever inngripen.",
+            "ORION skal bygges inn i selskapets plattform AeroTracker. Neste steg er en validert operativ demonstrator, og på sikt skal brukerne kunne stille spørsmål til systemet på vanlig språk."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/drone-defence-project-orion-ai-drone-threat-assessment/"
+            }
+          ]
+        },
+        {
+          "title": "Polen bygger dronedeteksjon langs grensene mot Russland, Belarus og Ukraina",
+          "paras": [
+            "Polen skal sette opp et system for å oppdage droner langs grensene mot Russland, Belarus og Ukraina, melder de ukrainske nettstedene Militarnyi og dev.ua. Ifølge dev.ua er prislappen rundt 55 millioner dollar.",
+            "Systemet kommer i tillegg til den store polske satsingen på et lagdelt forsvar mot droner langs østgrensen, som har vokst etter flere russiske luftromskrenkelser det siste året."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Irak tester antidronesystem mens droner rammer oljetankere",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/iraq-dici-anti-drone-turret-cover.webp",
+          "imageCredit": "Defence Industries Commission of Iraq, via DroneXL",
+          "imageAlt": "Antidronetårn testet av Iraks forsvarsindustrikommisjon",
+          "paras": [
+            "Iraks forsvarsindustrikommisjon (DICI) sa tirsdag 22. desember at et antidronesystem har bestått tester der det skulle oppdage, identifisere, avskjære og skyte ned droner. Kommisjonen ledes av Muath Al Yasiri. Detaljene er få: ingen rekkevidde, ingen pris, ingen dato for utplassering og ikke noe om systemet er bygget i Irak eller importert. På en sporingsskjerm i bildene står det en etikett på kinesisk, men det sier ikke nødvendigvis noe om hvor systemet er laget.",
+            "Bakgrunnen er alvorlig. Angrepene på tankskip startet 15. desember, og ifølge Al Jazeera stanset Irak oljeeksporten etter at tre tankskip ble angrepet onsdag. Den USA-ledede koalisjonen avsluttet sitt oppdrag i Irak 30. september og tok med seg luftvernet sitt. Pantsir-S1 og Avenger har ikke stoppet droneangrepene, åtte sørkoreanske Cheongung-II-batterier til nesten 2,8 milliarder dollar vil ta år å få på plass, og en tyrkisk kontrakt på 20 systemer er ennå ikke ferdigforhandlet. Statsminister Ali Al Zaidi har bedt om at moderniseringen av luftvernet gjøres på tre år i stedet for seks."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/iraq-tests-anti-drone-system-defence-industries-commission/"
+            }
+          ]
+        },
+        {
+          "title": "NASA tester programvaren til raketthoppende månedroner på en vanlig drone",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/nasa-moonfall-lunar-drones-artist-concept.webp",
+          "imageCredit": "NASA/JPL-Caltech (illustrasjon), via DroneXL",
+          "imageAlt": "Illustrasjon av MoonFall-droner på Månens overflate",
+          "paras": [
+            "Jet Propulsion Laboratory (JPL) har gjort ferdig designet av tre MoonFall-droner som skal utforske Månens sørpol. Dette er ingen quadcoptere: Hver drone veier rundt 250 kilo fullt drevet og hopper over overflaten på seks små rakettmotorer. Opptil fire hopp per månedag (rundt 14 jorddøgn) og omtrent fem kilometer totalt.",
+            "For å teste flygeprogramvaren monterte teamet misjonselektronikken på en kommersiell drone og fløy den i november på JPLs droneområde og i elveleiet Arroyo Seco i Sør-California. Dronene skal skytes opp fra Cape Canaveral med en Blue Origin New Glenn innen utgangen av 2028, båret av en spesialtilpasset Firefly Elytra Dark som slipper dem rundt 35 kilometer over overflaten. En fjerde drone bygges som reserve.",
+            "Rundt 140 ingeniører har jobbet med prosjektet siden NASA kunngjorde det i mars. Nyttelasten inkluderer Lunar Dashcam med ti kameraer på 24 megapiksler og stasjonen CASTLE med et seismometer fra Caltech. Prosjektleder Ray Baker sier teamet gleder seg til å begynne å skjære metall, og den første dronen skal være ferdig om omtrent et år."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/nasa-moonfall-lunar-drones-jpl-design-complete-field-tests-commercial-drone/"
+            }
+          ]
+        },
+        {
+          "title": "Vigilant-programvare varsler nå når en radar faller ut",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/vigilant-flighthorizon-tempo-3-0-airspace-display.webp",
+          "imageCredit": "Vigilant Aerospace Systems, via DroneXL",
+          "imageAlt": "Skjermbilde av luftromsvisningen i FlightHorizon TEMPO 3.0",
+          "paras": [
+            "Vigilant Aerospace Systems har lansert FlightHorizon TEMPO 3.0, nettleserbasert detect-and-avoid-programvare for droner som flyr utenfor synsvidde. Første sted som tar den i bruk, er Infinity One Oklahoma Spaceport i Burns Flat.",
+            "Den viktigste nyheten er en lyd- og visuell alarm når en radar eller mottaker slutter å rapportere, slik at luftromsoperatørene vet når de har blindsoner. Programvaren prøver også å koble til sensoren igjen på egen hånd. Konfliktvarslene bygger på NASAs DAIDALUS-logikk, med en «Act now»-melding og nedtelling til nærmeste passering.",
+            "Nettverket dekker i dag rundt 10 000 kvadratkilometer av vestlige Oklahoma, og en utvidelse til rundt 24 000 kvadratkilometer er i gang. Daglig leder Kraettli L. Epperson sier oppdateringen gir dronepilotene mer informasjon raskere."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/vigilant-aerospace-flighthorizon-tempo-3-0-oklahoma-infinity-one-spaceport/"
+            },
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/vigilant-aerospace-launches-flighthorizon-tempo-3-0-at-oklahoma-spaceport/"
+            }
+          ]
+        },
+        {
+          "title": "Colorado vurderer droner til skredsikring",
+          "paras": [
+            "Transportdepartementet i Colorado (CDOT) og skredvarslingen Colorado Avalanche Information Center (CAIC) var til stede på en demonstrasjon av skredsikring med drone ved Arapahoe Basin, på riksvei US-6 nedenfor Loveland Pass. CAIC skriver at teknologien kan redusere behovet for at mannskaper må inn i farlig terreng. Hvilken drone som ble vist, er ikke oppgitt.",
+            "CDOT har allerede 49 fjernstyrte skredsikringsanlegg, og nesten halvparten av sikringsarbeidet bygger på dem. CAIC flyr dessuten kartleggingsdroner over fjellsidene over I-70 og US-6, og dataene går inn i den sveitsiske snødekkemodellen Snowpacker. Til sammen overvåker eller kontrollerer etatene 278 av 522 kjente skredløp over veiene i Colorado."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/colorado-dot-caic-drone-avalanche-mitigation-demo-arapahoe-basin/"
+            }
+          ]
+        },
+        {
+          "title": "Powerus leverte 1600 små droner til ukjent kunde i Asia–Stillehavet",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/powerus-fpv-drone-operators-mountain-range.webp",
+          "imageCredit": "Powerus (reklamefoto), via DroneXL",
+          "imageAlt": "Droneoperatører med FPV-utstyr foran en fjellkjede",
+          "paras": [
+            "Det amerikanske droneselskapet Powerus sier de har levert 1600 små droner med pilotsett til en ikke navngitt forsvarskunde i Asia–Stillehavsregionen, verdt rundt 2,75 millioner dollar. Det blir omtrent 1719 dollar per drone inkludert sett. Kunde, land og dronemodell er ikke oppgitt.",
+            "1. desember meldte selskapet om en tilsvarende leveranse på 1500 droner til en amerikansk spesialstyrkebruker, verdt rundt 2,51 millioner dollar. Powerus ble børsnotert på Nasdaq 1. oktober og er blant 15 finalister i den amerikanske hærens konkurranse om antidronesett, med test i Marokko i februar."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/powerus-1600-drones-asia-pacific-customer-2-75-million/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Litchi er tilbake – med 3D-planlegging for Mini 5 Pro og Mavic 4 Pro",
+          "paras": [
+            "Den populære tredjepartsappen Litchi er tilbake, melder DroneXL, nå med planlegging av oppdrag i 3D. Støtten omfatter DJI Mini 5 Pro og Mavic 4 Pro.",
+            "3D-planlegging gjør det enklere å legge veipunkter rundt bygninger og terreng og fly jevne, repeterbare filmsekvenser – godt nytt for alle som fikk ny DJI-drone under treet i år."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/litchi-hub-relaunch-plans/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Julevåpenhvile – men drone mot Zaporizjzja på julaften",
+          "paras": [
+            "Russlands forsvarsdepartement har kunngjort våpenhvile i høytiden, i tre vinduer (Kyiv-tid): fra 23.01 den 23. desember til 23.01 den 25. desember, fra 30. desember til 1. januar og fra 5. til 7. januar. I disse periodene sier Russland at artilleri, missiler, fly, langtrekkende presisjonsvåpen og droneangrep skal stanse over hele Ukraina.",
+            "Likevel melder Militarnyi at Russland angrep Zaporizjzja med drone på julaften, og at en eksplosjon ble hørt i byen.",
+            "Byen har hatt en brutal desember. Nyhetsbyrået AFP forteller at det 20 meter høye juletreet på Kunstnerplassen – byens første siden fullskalainvasjonen i 2022 – er dekket av et stort antidronenett. Byen har rundt 700 000 innbyggere og ligger noen få mil fra fronten. Nyere jetdrevne droner kan nå 500 km/t og gir svært kort varsel. Tidligere i desember ble 25 mennesker drept da to bybusser ble angrepet på samme dag."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/despite-the-christmas-truce-russia-attacked-zaporizhzhia-with-drone-explosion-was-heard-in-city/"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+            },
+            {
+              "name": "Express Tribune / AFP",
+              "url": "https://tribune.com.pk/story/2646637/ukraines-zaporizhzhia-faces-christmas-under-anti-drone-nets"
+            }
+          ]
+        },
+        {
+          "title": "SkyFall lanserer Shrike SELENA – ukrainsk erstatter for DJI Mavic og Matrice",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/skyfall-shrike-selena-drone-snow-hover.webp",
+          "imageCredit": "SkyFall, via DroneXL",
+          "imageAlt": "Shrike SELENA-dronen svever over snø",
+          "paras": [
+            "Det ukrainske selskapet SkyFall, kjent for den tunge bombedronen Vampire, har lansert rekognoseringsquadcopteren Shrike SELENA. Gründer Ihor Rybakov presenterte den på Facebook 23. desember. Målet er å erstatte DJI Mavic og Matrice, som ukrainske soldater i dag er avhengige av.",
+            "Tallene: Inntil 90 minutters flytid til rekognosering, eller rundt 40 minutter med maksimal nyttelast på 3 kilo for slipp. Til sammenligning oppgir DroneXL 49 minutter for Matrice 4T (med en nyttelastgrense på 200 gram) og 51 minutter for Mavic 4 Pro. Operasjonsradiusen er 35 kilometer, og dronen tåler vind opp til 17 m/s.",
+            "Navigasjonen skjer uten GPS med en kamerabasert modul kalt OPIR, som kombinerer datasyn og treghetssensorer. Dronen bruker SkyFalls egen digitale radiolink L-Link, som skal være motstandsdyktig mot jamming. Mister den forbindelsen, gjør den det piloten har forhåndsvalgt: returnerer hjem, sirkler eller fullfører ruten. Kameraet leveres enten som dagslyskamera eller som dobbeltkamera med 640 x 512 termisk sensor, begge med 10x optisk zoom. Oppsett tar inntil ti minutter, og en Mavic-pilot trenger omtrent én dags opplæring.",
+            "Prisen for ukrainske militære kjøpere er 195 000 hryvnja, rundt 4300 dollar. SkyFall sier at skrog, motorer, kontrollere, radioer, navigasjon og KI om bord er laget i Ukraina, og en talsperson spøker med at de viktigste kinesiske komponentene som er igjen, er knappene. Testeksemplarer leveres nå til militæret, men kodifiseringen som trengs for statlige innkjøp, har ingen dato. Selskapet sier det kan lage opptil 50 000 i måneden med nok bestillinger – et tall DroneXL kaller ubevist."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. God jul! Neste utgave kommer i morgen tidlig."
+}
