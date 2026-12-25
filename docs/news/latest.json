@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T20:23:38Z",
+"updated": "2026-12-25T21:05:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1977,13 +1977,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1797638414
-},
-{
-"t": "The French Navy Forms Its First Squadron of Ship-Based Drones",
-"u": "https://militarnyi.com/en/news/the-french-navy-forms-its-first-squadron-of-ship-based-drones/",
-"s": "Militarnyi",
-"c": "Europa",
-"ts": 1797627317
 }
 ],
 "nodate": [
