@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T17:11:55Z",
+"updated": "2026-12-25T18:53:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 32
+"n": 31
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,20 @@
 }
 ],
 "items": [
+{
+"t": "35 Minutes in Finnish Airspace",
+"u": "https://www.suasnews.com/2026/12/35-minutes-in-finnish-airspace/",
+"s": "sUAS News",
+"c": "Norden",
+"ts": 1798222898
+},
+{
+"t": "AeroUnity™ Initiative opens Founding Member Preview for air, ground and aquatic systems training",
+"u": "https://www.suasnews.com/2026/12/aerounity-initiative-opens-founding-member-preview-for-air-ground-and-aquatic-systems-training/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798222323
+},
 {
 "t": "BRINC Drones Is Hiring a Fire/EMS Account Executive in the US",
 "u": "https://dronexl.co/2026/12/25/brinc-drones-is-hiring-a-fire-ems-account-executive-in-the/",
@@ -1977,13 +1991,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797620442
-},
-{
-"t": "UC Riverside Leads $1.5 Million U.S.-Japan Project to Build Intelligent Drone Networks",
-"u": "https://dronelife.com/2026/12/18/wireless-drone-networks-urban-delivery-research/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797619555
 }
 ],
 "nodate": [
