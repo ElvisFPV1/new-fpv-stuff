@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T13:00:57Z",
+"updated": "2026-12-25T13:22:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "X-BAT Unmanned Fighter Completes First Vertical Tests on Cables",
+"u": "https://militarnyi.com/en/news/x-bat-unmanned-fighter-completes-first-vertical-tests-on-cables/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798203062
+},
 {
 "t": "The Future of Drones in 2027 and What's Next for 51 Drones",
 "u": "https://dronexl.co/2026/12/25/future-of-drones-2027-10-years-51-drones/",
@@ -1956,13 +1963,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1797603825
-},
-{
-"t": "DHS S&T hosts 10-day C-UAS technology assessment to inform future acquisitions",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/dhs-st-hosts-10-day-c-uas-technology-assessment-to-inform-future-acquisitions/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797599849
 }
 ],
 "nodate": [
