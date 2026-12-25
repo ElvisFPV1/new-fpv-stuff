@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T12:41:35Z",
+"updated": "2026-12-25T13:00:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -1963,27 +1963,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797599849
-},
-{
-"t": "JIATF 401 awards USD500M counter-drone contract to DZYNE",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-awards-usd500m-contract-to-dzyne/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797598790
-},
-{
-"t": "South Korea bets big on unmanned weaponry in standoff with the North",
-"u": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
-"s": "Defense News",
-"c": "Resten av verden",
-"ts": 1797598676
-},
-{
-"t": "Active-duty members of the Armed Forces of Ukraine have launched FPV Teams on Steam, a simulator where you assemble drones, deploy masts, and drive to positions",
-"u": "https://dev.ua/en/news/fpv-teams-1797597005",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797597840
 }
 ],
 "nodate": [
