@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:01:44Z",
+"updated": "2026-12-25T05:22:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -279,6 +279,13 @@
 "u": "https://www.forsvaretsforum.no/danmark-droner-luftvern/danmarks-nye-kjoretoy-kan-avskjaere-droner/539058",
 "s": "Forsvarets forum",
 "c": "Norge",
+"ts": 1798174800
+},
+{
+"t": "Merry Christmas From DroneXL, and Thank You for Reading",
+"u": "https://dronexl.co/2026/12/25/merry-christmas-from-dronexl-2026/",
+"s": "DroneXL",
+"c": "Resten av verden",
 "ts": 1798174800
 },
 {
@@ -2016,13 +2023,6 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1797592620
-},
-{
-"t": "ROTOR Act Fixes Military ADS-B, Not Drones' Blind Spot for Helicopters",
-"u": "https://dronexl.co/2026/12/18/rotor-act-passes-congress-ads-b-in-2031-drones/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797591900
 }
 ],
 "nodate": [
