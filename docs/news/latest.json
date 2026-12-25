@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T13:22:15Z",
+"updated": "2026-12-25T14:13:54Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -194,6 +194,21 @@
 ],
 "hot": [
 {
+"t": "Seoul's Drone Light Show Beats Housing and Childcare in City Vote",
+"c": "Resten av verden",
+"ts": 1798207020,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/25/seoul-han-river-drone-light-show-voted-top-city-initiative-2026/"
+},
+{
+"s": "Commercial UAV News",
+"u": "https://www.commercialuavnews.com/behind-the-scenes-of-a-drone-light-show"
+}
+]
+},
+{
 "t": "SpaceX Says It Capped Ukraine's Starshield at 80 mph Over Drone Use",
 "c": "Krigen i Ukraina",
 "ts": 1798194660,
@@ -252,24 +267,37 @@
 "u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069"
 }
 ]
-},
-{
-"t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
-"c": "Krigen i Ukraina",
-"ts": 1798109880,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/"
-},
-{
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "Seoul's Drone Light Show Beats Housing and Childcare in City Vote",
+"u": "https://dronexl.co/2026/12/25/seoul-han-river-drone-light-show-voted-top-city-initiative-2026/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798207020
+},
+{
+"t": "Georgia Speeding Stop Nets Large Drone Allegedly Bound for Prison",
+"u": "https://dronexl.co/2026/12/25/georgia-traffic-stop-drone-wilcox-state-prison/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798206180
+},
+{
+"t": "Hong Kong Flies 2,000 Christmas Drones, Plans 5,000 for December 30",
+"u": "https://dronexl.co/2026/12/25/hong-kong-2000-drone-christmas-show-5000-december-30/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798205340
+},
+{
+"t": "Belgian Drone Dealer and FN Herstal Warned of Drone or Arson Threat",
+"u": "https://dronexl.co/2026/12/25/belgium-defense-firms-drone-arson-threat-fn-herstal-aerial-solutions/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798204620
+},
 {
 "t": "X-BAT Unmanned Fighter Completes First Vertical Tests on Cables",
 "u": "https://militarnyi.com/en/news/x-bat-unmanned-fighter-completes-first-vertical-tests-on-cables/",
