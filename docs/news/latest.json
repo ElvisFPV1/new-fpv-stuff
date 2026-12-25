@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T15:41:27Z",
+"updated": "2026-12-25T16:29:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1984,13 +1984,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797613200
-},
-{
-"t": "Shahed jets, an interceptor up to 400 km/h and Russian strategic aviation: Twist Robotics presented a large-scale update of the Obriy UAV simulator",
-"u": "https://dev.ua/en/news/twist-robotics-predstavyla-masshtabne-onovlennia-symuliatora-bpla-obrii-1797610529",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797611160
 }
 ],
 "nodate": [
