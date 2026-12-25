@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T12:12:08Z",
+"updated": "2026-12-25T12:41:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1984,13 +1984,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797597840
-},
-{
-"t": "Iraq's 181 Seized Drones Include 70 Meraj-532s and Jet Hadid-110s",
-"u": "https://dronexl.co/2026/12/18/iraq-cts-181-drones-meraj-532-shahed-hadid-110-baghdad/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797597120
 }
 ],
 "nodate": [
