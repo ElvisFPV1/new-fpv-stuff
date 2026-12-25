@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T19:02:40Z",
+"updated": "2026-12-25T19:51:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -239,21 +239,6 @@
 ]
 },
 {
-"t": "Vigilant's Spaceport Drone Software Now Warns When a Radar Goes Dark",
-"c": "Resten av verden",
-"ts": 1798145820,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/24/vigilant-aerospace-flighthorizon-tempo-3-0-oklahoma-infinity-one-spaceport/"
-},
-{
-"s": "Unmanned Airspace",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/vigilant-aerospace-launches-flighthorizon-tempo-3-0-at-oklahoma-spaceport/"
-}
-]
-},
-{
 "t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
 "c": "Krigen i Ukraina",
 "ts": 1798111739,
@@ -265,6 +250,21 @@
 {
 "s": "dev.ua",
 "u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069"
+}
+]
+},
+{
+"t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
+"c": "Krigen i Ukraina",
+"ts": 1798109880,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/"
+},
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/"
 }
 ]
 }
