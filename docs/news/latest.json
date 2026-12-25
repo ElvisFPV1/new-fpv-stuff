@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T14:32:10Z",
+"updated": "2026-12-25T14:51:51Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1984,13 +1984,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1797606258
-},
-{
-"t": "TSA Awards AI Coding Startup Cognition $10M No-Bid Counter-Drone Deal",
-"u": "https://dronexl.co/2026/12/18/tsa-cognition-ai-no-bid-counter-drone-contract/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797605460
 }
 ],
 "nodate": [
