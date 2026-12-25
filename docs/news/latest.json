@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:22:06Z",
+"updated": "2026-12-25T10:51:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -194,21 +194,21 @@
 ],
 "hot": [
 {
-"t": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
-"c": "Europa",
-"ts": 1798023480,
+"t": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
+"c": "Resten av verden",
+"ts": 1798038848,
 "l": [
 {
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/23/quantum-systems-11-billion-valuation-series-d-extension/"
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/"
 },
 {
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/new-investments-raise-quantum-systems-valuation-to-11-billion-the-company-to-scale-up-drone-production/"
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/trumps-transportation-department-launches-drone-program-to-modernize-infrastructure-inspections/"
 },
 {
-"s": "dev.ua",
-"u": "https://dev.ua/en/news/drone-maker-quantum-systems-reaches-11-billion-valuation-triples-last-year"
+"s": "Commercial UAV News",
+"u": "https://www.commercialuavnews.com/the-human-infrastructure-behind-successful-drone-programs"
 }
 ]
 },
