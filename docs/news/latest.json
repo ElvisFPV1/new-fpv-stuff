@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T14:13:54Z",
+"updated": "2026-12-25T14:32:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "Canada Will Purchase 840 FPV Drones for Military Testing",
+"u": "https://militarnyi.com/en/news/canada-will-purchase-840-fpv-drones-for-military-testing/",
+"s": "Militarnyi",
+"c": "Hobby og FPV",
+"ts": 1798208547
+},
 {
 "t": "Seoul's Drone Light Show Beats Housing and Childcare in City Vote",
 "u": "https://dronexl.co/2026/12/25/seoul-han-river-drone-light-show-voted-top-city-initiative-2026/",
@@ -1984,13 +1991,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797605460
-},
-{
-"t": "2026: A Tale of Two Aviation Industries",
-"u": "https://www.commercialuavnews.com/2026-tale-of-two-aviation-industries",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1797603825
 }
 ],
 "nodate": [
