@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T10:51:29Z",
+"updated": "2026-12-25T11:12:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -213,6 +213,36 @@
 ]
 },
 {
+"t": "SpaceX Says It Capped Ukraine's Starshield at 80 mph Over Drone Use",
+"c": "Krigen i Ukraina",
+"ts": 1798194660,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use/"
+},
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/spacex-restricts-starlink-use-in-ukraine-over-unauthorized-deployment-of-terminals-on-drones/"
+}
+]
+},
+{
+"t": "Bardwell: Visor Edges TinkerGlass on DJI Goggles 3 Analog",
+"c": "Hobby og FPV",
+"ts": 1798192980,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/25/bardwell-visor-vs-tinkerglass-dji-goggles-3-analog-shootout/"
+},
+{
+"s": "First Quadcopter",
+"u": "https://www.firstquadcopter.com/reviews/analog-fpv-on-dji-goggles-3-tinkerglass-review/"
+}
+]
+},
+{
 "t": "Vigilant's Spaceport Drone Software Now Warns When a Radar Goes Dark",
 "c": "Resten av verden",
 "ts": 1798145820,
@@ -241,39 +271,30 @@
 "u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069"
 }
 ]
-},
-{
-"t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
-"c": "Krigen i Ukraina",
-"ts": 1798109880,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/"
-},
-{
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/"
-}
-]
-},
-{
-"t": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
-"c": "Resten av verden",
-"ts": 1798049700,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/"
-},
-{
-"s": "UAS Vision",
-"u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "The Future of Drones in 2027 and What's Next for 51 Drones",
+"u": "https://dronexl.co/2026/12/25/future-of-drones-2027-10-years-51-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798196280
+},
+{
+"t": "SpaceX Says It Capped Ukraine's Starshield at 80 mph Over Drone Use",
+"u": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798194660
+},
+{
+"t": "Bardwell: Visor Edges TinkerGlass on DJI Goggles 3 Analog",
+"u": "https://dronexl.co/2026/12/25/bardwell-visor-vs-tinkerglass-dji-goggles-3-analog-shootout/",
+"s": "DroneXL",
+"c": "Hobby og FPV",
+"ts": 1798192980
+},
 {
 "t": "Danmarks nye kjøretøy kan avskjære droner",
 "u": "https://www.forsvaretsforum.no/danmark-droner-luftvern/danmarks-nye-kjoretoy-kan-avskjaere-droner/539058",
@@ -2002,27 +2023,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797594180
-},
-{
-"t": "Echodyne and Airwise to integrate radar data into C-UAS platform",
-"u": "https://cuashub.com/en/content/echodyne-and-airwise-to-integrate-radar-data-into-c-uas-platform/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797593978
-},
-{
-"t": "The Ministry of Defense has introduced a new procedure for testing serial drones. The first to be tested will be FPV on fiber optics",
-"u": "https://dev.ua/en/news/minoborony-zaprovadylo-novyi-poriadok-vyprobuvan-seriinykh-droniv-1797592560",
-"s": "dev.ua",
-"c": "Hobby og FPV",
-"ts": 1797593040
-},
-{
-"t": "Russia's Quiet Ring-Wing KVS FPV Drones Hit Zaporizhzhia",
-"u": "https://dronexl.co/2026/12/18/russia-kvs-ring-wing-fpv-drones-zaporizhzhia/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1797592620
 }
 ],
 "nodate": [
