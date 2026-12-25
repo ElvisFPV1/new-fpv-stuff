@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T16:29:26Z",
+"updated": "2026-12-25T17:01:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1977,13 +1977,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797619555
-},
-{
-"t": "Pyka Is Hiring a Logistics Coordinator in Alameda, California",
-"u": "https://dronexl.co/2026/12/18/pyka-is-hiring-a-logistics-coordinator-in-alameda-california/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797613200
 }
 ],
 "nodate": [
