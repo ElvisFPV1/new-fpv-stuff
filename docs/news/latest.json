@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T17:01:50Z",
+"updated": "2026-12-25T17:11:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "BRINC Drones Is Hiring a Fire/EMS Account Executive in the US",
+"u": "https://dronexl.co/2026/12/25/brinc-drones-is-hiring-a-fire-ems-account-executive-in-the/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798218000
+},
 {
 "t": "General Cherry Makes It to the Finals of a U.S. Drone Countermeasures Program",
 "u": "https://militarnyi.com/en/news/general-cherry-makes-it-to-the-finals-of-a-us-drone-countermeasures-program/",
