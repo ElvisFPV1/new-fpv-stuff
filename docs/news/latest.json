@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T18:59:10Z",
+"updated": "2026-12-25T19:02:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -1984,13 +1984,6 @@
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1797627317
-},
-{
-"t": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
-"u": "https://dronelife.com/2026/12/18/apellix-military-manufacturing-modernization/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797620442
 }
 ],
 "nodate": [
