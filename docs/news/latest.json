@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T15:24:21Z",
+"updated": "2026-12-25T15:32:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "General Cherry Makes It to the Finals of a U.S. Drone Countermeasures Program",
+"u": "https://militarnyi.com/en/news/general-cherry-makes-it-to-the-finals-of-a-us-drone-countermeasures-program/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798212542
+},
 {
 "t": "Canada Will Purchase 840 FPV Drones for Military Testing",
 "u": "https://militarnyi.com/en/news/canada-will-purchase-840-fpv-drones-for-military-testing/",
