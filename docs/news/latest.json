@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T11:12:00Z",
+"updated": "2026-12-25T11:58:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -193,25 +193,6 @@
 }
 ],
 "hot": [
-{
-"t": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
-"c": "Resten av verden",
-"ts": 1798038848,
-"l": [
-{
-"s": "DroneLife",
-"u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/"
-},
-{
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/trumps-transportation-department-launches-drone-program-to-modernize-infrastructure-inspections/"
-},
-{
-"s": "Commercial UAV News",
-"u": "https://www.commercialuavnews.com/the-human-infrastructure-behind-successful-drone-programs"
-}
-]
-},
 {
 "t": "SpaceX Says It Capped Ukraine's Starshield at 80 mph Over Drone Use",
 "c": "Krigen i Ukraina",
@@ -269,6 +250,21 @@
 {
 "s": "dev.ua",
 "u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069"
+}
+]
+},
+{
+"t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
+"c": "Krigen i Ukraina",
+"ts": 1798109880,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/"
+},
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/"
 }
 ]
 }
@@ -2002,27 +1998,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797595740
-},
-{
-"t": "Canada's Record Drone Test Buy: 840 FPVs From a Drone Parachute Maker",
-"u": "https://dronexl.co/2026/12/18/canada-avss-840-fpv-drones-flying-beehive/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797595020
-},
-{
-"t": "U.S. Plans to Order Hundreds of Ukrainian Vampire K2 Drones After Manufacturer Wins Drone Dominance",
-"u": "https://militarnyi.com/en/news/us-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones-after-manufacturer-wins-drone-dominance/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797594329
-},
-{
-"t": "Tesco's Chorley Drone Base Welcomed, With Noise and Privacy Caveats",
-"u": "https://dronexl.co/2026/12/18/tesco-chorley-drone-delivery-chamber-of-commerce-noise-privacy/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797594180
 }
 ],
 "nodate": [
