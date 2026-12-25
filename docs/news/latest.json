@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T19:51:40Z",
+"updated": "2026-12-25T20:23:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 30
+"n": 31
 },
 {
 "name": "Breaking Defense",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -1992,6 +1992,7 @@
 "https://digitalstate.gov.ua/news/tech/ukraine-launches-national-student-fpv-drone-racing-league-to-boost-miltech-skills",
 "https://digitalstate.gov.ua/news/tech/v-ukrayini-zapuskaiut-mission-control-yedynu-tsyfrovu-systemu-upravlinnia-dronamy",
 "https://en.defence-ua.com/analysis/fp_2_behemoth_darts_blyskavka_hornet_how_ukraines_middle_strike_attack_drones_are_used_against_russia_deployment_evolution_of_class-20820.html",
+"https://en.defence-ua.com/analysis/jet_powered_drones_account_for_up_to_100_of_some_russian_air_attacks_on_ukraine-20877.html",
 "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
 "https://en.defence-ua.com/analysis/why_uk_is_not_seeking_replacement_for_wildcat_ah1_helicopters_set_for_retirement_in_2027whether_uavs_could_fill_the_gap-20806.html",
 "https://en.defence-ua.com/events/from_royal_parades_in_london_to_drones_in_ukraines_armed_forces_withstanding_russias_invasion-20723.html",
