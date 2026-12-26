@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T08:02:13Z",
+"updated": "2026-12-26T08:51:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1942,13 +1942,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797674618
-},
-{
-"t": "Colombia Turns to Ukraine for Help in Creating Anti-Drone Shield",
-"u": "https://militarnyi.com/en/news/colombia-turns-to-ukraine-for-help-in-creating-anti-drone-shield/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797670149
 }
 ],
 "nodate": [
