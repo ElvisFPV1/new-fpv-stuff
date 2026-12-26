@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T08:51:37Z",
+"updated": "2026-12-26T10:11:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -239,21 +239,6 @@
 ]
 },
 {
-"t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
-"c": "Krigen i Ukraina",
-"ts": 1798109880,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/"
-},
-{
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/"
-}
-]
-},
-{
 "t": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
 "c": "Resten av verden",
 "ts": 1798050480,
@@ -265,6 +250,21 @@
 {
 "s": "DroneLife",
 "u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/"
+}
+]
+},
+{
+"t": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
+"c": "Resten av verden",
+"ts": 1798049700,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/"
+},
+{
+"s": "UAS Vision",
+"u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/"
 }
 ]
 }
@@ -1935,13 +1935,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797683799
-},
-{
-"t": "Satellites Detected Fire at Russian Primorsko-Akhtarsk Air Base Following Drone Attack",
-"u": "https://militarnyi.com/en/news/satellites-detected-fire-at-russian-primorsko-akhtarsk-air-base-following-drone-attack/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797674618
 }
 ],
 "nodate": [
