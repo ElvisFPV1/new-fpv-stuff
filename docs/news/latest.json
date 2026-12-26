@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T21:15:34Z",
+"updated": "2026-12-26T21:59:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,18 +18,18 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 20
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -225,6 +225,20 @@
 }
 ],
 "items": [
+{
+"t": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
+"u": "https://dronelife.com/2026/12/26/south-carolina-drone-restrictions-2027/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798321672
+},
+{
+"t": "Building the Next Generation of Drone Professionals Starts in High School",
+"u": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798320974
+},
 {
 "t": "ParaZero receives first German order for DefendAir counter-drone systems",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-first-german-order-for-defendair-counter-drone-systems/",
