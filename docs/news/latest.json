@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T03:19:53Z",
+"updated": "2026-12-26T05:02:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1956,13 +1956,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1797663748
-},
-{
-"t": "Velger flere droner fremfor stridsvogner",
-"u": "https://www.forsvaretsforum.no/anskaffelser-danmark-droner/velger-flere-droner-fremfor-stridsvogner/537847",
-"s": "Forsvarets forum",
-"c": "Norge",
-"ts": 1797656400
 }
 ],
 "nodate": [
