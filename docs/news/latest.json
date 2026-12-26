@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T18:11:59Z",
+"updated": "2026-12-26T18:43:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -210,6 +210,41 @@
 }
 ],
 "items": [
+{
+"t": "Quantum Systems Wins NATO Twister Drone Deal, No Orders Announced",
+"u": "https://dronexl.co/2026/12/26/quantum-systems-twister-nato-nspa-framework-contract/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798309680
+},
+{
+"t": "Trump Says Nvidia Chips in Iranian Drones 'Aren't Very Good'",
+"u": "https://dronexl.co/2026/12/26/trump-nvidia-chips-iranian-drones-not-very-good/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798308900
+},
+{
+"t": "Japan's $82.8B Defense Budget Funds 3 of 17 MQ-9B Drones in Year One",
+"u": "https://dronexl.co/2026/12/26/japan-record-defense-budget-drones-mq-9b/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798308060
+},
+{
+"t": "Irving Oil Now Decides Who Flies Drones Over Its Saint John Refinery",
+"u": "https://dronexl.co/2026/12/26/irving-oil-refinery-drone-restricted-airspace-saint-john/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798307160
+},
+{
+"t": "Florida Police Flew Three Drones in Search for Porch Theft Suspect",
+"u": "https://dronexl.co/2026/12/26/st-cloud-police-three-drones-porch-pirate-arrest/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798306380
+},
 {
 "t": "Saronic Is Hiring a Mission Training Manager in Austin",
 "u": "https://dronexl.co/2026/12/26/saronic-is-hiring-a-mission-training-manager-in-austin/",
