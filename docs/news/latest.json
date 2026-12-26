@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T15:02:26Z",
+"updated": "2026-12-26T15:23:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -23,13 +23,13 @@
 },
 {
 "name": "NRK",
-"ok": true,
-"n": 20
+"ok": false,
+"n": 0
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -220,21 +220,6 @@
 {
 "s": "dev.ua",
 "u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069"
-}
-]
-},
-{
-"t": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
-"c": "Resten av verden",
-"ts": 1798050480,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/23/usdot-diig-drone-inspection-grants-open-15-awards-february-2027/"
-},
-{
-"s": "DroneLife",
-"u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/"
 }
 ]
 }
