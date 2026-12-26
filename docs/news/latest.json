@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T06:05:12Z",
+"updated": "2026-12-26T06:51:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,18 +18,18 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 20
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "Northern California man indicted for shooting down drone used to inspect power lines in Tracy",
+"u": "https://www.suasnews.com/2026/12/northern-california-man-indicted-for-shooting-down-drone-used-to-inspect-power-lines-in-tracy/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798266240
+},
 {
 "t": "35 Minutes in Finnish Airspace",
 "u": "https://www.suasnews.com/2026/12/35-minutes-in-finnish-airspace/",
