@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T14:51:55Z",
+"updated": "2026-12-26T15:02:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -1905,13 +1905,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797696393
-},
-{
-"t": "DJI Mini 5 Pro Bundle Undercuts Standard Kit, Due Before Christmas",
-"u": "https://dronexl.co/2026/12/19/dji-mini-5-pro-bundle-1124-amazon-before-christmas/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797692280
 }
 ],
 "nodate": [
