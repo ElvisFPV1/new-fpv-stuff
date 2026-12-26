@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T19:49:23Z",
+"updated": "2026-12-26T21:15:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,18 +18,18 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
-"ok": true,
-"n": 20
+"ok": false,
+"n": 0
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 28
+"n": 26
 },
 {
 "name": "Breaking Defense",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -194,6 +194,21 @@
 ],
 "hot": [
 {
+"t": "ParaZero receives first German order for DefendAir counter-drone systems",
+"c": "Europa",
+"ts": 1798319347,
+"l": [
+{
+"s": "Unmanned Airspace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-first-german-order-for-defendair-counter-drone-systems/"
+},
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/24/parazero-first-german-order-defendair-net-pods-homeland-security/"
+}
+]
+},
+{
 "t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
 "c": "Krigen i Ukraina",
 "ts": 1798111739,
@@ -210,6 +225,27 @@
 }
 ],
 "items": [
+{
+"t": "ParaZero receives first German order for DefendAir counter-drone systems",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-first-german-order-for-defendair-counter-drone-systems/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1798319347
+},
+{
+"t": "Ohio Drone Fights Algae With UV Light, One Small Pond at a Time",
+"u": "https://dronexl.co/2026/12/26/caddis-manta-uv-drone-ohio-toxic-algae/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798318620
+},
+{
+"t": "DJI Mini 5 Pro's 52-Minute Batteries Cost Nothing Extra at $1,099",
+"u": "https://dronexl.co/2026/12/26/dji-mini-5-pro-fly-more-combo-plus-1099-amazon-same-price/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798315380
+},
 {
 "t": "Polen: Russisk drone krenkte polsk luftrom",
 "u": "https://www.nrk.no/nyheter/polen_-russisk-drone-krenkte-polsk-luftrom-1.18098478",
