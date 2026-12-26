@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T21:59:30Z",
+"updated": "2026-12-26T22:44:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1983,6 +1983,7 @@
 "https://en.defence-ua.com/news/iran_claims_it_downed_or_captured_11_us_mqm_170_outlaw_drones_in_40_days_target_drones_possibly_repurposed_for_spying-20689.html",
 "https://en.defence-ua.com/news/rare_russian_upyr_k_strike_drone_among_5067_aerial_targets_destroyed_by_ukraines_3rd_army_corps_video-20790.html",
 "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
+"https://en.defence-ua.com/news/russian_drone_enters_poland_instead_attack_ukrainemilitary_suggests_likely_cause-20888.html",
 "https://en.defence-ua.com/news/russians_test_upgraded_geran_drone_at_destroyed_antonivskyi_bridge_near_kherson_video-20734.html",
 "https://en.defence-ua.com/news/thousands_of_hx_2_drones_have_already_arrived_in_ukraine_while_the_us_is_producing_as_many_as_it_wants_despite_having_no_contract-20710.html",
 "https://en.defence-ua.com/news/turkiye_launches_two_skydagger_toyca_05_kamikaze_drones_from_frigate_tcg_kemalreis_for_synchronized_strike_on_a_single_target-20875.html",
