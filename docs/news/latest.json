@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T14:02:57Z",
+"updated": "2026-12-26T14:39:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1987,6 +1987,7 @@
 "https://en.defence-ua.com/news/ukrainian_fighter_pilot_intercepts_and_destroys_russian_geran_4_jet_powered_drone_video-20781.html",
 "https://en.defence-ua.com/news/ukrainian_fpv_drones_destroy_russian_self_propelled_artillery_system_in_multiple_strikes_video-20690.html",
 "https://en.defence-ua.com/news/ukrainian_naval_drones_hunting_russian_kalibr_submarines_for_britain_sounds_tempting_but_the_uk_only_hired_contractors_to_watch_them-20695.html",
+"https://en.defence-ua.com/news/ukrainian_ugv_equipped_with_machine_gun_destroyed_ambush_drones_helped_rescue_wounded_soldier_video-20881.html",
 "https://en.defence-ua.com/news/ukrainian_wild_division_drone_operators_thwart_russian_infantry_infiltration_attempt_in_camouflage_video-20736.html",
 "https://en.defence-ua.com/news/what_drone_did_ukraines_military_intelligence_use_to_disable_bridge_supplying_russian_forces_in_crimea-20855.html",
 "https://en.defence-ua.com/news/what_is_known_about_pelargonia_drone_russias_latest_geran_5k_variant_with_a_200_kg_warhead-20778.html",
