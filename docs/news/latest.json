@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T07:42:02Z",
+"updated": "2026-12-26T08:02:13Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -254,22 +254,29 @@
 ]
 },
 {
-"t": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
+"t": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
 "c": "Resten av verden",
-"ts": 1798049700,
+"ts": 1798050480,
 "l": [
 {
 "s": "DroneXL",
-"u": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/"
+"u": "https://dronexl.co/2026/12/23/usdot-diig-drone-inspection-grants-open-15-awards-february-2027/"
 },
 {
-"s": "UAS Vision",
-"u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/"
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/"
 }
 ]
 }
 ],
 "items": [
+{
+"t": "North Dakota Man Sentenced to Prison, Ordered to Pay $17,139 for Destroying BRINC Lemur 2",
+"u": "https://www.suasnews.com/2026/12/north-dakota-man-sentenced-to-prison-ordered-to-pay-17139-for-destroying-brinc-lemur-2/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798267952
+},
 {
 "t": "Northern California man indicted for shooting down drone used to inspect power lines in Tracy",
 "u": "https://www.suasnews.com/2026/12/northern-california-man-indicted-for-shooting-down-drone-used-to-inspect-power-lines-in-tracy/",
