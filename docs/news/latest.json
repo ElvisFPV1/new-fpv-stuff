@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T00:05:10Z",
+"updated": "2026-12-26T03:19:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -84,7 +84,7 @@
 {
 "name": "Commercial UAV News",
 "ok": true,
-"n": 22
+"n": 21
 },
 {
 "name": "Unmanned Systems Technology",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -1995,6 +1995,7 @@
 "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
 "https://en.defence-ua.com/news/russians_test_upgraded_geran_drone_at_destroyed_antonivskyi_bridge_near_kherson_video-20734.html",
 "https://en.defence-ua.com/news/thousands_of_hx_2_drones_have_already_arrived_in_ukraine_while_the_us_is_producing_as_many_as_it_wants_despite_having_no_contract-20710.html",
+"https://en.defence-ua.com/news/turkiye_launches_two_skydagger_toyca_05_kamikaze_drones_from_frigate_tcg_kemalreis_for_synchronized_strike_on_a_single_target-20875.html",
 "https://en.defence-ua.com/news/two_russian_msta_s_howitzers_eliminated_by_ukrainian_himars_and_fpv_drones_video-20678.html",
 "https://en.defence-ua.com/news/ukraine_orders_four_l_39_skyfox_drone_hunters_from_czechia_to_bolster_air_defenses_and_ease_pressure_on_f_16s-20815.html",
 "https://en.defence-ua.com/news/ukraine_strikes_russian_buk_m3_air_defense_system_and_drone_control_infrastructure-20675.html",
