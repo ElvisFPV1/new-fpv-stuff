@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T13:52:17Z",
+"updated": "2026-12-26T14:02:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1934,13 +1934,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1797691620
-},
-{
-"t": "Swiss SORA 2.5 Approval Lets Vertical Master Train FlyCart 100 Pilots",
-"u": "https://dronexl.co/2026/12/19/vertical-master-flycart-100-sora-lodrino/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797688560
 }
 ],
 "nodate": [
