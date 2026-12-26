@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T07:30:03Z",
+"updated": "2026-12-26T07:42:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -224,21 +224,6 @@
 ]
 },
 {
-"t": "Bardwell: Visor Edges TinkerGlass on DJI Goggles 3 Analog",
-"c": "Hobby og FPV",
-"ts": 1798192980,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/25/bardwell-visor-vs-tinkerglass-dji-goggles-3-analog-shootout/"
-},
-{
-"s": "First Quadcopter",
-"u": "https://www.firstquadcopter.com/reviews/analog-fpv-on-dji-goggles-3-tinkerglass-review/"
-}
-]
-},
-{
 "t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
 "c": "Krigen i Ukraina",
 "ts": 1798111739,
@@ -265,6 +250,21 @@
 {
 "s": "Militarnyi",
 "u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/"
+}
+]
+},
+{
+"t": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
+"c": "Resten av verden",
+"ts": 1798049700,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/"
+},
+{
+"s": "UAS Vision",
+"u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/"
 }
 ]
 }
@@ -1942,13 +1942,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797670149
-},
-{
-"t": "Drones Attack Rostvertol—One of Russia’s Largest Military Helicopter Manufacturers",
-"u": "https://militarnyi.com/en/news/drones-attack-rostvertol-one-of-russias-largest-military-helicopter-manufacturers/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797666087
 }
 ],
 "nodate": [
