@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T17:12:03Z",
+"updated": "2026-12-26T18:11:59Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -193,21 +193,6 @@
 }
 ],
 "hot": [
-{
-"t": "SpaceX Says It Capped Ukraine's Starshield at 80 mph Over Drone Use",
-"c": "Krigen i Ukraina",
-"ts": 1798194660,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use/"
-},
-{
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/spacex-restricts-starlink-use-in-ukraine-over-unauthorized-deployment-of-terminals-on-drones/"
-}
-]
-},
 {
 "t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
 "c": "Krigen i Ukraina",
