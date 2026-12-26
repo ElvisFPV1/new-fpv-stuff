@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T14:39:19Z",
+"updated": "2026-12-26T14:51:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -193,21 +193,6 @@
 }
 ],
 "hot": [
-{
-"t": "Seoul's Drone Light Show Beats Housing and Childcare in City Vote",
-"c": "Resten av verden",
-"ts": 1798207020,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/25/seoul-han-river-drone-light-show-voted-top-city-initiative-2026/"
-},
-{
-"s": "Commercial UAV News",
-"u": "https://www.commercialuavnews.com/behind-the-scenes-of-a-drone-light-show"
-}
-]
-},
 {
 "t": "SpaceX Says It Capped Ukraine's Starshield at 80 mph Over Drone Use",
 "c": "Krigen i Ukraina",
@@ -1927,13 +1912,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797692280
-},
-{
-"t": "Germany Keeps €3,000 Fawn-Rescue Drone Grant, Cuts 2027 Pot to €1.8M",
-"u": "https://dronexl.co/2026/12/19/germany-thermal-drone-fawn-rescue-subsidy-2027/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1797691620
 }
 ],
 "nodate": [
