@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T11:13:44Z",
+"updated": "2026-12-26T12:42:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1963,13 +1963,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797687240
-},
-{
-"t": "Drones Attacked Three Ships Near Romania; One Was Heading to Ukraine",
-"u": "https://militarnyi.com/en/news/drones-attacked-three-ships-near-romania-one-was-heading-to-ukraine/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797683799
 }
 ],
 "nodate": [
