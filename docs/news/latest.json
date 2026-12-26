@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T10:11:53Z",
+"updated": "2026-12-26T11:13:44Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -270,6 +270,41 @@
 }
 ],
 "items": [
+{
+"t": "Kataib Hezbollah Claims Attack on US Base in Kuwait, Doesn't Name It",
+"u": "https://dronexl.co/2026/12/26/kataib-hezbollah-claims-us-base-kuwait-drones-iraq/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798282620
+},
+{
+"t": "Liutyi Drones Carry Out Large-Scale Attack on Russia’s Perm",
+"u": "https://militarnyi.com/en/news/liutyi-drones-carry-out-large-scale-attack-on-russias-perm/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798281534
+},
+{
+"t": "Finland Says It Downed a Likely Russian Kh-101, Sees No Sign of Intent",
+"u": "https://dronexl.co/2026/12/26/finland-russian-kh-101-cruise-missile-shot-down/",
+"s": "DroneXL",
+"c": "Norden",
+"ts": 1798281000
+},
+{
+"t": "Kazakhstan's President Orders a Drone Law the October Plan Left Out",
+"u": "https://dronexl.co/2026/12/26/kazakhstan-tokayev-separate-law-unmanned-systems/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798280100
+},
+{
+"t": "Leipzig Police Traced 28 Suspected Drone Pilots, Most on the Job",
+"u": "https://dronexl.co/2026/12/26/leipzig-police-drone-flights-commercial-pilots/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798279320
+},
 {
 "t": "North Dakota Man Sentenced to Prison, Ordered to Pay $17,139 for Destroying BRINC Lemur 2",
 "u": "https://www.suasnews.com/2026/12/north-dakota-man-sentenced-to-prison-ordered-to-pay-17139-for-destroying-brinc-lemur-2/",
