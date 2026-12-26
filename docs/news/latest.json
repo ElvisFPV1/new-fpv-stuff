@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T15:23:43Z",
+"updated": "2026-12-26T16:11:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -23,13 +23,13 @@
 },
 {
 "name": "NRK",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 20
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -1883,13 +1883,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797699600
-},
-{
-"t": "Ukraine Ordered Four L-39 Skyfox Aircraft in Anti-Drone Configuration",
-"u": "https://militarnyi.com/en/news/ukraine-ordered-four-l-39-skyfox-aircraft-in-anti-drone-configuration/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797696393
 }
 ],
 "nodate": [
