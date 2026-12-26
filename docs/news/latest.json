@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T12:42:19Z",
+"updated": "2026-12-26T13:11:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -252,24 +252,16 @@
 "u": "https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/"
 }
 ]
-},
-{
-"t": "Nvidia Robot Chips Found in Iranian Drones Aimed at U.S. Forces: NYT",
-"c": "Resten av verden",
-"ts": 1798049700,
-"l": [
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/"
-},
-{
-"s": "UAS Vision",
-"u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "KrateoSky Launches With a New Model for Building an American Drone Giant",
+"u": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798290019
+},
 {
 "t": "Kataib Hezbollah Claims Attack on US Base in Kuwait, Doesn't Name It",
 "u": "https://dronexl.co/2026/12/26/kataib-hezbollah-claims-us-base-kuwait-drones-iraq/",
