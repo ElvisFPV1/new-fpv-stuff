@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:11:42Z",
+"updated": "2026-12-26T17:02:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1876,13 +1876,6 @@
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
 "ts": 1797706389
-},
-{
-"t": "Chaos Industries Hires an IT Support Specialist in Los Angeles",
-"u": "https://dronexl.co/2026/12/19/chaos-industries-hires-an-it-support-specialist-in-los-angeles/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797699600
 }
 ],
 "nodate": [
