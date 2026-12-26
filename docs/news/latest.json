@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T21:05:31Z",
+"updated": "2026-12-26T00:05:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 31
+"n": 29
 },
 {
 "name": "Breaking Defense",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -1963,20 +1963,6 @@
 "s": "Forsvarets forum",
 "c": "Norge",
 "ts": 1797656400
-},
-{
-"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
-"u": "https://oscarliang.com/dji-goggles-mods/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797638518
-},
-{
-"t": "Christmas Sale 2026: Top Discounted FPV Products on Banggood",
-"u": "https://oscarliang.com/december-sale-banggood-2026/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797638414
 }
 ],
 "nodate": [
