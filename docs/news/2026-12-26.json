@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-26",
+  "title": "Objektet over Finland var et russisk kryssermissil – og ukrainsk fabrikk lager 5000 FPV-droner i tre containere",
+  "intro": "Andre juledag, og gåten fra Finland er løst: Det finske kampflyet skjøt ned et russisk Kh-101-kryssermissil som var på vei mot et område med ammunisjonslagre. I Danmark utvikler et oppstartsselskap lyttende sensorer som slippes fra droner, Belgia har hevet trusselnivået ved forsvarsbedrifter etter et varsel om mulige drone- eller brannangrep, og Moldova har sprengt en 90 kilo tung termobarisk stridsspiss fra en drone. Ute i verden kåret Seouls innbyggere droneshowet til årets viktigste byprosjekt, Hongkong forbereder 5000 droner til nyttår, og CES-messen nærmer seg. Til slutt: brudd på julevåpenhvilen, PG Robotics' mobile FPV-fabrikk, Neros-avskjæreren Bandit og skadde F-16 i Belgia.",
+  "sections": [
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Objektet over Finland var et russisk Kh-101-kryssermissil – på vei mot et ammunisjonslager",
+          "image": "https://s.militarnyi.com/h7hA1E2p67VM0Faj/i/1200x630/p/4/6c/109e6893b0ffe328a2fd58d7f4b5b6c4.jpg",
+          "imageCredit": "Militarnyi",
+          "imageAlt": "Illustrasjonsbilde av et russisk kryssermissil",
+          "paras": [
+            "Nå er det klart hva det finske F/A-18 Hornet-flyet skjøt ned over Midt-Finland lille julaften: et russisk Kh-101-kryssermissil, ikke en drone. President Alexander Stubb sa på en pressekonferanse, ifølge Yle, at missilet var på vei mot et område med militære ammunisjonslagre, og at det var en av grunnene til at det ble skutt ned.",
+            "Flyvåpensjef generalmajor Timo Herranen sier at missilet fløy i en rett linje fra området rundt Ladoga-sjøen. Han vil ikke si om det hadde et bestemt mål i Finland, eller om det hadde kommet ut av kurs. Militarnyi har regnet seg fram til at nedskytingen skjedde omtrent 30 kilometer fra et ammunisjonslager ved Haapajärvi, der Finland lagrer artilleri- og bombekastergranater. En OSINT-analytiker anslår at missilet kunne ha nådd lagerområdet omtrent tre og et halvt minutt etter at det ble skutt ned. Militarnyi antyder at det kan ha vært to Kh-101 i lufta den dagen, men det er ikke bekreftet.",
+            "Tidslinjen passer med det russiske missilvarselet: Guvernøren i Leningrad oblast varslet om missil i Tikhvin-distriktet klokka 10.50 finsk tid, og meldte klokka 11.18 at målet var ødelagt – angivelig over Ladoga. Akkurat klokka 11.18 så det finske forsvaret et objekt krysse grensen fra sørøst. Ordren om å skyte kom 11.43, og objektet ble ødelagt ved Pyhäjärvi rundt ti minutter senere.",
+            "I en kommentar hos sUAS News påpeker den finske droneoperatøren Stephen Sutton at objektet var i finsk luftrom i 35 minutter uten at det ble sendt ut offentlig varsel. Innenriksdepartementets beredskapsdirektør Jussi Korhonen sier at trusselen ikke var stor nok til det, etter informasjon fra Forsvaret. Det ble opprettet et midlertidig restriksjonsområde (EFR1927) rundt nedslagsstedet ved Havukkamäki, men det sivile luftrommet ble ikke stengt. Sutton minner om at regjeringen i juni foreslo 50,2 millioner euro ekstra til antidrone: 44 millioner til grensevakten og 6,2 millioner til politiet."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/russian-kh-101-shot-down-over-finland-was-heading-toward-ammunition-depots"
+            },
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/35-minutes-in-finnish-airspace/"
+            }
+          ]
+        },
+        {
+          "title": "Dansk oppstartsselskap vil slippe lyttende sensorer fra droner – skal testes i Ukraina",
+          "image": "https://dev.ua/storage/images/58/97/74/99/derived/fbd5d2d7da71b496857f75bc7a645cb5.webp",
+          "imageCredit": "MPF Defence, via dev.ua",
+          "imageAlt": "Illustrasjon fra MPF Defence",
+          "paras": [
+            "Det danske forsvarsteknologiselskapet MPF Defence utvikler et passivt sensornett for å oppdage droner. Systemet heter Javelin, og ideen er at hver sensor slippes fra en drone og borer seg ned i bakken. Der lytter den etter radiosignalene fra fiendtlige droner og deres operatører – uten selv å sende ut noe som kan peiles.",
+            "Flere sensorer kobles sammen i et nett og kan dermed triangulere hvor signalet kommer fra. Selskapet understreker at systemet fanger opp elektromagnetisk aktivitet, ikke innholdet i kommunikasjonen, og at dataene skal kunne mates inn i kundenes eksisterende systemer. Arbeidet dekker sensorelektronikk, RF-måling, posisjonsbestemmelse, trådløs kommunikasjon og systemarkitektur.",
+            "Javelin er fortsatt en prototype, og selskapets egne nettsider sier at løsningen trenger mer utvikling og validering. Feltprøver med ukrainske brigader i Luhansk-området er planlagt i februar 2027. MPF Defence henter nå 225 000 euro, hvorav 150 000 er bekreftet, ifølge dev.ua."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/danskyi-startap-rozrobliaie-pasyvnu-sensornu-merezhu-dlia-vyiavlennia-droniv-vzhe-za-kilka-misiatsiv-ii-vyprobuiut-v-ukraini-yak-vona-pratsiuie-1797963744"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Belgisk etterretning varslet FN Herstal og en dronebutikk om mulig drone- eller brannangrep",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/fn-herstal-main-entrance-belgium.webp",
+          "imageCredit": "Flamenc / Wikimedia Commons (CC BY-SA 3.0), via DroneXL",
+          "imageAlt": "Hovedinngangen til FN Herstal i Belgia",
+          "paras": [
+            "Belgias militære etterretning advarte onsdag 23. desember fire forsvarsselskaper om en overhengende trussel om mulige droneangrep eller brannstiftelse, skriver avisen L'Echo. Tre av dem er navngitt: våpenprodusenten FN Herstal, dronefirmaet Aerial Solutions og radarprodusenten BATS. Det fjerde selskapet har bedt om ikke å bli nevnt.",
+            "Teknologiforbundet Agoria sendte varselet videre til rundt 153 forsvarsselskaper, og det viste til en mulig kriminell brannstiftelse på julaften. Ifølge det nasjonale krisesenteret gikk julaften uten hendelser, men trusselnivået er fortsatt hevet ved de berørte anleggene. Trusselvurderingsorganet OCAM bekrefter at nivået ble hevet midlertidig, men gir ingen detaljer.",
+            "Flere kilder mistenker Russland, men ingen har offisielt pekt på Moskva. Bakteppet er eksplosjonene ved en serbisk sprengstofffabrikk som drepte minst 20 mennesker, der vestlige tjenestemenn til New York Times har sagt at et droneangrep, trolig bestilt av Russland, er den mest sannsynlige årsaken. I Belgia har en anarkistgruppe tatt på seg branner hos tre forsvarsleverandører siden sensommeren, blant dem BATS i Liège natt til 31. august. Det belgiske forsvaret har hatt lov til å skyte ned uautoriserte droner over egne baser siden november 2025."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/25/belgium-defense-firms-drone-arson-threat-fn-herstal-aerial-solutions/"
+            }
+          ]
+        },
+        {
+          "title": "Moldova sprengte 90 kilo tung termobarisk dronestridsspiss",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/soroca-drone-wreckage-moldova-police.webp",
+          "imageCredit": "Poliția Republicii Moldova, via DroneXL",
+          "imageAlt": "Vrakdeler av en drone på et pløyd jorde i Soroca-distriktet",
+          "paras": [
+            "Moldovsk politi og soldater gjennomførte julaften en kontrollert sprenging av en termobarisk stridsspiss på rundt 90 kilo i Soroca-distriktet nord i landet. Sprengingen var ferdig klokka 13.13, og ingen ble skadet. Stridsspissen lå omtrent 200 meter fra et dronevrak på et pløyd jorde utenfor landsbyen Țepilova. Politiet fikk første melding onsdag ettermiddag.",
+            "Ifølge politiet ble det også funnet vingefragmenter, midtkroppen og motoren. Stridsspisser av typen TBBCh-90 ble utviklet for den russiske Geran-2, og Ukrainas etterretning HUR har tidligere funnet en like tung spiss i en Geran-5. DroneXL påpeker likevel at bildene viser en grå flykropp med to lange, rette vinger – ikke den deltavingede Geran-2 – og at flytypen ikke kan fastslås ut fra bildene. Myndighetene har ikke sagt hvor dronen kom fra eller når den falt ned.",
+            "Hendelsen føyer seg inn i en kraftig økning: Moldovas forsvarsdepartement har registrert 90 hendelser i luftrommet i 2026 fram til 18. desember, mot 37 til sammen i årene 2022–2025. Landet kjøper antidronesystemer fra tyske Quantum Systems med tysk finansiering."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/25/moldova-soroca-drone-90-kg-thermobaric-warhead/"
+            }
+          ]
+        },
+        {
+          "title": "ParaZero får første tyske ordre på nettkapsler mot droner",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/parazero-defendair-net-pods-vehicle-20261208.webp",
+          "imageCredit": "ParaZero, via DroneXL",
+          "imageAlt": "DefendAir Net Pods montert på et kjøretøy",
+          "paras": [
+            "Det israelske selskapet ParaZero har fått sin første ordre fra Tyskland. Kunden er et ikke navngitt innenriksetat i en tysk delstat, som har bestilt DefendAir Net Pods – kapsler som skyter nett mot droner – til en autonom antidroneplattform. ParaZero skal også bidra med ingeniørstøtte.",
+            "Verken verdi, antall eller leveringstid er oppgitt. To dager tidligere meldte selskapet om en ny ordre fra en amerikansk føderal etat. ParaZero hevder selv at DefendAir har truffet alle mål i demonstrasjoner og fanget droner i 124 km/t, men det finnes ingen uavhengig test av dette."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/parazero-first-german-order-defendair-net-pods-homeland-security/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Seouls droneshow slo boliger og barnehager i innbyggerkåring",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/seoul-han-river-drone-show-marvel-2000-drones-ttukseom.webp",
+          "imageCredit": "Seoul Metropolitan Government / © 2026 Marvel, via DroneXL",
+          "imageAlt": "Droneshow med 2000 droner over Han-elva i Seoul",
+          "paras": [
+            "Droneshowene over Han-elva ble kåret til Seouls viktigste byprosjekt i 2026 i den årlige innbyggerkåringen. Showet fikk 126 454 av 894 531 stemmer (14,1 prosent) og slo både et barnepassprogram (112 363 stemmer) og en plan om å starte bygging av 310 000 boliger innen 2031. I fjor havnet showet på fjerdeplass.",
+            "Showene er gratis og ble holdt åtte ganger i 2026. Vanlige show bruker 1200 droner, mens spesialshowene med Star Wars (5. mai) og Marvel (31. oktober) brukte 2000. Byen talte til sammen 240 782 tilskuere, og 26 prosent var utlendinger. Kortbruken i nærheten lå 21,6 prosent over vanlige dager.",
+            "Seoul sier at alle åtte showene gikk uten ulykker, og planlegger 1500 droner i de vanlige showene i 2027."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/25/seoul-han-river-drone-light-show-voted-top-city-initiative-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Hongkong fløy 2000 juledroner – vil bruke 5000 før nyttår",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/hong-kong-drone-show-christmas-tree-victoria-harbour.webp",
+          "imageCredit": "Bauhinia Magazine, via DroneXL",
+          "imageAlt": "Juletre formet av droner over Victoria Harbour",
+          "paras": [
+            "Rundt 2000 droner tegnet julenisse, snøkrystaller, pepperkakemann og et stort juletre over Victoria Harbour i Hongkong 23. desember. Gratisshowet varte i omtrent et kvarter.",
+            "Arrangøren Bauhinia Magazine vil bruke hele 5000 droner på samme sted 30. desember, med show klokka 20 og 21, og to nye show 1. januar. I det første nyttårsshowet skal 200 av dronene ha pyroteknikk. Teknologien kommer fra kinesiske DAMODA i Shenzhen. Showene startet med 500 droner i april og går nå hver fredag og lørdag."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/25/hong-kong-2000-drone-christmas-show-5000-december-30/"
+            }
+          ]
+        },
+        {
+          "title": "Universal patenterer drone som spruter flammer av brennende pulver",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/universal-flame-effect-drone-patent-figure-1.webp",
+          "imageCredit": "Universal City Studios / USPTO, via DroneXL",
+          "imageAlt": "Patenttegning av en drone med flammeeffekt",
+          "paras": [
+            "Universal City Studios fikk 15. desember innvilget et amerikansk patent på et system som lar en drone lage flammer ved å blåse fint pulver gjennom en dyse forbi en tenner. Drivgassen er karbondioksid eller nitrogen under trykk, og hovedeksemplet på pulver er sporer fra kråkefot (lycopodium). Hvetemel og maisstivelse er også nevnt.",
+            "Ifølge patentet slipper man den tunge drivstofftanken som flytende brensel krever, noe som kan gjøre dronen mindre og billigere. Det beskrives også sikringer: flammen kan sperres under en viss høyde, når dronen kommer ut av planlagt posisjon, eller når radar eller lidar ser noe for nært. Etter en hard landing låses flammen til dronen er inspisert.",
+            "Patentet er ikke et produkt, og det nevner verken fornøyelsespark eller figur. DroneXL kobler det til drageflyene som er sett i testing ved Epic Universe i Orlando, men det er avisens egen tolkning."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/25/universal-flame-effect-drone-patent/"
+            }
+          ]
+        },
+        {
+          "title": "CES 2027: Taleplanlagte oppdrag, redningssvermer – og en ny flygekontroller fra Schaeffler",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ecofetch-drone-ces-2027-innovation-award.webp",
+          "imageCredit": "AEROSPY / Hanseo University, via DroneXL",
+          "imageAlt": "Illustrasjon av EcoFetch-dronen som plukker søppel",
+          "paras": [
+            "Elektronikkmessen CES i Las Vegas 6.–9. januar får flere dronenyheter. Quantum Aeros Quantonomy Co-Pilot vant prisen Best of Innovation i dronekategorien. Systemet planlegger og flyr et oppdrag ut fra en muntlig kommando, med selskapets egen KI, AeroMind, som kjører lokalt på dronen.",
+            "Den tyske industrigiganten Schaeffler bekrefter at den vil vise en flygekontroller for droner utviklet i USA, men har ikke gitt navn, spesifikasjoner eller pris. Sørkoreanske Hanseo University vant tre priser: EcoFetch plukker søppel i stup og løfter opptil 3 kilo, SkyRanger er en GPS-uavhengig rekognoseringssverm (prototype), og LEADWAY-droner viser vei ved evakuering med retningslys – noe som økte andelen som fant riktig rute fra 46 til 91 prosent.",
+            "Next Aerospace fra Sør-Korea fikk pris for NM-010, et 3D-printet modulært multikopter som bærer opptil 2 kilo, der én bakkestasjon styrer opptil tre. Andre bidrag er blant annet en hjemmepatruljerende drone fra Singapore, et mikro-fastvingesett på 50–150 gram og AirRing, en halvmeter stor kuppel med tolv radarpaneler."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/ces-2027-drones-preview-innovation-awards-schaeffler/"
+            }
+          ]
+        },
+        {
+          "title": "Mann rettet gevær mot politidrone i Colorado Springs – skutt og drept av politiet",
+          "paras": [
+            "En politidrone av typen Drone as a First Responder (DFR) var først på stedet da politiet i Colorado Springs 19. desember fikk melding om en mann med gevær nær motorveien I-25. Dronen fant mannen på et ubeskyttet område tilhørende Air Force Academy, og ifølge de første opplysningene fra politiet meldte droneoperatøren at mannen siktet med geværet mot dronen.",
+            "Mannen nektet å samarbeide da patruljen kom, krysset begge kjørebanene på I-25 og gikk lenger inn på akademiets område. En politibetjent fant ham mellom trærne, ba ham legge ned våpenet og avfyrte minst ett skudd. Den 25 år gamle mannen døde senere på sykehus. Ingen andre ble skadet. Betjenten er satt i administrativ permisjon, og sheriffkontoret i El Paso County leder etterforskningen."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/armed-man-fatally-shot-by-police-after-aiming-rifle-at-colorado-springs-dfr-drone/"
+            }
+          ]
+        },
+        {
+          "title": "Fartskontroll i Georgia avslørte stor drone og narkotika – trolig på vei til fengsel",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/pulaski-county-sheriff-seized-drone-wilcox-state-prison.webp",
+          "imageCredit": "Pulaski County Sheriff's Office, via DroneXL",
+          "imageAlt": "Beslaglagt drone og varer lagt ut på et bord",
+          "paras": [
+            "Under en fartskontroll i Hawkinsville i Georgia 12. desember fant sheriffens folk en stor drone, mobiltelefoner, tobakk og ulike narkotiske stoffer i en bil. Etterforskerne mener lasten skulle flys inn i Wilcox State Prison. To menn er pågrepet, men ingen er dømt. Dronens merke og modell er ikke oppgitt.",
+            "Det er ikke første gang: Wilcox-fengselet har hatt flere dronesaker siden 2024, og i november 2025 ble det registrert 63 dronehendelser ved fengsler i Georgia."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/25/georgia-traffic-stop-drone-wilcox-state-prison/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Over 100 brudd på julevåpenhvilen – blant dem FPV-droner",
+          "image": "https://s.militarnyi.com/YjnjRzKbAsQgI9HJ/i/1200x630/p/b/6c/857af792f8f454fa9aa0427481ae26cb.jpg",
+          "imageCredit": "aif.ru, via Militarnyi",
+          "imageAlt": "Russisk Malka/Pion-artillerisystem",
+          "paras": [
+            "Den ukrainske generalstaben melder om mer enn 100 russiske brudd på julevåpenhvilen langs fronten og i frontnære samfunn. Bruddene skjedde i seks regioner, flest i Donetsk, men også i Zaporizjzja, Dnipropetrovsk, Sumy, Kharkiv og Luhansk.",
+            "Over halvparten var artilleribeskytning. Resten var bombekastere, FPV-droner, granater sluppet fra droner og håndvåpen. Ifølge generalstaben har Russland ikke gjennomført missilangrep, glidebomber eller store droneangrep siden starten av 24. desember.",
+            "Våpenhvilen trådte i kraft 23. desember klokka 23.01 Kyiv-tid og varer i 48 timer. Den gjelder hele Ukraina, Svartehavet og alle våpentyper. USA overvåker etterlevelsen gjennom en egen kanal under den europeiske kommandoen EUCOM, noe lederen for den ukrainske forhandlingsdelegasjonen, Davyd Arakhamia, bekrefter."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/russia-violated-the-christmas-ceasefire-more-than-100-times-ukrainian-general-staff/"
+            }
+          ]
+        },
+        {
+          "title": "PG Robotics bygger 5000 FPV-droner i måneden i tre containere",
+          "image": "https://dev.ua/storage/images/25/31/95/64/derived/2fd3e23e1cd746ca8e2c905564220f3a.webp",
+          "imageCredit": "PG Robotics, via dev.ua",
+          "imageAlt": "Mobil dronefabrikk bygget av skipscontainere",
+          "paras": [
+            "Det ukrainske dronefirmaet PG Robotics har satt i drift en mobil fabrikk bygget av tre standard skipscontainere. Den er dimensjonert for opptil 5000 FPV-droner i måneden, men den faktiske produksjonen avhenger av dronetype, konfigurasjon og hvor erfarne de ansatte er. Det tok to måneder fra tomta ble klargjort til produksjonen startet.",
+            "Oppdelingen er enkel: Den første containeren rommer reservedelslager, 3D-printeverksted og sluttmontering. Den andre har fire loddestasjoner. I den tredje sitter testpiloter som kalibrerer dronene. Modulene kan settes opp på linje, i L- eller U-form eller side ved side, og det følger med boligkvarter for de ansatte. Ideen kom for omtrent et år siden som et svar på russiske angrep mot industrien.",
+            "Ifølge United24 har PG Robotics laget over 100 000 droner, og selskapets samlede kapasitet er nå opptil 10 000 i måneden. Medgründer Vladislav Plaksin har tilbudt konseptet til Estland, Latvia, Litauen og Finland. Statsminister Serhij Koretskyj har opplyst at ukrainske bedrifter har tapt 7,7 milliarder dollar på russiske angrep i 2026, og at over én million kvadratmeter industri- og næringsbygg er ødelagt eller sterkt skadet."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/drony-z-konteineriv-pg-robotics-1798040229"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/war-in-ukraine/built-in-just-two-months-ukraines-mobile-factory-can-produce-5000-fpv-drones-monthly-25538"
+            }
+          ]
+        },
+        {
+          "title": "Neros-avskjæreren Bandit sendes til Ukraina – over 300 km/t og 15 km rekkevidde",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/neros-bandit-interceptor-desert-flight.webp",
+          "imageCredit": "Neros Technologies (YouTube), via DroneXL",
+          "imageAlt": "Bandit-avskjæringsdronen i flukt over ørkenlandskap",
+          "paras": [
+            "Amerikanske Neros Technologies, som er kjent for FPV-dronen Archer, sier at avskjæringsdronen Bandit nå sendes til amerikanske spesialstyrker (SOCOM), marinekorpset og soldater i Ukraina. Kunngjøringen kom i en kort post på X 23. desember, uten antall, pris eller hvilken ukrainsk avdeling som får dem.",
+            "Bandit er laget for å ta ned alt opp til droner i Shahed-klassen. Ifølge selskapets oppdatering 2. desember går den over 300 km/t, kan ta mål på opptil 15 kilometers avstand og avskjære droner i gruppe 1–3. I august ble det oppgitt en anslått toppfart på 375 km/t, en tjenestehøyde på rundt 5000 meter og en grunnpris fra rundt 5000 dollar avhengig av nyttelast.",
+            "Første testvideo kom i juli, og Neros sier den gikk fra blanke ark til brukerne på under ni måneder. Selskapets sjef har selv sagt at jetdrevne Shahed-droner krever rundt 400 km/t å ta igjen."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines/"
+            }
+          ]
+        },
+        {
+          "title": "General Cherry eneste ukrainske finalist i amerikansk antidroneprogram",
+          "image": "https://s.militarnyi.com/lnk-BGkPC40waoAE/i/1200x630/p/3/26/033d83a204bea683a34c4a5d83799263.jpg",
+          "imageCredit": "General Cherry, via Militarnyi",
+          "imageAlt": "Avskjæringsdronene BULLET og AIR fra General Cherry",
+          "paras": [
+            "Den ukrainske droneprodusenten General Cherry er blant 15 finalister i det amerikanske programmet C-UAS Fly Away Kit, som drives av den amerikanske hærens styrke i Sør-Europa og Afrika (SETAF-AF). Selskapet er den eneste ukrainske finalisten; de fleste andre er amerikanske.",
+            "Målet er å finne mobile systemer som raskt kan settes opp for å oppdage, følge og nøytralisere små droner. Alle finalistene får en pengepremie og skal demonstrere systemene for amerikanske soldater i Tan-Tan i Marokko i februar 2027, der mobilitet, oppsettstid og effekt blir vurdert. Vinnerne kan få delta i øvelsen African Lion 27. General Cherry lager blant annet avskjæringsdronene BULLET og AIR."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/general-cherry-makes-it-to-the-finals-of-a-us-drone-countermeasures-program/"
+            }
+          ]
+        },
+        {
+          "title": "Swarmer reverserte kjøpet av ukrainske Vataga etter 39 dager",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/Swarmers-IPO-Soars-950-as-Investors-Bet-on-Ukraine-Proven-Drone-Swarm-Software-scaled.jpg",
+          "imageCredit": "Swarmer, via DroneXL",
+          "imageAlt": "Ingeniører i Swarmers verksted",
+          "paras": [
+            "Det Nasdaq-noterte svermselskapet Swarmer, som har røtter i Ukraina, har reversert kjøpet av Vataga Drone sine design. Avtalen ble fullført 10. november og omgjort 19. desember, går det fram av en børsmelding 23. desember. Swarmer hadde betalt 500 000 dollar kontant og 393 701 aksjer for et nyopprettet ukrainsk selskap med Vataga-designene, som omfattet FPV- og avskjæringsdroner, og fikk dette tilbake.",
+            "Samtidig er lisensavtalene med leverandørene kraftig redusert. Forskuddet til Meta Bureau er kuttet fra rundt 2,5 millioner til 67 500 dollar, og samlet falt de innledende lisensavgiftene fra om lag 3,9 til 1,47 millioner dollar. En integrasjonsavtale på 2,4 millioner dollar med Progress TRW er avsluttet. Det planlagte kjøpet av Ratel Robotics for opptil 224 millioner dollar, mest i aksjer, er fortsatt ikke fullført."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/24/swarmer-unwinds-vataga-drone-deal-meta-bureau-fees-cut-sec-filings/"
+            }
+          ]
+        },
+        {
+          "title": "Ukrainske F-16 får skader av vrakdeler fra dronene de skyter ned",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/ukrainian-air-force-f-16am-takeoff.webp",
+          "imageCredit": "Ukrainian Air Force (CC BY 4.0), via DroneXL",
+          "imageAlt": "Ukrainsk F-16 tar av (arkivbilde)",
+          "paras": [
+            "Belgisk TV (VRT) har filmet et ukrainsk F-16 i en hangar hos Sabena Engineering ved Charleroi med et stort hull i venstre side av flykroppen under cockpiten. Fagnettstedet The Aviationist mener skaden kommer fra vrakdeler etter en russisk angrepsdrone som ble skutt ned på kort hold.",
+            "Problemet er knyttet til missilmangel: Pilotene må ofte bruke kanonen tett innpå dronene, og vrakdeler blir av og til sugd inn i motoren. Ukrainas øverstkommanderende krediterer F-16 for 40 prosent av nedskytingene av Russlands jetdrevne droner. Av 43 F-16 donert av Nederland og Danmark kan færre enn ti fly, ifølge NOS.",
+            "Rundt 20 ukrainske F-16 er i Belgia til større vedlikehold, som skal skje hver 300. flytime. NOS skriver at noe vedlikehold har tatt opptil 40 uker mot avtalte 12, mens den belgiske forsvarsministeren skylder på mangel på deler. Laserstyrte APKWS-raketter koster rundt 35 000 dollar stykket, mot rundt 400 000 for en Sidewinder."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/23/ukraine-f-16-drone-debris-damage-belgium-sabena/"
+            }
+          ]
+        },
+        {
+          "title": "Starlink-bremsen: Det amerikanske flyvåpenet sier SpaceX fulgte kontrakten",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/us-army-starshield-terminal-humvee-hohenfels.webp",
+          "imageCredit": "U.S. Army / Capt. Thomas McCarty, via DroneXL",
+          "imageAlt": "Starshield-terminal på et militært kjøretøy (arkivbilde)",
+          "paras": [
+            "Det kommer nye detaljer i saken om fartsgrensen SpaceX la på Starshield-linjene i Ukraina. SpaceX sier at selskapet valgte 80 mph (129 km/t) fordi det er den høyeste fartsgrensen på ukrainske veier. Det amerikanske flyvåpenets sekretær Troy Meink har skrevet til senator Richard Blumenthal at SpaceX har fulgt kontraktens vilkår, ifølge et brev CNN har fått tak i.",
+            "Ukraina ser det annerledes. Landets chargé d'affaires i Washington, Denys Sienik, sier at kontrakten dekket lavtflygende plattformer, og at begrensningene kom som en overraskelse på Kyiv. SpaceX avviste 12. november overfor Axios at det var innført nye begrensninger. Flyvåpenet går nå over til det statlige Space Data Network, som SpaceX sier skal være fullt operativt i Ukraina senest i første kvartal 2027."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig."
+}
