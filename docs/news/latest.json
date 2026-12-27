@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T11:43:20Z",
+"updated": "2026-12-27T12:22:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -23,13 +23,13 @@
 },
 {
 "name": "NRK",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 20
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -48,8 +48,8 @@
 },
 {
 "name": "Defense News",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneDJ",
@@ -210,6 +210,13 @@
 }
 ],
 "items": [
+{
+"t": "Serbian Military Shoots Down Unidentified Drone Near Prva Iskra Plant",
+"u": "https://militarnyi.com/en/news/serbian-military-shoots-down-unidentified-drone-near-prva-iskra-plant/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798373977
+},
 {
 "t": "Russian Geran-5 Enters Polish Airspace, Military Points to Impact of Ukrainian EW",
 "u": "https://militarnyi.com/en/news/russian-geran-5-enters-polish-airspace-military-points-to-impact-of-ukrainian-ew/",
@@ -1952,13 +1959,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797778620
-},
-{
-"t": "Japan's 80,000-Drone Goal Is Commercial, With Wartime in Mind",
-"u": "https://dronexl.co/2026/12/20/japan-national-security-strategy-80000-drones-2030/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797777180
 }
 ],
 "nodate": [
