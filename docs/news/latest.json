@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T18:31:50Z",
+"updated": "2026-12-27T18:42:03Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -211,11 +211,39 @@
 ],
 "items": [
 {
+"t": "Likely Russian Drone Carried a Warhead Into Poland and Exploded",
+"u": "https://dronexl.co/2026/12/27/russian-geran-5-drone-poland-warhead-hrubieszow/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798396020
+},
+{
+"t": "Westborough Petition Would Bar Drone Deliveries Below 60 Feet",
+"u": "https://dronexl.co/2026/12/27/westborough-january-7-drone-zoning-vote-60-foot-rule/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798395240
+},
+{
 "t": "Best Drone of 2027? I Ranked 10 Drones I’ve Actually Flown",
 "u": "https://www.halfchrome.com/best-drone-of-2027/?utm_source=rss&utm_medium=rss&utm_campaign=best-drone-of-2027",
 "s": "Half Chrome",
 "c": "Hobby og FPV",
 "ts": 1798395043
+},
+{
+"t": "DJI Flip RC 2 Price Jumps $44, Leaving 3-Battery Kit Just $52 More",
+"u": "https://dronexl.co/2026/12/27/dji-flip-rc-2-492-amazon-fly-more-combo-545/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798393500
+},
+{
+"t": "Skydio Drone Showed Kansas Fire While Crews Were Still Driving",
+"u": "https://dronexl.co/2026/12/27/coffeyville-kansas-skydio-x10-drone-fire-video/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798392780
 },
 {
 "t": "Cuba’s Drone Reality: Confirmed Tactical Capabilities vs. Unverified Strategic Claims",
@@ -1931,27 +1959,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797835541
-},
-{
-"t": "China Reveals Robotic Dog Equipped with Belt-Fed Close-Range C-UAS Automatic Shotgun",
-"u": "https://www.uasvision.com/2026/12/21/china-reveals-robotic-dog-equipped-with-belt-fed-close-range-c-uas-automatic-shotgun/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797835252
-},
-{
-"t": "Saw-Wielding Forestry Drone Cleaves Trees from Above",
-"u": "https://www.uasvision.com/2026/12/21/saw-wielding-forestry-drone-cleaves-trees-from-above/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797834634
-},
-{
-"t": "Patria’s Autonomous Air and Sea Systems Operate Together",
-"u": "https://www.uasvision.com/2026/12/21/patrias-autonomous-air-and-sea-systems-operate-together/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797834042
 }
 ],
 "nodate": [
