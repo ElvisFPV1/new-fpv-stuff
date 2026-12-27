@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:32:10Z",
+"updated": "2026-12-27T10:44:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -1924,20 +1924,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797765081
-},
-{
-"t": "Russia Unveils Kholm Radar System Designed to Detect Drones",
-"u": "https://militarnyi.com/en/news/russia-unveils-kholm-radar-system-designed-to-detect-drones/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797763216
-},
-{
-"t": "Asheville Police Captain Says His Skydio R10 Costs Over $8K a Year",
-"u": "https://dronexl.co/2026/12/20/skydio-r10-annual-cost-asheville-police/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797762960
 }
 ],
 "nodate": [
