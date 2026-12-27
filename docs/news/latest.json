@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T18:01:54Z",
+"updated": "2026-12-27T18:19:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -192,24 +192,15 @@
 "n": 26
 }
 ],
-"hot": [
-{
-"t": "ParaZero receives first German order for DefendAir counter-drone systems",
-"c": "Europa",
-"ts": 1798319347,
-"l": [
-{
-"s": "Unmanned Airspace",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-first-german-order-for-defendair-counter-drone-systems/"
-},
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/24/parazero-first-german-order-defendair-net-pods-homeland-security/"
-}
-]
-}
-],
+"hot": [],
 "items": [
+{
+"t": "Best Drone of 2027? I Ranked 10 Drones I’ve Actually Flown",
+"u": "https://www.halfchrome.com/best-drone-of-2027/?utm_source=rss&utm_medium=rss&utm_campaign=best-drone-of-2027",
+"s": "Half Chrome",
+"c": "Hobby og FPV",
+"ts": 1798395043
+},
 {
 "t": "Cuba’s Drone Reality: Confirmed Tactical Capabilities vs. Unverified Strategic Claims",
 "u": "https://www.suasnews.com/2026/12/cubas-drone-reality-confirmed-tactical-capabilities-vs-unverified-strategic-claims/",
