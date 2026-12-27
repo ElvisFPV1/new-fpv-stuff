@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T12:22:11Z",
+"updated": "2026-12-27T15:09:51Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -48,8 +48,8 @@
 },
 {
 "name": "Defense News",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneDJ",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 25
+"n": 24
 },
 {
 "name": "Breaking Defense",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1952,13 +1952,6 @@
 "s": "Dronemagasinet",
 "c": "Norge",
 "ts": 1797779977
-},
-{
-"t": "SolaNika Flew a Drone With a 90-Second Battery for 12 Hours by Laser",
-"u": "https://dronexl.co/2026/12/20/solanika-laser-powered-drone-12-hour-flight-tunnel/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797778620
 }
 ],
 "nodate": [
