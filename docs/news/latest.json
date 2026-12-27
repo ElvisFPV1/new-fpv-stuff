@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T11:10:08Z",
+"updated": "2026-12-27T11:21:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1952,13 +1952,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797777180
-},
-{
-"t": "Japan to Replace Attack and Reconnaissance Helicopters with Drones by 2031",
-"u": "https://militarnyi.com/en/news/japan-to-replace-attack-and-reconnaissance-helicopters-with-drones-by-2031/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797765081
 }
 ],
 "nodate": [
