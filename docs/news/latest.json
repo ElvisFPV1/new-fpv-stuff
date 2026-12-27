@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T17:52:47Z",
+"updated": "2026-12-27T18:01:54Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -210,6 +210,13 @@
 }
 ],
 "items": [
+{
+"t": "Cuba’s Drone Reality: Confirmed Tactical Capabilities vs. Unverified Strategic Claims",
+"u": "https://www.suasnews.com/2026/12/cubas-drone-reality-confirmed-tactical-capabilities-vs-unverified-strategic-claims/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798391951
+},
 {
 "t": "Epirus Is Hiring a Senior Infrastructure Engineer in Torrance",
 "u": "https://dronexl.co/2026/12/27/epirus-is-hiring-a-senior-infrastructure-engineer-in-torrance/",
