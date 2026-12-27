@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T08:14:50Z",
+"updated": "2026-12-27T08:59:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -210,6 +210,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian SKIFTECH and U.S. Company Green Ammo Develop Counter-Drone Training System",
+"u": "https://militarnyi.com/en/news/ukrainian-skiftech-and-us-company-green-ammo-develop-counter-drone-training-system/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798361600
+},
 {
 "t": "Scaling Drone Propulsion: The Flywheel Offers Up to €300k for Founding Leaders",
 "u": "https://www.suasnews.com/2026/12/scaling-drone-propulsion-the-flywheel-offers-up-to-e300k-for-founding-leaders/",
