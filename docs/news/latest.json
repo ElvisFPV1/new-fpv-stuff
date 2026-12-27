@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T08:59:14Z",
+"updated": "2026-12-27T10:02:29Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -2012,6 +2012,7 @@
 "https://en.defence-ua.com/news/ukrainian_drones_strike_russian_armored_locomotive_and_70_car_train_video-20828.html",
 "https://en.defence-ua.com/news/ukrainian_fighter_pilot_intercepts_and_destroys_russian_geran_4_jet_powered_drone_video-20781.html",
 "https://en.defence-ua.com/news/ukrainian_fpv_drones_destroy_russian_self_propelled_artillery_system_in_multiple_strikes_video-20690.html",
+"https://en.defence-ua.com/news/ukrainian_ground_robot_outmaneuvers_russian_fpv_drone_and_completes_supply_mission_video-20891.html",
 "https://en.defence-ua.com/news/ukrainian_naval_drones_hunting_russian_kalibr_submarines_for_britain_sounds_tempting_but_the_uk_only_hired_contractors_to_watch_them-20695.html",
 "https://en.defence-ua.com/news/ukrainian_ugv_equipped_with_machine_gun_destroyed_ambush_drones_helped_rescue_wounded_soldier_video-20881.html",
 "https://en.defence-ua.com/news/ukrainian_wild_division_drone_operators_thwart_russian_infantry_infiltration_attempt_in_camouflage_video-20736.html",
