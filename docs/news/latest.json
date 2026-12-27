@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T06:01:55Z",
+"updated": "2026-12-27T08:14:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -205,21 +205,6 @@
 {
 "s": "DroneXL",
 "u": "https://dronexl.co/2026/12/24/parazero-first-german-order-defendair-net-pods-homeland-security/"
-}
-]
-},
-{
-"t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
-"c": "Krigen i Ukraina",
-"ts": 1798111739,
-"l": [
-{
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/"
-},
-{
-"s": "dev.ua",
-"u": "https://dev.ua/en/news/polshcha-vyiavlennia-droniv-1798099069"
 }
 ]
 }
