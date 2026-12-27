@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T11:21:37Z",
+"updated": "2026-12-27T11:43:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -23,13 +23,13 @@
 },
 {
 "name": "NRK",
-"ok": true,
-"n": 20
+"ok": false,
+"n": 0
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -210,6 +210,13 @@
 }
 ],
 "items": [
+{
+"t": "Russian Geran-5 Enters Polish Airspace, Military Points to Impact of Ukrainian EW",
+"u": "https://militarnyi.com/en/news/russian-geran-5-enters-polish-airspace-military-points-to-impact-of-ukrainian-ew/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798371058
+},
 {
 "t": "Police Drones Joined Five-Hour Hunt for American Who Escaped in India",
 "u": "https://dronexl.co/2026/12/27/tamil-nadu-police-drones-escaped-american-ulundurpet/",
