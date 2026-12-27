@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T21:28:45Z",
+"updated": "2026-12-27T22:42:01Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -210,6 +210,13 @@
 }
 ],
 "items": [
+{
+"t": "Lithuania’s first Shahed-type drone takes off from a car roof, with rocket launch tests due in January",
+"u": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january/",
+"s": "sUAS News",
+"c": "Krigen i Ukraina",
+"ts": 1798409542
+},
 {
 "t": "Luke Bell's Peregreen V5 Drone Broke at the Race It Was Built For",
 "u": "https://dronexl.co/2026/12/27/luke-bell-peregreen-v5-cape-town-drone-speed-race/",
@@ -1952,13 +1959,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797843734
-},
-{
-"t": "DJI Goggles 3 Analog Mod: Tinkerglass vs Visor Compared",
-"u": "https://www.firstquadcopter.com/news/dji-goggles-3-analog-mod-tinkerglass-vs-visor-compared/",
-"s": "First Quadcopter",
-"c": "Hobby og FPV",
-"ts": 1797841792
 }
 ],
 "nodate": [
