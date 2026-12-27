@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:16:22Z",
+"updated": "2026-12-27T10:32:10Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1938,13 +1938,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797762960
-},
-{
-"t": "Allenwood Drone Plot Ends in Prison, With a Registration Conviction",
-"u": "https://dronexl.co/2026/12/20/allenwood-prison-drone-sentencing/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797762240
 }
 ],
 "nodate": [
