@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:02:29Z",
+"updated": "2026-12-27T10:11:54Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -1952,13 +1952,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797761640
-},
-{
-"t": "Army Sends 15 Counter-Drone Finalists, Including Powerus, to Morocco",
-"u": "https://dronexl.co/2026/12/20/army-c-uas-fly-away-kit-finalists-morocco/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797760980
 }
 ],
 "nodate": [
