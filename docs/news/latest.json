@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T15:54:45Z",
+"updated": "2026-12-27T17:11:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 24
+"n": 23
 },
 {
 "name": "Breaking Defense",
@@ -210,6 +210,13 @@
 }
 ],
 "items": [
+{
+"t": "Epirus Is Hiring a Senior Infrastructure Engineer in Torrance",
+"u": "https://dronexl.co/2026/12/27/epirus-is-hiring-a-senior-infrastructure-engineer-in-torrance/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798390800
+},
 {
 "t": "UK CAA issues safety notice on Open A3 drone operations",
 "u": "https://www.unmannedairspace.info/latest-news-and-information/uk-caa-issues-safety-notice-on-open-a3-drone-operations/",
@@ -1945,13 +1952,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797787980
-},
-{
-"t": "CX2 Is Hiring a Manufacturing Supervisor in El Segundo",
-"u": "https://dronexl.co/2026/12/20/cx2-is-hiring-a-manufacturing-supervisor-in-el-segundo/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797786000
 }
 ],
 "nodate": [
