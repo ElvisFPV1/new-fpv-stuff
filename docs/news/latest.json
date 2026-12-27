@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:44:48Z",
+"updated": "2026-12-27T11:10:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -210,6 +210,41 @@
 }
 ],
 "items": [
+{
+"t": "Police Drones Joined Five-Hour Hunt for American Who Escaped in India",
+"u": "https://dronexl.co/2026/12/27/tamil-nadu-police-drones-escaped-american-ulundurpet/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798369080
+},
+{
+"t": "AeroUnity Plans Air, Land and Water Drone Training, Not Yet on Sale",
+"u": "https://dronexl.co/2026/12/27/aerounity-air-ground-aquatic-drone-training-part-107-easa/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798368300
+},
+{
+"t": "HeatScribe Brings DJI Thermal Reports to Mac, a Step DJI Hasn't Taken",
+"u": "https://dronexl.co/2026/12/27/heatscribe-dji-thermal-inspection-software-mac-windows/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798367460
+},
+{
+"t": "Ukraine Counts 6,213 Russian Drone Strikes in 48-Hour Christmas Truce",
+"u": "https://dronexl.co/2026/12/27/christmas-ceasefire-drone-violations-ukraine-russia/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798366560
+},
+{
+"t": "Some Russian Drone Raids Are Now Up to 100% Jet-Powered, Kyiv Says",
+"u": "https://dronexl.co/2026/12/27/russia-jet-drones-share-ukraine-attacks-truce-ends/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798365720
+},
 {
 "t": "Ukrainian SKIFTECH and U.S. Company Green Ammo Develop Counter-Drone Training System",
 "u": "https://militarnyi.com/en/news/ukrainian-skiftech-and-us-company-green-ammo-develop-counter-drone-training-system/",
