@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T15:24:48Z",
+"updated": "2026-12-27T15:54:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -210,6 +210,13 @@
 }
 ],
 "items": [
+{
+"t": "UK CAA issues safety notice on Open A3 drone operations",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/uk-caa-issues-safety-notice-on-open-a3-drone-operations/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1798386464
+},
 {
 "t": "Serbian Military Shoots Down Unidentified Drone Near Prva Iskra Plant",
 "u": "https://militarnyi.com/en/news/serbian-military-shoots-down-unidentified-drone-near-prva-iskra-plant/",
