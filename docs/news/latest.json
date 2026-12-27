@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T04:12:11Z",
+"updated": "2026-12-27T06:01:55Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -225,6 +225,13 @@
 }
 ],
 "items": [
+{
+"t": "Scaling Drone Propulsion: The Flywheel Offers Up to €300k for Founding Leaders",
+"u": "https://www.suasnews.com/2026/12/scaling-drone-propulsion-the-flywheel-offers-up-to-e300k-for-founding-leaders/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798350169
+},
 {
 "t": "Best Tiny Whoops: Beginner’s Guide, Drone Recommendations and Accessories",
 "u": "https://oscarliang.com/best-tiny-whoop/",
