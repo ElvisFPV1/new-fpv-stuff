@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T18:42:03Z",
+"updated": "2026-12-27T21:28:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 23
+"n": 21
 },
 {
 "name": "Breaking Defense",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -210,6 +210,20 @@
 }
 ],
 "items": [
+{
+"t": "Luke Bell's Peregreen V5 Drone Broke at the Race It Was Built For",
+"u": "https://dronexl.co/2026/12/27/luke-bell-peregreen-v5-cape-town-drone-speed-race/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798404300
+},
+{
+"t": "Putnam Sheriff Closes Complaint Over Drones Logged Above 400 Feet",
+"u": "https://dronexl.co/2026/12/27/putnam-sheriff-drone-flights-above-400-feet-exonerated/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798403460
+},
 {
 "t": "Likely Russian Drone Carried a Warhead Into Poland and Exploded",
 "u": "https://dronexl.co/2026/12/27/russian-geran-5-drone-poland-warhead-hrubieszow/",
@@ -1945,20 +1959,6 @@
 "s": "First Quadcopter",
 "c": "Hobby og FPV",
 "ts": 1797841792
-},
-{
-"t": "Patrol police are testing sending drones to respond to calls and plan to use them to register traffic accidents",
-"u": "https://dev.ua/en/news/drony-politsii-1797837553",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797838980
-},
-{
-"t": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
-"u": "https://www.uasvision.com/2026/12/21/mq-9b-completes-first-flight-with-block-30-ground-control-station/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797835541
 }
 ],
 "nodate": [
