@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:11:54Z",
+"updated": "2026-12-27T10:16:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -1945,13 +1945,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797762240
-},
-{
-"t": "No Trojan Robots Act Runs the DJI Playbook on Robot Dogs, Not Drones",
-"u": "https://dronexl.co/2026/12/20/no-trojan-robots-act/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797761640
 }
 ],
 "nodate": [
