@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T22:44:50Z",
+"updated": "2026-12-27T04:12:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -99,12 +99,12 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 26
+"n": 25
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -225,6 +225,13 @@
 }
 ],
 "items": [
+{
+"t": "Best Tiny Whoops: Beginner’s Guide, Drone Recommendations and Accessories",
+"u": "https://oscarliang.com/best-tiny-whoop/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798329648
+},
 {
 "t": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
 "u": "https://dronelife.com/2026/12/26/south-carolina-drone-restrictions-2027/",
