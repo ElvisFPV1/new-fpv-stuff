@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-27",
+  "title": "Ukrainske Liutyi-droner over Perm – og politiet i Leipzig fant ut hvem som fløy ved flyplassen",
+  "intro": "Vi fant ingen nye dronesaker fra Norge og Norden i romjulshelgen. Denne søndagsutgaven handler om politiet i Leipzig, som har sporet halvparten av de mistenkelige dronene nær flyplassen, om Kasakhstan som får en egen dronelov, om et kanadisk oljeraffineri som nå bestemmer hvem som får fly over det, og om tyrkiske kamikazedroner skutt opp fra en fregatt. For hobbypilotene: FPV-briller av en mobiltelefon for under 200 kroner. Til slutt krigen i Ukraina: Liutyi-droner over Perm og over 4000 kamikazedroner på julaften, midt i våpenhvilen.",
+  "sections": [
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Politiet i Leipzig sporet 28 mistenkte dronepiloter – de fleste var på jobb",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/leipzig-halle-airport-apron-terminal.webp",
+          "imageCredit": "Molch-Entertainment, Wikimedia Commons (CC BY-SA 3.0 DE), via DroneXL",
+          "imageAlt": "Flyoppstillingsplassen og terminalen på Leipzig/Halle lufthavn",
+          "paras": [
+            "Politiet i Leipzig har funnet ut hvem som trolig fløy dronen i 28 av de 56 mistenkte ulovlige droneflygingene som var meldt inn ved Leipzig/Halle lufthavn per 15. desember. Ifølge den tyske kringkasteren MDR var de fleste av disse dronene i lufta for å gjøre en jobb, blant annet for eiendomsforvaltere og i forbindelse med takrenoveringer.",
+            "Den tyske flysikringstjenesten DFS har talt 60 droneobservasjoner ved Leipzig/Halle fram til utgangen av november. Til sammenligning ble det registrert 66 i Berlin og 71 i Düsseldorf. På landsbasis logget DFS 85 observasjoner i november, 14 av dem ved Leipzig/Halle. Politiets egen oversikt viser 65 mistenkelige flyginger nær flyplassen fram til 30. september, og ti av dem førte til at én eller begge rullebanene ble stengt. MDR advarer mot å sammenligne tallene, fordi de telles på ulike måter.",
+            "Kontrollsonen rundt flyplassen dekker rundt 450 kvadratkilometer fordelt på fire soner. Innenfor én kilometer fra flyplassgrensen må man alltid ha klarering fra tårnet. I de tre andre sonene gjelder høydegrenser på 25, 45 og 100 meter. Å fly uten nødvendig klarering kan gi bot på opptil 50 000 euro.",
+            "Den mest alvorlige hendelsen skjedde 26. august, da et A320-fly fra Freebird Airlines avbrøt landingen i rundt 80 meters høyde og gikk videre til Dresden. Politiet fortalte ZDF at en drone fotograferte en byggeplass i Kabelsketal, og at det ikke var tegn til bevisst sabotasje. Delstaten Sachsen venter likevel flere angrep, og Bayern har lagt fram et lovforslag som skal la operatører av for eksempel forsvarsfabrikker og raffinerier søke om å stanse droner med jammere eller nettkanoner."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/26/leipzig-police-drone-flights-commercial-pilots/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Kasakhstans president vil ha en egen lov for ubemannede systemer",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/tokayev-security-council-unmanned-systems-meeting.webp",
+          "imageCredit": "Akorda, via DroneXL",
+          "imageAlt": "President Kassym-Jomart Tokajev i et møte i Sikkerhetsrådet",
+          "paras": [
+            "Kasakhstans president Kassym-Jomart Tokajev ba fredag regjeringen om å lage en egen lov om ubemannede systemer. Beskjeden kom på et møte i landets sikkerhetsråd, ifølge presidentens pressekontor. Ordren har ingen frist og sier ikke hva loven skal inneholde, men den skal gi klarere grenser mellom etatenes ansvar, enklere tillatelser, mer egenutviklet teknologi og støtte til produsenter.",
+            "Det er nytt: Regjeringen vedtok i oktober en fireårsplan for ubemannede systemer for 2026–2029, og den nevnte ikke en egen lov. Flere oppgaver i planen skal være ferdige innen 31. desember, blant annet forslag om å flytte deler av droneansvaret til innenriksdepartementet og til det nye departementet for kunstig intelligens og digital utvikling. Et forslag om obligatorisk ansvarsforsikring for droner kommer i andre kvartal 2027.",
+            "I dag deles flygingene i kategoriene Open, Specific og Certified, omtrent som i Europa. Droner opp til 1,5 kilo krever ikke operatørsertifikat, mens droner fra 1,5 til 25 kilo krever sertifikat i kategori 1. En lovendring fra juni krever dessuten at selskaper som leverer trafikktjenester for droner, lagrer og behandler dataene inne i Kasakhstan."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/26/kazakhstan-tokayev-separate-law-unmanned-systems/"
+            }
+          ]
+        },
+        {
+          "title": "Oljeselskap bestemmer nå hvem som får fly drone over raffineriet i Saint John",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/irving-oil-refinery-saint-john-aerial.webp",
+          "imageCredit": "Irving Oil, via DroneXL",
+          "imageAlt": "Flyfoto av Irving Oil-raffineriet i Saint John",
+          "paras": [
+            "Transport Canada har innført forbudssoner for droner over Irving Oils raffineri i Saint John i New Brunswick og fire energianlegg i nærheten. Forbudet gjelder døgnet rundt fra 24. desember. Bare politi- og brannvesenets droner kan fly inn uten tillatelse fra anleggets sikkerhetskontor, og regelen gjelder alle fjernstyrte luftfartøy uansett vekt.",
+            "De fem sonene er raffineriet (radius 1,1 kilometer), East Saint John-oljeterminalen (0,56 kilometer), Canaport Mispec-terminalen (1,3 kilometer), ankringsplassen ved Canaport (0,46 kilometer) og Saint John LNG (1,3 kilometer). Taket er 335 meter, bortsett fra ved ankringsplassen, der det er 305 meter. Irving Oil kontrollerer fire av sonene, mens Saint John LNG kontrollerer sin egen.",
+            "Listen over slike områder i den kanadiske luftromshåndboken vokste dermed fra 38 til 43, og de fem nye er de eneste som er lagt til. Irving Oil har ikke sagt hva som utløste restriksjonen, og takket nei til intervju med CBC News."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/26/irving-oil-refinery-drone-restricted-airspace-saint-john/"
+            }
+          ]
+        },
+        {
+          "title": "Tyrkia skjøt opp to kamikazedroner fra en fregatt – de angrep samme mål sammen",
+          "image": "https://en.defence-ua.com/media/illustration/articles/8c66b2eac407e88d.jpg",
+          "imageCredit": "Åpen kilde, via Defense Express",
+          "imageAlt": "Skydagger TOYCA-05-drone",
+          "paras": [
+            "Tyrkia har skutt opp to Skydagger TOYCA-05 kamikazedroner fra fregatten TCG Kemalreis i en test av synkroniserte presisjonsangrep. Ifølge Baykar-sjef Haluk Bayraktar, gjengitt av Army Recognition, ble de to dronene skutt opp etter hverandre, møttes i lufta med 15 meters høydeforskjell, delte seg på hver sin rute og angrep til slutt det samme målet samtidig.",
+            "Dronen har et stridshode på 5 kilo, marsjfart på 125 km/t og toppfart på 260 km/t. Den kan fly i 45 minutter og har en rekkevidde på 70 kilometer. Katapulten står på fregattens helikopterdekk. TCG Kemalreis er 118 meter lang og bygget i 2000.",
+            "Defense Express skriver at en sverm på fem eller flere droner fra ett skip er mulig, men understreker at dette er en antakelse. Prisen er ikke kjent."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/turkiye_launches_two_skydagger_toyca_05_kamikaze_drones_from_frigate_tcg_kemalreis_for_synchronized_strike_on_a_single_target-20875.html"
+            }
+          ]
+        },
+        {
+          "title": "Trump om Nvidia-brikkene i iranske droner: «Ikke særlig gode»",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/trump-mar-a-lago-norad-santa-call-phone.webp",
+          "imageCredit": "Det hvite hus / Daniel Torok (arkivfoto), via DroneXL",
+          "imageAlt": "Donald Trump i telefonen på Mar-a-Lago",
+          "paras": [
+            "Vi skrev på julaften om New York Times-avsløringen av Nvidia Jetson-moduler i iranske droner brukt mot amerikanske styrker. Nå har president Donald Trump kommentert saken. På Mar-a-Lago julaften sa han at hvis Iran bruker Nvidia-brikker i dronene sine, så er brikkene ikke særlig gode, fordi de ikke gjør stor skade.",
+            "Trump sa også at han vil signere Export Controls Modernization Act, som Representantenes hus vedtok 331–0 mandag, selv om loven ifølge ham «kan skape mange problemer». Det er uklart om lovens sikringer mot omruting dekker Jetson-modulene. Per lørdag morgen hadde DroneXL ikke funnet noen melding om at loven var signert.",
+            "David Sacks, Det hvite hus' rådgiver for KI og krypto, kalte avisrapporten misvisende. Han påpeker at Jetson Orin og Thor er masseprodukter som selges av blant annet Amazon og eBay, og at saken handler om brudd på Iran-sanksjonene, ikke om svikt i eksportkontrollen. Iran har ikke kommentert."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/26/trump-nvidia-chips-iranian-drones-not-very-good/"
+            }
+          ]
+        },
+        {
+          "title": "KrateoSky vil bygge en amerikansk dronegigant ved å kjøpe opp mindre selskaper",
+          "image": "https://dronelife.com/wp-content/uploads/2022/04/PXL_20210525_162635279-scaled-e1649949934731.jpg",
+          "imageCredit": "DroneLife",
+          "imageAlt": "Illustrasjonsbilde av en drone",
+          "paras": [
+            "Det Florida-baserte selskapet KrateoSky gikk ut av «stealth-modus» 17. desember. Planen er å samle den fragmenterte vestlige droneindustrien gjennom oppkjøp, strategiske investeringer og felles produksjon, både for sivile og militære kunder. Selskapet anslår selv at det finnes over 1000 vestlige droneselskaper, mot færre enn ti store konkurrenter i Kina.",
+            "Første investering er Black Swift Technologies i Boulder i Colorado, som lager fly for ekstreme miljøer og har NASA og NOAA som kunder. Beløpet er ikke oppgitt. KrateoSky har produksjon i Michigan og en eksklusiv amerikansk avtale for den ukrainske SkyFall-dronen Vampire K2.",
+            "I november kom KrateoSky på andreplass i Gauntlet 2.5, en del av det amerikanske forsvarets Drone Dominance-program til 1,1 milliarder dollar. Selskapet venter en produksjonskontrakt med leveranser fra februar 2027. Toppsjef er Scott W. Wine, tidligere sjef i Polaris og CNH, og en av medgründerne av Percepto, Ariel Avitan, er inntektsdirektør."
+          ],
+          "links": [
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/"
+            }
+          ]
+        },
+        {
+          "title": "Politiet i Florida sendte tre droner etter mistenkt pakketyv",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/st-cloud-police-drone-flight-log-porch-pirate-arrest.webp",
+          "imageCredit": "St. Cloud Police Department (Skydio Cloud), skjermbilde via DroneXL",
+          "imageAlt": "Flylogg fra politiets droneprogram",
+          "paras": [
+            "Politiet i St. Cloud i Florida pågrep 21. desember en mann mistenkt for å ha stjålet pakker fra verandaer. Den offentlige flyloggen viser at tre politidroner var i lufta i saken samme formiddag. Den første tok av klokka 10.32 mot stedet der tyveriet ble meldt, og to til tok av 10.36 og 10.37 og endte rundt 3,8 kilometer unna, der mannen ble pågrepet utenfor en bank rundt 10.45.",
+            "Et vitne hadde sett en mann i en blå Hyundai Santa Cruz følge etter en FedEx-bil, og en sjåfør ringte også inn. Den 44 år gamle mannen er siktet for blant annet ni innbrudd og knyttes til tyverier på elleve steder siden november. Han er ikke dømt.",
+            "St. Clouds program med droner som første respons ble kunngjort i desember 2025 til 890 000 dollar, med to dokkingstasjoner og Skydio X10-droner. Dashbordet viste 1425 flyginger per 26. desember."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/26/st-cloud-police-three-drones-porch-pirate-arrest/"
+            }
+          ]
+        },
+        {
+          "title": "Videregående elever fra Louisiana tok fjerdeplass i sin første dronekonkurranse",
+          "image": "https://dronelife.com/wp-content/uploads/2026/12/STEM.png",
+          "imageCredit": "DroneLife",
+          "imageAlt": "Illustrasjon om teknologiundervisning",
+          "paras": [
+            "Lafayette Renaissance Charter Academy, en gratis offentlig friskole i Louisiana, endte på fjerdeplass av 43 lag i Aerial Drone Competition i Mansura tidligere i desember. Det var skolens første dronekonkurranse, og den stilte med tre lag. Konkurransen besto blant annet av intervju med dommere og en flygeoppgave der dronen skulle gjennom en hinderløype på 60 sekunder.",
+            "Robotklubben startet for to år siden, og droner kom inn i år. Skolen har fått stipender på til sammen 3500 dollar til utstyr. DroneLife bruker saken som eksempel på hvordan neste generasjon dronefagfolk kan rekrutteres allerede på skolen."
+          ],
+          "links": [
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "FPV-briller av mobilen for rundt 18 dollar – Oscar Liang testet tre VR-hodesett",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/Make-DIY-FPV-Goggles-cheapest-budget-android-phone-analog.jpg",
+          "imageCredit": "Oscar Liang",
+          "imageAlt": "Mobiltelefon i et enkelt VR-hodesett brukt som FPV-briller",
+          "paras": [
+            "Tidligere i desember skrev vi om appen fpvDROID, som gjør en Android-telefon til mottaker for analog FPV-video. Nå har Oscar Liang tatt det et steg videre og bygget ekte FPV-briller av oppsettet. Appen har en brillemodus som viser to like bilder side om side, og telefonen settes inn i et billig VR-hodesett for mobil. Hele pakka koster rundt 18 dollar: hodesettet rundt 8 og Wi-Fi-adapteren rundt 10, pluss en USB 3.0 OTG-adapter fra USB-A til USB-C om du trenger det.",
+            "Som adapter anbefales Comfast med RTL8812BU-brikken eller TP-Link Archer T3U Plus, som Liang selv brukte. Han testet tre hodesett. Shinecon SC-G12 holder telefonen med skumputer, passer telefoner fra 4,7 til 7 tommer, har fokusknotter på toppen og veier 444 gram med telefonen. Liang skrudde bildeskaleringen i appen ned til minimum, 50 prosent. Shinecon SC-G15 er litt større, har mykere polstring og fikk 8 av 10 for komfort (mot 6 for G12 og 5 for BetaFPV VR04), men veier 504 gram med telefon, og lokket gjør det vanskeligere å nå berøringsskjermen.",
+            "Et pappsett til under 3 dollar på AliExpress veier bare 341 gram med telefon, men Liang mener det ikke egner seg til vanlig flyging. Forsinkelsen kan være så lav som 12 millisekunder ifølge hans tidligere tester. Ingen av plasthodesettene har vifte mot dugg. Konklusjonen: G12 gir mest for pengene, G15 er for den som vil ha komfort."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang",
+              "url": "https://oscarliang.com/diy-fpv-goggles-phone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Ukrainske Liutyi-droner angrep Perm i stor skala",
+          "image": "https://s.militarnyi.com/iiHkgeOHkB2D2gsy/i/1200x630/p/9/9b/22ed3f943cb640c827a82e89b7b339b9.jpg",
+          "imageCredit": "Telegram-kanalen Exilenova, via Militarnyi",
+          "imageAlt": "Ukrainske Liutyi-droner over Perm 26. desember",
+          "paras": [
+            "Ukrainske langtrekkende Liutyi-droner gjennomførte 26. desember et stort angrep mot den russiske byen Perm, langt øst i den europeiske delen av Russland. Telegram-kanalen Supernova publiserte videoer av droner som flyr over byen.",
+            "Russiske kilder hevder at luftvernet skjøt ned noen av dronene. Det er ikke kjent hva som var målet, og det finnes foreløpig ingen informasjon om treff eller skader. Lokale myndigheter i Perm har ikke kommentert angrepet, og Militarnyi oppgir ikke hvor mange droner som var involvert.",
+            "Angrepet kom dagen etter at den 48 timer lange julevåpenhvilen, som trådte i kraft kvelden 23. desember, skulle utløpe."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/liutyi-drones-carry-out-large-scale-attack-on-russias-perm/"
+            }
+          ]
+        },
+        {
+          "title": "Generalstaben: Over 4000 russiske kamikazedroner på julaften – midt i våpenhvilen",
+          "image": "https://storage.united24media.com/og/2/2c/c84dc67faa8cc8d3704edafa4e4152c2.jpg",
+          "imageCredit": "United24 Media",
+          "imageAlt": "Illustrasjonsbilde fra fronten",
+          "paras": [
+            "Den ukrainske generalstaben meldte 25. desember at Russland brukte 4033 enveis angrepsdroner – i praksis kamikazedroner langs fronten – i løpet av julaften, selv om julevåpenhvilen var i kraft. I tillegg registrerte generalstaben 665 tilfeller av beskytning, ni av dem med rakettkastere.",
+            "Generalstaben skriver at fienden ikke stanset verken angrepsoperasjoner eller droneangrep. Lokalsamfunn i Sumy-regionen, blant dem Seredyna-Buda og Junakivka, ble beskutt. Natt til første juledag traff en russisk drone en boligblokk i Kherson. To kvinner ble reddet fra niende etasje, og det er ikke meldt om døde eller skadde.",
+            "Våpenhvilen trådte i kraft klokka 23.01 den 23. desember og skulle vare i 48 timer. Tallene viser at FPV- og kamikazedronene ved fronten var i bruk i stor skala, selv om Russland ifølge tidligere meldinger ikke sendte store bølger av langtrekkende droner mot ukrainske byer."
+          ],
+          "links": [
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/war-in-ukraine/russia-launches-over-4000-attack-drones-in-24-hours-despite-christmas-ceasefire-25557"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var søndagens dronenyheter. Neste utgave kommer i morgen tidlig."
+}
