@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T17:41:33Z",
+"updated": "2026-12-27T17:52:47Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1938,13 +1938,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797834042
-},
-{
-"t": "Colombia Asks Ukraine for Anti-Drone Help, Eyes Production at Home",
-"u": "https://dronexl.co/2026/12/20/colombia-asks-ukraine-help-anti-drone-shield/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1797788640
 }
 ],
 "nodate": [
