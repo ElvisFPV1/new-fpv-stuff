@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T12:42:48Z",
+"updated": "2026-12-28T12:52:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1941,20 +1941,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797858480
-},
-{
-"t": "Black Sea attacks expose counter-UAS protection gap for commercial shipping",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/black-sea-attacks-expose-counter-uas-protection-gap-for-commercial-shipping/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797857483
-},
-{
-"t": "CubePilot Celebrates 30,000 Herelink Radio Systems Manufactured in Geelong, Australia",
-"u": "https://www.suasnews.com/2026/12/cubepilot-celebrates-30000-herelink-radio-systems-manufactured-in-geelong-australia/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797856988
 }
 ],
 "nodate": [
