@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T14:54:53Z",
+"updated": "2026-12-28T15:12:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -240,6 +240,13 @@
 }
 ],
 "items": [
+{
+"t": "U-Force has developed the Defstrike simulator for interceptor drone pilots",
+"u": "https://dev.ua/en/news/u-force-has-developed-the-defstrike-simulator-for-interceptor-drone-pilots",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798470240
+},
 {
 "t": "358 days in the \"kill zone\" behind the destroyed crossings: how the commander of the \"Orion\" survived after FAB-3000 and built a robot front near Kupyansk",
 "u": "https://dev.ua/en/news/358-days-in-the-kill-zone-behind-the-destroyed-crossings-how-the-commander-of-the-orion-survived-after-fab-3000-and-built-a-robot-front-near-kupyansk",
@@ -1898,13 +1905,6 @@
 "s": "Militarnyi",
 "c": "Europa",
 "ts": 1797866267
-},
-{
-"t": "Kjøpte tre store droner – tiltalt for terrorforsøk i Danmark",
-"u": "https://www.dronemag.no/kjopte-tre-store-droner-tiltalt-for-terrorforsok-i-danmark/",
-"s": "Dronemagasinet",
-"c": "Norden",
-"ts": 1797865492
 }
 ],
 "nodate": [
