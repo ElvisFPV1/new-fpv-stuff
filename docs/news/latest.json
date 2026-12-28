@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T21:03:23Z",
+"updated": "2026-12-28T21:48:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 20
+"n": 19
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -255,6 +255,20 @@
 }
 ],
 "items": [
+{
+"t": "House of RC 3.0 is here: our biggest release ever",
+"u": "https://www.suasnews.com/2026/12/house-of-rc-3-0-is-here-our-biggest-release-ever/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798492823
+},
+{
+"t": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+"u": "https://www.suasnews.com/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798492115
+},
 {
 "t": "Ukraine Codifies Baton Superstar Drone With Starlink Connectivity and 80 km Range",
 "u": "https://militarnyi.com/en/news/ukraine-codifies-baton-superstar-drone-with-starlink-connectivity-and-80-km-range/",
