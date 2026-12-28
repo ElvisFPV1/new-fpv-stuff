@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T17:12:07Z",
+"updated": "2026-12-28T17:22:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -261,6 +261,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798477221
+},
+{
+"t": "Stark Defence Is Hiring a Head of Military Customer Support",
+"u": "https://dronexl.co/2026/12/28/stark-defence-is-hiring-a-head-of-military-customer-support/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798477200
 },
 {
 "t": "Michigan Police Used a Flock Photo and a Drone After a 100 MPH Chase",
