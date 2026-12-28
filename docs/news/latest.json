@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T21:48:27Z",
+"updated": "2026-12-28T22:06:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 19
+"n": 20
 },
 {
 "name": "Breaking Defense",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -194,6 +194,21 @@
 ],
 "hot": [
 {
+"t": "Were Cuba’s Drones Really A Threat?",
+"c": "Resten av verden",
+"ts": 1798495169,
+"l": [
+{
+"s": "The War Zone",
+"u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+},
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+}
+]
+},
+{
 "t": "Ukraine Codifies Baton Superstar Drone With Starlink Connectivity and 80 km Range",
 "c": "Krigen i Ukraina",
 "ts": 1798491158,
@@ -255,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "Were Cuba’s Drones Really A Threat?",
+"u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1798495169
+},
 {
 "t": "House of RC 3.0 is here: our biggest release ever",
 "u": "https://www.suasnews.com/2026/12/house-of-rc-3-0-is-here-our-biggest-release-ever/",
