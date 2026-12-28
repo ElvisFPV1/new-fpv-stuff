@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T01:12:04Z",
+"updated": "2026-12-28T03:31:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -194,22 +194,29 @@
 ],
 "hot": [
 {
-"t": "AeroUnity Plans Air, Land and Water Drone Training, Not Yet on Sale",
-"c": "Resten av verden",
-"ts": 1798368300,
+"t": "Ukraine to reinforce Zaporizhzhia air defence with EW systems and jet-powered interceptors",
+"c": "Krigen i Ukraina",
+"ts": 1798428666,
 "l": [
 {
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/27/aerounity-air-ground-aquatic-drone-training-part-107-easa/"
+"s": "Unmanned Airspace",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/ukraine-to-reinforce-zaporizhzhia-air-defence-with-ew-systems-and-jet-powered-interceptors/"
 },
 {
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/aerounity-initiative-opens-founding-member-preview-for-air-ground-and-aquatic-systems-training/"
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/27/russia-jet-drones-share-ukraine-attacks-truce-ends/"
 }
 ]
 }
 ],
 "items": [
+{
+"t": "Ukraine to reinforce Zaporizhzhia air defence with EW systems and jet-powered interceptors",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/ukraine-to-reinforce-zaporizhzhia-air-defence-with-ew-systems-and-jet-powered-interceptors/",
+"s": "Unmanned Airspace",
+"c": "Krigen i Ukraina",
+"ts": 1798428666
+},
 {
 "t": "Lithuania’s first Shahed-type drone takes off from a car roof, with rocket launch tests due in January",
 "u": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january/",
@@ -1952,13 +1959,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797844440
-},
-{
-"t": "Drones Strike Russia’s 68th GRAU Ammunition Depot, the Largest in North Caucasus",
-"u": "https://militarnyi.com/en/news/drones-strike-russias-68th-grau-ammunition-depot-the-largest-in-north-caucasus/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797843734
 }
 ],
 "nodate": [
