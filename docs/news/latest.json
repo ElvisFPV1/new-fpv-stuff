@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T10:29:42Z",
+"updated": "2026-12-28T10:34:51Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1947,20 +1947,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797849780
-},
-{
-"t": "Polish Striker Attack Drone, Tested in Ukraine, Wins Polish Army Trials",
-"u": "https://militarnyi.com/en/news/polish-striker-attack-drone-tested-in-ukraine-wins-polish-army-trials/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797849084
-},
-{
-"t": "DroneShield launches portable kit to update counter-drone detection devices",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/droneshield-launches-portable-kit-to-update-counter-drone-detection-devices/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797849062
 }
 ],
 "nodate": [
