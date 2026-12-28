@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T17:02:28Z",
+"updated": "2026-12-28T17:12:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -255,6 +255,20 @@
 }
 ],
 "items": [
+{
+"t": "Drone Debris Resembling Geran Drone Found in Moldova",
+"u": "https://militarnyi.com/en/news/drone-debris-resembling-geran-drone-found-in-moldova/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798477221
+},
+{
+"t": "Michigan Police Used a Flock Photo and a Drone After a 100 MPH Chase",
+"u": "https://dronexl.co/2026/12/28/monroe-county-michigan-chase-flat-rock-police-drone-flock/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798476600
+},
 {
 "t": "US DOT launches USD 9 million drone infrastructure inspection grant programme",
 "u": "https://www.unmannedairspace.info/uncategorized/us-dot-launches-usd-9-million-drone-infrastructure-inspection-grant-programme/",
