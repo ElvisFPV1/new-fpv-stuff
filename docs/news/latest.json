@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T12:12:05Z",
+"updated": "2026-12-28T12:28:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -1948,13 +1948,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797856988
-},
-{
-"t": "Bulgaria adopts new legislation on countering drones in its national airspace",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/bulgaria-adopts-new-legislation-on-countering-drones-in-its-national-airspace/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797855185
 }
 ],
 "nodate": [
