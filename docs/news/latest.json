@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T20:33:07Z",
+"updated": "2026-12-28T20:51:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 14
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1891,20 +1891,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797886680
-},
-{
-"t": "DroneShield Kit Updates 10 RfPatrol Drone Detectors at Once, Offline",
-"u": "https://dronexl.co/2026/12/21/droneshield-rfupdate-kit-rfpatrol-air-gapped-updates/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797885780
-},
-{
-"t": "I Made A $3 FPV Goggles That Actually Works! This is Game Changer!",
-"u": "https://oscarliang.com/diy-fpv-goggles-phone/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797885605
 }
 ],
 "nodate": [
