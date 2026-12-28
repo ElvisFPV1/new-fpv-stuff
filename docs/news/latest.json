@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T10:21:26Z",
+"updated": "2026-12-28T10:27:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1961,13 +1961,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797849062
-},
-{
-"t": "Australian government considers ADS-B mandate as part of its new National AAM Strategy",
-"u": "https://www.unmannedairspace.info/latest-news-and-information/australian-government-considers-ads-b-mandate-as-part-of-its-new-national-aam-strategy/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797848629
 }
 ],
 "nodate": [
