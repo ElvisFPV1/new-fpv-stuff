@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T21:01:01Z",
+"updated": "2026-12-28T21:03:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 14
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -193,6 +193,21 @@
 }
 ],
 "hot": [
+{
+"t": "Ukraine Codifies Baton Superstar Drone With Starlink Connectivity and 80 km Range",
+"c": "Krigen i Ukraina",
+"ts": 1798491158,
+"l": [
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/ukraine-codifies-baton-superstar-drone-with-starlink-connectivity-and-80-km-range/"
+},
+{
+"s": "United24 Media",
+"u": "https://united24media.com/defense-tech/ukraine-approves-the-baton-superstar-drone-with-starlink-and-a-40-km-tactical-radius-25634"
+}
+]
+},
 {
 "t": "US Strikes Havana Harbour Over ‘Offensive Drone Programme’ – Rubio Shows Decade-Old Skywalker X8",
 "c": "Resten av verden",
@@ -240,6 +255,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Codifies Baton Superstar Drone With Starlink Connectivity and 80 km Range",
+"u": "https://militarnyi.com/en/news/ukraine-codifies-baton-superstar-drone-with-starlink-connectivity-and-80-km-range/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798491158
+},
 {
 "t": "Drone Hits Iranian Kurdish Camp in Iraq; Party Says Iran Sent Six",
 "u": "https://dronexl.co/2026/12/28/iranian-kurdish-camp-erbil-drone-party-says-six-shaheds/",
