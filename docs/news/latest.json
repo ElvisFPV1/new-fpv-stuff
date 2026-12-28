@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T11:36:09Z",
+"updated": "2026-12-28T11:42:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -237,6 +237,21 @@
 "u": "https://dronexl.co/2026/12/27/russia-jet-drones-share-ukraine-attacks-truce-ends/"
 }
 ]
+},
+{
+"t": "AeroUnity Plans Air, Land and Water Drone Training, Not Yet on Sale",
+"c": "Resten av verden",
+"ts": 1798368300,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/27/aerounity-air-ground-aquatic-drone-training-part-107-easa/"
+},
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/aerounity-initiative-opens-founding-member-preview-for-air-ground-and-aquatic-systems-training/"
+}
+]
 }
 ],
 "items": [
@@ -246,6 +261,34 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1798455760
+},
+{
+"t": "DJI Opens $260,000 SkyPixel Contest Without an Aerial Category",
+"u": "https://dronexl.co/2026/12/28/dji-skypixel-12th-contest-260000-prizes/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798455600
+},
+{
+"t": "South Carolina Drone Bill Would Revive Zones the Senate Cut in May",
+"u": "https://dronexl.co/2026/12/28/south-carolina-drone-bill-h3685-critical-infrastructure-private-property/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798454700
+},
+{
+"t": "Glens Falls Police Pick a DJI Drone Before State Vendor List Is Out",
+"u": "https://dronexl.co/2026/12/28/glens-falls-police-dji-matrice-4t-new-york-blue-list/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798453800
+},
+{
+"t": "Mt. Vernon, Illinois Adds Two 911 Drones to a $1.7M Axon Camera Deal",
+"u": "https://dronexl.co/2026/12/28/mt-vernon-illinois-axon-drone-first-responder-contract/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798452120
 },
 {
 "t": "US Strikes Havana Harbour Over ‘Offensive Drone Programme’ – Rubio Shows Decade-Old Skywalker X8",
