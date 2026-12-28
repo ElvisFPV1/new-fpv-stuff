@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T10:44:50Z",
+"updated": "2026-12-28T11:03:07Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1926,20 +1926,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797851465
-},
-{
-"t": "UK Defence – The Worst Is Booked for Next Year",
-"u": "https://www.suasnews.com/2026/12/uk-defence-the-worst-is-booked-for-next-year/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1797850882
-},
-{
-"t": "DroneShield completes counter-drone equipment delivery to US Air Force",
-"u": "https://cuashub.com/en/content/droneshield-completes-counter-drone-equipment-delivery-to-us-air-force/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1797850591
 }
 ],
 "nodate": [
