@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T10:10:56Z",
+"updated": "2026-12-28T10:21:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1968,20 +1968,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797848629
-},
-{
-"t": "UK drone and model aircraft association members can fly micro UAS without competent observers",
-"u": "https://www.unmannedairspace.info/uncategorized/uk-drone-and-model-aircraft-association-members-can-fly-micro-uas-without-competent-observers/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797848304
-},
-{
-"t": "Intelic demonstrates integrated mobile counter-UAS capability with industry partners",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/intelic-demonstrates-integrated-mobile-counter-uas-capability-with-industry-partners/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797848274
 }
 ],
 "nodate": [
