@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T12:02:06Z",
+"updated": "2026-12-28T12:12:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1955,13 +1955,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797855185
-},
-{
-"t": "Ukrainian-Made Sky Sentinel Turret Integrated Onto 60th Brigade’s THeMIS UGV",
-"u": "https://militarnyi.com/en/news/ukrainian-made-sky-sentinel-turret-integrated-onto-60th-brigades-themis-ugv/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797854640
 }
 ],
 "nodate": [
