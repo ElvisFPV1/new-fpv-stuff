@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T15:39:56Z",
+"updated": "2026-12-28T15:51:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -240,6 +240,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Turns Its Heavy Logistics Ground Drone Into a Multiple Rocket Launcher",
+"u": "https://united24media.com/defense-tech/ukraine-turns-its-heavy-logistics-ground-drone-into-a-multiple-rocket-launcher-25628",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1798472854
+},
 {
 "t": "U-Force has developed the Defstrike simulator for interceptor drone pilots",
 "u": "https://dev.ua/en/news/u-force-has-developed-the-defstrike-simulator-for-interceptor-drone-pilots",
