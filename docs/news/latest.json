@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T19:13:41Z",
+"updated": "2026-12-28T19:21:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -246,6 +246,13 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1798482592
+},
+{
+"t": "University Projects vs. Jet Cruise Drones: Assessing the Real Cuban UAS Threshold",
+"u": "https://www.suasnews.com/2026/12/university-projects-vs-jet-cruise-drones-assessing-the-real-cuban-uas-threshold/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798482163
 },
 {
 "t": "Iran's Army Has Now Claimed at Least Five US MQM-170s in 18 Days",
@@ -344,6 +351,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798459354
+},
+{
+"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+"u": "https://oscarliang.com/dji-goggles-mods/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798459258
 },
 {
 "t": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
