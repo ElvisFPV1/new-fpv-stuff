@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:32:26Z",
+"updated": "2026-12-28T14:01:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -240,6 +240,13 @@
 }
 ],
 "items": [
+{
+"t": "358 days in the \"kill zone\" behind the destroyed crossings: how the commander of the \"Orion\" survived after FAB-3000 and built a robot front near Kupyansk",
+"u": "https://dev.ua/en/news/358-days-in-the-kill-zone-behind-the-destroyed-crossings-how-the-commander-of-the-orion-survived-after-fab-3000-and-built-a-robot-front-near-kupyansk",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798466400
+},
 {
 "t": "Ukrainian Naval Drone Strikes Pier at Port Of Yevpatoria",
 "u": "https://militarnyi.com/en/news/ukrainian-naval-drone-strikes-pier-at-port-of-yevpatoria/",
