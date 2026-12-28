@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T17:22:12Z",
+"updated": "2026-12-28T17:39:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 21
+"n": 20
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -256,6 +256,13 @@
 ],
 "items": [
 {
+"t": "From Logistics to Combat: Protector UGV Equipped With Sivalka VM7 Combat Module",
+"u": "https://militarnyi.com/en/news/from-logistics-to-combat-protector-ugv-equipped-with-sivalka-vm7-combat-module/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798477938
+},
+{
 "t": "Drone Debris Resembling Geran Drone Found in Moldova",
 "u": "https://militarnyi.com/en/news/drone-debris-resembling-geran-drone-found-in-moldova/",
 "s": "Militarnyi",
@@ -331,13 +338,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798459354
-},
-{
-"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
-"u": "https://oscarliang.com/dji-goggles-mods/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1798459258
 },
 {
 "t": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
@@ -1941,13 +1941,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797875160
-},
-{
-"t": "Fire Point Built a €35M Crimean Bridge Replica to Practice Hitting It",
-"u": "https://dronexl.co/2026/12/21/fire-point-kerch-bridge-replica-35-million-fp-1-shaped-charge/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797874320
 }
 ],
 "nodate": [
