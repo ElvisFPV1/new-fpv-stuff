@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T09:52:10Z",
+"updated": "2026-12-28T10:10:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1982,13 +1982,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797848274
-},
-{
-"t": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
-"u": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/",
-"s": "Breaking Defense",
-"c": "Resten av verden",
-"ts": 1797847200
 }
 ],
 "nodate": [
