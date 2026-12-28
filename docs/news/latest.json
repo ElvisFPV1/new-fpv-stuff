@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T19:49:25Z",
+"updated": "2026-12-28T20:02:33Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 14
 },
 {
 "name": "Defense Express",
@@ -1919,20 +1919,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797884100
-},
-{
-"t": "Drone Drops Cannabis Sock Into Reims Prison Yard, Union Wants Defenses",
-"u": "https://dronexl.co/2026/12/21/reims-prison-drone-cannabis-resin-fo-justice/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797883320
-},
-{
-"t": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
-"u": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
-"s": "The War Zone",
-"c": "Krigen i Ukraina",
-"ts": 1797882993
 }
 ],
 "nodate": [
