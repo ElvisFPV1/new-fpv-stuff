@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T18:24:59Z",
+"updated": "2026-12-28T18:42:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -240,6 +240,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Approves the Baton Superstar Drone With Starlink and a 40 km Tactical Radius",
+"u": "https://united24media.com/defense-tech/ukraine-approves-the-baton-superstar-drone-with-starlink-and-a-40-km-tactical-radius-25634",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1798482592
+},
 {
 "t": "Iran's Army Has Now Claimed at Least Five US MQM-170s in 18 Days",
 "u": "https://dronexl.co/2026/12/28/iran-army-claims-fifth-mqm-170-drone-december-qeshm/",
@@ -1912,13 +1919,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1797879836
-},
-{
-"t": "Bulgaria Votes to Shoot Down Drones, but Not Where the Ships Sank",
-"u": "https://dronexl.co/2026/12/21/bulgaria-drone-shootdown-law-black-sea-eez/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797877680
 }
 ],
 "nodate": [
