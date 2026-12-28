@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T11:33:59Z",
+"updated": "2026-12-28T11:36:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -240,6 +240,13 @@
 }
 ],
 "items": [
+{
+"t": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
+"u": "https://www.suasnews.com/2026/12/ideaforge-crosses-1-million-customer-flights-outlines-2027-autonomous-uav-strategy/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798455760
+},
 {
 "t": "US Strikes Havana Harbour Over ‘Offensive Drone Programme’ – Rubio Shows Decade-Old Skywalker X8",
 "u": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/",
