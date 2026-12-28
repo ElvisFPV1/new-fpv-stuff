@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:53:18Z",
+"updated": "2026-12-28T16:55:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -310,6 +310,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798459354
+},
+{
+"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+"u": "https://oscarliang.com/dji-goggles-mods/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798459258
 },
 {
 "t": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
