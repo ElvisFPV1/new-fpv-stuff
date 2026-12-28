@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:11:56Z",
+"updated": "2026-12-28T16:21:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -237,9 +237,31 @@
 "u": "https://dronexl.co/2026/12/27/russia-jet-drones-share-ukraine-attacks-truce-ends/"
 }
 ]
+},
+{
+"t": "AeroUnity Plans Air, Land and Water Drone Training, Not Yet on Sale",
+"c": "Resten av verden",
+"ts": 1798368300,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/27/aerounity-air-ground-aquatic-drone-training-part-107-easa/"
+},
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/aerounity-initiative-opens-founding-member-preview-for-air-ground-and-aquatic-systems-training/"
+}
+]
 }
 ],
 "items": [
+{
+"t": "US DOT launches USD 9 million drone infrastructure inspection grant programme",
+"u": "https://www.unmannedairspace.info/uncategorized/us-dot-launches-usd-9-million-drone-infrastructure-inspection-grant-programme/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798474470
+},
 {
 "t": "The Year That Surprised Us: What the Drone Industry Didn’t See Coming in 2026",
 "u": "https://dronelife.com/2026/12/28/drone-industry-2026-biggest-surprises/",
@@ -281,6 +303,13 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798459354
+},
+{
+"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+"u": "https://oscarliang.com/dji-goggles-mods/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798459258
 },
 {
 "t": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
