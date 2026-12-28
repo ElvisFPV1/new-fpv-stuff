@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T17:52:18Z",
+"updated": "2026-12-28T18:05:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1934,13 +1934,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797876900
-},
-{
-"t": "South Korea Draft Would Let Airports Jam Drones Without Liability",
-"u": "https://dronexl.co/2026/12/21/south-korea-counter-drone-act-jamming-immunity-airports-nuclear-plants/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797876000
 }
 ],
 "nodate": [
@@ -1990,6 +1983,7 @@
 "https://en.defence-ua.com/news/ukraines_sbs_strikes_primorsko_akhtarsk_airfield_used_to_launch_shahed_drones-20809.html",
 "https://en.defence-ua.com/news/ukrainian_air_defenses_shoot_down_more_than_8500_russian_uavs_in_one_week-20821.html",
 "https://en.defence-ua.com/news/ukrainian_border_guards_establish_aerial_supply_corridor_using_vampire_heavy_drones_video-20858.html",
+"https://en.defence-ua.com/news/ukrainian_chaklun_and_kostyl_drones_strike_russian_mesh_network_towers_100_km_behind_front_line-20905.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_destroy_rare_russian_r_330zh_zhitel_electronic_warfare_system_video-20674.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_hit_russian_d_30_giatsint_b_and_akatsiya_systems_burying_one_howitzer_under_earth-20812.html",
 "https://en.defence-ua.com/news/ukrainian_drone_operators_strike_russian_bm_27_uragan_system_in_zaporizhzhia_region_video-20800.html",
