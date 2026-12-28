@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:12:11Z",
+"updated": "2026-12-28T13:28:49Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -1927,13 +1927,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1797862042
-},
-{
-"t": "Canada Fast-Tracks Military Drone Procurement to Build Domestic Industry",
-"u": "https://dronelife.com/2026/12/21/canada-military-drone-procurement/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797859464
 }
 ],
 "nodate": [
