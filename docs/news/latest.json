@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T09:09:38Z",
+"updated": "2026-12-28T09:32:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 20
+"n": 21
 },
 {
 "name": "Breaking Defense",
@@ -194,6 +194,21 @@
 ],
 "hot": [
 {
+"t": "US Strikes Havana Harbour Over ‘Offensive Drone Programme’ – Rubio Shows Decade-Old Skywalker X8",
+"c": "Resten av verden",
+"ts": 1798449016,
+"l": [
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/"
+},
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/"
+}
+]
+},
+{
 "t": "Lithuania Tests Its Own Shahed-Type Drone",
 "c": "Krigen i Ukraina",
 "ts": 1798448658,
@@ -225,6 +240,27 @@
 }
 ],
 "items": [
+{
+"t": "US Strikes Havana Harbour Over ‘Offensive Drone Programme’ – Rubio Shows Decade-Old Skywalker X8",
+"u": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798449016
+},
+{
+"t": "U.S. Strikes Havana to Destroy Drones: What the Released Photos Show",
+"u": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798448820
+},
+{
+"t": "UXMachines presents NOTAM research at SESAR Innovation Days 2026",
+"u": "https://www.suasnews.com/2026/12/uxmachines-presents-notam-research-at-sesar-innovation-days-2026/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798448820
+},
 {
 "t": "Lithuania Tests Its Own Shahed-Type Drone",
 "u": "https://militarnyi.com/en/news/lithuania-tests-its-own-shahed-type-drone/",
@@ -1953,27 +1989,6 @@
 "s": "Breaking Defense",
 "c": "Resten av verden",
 "ts": 1797847200
-},
-{
-"t": "AirHub to hire Business Development Manager for UK, Ireland and Commonwealth",
-"u": "https://www.unmannedairspace.info/latest-news-and-information/airhub-to-hire-business-development-manager-for-uk-ireland-and-commonwealth/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797846799
-},
-{
-"t": "FPV UK secures CAA authorisation for observer-free FPV flights with sub-50g drones",
-"u": "https://www.suasnews.com/2026/12/fpv-uk-secures-caa-authorisation-for-observer-free-fpv-flights-withsub-50g-drones/",
-"s": "sUAS News",
-"c": "Hobby og FPV",
-"ts": 1797846460
-},
-{
-"t": "Lithuanian startup AMI WINGS pushes electric W-1E strike drone to 250km in winter trials",
-"u": "https://www.suasnews.com/2026/12/lithuanian-startup-ami-wings-pushes-electric-w-1e-strike-drone-to-250km-in-winter-trials/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797845975
 }
 ],
 "nodate": [
