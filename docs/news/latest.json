@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T22:43:56Z",
+"updated": "2026-12-28T01:12:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 21
+"n": 20
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -2025,6 +2025,7 @@
 "https://en.defence-ua.com/weapon_and_tech/china_built_new_trimaran_drone_to_ensure_pla_navy_advantage_over_us_navy-20731.html",
 "https://en.defence-ua.com/weapon_and_tech/china_unveils_a_loitering_munition_fired_straight_from_a_tanks_125mm_gun_offered_for_export_with_the_vt_4b-20641.html",
 "https://en.defence-ua.com/weapon_and_tech/germanys_acs_develops_cuon_modular_ugv_whose_wheels_can_be_swapped_for_tracks_in_the_field-20586.html",
+"https://en.defence-ua.com/weapon_and_tech/how_unmanned_narco_subs_could_help_keep_taiwan_and_other_islands_supplied_in_a_war_with_china-20897.html",
 "https://en.defence-ua.com/weapon_and_tech/poland_calls_its_san_counter_drone_system_test_a_success_though_the_apkws_launcher_was_empty_and_one_turret_reportedly_kept_missing-20719.html",
 "https://en.defence-ua.com/weapon_and_tech/rheinmetall_unveils_rv_008_an_fpv_drone_that_doubles_as_smart_mine_with_warhead_that_swivels_to_pierce_600mm_of_armor_from_the_ground-20617.html",
 "https://en.defence-ua.com/weapon_and_tech/ukraine_uses_ai_powered_interceptor_drone_to_shoot_down_jet_powered_geran_5_drone_for_the_first_time_video-20685.html",
