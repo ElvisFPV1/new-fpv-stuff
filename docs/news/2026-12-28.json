@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-28",
+  "title": "Trolig russisk jetdrone med stridshode eksploderte i Polen – og Russlands langdistanseangrep er nå nesten bare jetdroner",
+  "intro": "God mandag! Julehelgen var stille på den norske dronefronten, men desto mer skjedde i Polen, der en trolig russisk Geran-5 med stridshode eksploderte på et jorde lørdag kveld. I denne utgaven ser vi også på tallene fra julevåpenhvilen i Ukraina, hvorfor jetdronene nå dominerer Russlands angrep, hvor raskt Russland kopierer ukrainske løsninger, bakkeroboter som slåss mot FPV-droner – og en tøff jul for verdens raskeste quadkopter. For hobbypiloter har Oscar Liang oppdatert sin store guide til tiny whoops.",
+  "sections": [
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Trolig russisk Geran-5 med stridshode eksploderte i Øst-Polen",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/polish-soldier-interceptor-drone-truck-nowa-deba.webp",
+          "imageCredit": "Sgt. Luis Garcia / U.S. Army (arkivfoto), via DroneXL",
+          "imageAlt": "Polsk soldat med avskjæringsdrone ved Nowa Dęba (arkivfoto)",
+          "paras": [
+            "En drone som styrtet i Øst-Polen lørdag kveld 26. desember hadde et stridshode, og sprengstoffet detonerte. Det opplyste polske påtalemyndigheter søndag. Dronen krysset grensen klokka 19.24 lokal tid og kom ned ved Miętkie-Kolonia, omtrent 13 kilometer sør for Hrubieszów.",
+            "Påtalemyndigheten mener det mest sannsynlig var en jetdrevet Geran-5 – den russiske jetversjonen av Shahed-familien. Laboratorieprøver skal fortsatt bekrefte typen og fastslå hvilket sprengstoff som ble brukt. Et Kh-101-kryssermissil er utelukket.",
+            "Eksplosjonen knuste vinduer på tre gårder og skadet to bygninger rundt 200 meter unna. Ingen ble skadet. Ifølge fylkesmannen var krateret rundt tre meter bredt og halvannen meter dypt.",
+            "Forsvaret og forsvarsminister Władysław Kosiniak-Kamysz mener at ukrainsk elektronisk krigføring (jamming) trolig fikk dronen ut av kurs. Påtalemyndigheten har likevel ikke konkludert med hvor den kom fra. Dronen fløy rundt 20 kilometer på omtrent to og et halvt minutt, og ifølge militæret var reaksjonstiden for kort til å skyte den ned. En pensjonert polsk general kaller det en lite seriøs forklaring.",
+            "Rzeszów lufthavn stanset trafikken den kvelden og åpnet igjen sent. Styrten kom omtrent 21 timer etter at julevåpenhvilen i Ukraina var over."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/27/russian-geran-5-drone-poland-warhead-hrubieszow/"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/russian-geran-5-enters-polish-airspace-military-points-to-impact-of-ukrainian-ew/"
+            },
+            {
+              "name": "NRK",
+              "url": "https://www.nrk.no/nyheter/polen_-russisk-drone-krenkte-polsk-luftrom-1.18098478"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Skydio-drone viste brannen i Kansas mens mannskapene ennå var på vei",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/coffeyville-converted-garage-fire-aerial.webp",
+          "imageCredit": "Coffeyville Fire Department, via DroneXL",
+          "imageAlt": "Luftbilde av brann i en ombygd garasje i Coffeyville",
+          "paras": [
+            "Brannvesenet i Coffeyville i Kansas ble kalt ut til en meldt bygningsbrann klokka 18.38 tirsdag 22. desember. Klokka i dronevideoen starter 18.41.38 – under fire minutter etter utkallingen. Brannvesenet har lagt ut 49 sekunder av opptaket.",
+            "Dronen var en Skydio X10 med kamerapakken VT300-Z, som også har termisk sensor. Den sendes opp fjernstyrt fra politiets operasjonssentral. Brannen gjaldt en toetasjes ombygd garasje, men det meste brant i bakgården, og bygningen fikk små skader. Nabobrannvesen fra South Coffeyville og Dearing hjalp til, og politiet etterforsker årsaken.",
+            "Byen har drøyt 8800 innbyggere. Artikkelen sier ikke om dronen kom fram før brannbilene, men eksemplet viser hvordan selv små byer nå bruker drone som første respons."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/27/coffeyville-kansas-skydio-x10-drone-fire-video/"
+            }
+          ]
+        },
+        {
+          "title": "Politidroner med i fem timer lang jakt på rømt amerikaner i India",
+          "paras": [
+            "En 40 år gammel amerikaner fra Mississippi rømte fra politieskorten sin lørdag 26. desember nær Ulundurpet i delstaten Tamil Nadu i India. Han skulle fraktes til en domstol i Rameswaram i en sak om falskt pass og visum. Mens eskorten fylte drivstoff, klatret han over en mur.",
+            "Politiet satte inn droner, overvåkingskameraer og ungdommer fra landsbyene i en leteaksjon som varte i over fem timer. Mannen ble tatt nær jernbanesporet og skogen ved Kattupparur i Cuddalore-distriktet, rundt ti kilometer fra der han rømte. Lokale medier skriver at bønder eller beboere så ham først, så det er ikke klart at det var en drone som fant ham."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/27/tamil-nadu-police-drones-escaped-american-ulundurpet/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Peregreen V5 skulle slå fartsrekorden – men ryk under løpet den var bygget for",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/luke-bell-peregreen-v5-speed-drone.webp",
+          "imageCredit": "Luke Maximo Bell / YouTube, via DroneXL",
+          "imageAlt": "Fartsdronen Peregreen V5",
+          "paras": [
+            "Luke Maximo Bell og faren Mike har Guinness-rekorden for verdens raskeste quadkopter: 657,59 km/t, satt med Peregreen V4 for et år siden. Den nye V5 skulle gå enda fortere, men forlot fartsarrangementet i Cape Town 29. november uten et eneste rekordforsøk. Det viser byggevideoen Bell publiserte 27. desember.",
+            "Tallene er imponerende. I videoen passerer V5 460 km/t på rundt halv gass. Ifølge Bells simuleringer har den 48 prosent mindre luftmotstand enn V4. Rammen er 3D-printet i metall av PCBWay. Batteriet går fra 12 celler og 124 Wh til 14 celler og 176 Wh, og Bell regner med minst 40 prosent mer effekt. I en benketest på 1 kW nådde Hargrave-kontrolleren 80,8 grader i friluft.",
+            "Videoen viser fem feil underveis. Arrangementet var et tredagers treff med Bambu Lab, der Ben Biggs og John Xu også var invitert. Bell sier V5 kommer tilbake tidlig i 2027.",
+            "Konkurransen strammer seg til: Quantum Systems’ Apex Recordhunter står oppført med 727,8 km/t i det private registeret Drone World Records, mens Biggs’ passering på 730 km/t i mai aldri ble godkjent av Guinness."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/27/luke-bell-peregreen-v5-cape-town-drone-speed-race/"
+            }
+          ]
+        },
+        {
+          "title": "Oscar Liangs tiny whoop-guide oppdatert: Dette anbefaler han nå",
+          "image": "https://oscarliang.com/wp-content/uploads/2025/08/Best-Tiny-Whoop-Buying-Guide-2027.jpg",
+          "imageCredit": "Oscar Liang, via oscarliang.com",
+          "imageAlt": "Tiny whoop-droner",
+          "paras": [
+            "Oscar Liang har oppdatert sin store kjøpeguide for tiny whoops – de små droneene med propellvern som kan flys inne. Rådet til nybegynnere er det samme: Start med en analog BNF-whoop med ELRS-mottaker, prioriter enkle reparasjoner, rimelige batterier og forutsigbar flyging, og kjøp fem til åtte batterier pluss en egen 1S-lader. Velg 65 mm hvis du mest skal fly inne, og 75 mm hvis du også vil fly ute.",
+            "I 65 mm-klassen er BetaFPV Air65 II hans allroundvalg: 0702-motorer som plugges inn, innebygd analog 5,8 GHz-video, 2,4 GHz ELRS og BT2.0-batterier. Freestyle-versjonen veier rundt 17,7 gram uten batteri. Champion-versjonen har 36 000 KV og veier 16,6 gram, men motorene er loddet til flygekontrolleren, så den anbefales bare for de som vil fly fort og kan lodde.",
+            "EMAX Tinyhawk Aero veier 16,9 gram i analog utgave og finnes med 27 000, 30 000 og 35 000 KV. Den bruker batterikontakten EM2.0, som ikke passer med BT2.0 eller A30. HDZero-versjonene veier 18,8–19,3 gram. NewBeeDrone Hummingbird RaceSpec V2 er en ultralett racer, men ikke førstevalget for små rom.",
+            "I 75 mm-klassen anbefaler han BetaFPV Air75 II Racing med 25 000 KV 0802-motorer og 21,3 gram tørrvekt, med 480–580 mAh BT2.0-batterier. Meteor75 Pro II er i praksis 80 mm-klassen med 45 mm propeller og 1102-motorer, og finnes også med DJI O4. Her anbefaler han å kjøpe versjonen med luftenheten ferdig montert.",
+            "Som tommelfingerregel bruker 65 mm-whoops 31 mm propeller og 1S 260–380 mAh, mens 75 mm bruker 40 mm propeller og 1S 450–580 mAh. BT2.0 og A30 er de beste kontaktene; han fraråder PH2.0 og adaptere fra PH2.0 til BT2.0. Av batterier nevnes BetaFPV Lava II (320, 480 og 580 mAh LiHV), GNB 300 mAh med A30 og Tattu 300 mAh. Som lader trekker han fram GEPRC WooPower W63 med seks porter, Vifly WhoopStor V3 (opptil 1,3 A per port) og budsjettvalget BetaFPV HexaCharger Pro med USB-C."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang",
+              "url": "https://oscarliang.com/best-tiny-whoop/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "6213 droneangrep under julevåpenhvilen – de fleste var FPV-droner",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/ukrainian-fiber-optic-fpv-drone-spool.webp",
+          "imageCredit": "Olena Khudiakova / ArmyInform (CC BY 4.0), via DroneXL",
+          "imageAlt": "Ukrainsk FPV-drone med fiberoptisk spole (arkivfoto)",
+          "paras": [
+            "Ukrainas generalstab registrerte 7383 russiske brudd på den 48 timer lange julevåpenhvilen, som varte fra klokka 23.01 Kyiv-tid 23. desember til samme tid 25. desember. Hele 6213 av bruddene – 84 prosent – var droneangrep.",
+            "Russlands forsvarsdepartement hevder på sin side at Ukraina sto for 5924 brudd, hvorav 5669 med droner og 4557 av disse med FPV-droner. Ingen av sidenes tall kan bekreftes uavhengig.",
+            "I Zaporizjzja-regionen sier guvernør Ivan Fedorov at hovedsakelig FPV-droner sto bak 465 av 516 russiske angrep i løpet av én dag under våpenhvilen. President Zelenskyj sa at Russland ikke brukte missiler, langtrekkende droner eller glidebomber under pausen; bruddene var mest FPV-droner, artilleri og håndvåpen nær fronten.",
+            "Da våpenhvilen var over, angrep Russland Kyiv med ballistiske missiler og jetdrevne droner. Neste 48 timers pause skal etter planen starte klokka 23.01 Kyiv-tid 30. desember."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/27/christmas-ceasefire-drone-violations-ukraine-russia/"
+            }
+          ]
+        },
+        {
+          "title": "Jetdroner utgjør nå opptil 100 prosent av enkelte russiske angrep",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/geran-5-k5k-cruise-missile-hur-3d-model.webp",
+          "imageCredit": "HUR War&Sanctions 3D-modell, gjengitt av DroneXL",
+          "imageAlt": "3D-modell av den russiske jetdronen Geran-5",
+          "paras": [
+            "Ifølge talsperson for det ukrainske flyvåpenet, Jurij Ihnat, utgjør jetdrevne droner nå nærmere to tredjedeler av Russlands langtrekkende droner – og opptil 100 prosent i enkelte angrep. I et dagangrep 26. desember var 147 av 187 droner og lokkedroner jetdrevne. I fire opptellinger lå jetandelen mellom 74 og 85 prosent.",
+            "Nattangrepet etter våpenhvilen besto av 73 droner, 57 av dem jetdroner, i tillegg til ballistiske missiler. To mennesker ble drept og minst 19 skadet.",
+            "Forskjellen er stor for luftvernet: Jetdronene flyr i rundt 500 km/t, mot omtrent 185 km/t for en propelldrevet Shahed. De flyr også i rundt 5000 meters høyde, over rekkevidden til skulderavfyrte luftvernmissiler (rundt 4500 meter).",
+            "Øverstkommanderende Drapatyj sier at F-16 skyter ned rundt 40 prosent av jetdronene, mens avskjæringsdroner stopper 95–100 prosent av vanlige Shahed i godt vær. Ukraina stoppet omtrent 80 prosent av jetdronene uka 13.–19. desember, da Russland sendte 1380 slike. 8. desember meldte forsvarsdepartementet om den første nedskytingen av en Geran-5 forfra med en KI-styrt avskjærer fra det amerikansk-ukrainske selskapet Perennial Autonomy. Ukrainsk etterretning ved Vadym Skibitskyj sier Russland planlegger minst 200 jetdroner om dagen i 2027."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/27/russia-jet-drones-share-ukraine-attacks-truce-ends/"
+            }
+          ]
+        },
+        {
+          "title": "Etterretning i 7. luftangrepskorps: Russerne kopierer ukrainske løsninger på to–tre uker",
+          "image": "https://s.militarnyi.com/mK5Hf3seeCG9TKSd/i/1200x630/p/7/45/7d09206fa1ec93ee514613c28d5d3457.jpg",
+          "imageCredit": "7. luftangrepskorps, via Militarnyi",
+          "imageAlt": "Fra forumet «Teknologi for fronten»",
+          "paras": [
+            "En gruppeleder ved etterretningssenteret i Ukrainas 7. luftangrepskorps sa på korpsets forum «Teknologi for fronten» at russerne noen ganger bare trenger to til tre uker på å kopiere ukrainsk taktikk eller utstyr.",
+            "Han pekte særlig på det russiske Rubikon-senteret, som får betydelige statlige ressurser. Russland utvikler fiberoptiske droner og Molnija-droner som kan bære én til tre andre droner.",
+            "De russiske jetdrevne Geran-dronene flyr i ulike høyder, også mot sivil infrastruktur, og bruker det optiske systemet Susanin, som sammenligner terrengbilder med satellittbilder for å finne målet. Som mottiltak anbefaler offiseren å prioritere angrep på fiendens droneoperatører, sikre og skjule egen kommunikasjon og samle etterretning fra flere kilder. Et bilde i saken viser en Geran-4 skutt ned av avskjæringsdronen Sting S fra Wild Hornets."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/7th-air-assault-corps-intelligence-russians-can-adopt-ukrainian-solutions-in-two-to-three-weeks/"
+            }
+          ]
+        },
+        {
+          "title": "Lastet bakkerobot unnvek russisk FPV-drone og leverte lasten",
+          "image": "https://en.defence-ua.com/media/illustration/articles/d846b30d6b08f837.jpg",
+          "imageCredit": "Skjermbilde fra video, via Defense Express",
+          "imageAlt": "Russisk FPV-drone, skjermbilde fra video",
+          "paras": [
+            "Vovkodavy-bataljonen (2. bataljon i 57. brigade) publiserte 26. desember en video fra Vovtsjansk-sektoren. En russisk FPV-drone jaget først en annen robotplattform fra en naboavdeling, før den gikk løs på denne ubemannede bakkefarkosten (UGV).",
+            "Den lastede roboten manøvrerte unna. Dronen fløy rett forbi kameraet og detonerte like ved, men roboten kjørte videre og leverte lasten til de ukrainske stillingene. Defense Express påpeker at bakkeroboter fortsatt er sårbare for trusler fra lufta."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/ukrainian_ground_robot_outmaneuvers_russian_fpv_drone_and_completes_supply_mission_video-20891.html"
+            }
+          ]
+        },
+        {
+          "title": "Bakkerobot med tungt maskingevær ødela FPV-droner i bakhold – såret soldat reddet",
+          "image": "https://en.defence-ua.com/media/illustration/articles/4e96b2fb864056d4.jpg",
+          "imageCredit": "Skjermbilde fra video, via Defense Express",
+          "imageAlt": "Skjermbilde fra video av bakkerobot",
+          "paras": [
+            "UGV-operatører fra oppklaringskompaniet i 58. motoriserte brigade fikk en natt en forespørsel fra en naboavdeling om hjelp til å evakuere en såret soldat. Russerne hadde plassert FPV-droner i bakhold langs evakueringsruta – droner som lander og venter på mål. Været var dårlig for droneflyging den natta.",
+            "Bakkeroboten var bevæpnet med et 12,7 mm Canik M2 tungt maskingevær og ødela dronene. Deretter la teamet om ruta og fikk evakuert den sårede soldaten."
+          ],
+          "links": [
+            {
+              "name": "Defense Express",
+              "url": "https://en.defence-ua.com/news/ukrainian_ugv_equipped_with_machine_gun_destroyed_ambush_drones_helped_rescue_wounded_soldier_video-20881.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for denne gang. Neste utgave kommer i morgen tidlig."
+}
