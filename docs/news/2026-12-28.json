@@ -32,6 +32,23 @@
               "url": "https://www.nrk.no/nyheter/polen_-russisk-drone-krenkte-polsk-luftrom-1.18098478"
             }
           ]
+        },
+        {
+          "title": "Litauens første Shahed-lignende drone har flydd fra et biltak – rakettoppskyting testes i januar",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/AForce-Nocturn-NO-02.webp?fit=600%2C341&ssl=1",
+          "imageCredit": "AForce, via sUAS News",
+          "imageAlt": "Den litauiske deltavingedronen Nocturn NO-02",
+          "paras": [
+            "Det litauiske selskapet AForce, et merke under ATX LT, har fløyet det som beskrives som Litauens første hjemmebygde deltavingedrone av Shahed-typen. Dronen heter Nocturn NO-02 og har så langt tatt av fra taket på en bil. Fullskala tester med rakettassistert start (RATO) er planlagt i januar 2027, etter at selskapet allerede har prøvd det i nedskalert versjon.",
+            "Dronen er like stor som en Shahed-136: 3,5 meter lang, 2,5 meter vingespenn og opptil 200 kilo startvekt. Ifølge selskapet kan den bære 50 kilo nyttelast, fly opptil 1500 kilometer, holde 190 km/t i marsjfart og nå 275 km/t. Dagens versjon har en stempelmotor på 550 kubikk, og en jetversjon, NO-02 JET, er under utvikling.",
+            "Skroget er i kompositt og deles i tre hoveddeler. Navigasjonen bruker GPS og treghetsnavigasjon med antistøyantenne, og kommandolinken går over radio og satellitt. Det er operatøren som tar beslutningen om angrep. Representanter for de litauiske væpnede styrkene har sett dronen fly på et militært område med stengt luftrom. Allerede i mars 2026 foreslo daværende forsvarsminister Dovilė Šakalienė at Litauen burde kjøpe droner av Shahed-typen."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january/"
+            }
+          ]
         }
       ]
     },
