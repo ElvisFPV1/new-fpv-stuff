@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T14:01:52Z",
+"updated": "2026-12-28T14:11:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1912,13 +1912,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797864240
-},
-{
-"t": "Beyond the Drone: Six Lessons from 2026 That Will Shape the Industry's Future",
-"u": "https://www.commercialuavnews.com/beyond-the-drone-six-lessons-from-2026-shape-industry-future",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1797862042
 }
 ],
 "nodate": [
