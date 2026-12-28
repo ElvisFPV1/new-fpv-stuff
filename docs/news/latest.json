@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T03:31:58Z",
+"updated": "2026-12-28T09:09:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -168,8 +168,8 @@
 },
 {
 "name": "The Defender",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 6
 },
 {
 "name": "AIN Defense Tech",
@@ -194,6 +194,21 @@
 ],
 "hot": [
 {
+"t": "Lithuania Tests Its Own Shahed-Type Drone",
+"c": "Krigen i Ukraina",
+"ts": 1798448658,
+"l": [
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/lithuania-tests-its-own-shahed-type-drone/"
+},
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january/"
+}
+]
+},
+{
 "t": "Ukraine to reinforce Zaporizhzhia air defence with EW systems and jet-powered interceptors",
 "c": "Krigen i Ukraina",
 "ts": 1798428666,
@@ -210,6 +225,20 @@
 }
 ],
 "items": [
+{
+"t": "Lithuania Tests Its Own Shahed-Type Drone",
+"u": "https://militarnyi.com/en/news/lithuania-tests-its-own-shahed-type-drone/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798448658
+},
+{
+"t": "An unofficial FPV drone mod has already been released for GTA VI on PC. It supports real remotes and has a mode with attack drones.",
+"u": "https://dev.ua/en/news/gta-6-fpv-1798447082",
+"s": "dev.ua",
+"c": "Hobby og FPV",
+"ts": 1798448280
+},
 {
 "t": "Ukraine to reinforce Zaporizhzhia air defence with EW systems and jet-powered interceptors",
 "u": "https://www.unmannedairspace.info/latest-news-and-information/ukraine-to-reinforce-zaporizhzhia-air-defence-with-ew-systems-and-jet-powered-interceptors/",
@@ -1945,20 +1974,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797845975
-},
-{
-"t": "MS Dhoni-backed Garuda Aerospace Bags Indian Coast Guard Contract to Train 40 Personnel in Drone Operations",
-"u": "https://www.suasnews.com/2026/12/ms-dhoni-backed-garuda-aerospace-bags-indian-coast-guard-contract-to-train-40-personnel-in-drone-operations/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797845459
-},
-{
-"t": "Indian Army demonstrates indigenous C-UAS tech as drug smuggling by drones increases",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/indian-army-demonstrates-indigenous-c-uas-tech-as-drug-smuggling-by-drones-increases/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797844440
 }
 ],
 "nodate": [
