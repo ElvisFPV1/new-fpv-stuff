@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T11:03:07Z",
+"updated": "2026-12-28T11:23:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,18 +18,18 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
-"ok": true,
-"n": 20
+"ok": false,
+"n": 0
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -1919,13 +1919,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797854118
-},
-{
-"t": "Patton AI creates palm-sized C-UAS for soldier protection",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/patton-ai-creates-palm-sized-c-uas-for-soldier-protection/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797851465
 }
 ],
 "nodate": [
