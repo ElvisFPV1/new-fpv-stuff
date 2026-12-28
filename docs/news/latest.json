@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T14:11:56Z",
+"updated": "2026-12-28T14:30:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -237,6 +237,21 @@
 "u": "https://dronexl.co/2026/12/27/russia-jet-drones-share-ukraine-attacks-truce-ends/"
 }
 ]
+},
+{
+"t": "AeroUnity Plans Air, Land and Water Drone Training, Not Yet on Sale",
+"c": "Resten av verden",
+"ts": 1798368300,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/27/aerounity-air-ground-aquatic-drone-training-part-107-easa/"
+},
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/aerounity-initiative-opens-founding-member-preview-for-air-ground-and-aquatic-systems-training/"
+}
+]
 }
 ],
 "items": [
@@ -245,6 +260,13 @@
 "u": "https://dev.ua/en/news/358-days-in-the-kill-zone-behind-the-destroyed-crossings-how-the-commander-of-the-orion-survived-after-fab-3000-and-built-a-robot-front-near-kupyansk",
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
+"ts": 1798466400
+},
+{
+"t": "From congressional investigations to a new drone command: 2027 preview",
+"u": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
+"s": "Breaking Defense",
+"c": "Resten av verden",
 "ts": 1798466400
 },
 {
