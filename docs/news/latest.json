@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T12:28:50Z",
+"updated": "2026-12-28T12:42:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -255,6 +255,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian Naval Drone Strikes Pier at Port Of Yevpatoria",
+"u": "https://militarnyi.com/en/news/ukrainian-naval-drone-strikes-pier-at-port-of-yevpatoria/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798459354
+},
 {
 "t": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
 "u": "https://www.suasnews.com/2026/12/ideaforge-crosses-1-million-customer-flights-outlines-2027-autonomous-uav-strategy/",
