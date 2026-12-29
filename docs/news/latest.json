@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T14:00:31Z",
+"updated": "2026-12-29T14:11:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -194,6 +194,21 @@
 ],
 "hot": [
 {
+"t": "Ondas secures USD 15 million follow-on order for IRONWAVE systems",
+"c": "Resten av verden",
+"ts": 1798553093,
+"l": [
+{
+"s": "Unmanned Airspace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ondas-secures-usd-15-million-follow-on-order-for-ironwave-systems/"
+},
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave/"
+}
+]
+},
+{
 "t": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
 "c": "Resten av verden",
 "ts": 1798547800,
@@ -224,6 +239,21 @@
 ]
 },
 {
+"t": "Were Cuba’s Drones Really A Threat?",
+"c": "Resten av verden",
+"ts": 1798495169,
+"l": [
+{
+"s": "The War Zone",
+"u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+},
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+}
+]
+},
+{
 "t": "Ukraine Codifies Baton Superstar Drone With Starlink Connectivity and 80 km Range",
 "c": "Krigen i Ukraina",
 "ts": 1798491158,
@@ -237,39 +267,16 @@
 "u": "https://united24media.com/defense-tech/ukraine-approves-the-baton-superstar-drone-with-starlink-and-a-40-km-tactical-radius-25634"
 }
 ]
-},
-{
-"t": "US Strikes Havana Harbour Over ‘Offensive Drone Programme’ – Rubio Shows Decade-Old Skywalker X8",
-"c": "Resten av verden",
-"ts": 1798449016,
-"l": [
-{
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/"
-},
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/"
-}
-]
-},
-{
-"t": "Lithuania Tests Its Own Shahed-Type Drone",
-"c": "Krigen i Ukraina",
-"ts": 1798448658,
-"l": [
-{
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/lithuania-tests-its-own-shahed-type-drone/"
-},
-{
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "Ondas secures USD 15 million follow-on order for IRONWAVE systems",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ondas-secures-usd-15-million-follow-on-order-for-ironwave-systems/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798553093
+},
 {
 "t": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
 "u": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
@@ -292,11 +299,32 @@
 "ts": 1798551449
 },
 {
+"t": "Ondas Secures $15 Million Follow-On Order for Combat-Proven IRONWAVE",
+"u": "https://www.suasnews.com/2026/12/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798551099
+},
+{
 "t": "Rose Bowl Drone Ban Starts Dec. 30, Two Days Before the Rose Parade",
 "u": "https://dronexl.co/2026/12/29/rose-parade-rose-bowl-drone-ban-december-30-pasadena/",
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798551000
+},
+{
+"t": "Free calculators show when an inspection drone should carry its fibre instead of dragging a cable",
+"u": "https://www.suasnews.com/2026/12/free-calculators-show-when-an-inspection-drone-should-carry-its-fibre-instead-of-dragging-a-cable/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798550765
+},
+{
+"t": "Droneradar: Closing a chapter after nearly 11 years",
+"u": "https://www.suasnews.com/2026/12/droneradar-closing-a-chapter-after-nearly-11-years/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798550137
 },
 {
 "t": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
@@ -341,7 +369,7 @@
 "ts": 1798538584
 },
 {
-"t": "Kalashnikov Completes Delivery of SKAT UAVs, Including New High-Speed SKAT 220 Variant",
+"t": "Kalashnikov Group Completes Delivery of SKAT UAVs, Including New High-Speed SKAT 220 Variant",
 "u": "https://militarnyi.com/en/news/kalashnikov-completes-delivery-of-skat-uavs-including-new-high-speed-skat-220-variant/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
