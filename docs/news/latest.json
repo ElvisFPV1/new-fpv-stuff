@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:01:04Z",
+"updated": "2026-12-29T13:11:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
+"u": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/",
+"s": "DroneDJ",
+"c": "Europa",
+"ts": 1798549358
+},
 {
 "t": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
 "u": "https://dronedj.com/2026/12/29/dji-skypixel-2027-photography-contest/",
@@ -1816,13 +1823,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797945360
-},
-{
-"t": "T-Motor's $177 Motor-and-ESC Unit Comes With a US Sanctions Question",
-"u": "https://dronexl.co/2026/12/22/t-motor-m-series-motor-esc-us-sanctions/",
-"s": "DroneXL",
-"c": "Hobby og FPV",
-"ts": 1797944520
 }
 ],
 "nodate": [
