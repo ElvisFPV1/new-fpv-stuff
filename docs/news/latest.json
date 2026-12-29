@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T15:22:19Z",
+"updated": "2026-12-29T15:32:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -239,21 +239,6 @@
 ]
 },
 {
-"t": "Were Cuba’s Drones Really A Threat?",
-"c": "Resten av verden",
-"ts": 1798495169,
-"l": [
-{
-"s": "The War Zone",
-"u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
-},
-{
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
-}
-]
-},
-{
 "t": "Ukraine Codifies Baton Superstar Drone With Starlink Connectivity and 80 km Range",
 "c": "Krigen i Ukraina",
 "ts": 1798491158,
@@ -267,9 +252,31 @@
 "u": "https://united24media.com/defense-tech/ukraine-approves-the-baton-superstar-drone-with-starlink-and-a-40-km-tactical-radius-25634"
 }
 ]
+},
+{
+"t": "US Strikes Havana Harbour Over ‘Offensive Drone Programme’ – Rubio Shows Decade-Old Skywalker X8",
+"c": "Resten av verden",
+"ts": 1798449016,
+"l": [
+{
+"s": "sUAS News",
+"u": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/"
+},
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/"
+}
+]
 }
 ],
 "items": [
+{
+"t": "Cuba's Hobby Drone Can Reach U.S., Luckey Says. Most Estimates Say No",
+"u": "https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798557000
+},
 {
 "t": "Magyar shared how AI is used in the Unmanned Systems Forces and predicted how long the war would last",
 "u": "https://dev.ua/en/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
@@ -1795,20 +1802,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1797953938
-},
-{
-"t": "Chainsmokers' Drew Taggart Hit by Drone; Festival Says Not Its Crew",
-"u": "https://dronexl.co/2026/12/22/chainsmokers-drew-taggart-drone-hit-head-gurugram-india/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797953280
-},
-{
-"t": "Britain’s 1,000-Day Defense Challenge: Can Drones Close the Readiness Gap? DRONELIFE Exclusive Op-Ed",
-"u": "https://dronelife.com/2026/12/22/uk-defense-readiness-drone-deployment/",
-"s": "DroneLife",
-"c": "Europa",
-"ts": 1797953043
 }
 ],
 "nodate": [
