@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:42:00Z",
+"updated": "2026-12-29T16:59:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -280,6 +280,13 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1798561971
+},
+{
+"t": "DJI Convinces Arbitrators 3D Printer Maker Bambu Lab Is a Rival",
+"u": "https://dronexl.co/2026/12/29/dji-bambu-lab-non-compete-ruling-three-ex-employees/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798561800
 },
 {
 "t": "Japan's Plan Swaps 30 Future Fighters for 80 Unnamed Combat Drones",
