@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T19:45:00Z",
+"updated": "2026-12-29T19:59:23Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -1855,13 +1855,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797970581
-},
-{
-"t": "Ukraine Wants to Create Mosquito Air Defense Fleets Based on Maritime Drones",
-"u": "https://militarnyi.com/en/news/ukraine-wants-to-create-mosquito-air-defense-fleets-based-on-maritime-drones/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797969103
 }
 ],
 "nodate": [
