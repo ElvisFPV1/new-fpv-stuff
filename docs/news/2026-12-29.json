@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-29",
+  "title": "USA bombet Cubas droneanlegg – men bildene viser en ti år gammel skumvinge – og ukrainsk Baton Superstar får Starlink",
+  "intro": "Dagens utgave domineres av de amerikanske angrepene mot det USA kaller Cubas droneprogram, der bildene som ble lagt fram har fått mange til å heve øyenbrynene. I Danmark er en mann tiltalt for terrorforsøk med store DJI-droner, Quantum Systems skifter toppsjef, og enda en Geran-lignende drone har eksplodert i Moldova. For FPV-folket har Oscar Liang oppdatert analog-guiden for DJI-briller med nye valg for N3 og Goggles 2, og fra Ukraina kommer Starlink-dronen Baton Superstar, en rakettkastende bakkerobot og en ny simulator for avskjæringspiloter.",
+  "sections": [
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Dansk mann tiltalt for terrorforsøk – tre store DJI-droner står sentralt i saken",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-agras-t40-spray-drone-airworks-front.webp",
+          "imageCredit": "DroneXL (arkivfoto, ikke en av dronene i saken), via DroneXL",
+          "imageAlt": "DJI Agras T40 landbruksdrone (arkivfoto)",
+          "paras": [
+            "Påtalemyndigheten i København har tiltalt en 30 år gammel mann for medvirkning til forsøk på terror. Saken dreier seg om tre store DJI-droner som ifølge tiltalen ble kjøpt i en dansk butikk tidlig i november 2023 og fraktet til et lager i København. Pågripelsene kom i desember samme år.",
+            "Ifølge DR var alle tre dronene fra DJI og kjøpt via en nettbutikk. To av dem var landbruksdroner som kan løfte opptil 30 kilo hver, og de to kostet til sammen rundt 250 000 danske kroner – omtrent 36 000 dollar.",
+            "Påtalemyndigheten mener dronene skulle brukes til angrep for Hamas eller andre, men har ikke oppgitt noe mål. Den danske sikkerhetstjenesten PET mener mannen har forbindelser til Hamas. Han nekter straffskyld.",
+            "Sakene mot fire andre personer – to kvinner og to menn – ble henlagt 13. november. Rettssaken er foreløpig berammet til 4. oktober 2027. Saken viser hvorfor sikkerhetstjenester i hele Europa nå følger nøye med på store landbruksdroner med høy løfteevne."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/denmark-charges-man-three-dji-drones-alleged-terror-plot/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Quantum Systems-gründer Florian Seibel trer til side – Sven Kruck blir eneste toppsjef",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/quantum-systems-vector-drones-parked-airfield.webp",
+          "imageCredit": "Quantum Systems, via DroneXL",
+          "imageAlt": "Vector-droner fra Quantum Systems på en flyplass",
+          "paras": [
+            "Den tyske droneprodusenten Quantum Systems skifter ledelse. Medgründer Florian Seibel går av som co-CEO 1. januar 2027 og blir styreleder. Sven Kruck blir eneste administrerende direktør, med ansvar for teknologi og utvikling, internasjonal ekspansjon og industriell oppskalering. Endringen ble kunngjort 23. desember.",
+            "Seibel grunnla selskapet i 2015, og delt toppledelse har de hatt siden januar 2025. Veksten har vært voldsom: Quantum Systems har nå over 2000 ansatte i åtte land, mot drøyt 400 i fem land i februar 2025.",
+            "Selskapet ble nylig verdsatt til 11 milliarder dollar i en finansieringsrunde. Polen har valgt Vector-dronen, og et fellesforetak med Tencore har bestilt 2000 TerMIT-bakkeroboter til Ukraina. En børsnotering har vært nevnt som mulig allerede tidlig i 2027."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/quantum-systems-florian-seibel-chairman-sven-kruck-sole-ceo/"
+            }
+          ]
+        },
+        {
+          "title": "Geran-lignende drone eksploderte på et jorde i Moldova – 250 meter fra nærmeste hus",
+          "image": "https://s.militarnyi.com/_p5kIVJycBFT1ERy/i/1200x630/p/3/ca/1c16fb7e2f9e5579b60178458441cca3.jpeg",
+          "imageCredit": "Poliția Republicii Moldova, via Militarnyi",
+          "imageAlt": "Krater etter dronenedslaget i Moldova",
+          "paras": [
+            "Natt til 27. desember styrtet en uidentifisert drone og eksploderte på et jorde ved landsbyen Mihăileni i Briceni-distriktet nord i Moldova, nær grensen til Ukraina. Politiet fikk meldingen rundt klokka 02.20.",
+            "Ifølge moldovsk politi ligner vrakrestene en drone av typen Geran – den russiske versjonen av Shahed. Vrakdeler lå spredt over en radius på rundt 85 meter, og motoren ble funnet omtrent 100 meter unna.",
+            "Krateret var rundt fem meter bredt og en meter dypt, og inne i det lå fragmenter av stridshodet og metallkuler. Nærmeste bolig lå bare rundt 250 meter unna. Politiet sperret av området.",
+            "Hendelsen kommer bare dager etter at Moldova sprengte en 90 kilo tung termobarisk stridsspiss fra en drone, og samme helg som en trolig russisk Geran-5 eksploderte i Øst-Polen."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/drone-debris-resembling-geran-drone-found-in-moldova/"
+            }
+          ]
+        },
+        {
+          "title": "Serbisk militære skjøt ned ukjent drone ved Prva Iskra-fabrikken",
+          "image": "https://s.militarnyi.com/Gms1CaqgsoFz7Aa6/i/1200x630/p/1/9a/21f9a862f155d3726c39a3ace470d9a1.jpg",
+          "imageCredit": "Militarnyi",
+          "imageAlt": "Illustrasjonsbilde fra Militarnyi",
+          "paras": [
+            "Serbiske militære har skutt ned en uidentifisert drone nær ammunisjonsfabrikken Prva Iskra – Namenska Proizvodnja i Barič utenfor Beograd, meldte serbiske Pink 27. desember. Dronetypen er ikke oppgitt.",
+            "Fabrikken ble rammet av en serie eksplosjoner 12. desember som drepte 20 mennesker og skadet over 1700. Den beskrives som en av bare to store TNT-produsenter i Europa utenfor Russland. Militarnyi viser til en amerikansk etterretningskonklusjon om at Russlands militære etterretning GRU sto bak eksplosjonene.",
+            "Innenriksdepartementet har bedt TV-team og droneførere holde seg unna området, fordi flyging kan hindre redningsarbeidet."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/serbian-military-shoots-down-unidentified-drone-near-prva-iskra-plant/"
+            }
+          ]
+        },
+        {
+          "title": "Britiske CAA strammer inn: Dette gjelder for droneflyging i Open A3",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/ian-usher-JPAfSd_acI8-unsplash-750x450.jpg",
+          "imageCredit": "Unsplash, via Unmanned Airspace",
+          "imageAlt": "Drone i lufta",
+          "paras": [
+            "Den britiske luftfartsmyndigheten CAA har publisert sikkerhetsmeldingen SN-2026/011 om flyging i underkategorien Open A3, etter bekymring for tap av kontroll, «flyaways» og kollisjoner. Meldingen ble publisert 22. desember og gjelder inntil videre.",
+            "Flyging i A3 skal skje minst 150 meter fra bolig-, fritids-, nærings- og industriområder, og minst 50 meter fra uinvolverte personer. Avstanden kan måtte økes ut fra dronens bevegelsesenergi, styrbarhet og høyde, og det er ikke lov å fly over folk.",
+            "CAA presiserer også at autonom flyging ikke er tillatt i Open-kategorien – piloten må kunne ta over når som helst. Piloter må unngå risiko for linktap, for eksempel ved å fly utenfor rekkevidden til kontrolleren eller i områder med radiostøy, og return-to-home skal ikke kunne sette folk eller eiendom i fare. Regelverket er britisk, men ligner EU-reglene norske piloter følger."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/latest-news-and-information/uk-caa-issues-safety-notice-on-open-a3-drone-operations/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "USA bombet Havanna for å ødelegge droner – men bildene viser en ti år gammel skumvinge",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-cuba-strike-orange-fixed-wing-drone.webp",
+          "imageCredit": "Marco Rubio via X, via DroneXL",
+          "imageAlt": "Oransje fastvingedrone på et verkstedstativ, fra bildene USA offentliggjorde",
+          "paras": [
+            "Natt til mandag 28. desember angrep amerikanske styrker havneområdet i Havanna. Målet var ifølge Trump-administrasjonen et anlegg der Cuba bygget, monterte og testet angrepsdroner. Saken er den største dronesaken på tvers av kildene våre i dag.",
+            "Ifølge forsvarssjef general Dan Caine ga Trump ordren klokka 01.25 amerikansk østkysttid. Klokka 01.57 slapp fire F-35A-fly Small Diameter Bombs fra utenfor cubansk luftrom. Ifølge CBS ble fire lagerbygninger med militære droner truffet. Operasjonen ble ledet av SOUTHCOM-sjef general Francis L. Donovan. Cuba avviser anklagene og har bedt amerikanske diplomater forlate øya.",
+            "Det mest interessante for dronefolk er bildene utenriksminister Marco Rubio la fram. sUAS News påpeker at ett av dem viser en Skywalker X8 – en hyllevare-flyvinge i skum som har vært på markedet i over ti år. Den har rundt 2,1 meter vingespenn, flyr i 65–70 km/t, bærer 1–2 kilo og har en typisk flyvekt på 2,5–3 kilo. GPS-modulen på bildet ser ut til å være en utdatert u-blox NEO-7M eller en kopi.",
+            "DroneXL viser at et annet bilde viser en grå fastvingedrone på en vekt som viser 6,834 kilo. Ingen av bildene har dato, sted eller modellnavn. The War Zone skriver at de ikke har sett noen bevis som støtter påstandene om hvor avansert programmet var. Luftfartsrestriksjonene over Cuba ble forlenget til tirsdag morgen, og flere styrker er sendt til Guantánamo."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/"
+            },
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/"
+            },
+            {
+              "name": "The War Zone",
+              "url": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
+            }
+          ]
+        },
+        {
+          "title": "Drone traff iransk-kurdisk leir i Nord-Irak – partiet sier Iran sendte seks Shahed-droner",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/03/Starmers-Drone-Dilemma-scaled.jpg",
+          "imageCredit": "Behrouz Ahmadi / Fars Media Corporation via Wikimedia Commons, CC BY 4.0 (arkivfoto), via DroneXL",
+          "imageAlt": "Shahed-136-drone (arkivfoto fra 2023)",
+          "paras": [
+            "En drone lastet med sprengstoff traff søndag 27. desember en leir for iransk-kurdisk opposisjon nordvest for Erbil i Nord-Irak, ifølge Reuters-kilder sitert av DroneXL. Det er ikke kjent hvem som sendte den.",
+            "En leder i Kurdistan Freedom Party (PAK) hevder Iran sendte seks Shahed-136 fra Piranshahr, at to ble skutt ned nær elva Store Zab og at to styrtet. Lokale sikkerhetsmyndigheter sier en drone falt ned i et hus uten å eksplodere. Ingen skader er meldt.",
+            "Ingen har tatt på seg angrepet, og Teheran har ikke kommentert. Det er det fjerde angrepet av denne typen i Erbil-provinsen siden oktober."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/iranian-kurdish-camp-erbil-drone-party-says-six-shaheds/"
+            }
+          ]
+        },
+        {
+          "title": "Iran hevder de har tatt enda en amerikansk MQM-170 – den femte på 18 dager",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/mqm-170-outlaw-target-drone-launch-cobra-gold.webp",
+          "imageCredit": "U.S. Navy / Petty Officer 1st Class Victoria Granado (arkivfoto), via DroneXL",
+          "imageAlt": "MQM-170 Outlaw skytes ut fra katapult (arkivfoto)",
+          "paras": [
+            "Irans regulære hær hevder at den søndag tok kontroll over en amerikansk MQM-170 Outlaw sør for øya Qeshm og fikk den ned, og at dronen sank. Iranskproduserte systemer for elektronisk krigføring får æren.",
+            "Ifølge DroneXLs opptelling er dette minst den femte slike påstanden fra hæren siden 10. desember (10., 17., 21., 24. og 27. desember). Revolusjonsgarden hevdet 23. desember å ha tatt sin 13. MQM-170. USA har ikke bekreftet den siste påstanden, og bare påstanden fra 24. desember har bilder av vrakrester.",
+            "MQM-170 Outlaw er en katapultstartet måldrone laget av Griffon Aerospace i Alabama."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/iran-army-claims-fifth-mqm-170-drone-december-qeshm/"
+            }
+          ]
+        },
+        {
+          "title": "Taiwan utsetter totalforbudet mot kinesiske dronedeler til 2028",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/taiwan-economy-minister-kung-ming-hsin-drone-final.webp",
+          "imageCredit": "Taiwan Ministry of Economic Affairs, via DroneXL",
+          "imageAlt": "Taiwans økonomiminister Kung Ming-hsin ved en dronefinale i Tainan",
+          "paras": [
+            "Taiwan gir droneindustrien litt mer pusterom. Nye retningslinjer for offentlige innkjøp, datert 23. desember, skyver det fulle forbudet mot kinesiskproduserte deler i statlige droner til kontrakter som tildeles fra 1. januar 2028.",
+            "Fram til utgangen av 2027 er små komponenter som skruer, kondensatorer og enkle linser fortsatt tillatt. Hele droner fra Kina, Hongkong eller Macao er fortsatt forbudt, og forsvarsdepartementets anbud på 972 millioner dollar utelukker fortsatt alle kinesiske komponenter.",
+            "Myndighetene regner med å kjøpe rundt 50 000 droner de neste årene. Taiwans eksport av droner nådde rekordhøye 10,21 milliarder taiwanske dollar (309 millioner amerikanske dollar) fra januar til oktober."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/taiwan-delays-chinese-drone-parts-ban-2028/"
+            }
+          ]
+        },
+        {
+          "title": "ideaForge passerer én million kundeflyvninger",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/ankit-ideaforge.webp?fit=600%2C393&ssl=1",
+          "imageCredit": "ideaForge, via sUAS News",
+          "imageAlt": "ideaForge-sjef Ankit Mehta",
+          "paras": [
+            "Den indiske droneprodusenten ideaForge har passert én million flyvninger hos kundene, skriver toppsjef Ankit Mehta i en årsoppsummering. I 2024 var tallet rundt 550 000.",
+            "Selskapet har lagt til ZOLT Hybrid i det taktiske ZOLT-programmet, og modellene SWITCH og Q6 V2 har fått NATO-lagernumre. ideaForge sier det var det første indiske droneselskapet som holdt spesialisert flytesttrening for NATO-personell, og dronene er vist fram for det amerikanske forsvarsdepartementet under kuldetester i Alaska.",
+            "I tillegg har selskapet fått 151 crore rupi fra Technology Development Board til tungløftdronen YETI. For 2027 spår Mehta at bransjen beveger seg mot «samarbeidende autonomi» i lufta."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/ideaforge-crosses-1-million-customer-flights-outlines-2027-autonomous-uav-strategy/"
+            }
+          ]
+        },
+        {
+          "title": "Politidronene i Redmond rykket ut til 25 prosent flere oppdrag – og var først på stedet i 85 prosent av tilfellene",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/redmond-police-skydio-x10-dock.webp",
+          "imageCredit": "City of Redmond, Washington, via DroneXL",
+          "imageAlt": "Skydio X10 ved dokkstasjon i Redmond",
+          "paras": [
+            "Politiet i Redmond i delstaten Washington har så langt i 2026 sendt droner til 2903 oppdrag – 25 prosent flere enn i hele 2025. Det viser byens offentlige dashbord.",
+            "Dronene var først på stedet i 1832 av 2161 oppdrag der de ble sendt som førsterespondent, altså 84,8 prosent, opp fra 79,9 prosent i fjor. Gjennomsnittlig flytid til stedet falt fra 1 minutt og 37 sekunder til 1 minutt og 30 sekunder. Politiet bruker Skydio X10 og BRINC-dokker, og programmet startet i april 2024.",
+            "DroneXL påpeker likevel at resultatfeltene nesten sluttet å oppdateres etter 1. august: Feltet for personer som ble funnet viser én registrering fra august til desember i år, mot 279 i samme periode i fjor. Årsaken er ikke kjent."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/redmond-washington-police-drone-dashboard-data-gap/"
+            }
+          ]
+        },
+        {
+          "title": "Liten by i Illinois får to droner koblet til nødsentralen",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/axon-air-skydio-drone-hovering-over-dock.webp",
+          "imageCredit": "Axon (arkivfoto), via DroneXL",
+          "imageAlt": "Skydio-drone over dokkstasjon (arkivfoto)",
+          "paras": [
+            "Bystyret i Mt. Vernon i Illinois har godkjent en femårsavtale med Axon til 1 721 000 dollar, som blant annet gir politiet to droner koblet til 911-sentralen. Avtalen trer i kraft 1. mai 2027.",
+            "Politisjef Robert Brands regner med at dronene kan være framme på to–tre minutter, mot fem–seks minutter for patruljer. I dag tar det 15–30 minutter å få byens eneste politidrone i lufta, fordi en pilot må kalles inn. Dronemodellen er ikke oppgitt."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/mt-vernon-illinois-axon-drone-first-responder-contract/"
+            }
+          ]
+        },
+        {
+          "title": "Politiet i Glens Falls vil kjøpe DJI Matrice 4T",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dji-matrice-4t-spotlight-speaker-close-up.webp",
+          "imageCredit": "DroneXL, via DroneXL",
+          "imageAlt": "DJI Matrice 4T med lyskaster og høyttaler",
+          "paras": [
+            "Politiet i Glens Falls i delstaten New York har fått 10 000 dollar til sin første droneenhet, og etterforsker Nathaniel Warrington planlegger å kjøpe en DJI Matrice 4T. To amerikanske forhandlere listet modellen til 6978 og 7199 dollar 27. desember.",
+            "Utkastet til retningslinjer forbyr ransaking uten rettslig kjennelse og våpen på dronen, og begrenser opptak av private områder. Matrice 4T er fortsatt lovlig å kjøpe fordi den allerede var godkjent før DJI havnet på den amerikanske Covered List."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/glens-falls-police-dji-matrice-4t-new-york-blue-list/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Oscar Liang oppdaterer analog-guiden for DJI-briller: Nå finnes det gode valg for N3 og Goggles 2 – og en firmware-advarsel",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/analog-mod-hack-dji-goggles-3-N3-2-integra-compare.png",
+          "imageCredit": "Oscar Liang, via Oscar Liang",
+          "imageAlt": "Oversikt over analog-modder for DJI Goggles 3, N3, 2 og Integra",
+          "paras": [
+            "Oscar Liang har oppdatert den store oversikten over modder som lar DJI-briller vise analog FPV-video (vi omtalte første versjon 19. desember). Prinsippet er det samme: Brillenes egen radio fanger opp signalet fra den analoge videosenderen, og programvare gjør det om til bilde. Men siden sist har det skjedd mye for brillene som da bare hadde eksperimentelle løsninger.",
+            "Goggles N3: Oscar anbefaler nå OpenN3Display v0.7.0 – gratis, med fire-antenne-kombinering, kanalskanning og DVR-avspilling i DJIs eget album, men installasjonen krever Windows. Utvikleren målte rundt 29,6 millisekunder gjennomsnittlig forsinkelse over 42 målinger på én N3. Merk at versjon 0.7.0 nullstiller kanalen til R5. En dev-versjon av Tinkerglass støtter også N3 og lar deg bytte mellom analog og O4, mens Analog-N3 er lagt ned og Raven har satt N3-støtten på pause.",
+            "Goggles 2 og Integra: HaloOS er nå en gratis offentlig beta (krever en gratis tilgangskode) med antennekombinering, kanalskanning, DVR og til og med analog lyd – «den første moden jeg ville prøvd», skriver Oscar. På Integra er HaloOS i begrenset testing, og den horisontale oppløsningen er økt fra 360 til 520 linjer. For de originale FPV Goggles V2 er en ekstern mottaker via AV-inngangen fortsatt løsningen som fungerer, mens V1 ikke har noen fungerende modd.",
+            "For Goggles 3 er Tinkerglass fortsatt førstevalget, og Visor Analog (60 dollar) er et greit kjøp om du allerede har den. Nytt er detaljer om Visor-lisensen: Et ekstra par koster 50 dollar, og etter fire reinstallasjoner på 14 dager må nye godkjennes.",
+            "Viktigste advarsel: Analog fungerer uten ekstern mottaker på Goggles 3 med firmware 01.00.1600 og N3 med 01.00.0900. DJIs oppdateringer fra 24. desember (G3 01.00.1700 og N3 01.00.1500) står ikke på støttelistene. Sjekk firmware før du oppdaterer, test midlertidige installasjoner først, og ikke kjør to modd-plattformer samtidig."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang",
+              "url": "https://oscarliang.com/dji-goggles-mods/"
+            }
+          ]
+        },
+        {
+          "title": "Fiberoptikk blir dyrere: Ukrainske produsenter spoler sine egne FPV-spoler",
+          "image": "https://dev.ua/storage/images/77/66/11/94/derived/ee3f2d84b3ccbba41284a70c4d61bfe8.webp",
+          "imageCredit": "Getty Images, via dev.ua",
+          "imageAlt": "Fiberoptisk kabel",
+          "paras": [
+            "Fiberoptiske FPV-droner konkurrerer nå med AI-datasentre om den samme fiberen, skrev dev.ua i november med Ars Technica som kilde. Saken er ikke ny, men gir et nyttig bakteppe for prisene på fiberspoler.",
+            "Russland kjøpte over 60 millioner kilometer fiberkabel i 2025 – mer enn ti prosent av verdensproduksjonen, mot under én prosent tidligere. Ifølge en representant for forskningsavdelingen i BlueBird Tech har fiberprisene steget seks til ti ganger fra 2025 til 2026, og TrendForce anslår at det globale underskuddet kan bli 180 millioner kilometer i 2026.",
+            "Kina er hovedleverandøren, og noen kinesiske selgere skal nekte å levere til ukrainske kjøpere. Ukrainske produsenter kjøper derfor store spoler med fiber og spoler opp FPV-spolene selv for å kontrollere kvaliteten – feil i ferdige kinesiske spoler kan føre til brudd og tap av kontroll over dronen."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/optovolokno-dorozhchaie-cherez-data-tsentry-1794396622"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Baton Superstar godkjent: Ukrainsk drone med Starlink og 80 km rekkevidde",
+          "image": "https://s.militarnyi.com/pUF1rC2c1X0wJT2k/i/1200x630/p/0/51/81051039c19ed5638b7b3e2f11f79510.jpeg",
+          "imageCredit": "Edrone, via Militarnyi",
+          "imageAlt": "Baton Superstar-dronen",
+          "paras": [
+            "Baton Superstar fra det ukrainske selskapet Edrone er kodifisert og godkjent for levering til de ukrainske forsvarsstyrkene, opplyste selskapet til Militarnyi 28. desember. Både Militarnyi og United24 omtaler saken.",
+            "Det viktigste nye er en Starlink-terminal om bord, som gir satellittsamband. De oppgitte dataene: 80 kilometer rekkevidde, 40 kilometer operativ radius, 55 minutters flytid og 1,5 kilo nyttelast.",
+            "Dronen ventes snart på markedsplassene Brave1 Market og DOT-Chain Defence. Den er en del av Baton-familien, som blant annet også omfatter fiberoptiske Baton Opto 30."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukraine-codifies-baton-superstar-drone-with-starlink-connectivity-and-80-km-range/"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraine-approves-the-baton-superstar-drone-with-starlink-and-a-40-km-tactical-radius-25634"
+            }
+          ]
+        },
+        {
+          "title": "Tung bakkerobot blir rakettkaster: Protector får Sivalka VM7",
+          "image": "https://s.militarnyi.com/uRWJ1656MzspfzUi/i/1200x630/p/8/92/f0461a170e8185dd17c8e7ef71447928.jpeg",
+          "imageCredit": "Ukrainian Armor, via Militarnyi",
+          "imageAlt": "Protector-bakkerobot med Sivalka VM7 rakettmodul",
+          "paras": [
+            "Ukrainian Armor og en partner har montert den automatiserte rakettkasteren Sivalka VM7 på den tunge logistikkroboten Protector. Brave1 ba om integrasjonen og ga prosjektet et tilskudd.",
+            "VM7 erstatter en tidligere manuelt betjent løsning, slik at roboten kan skyte fra utsatte, uforberedte stillinger uten at soldater må være til stede. Den tar blant annet 57, 70 og 80 millimeter raketter, har en rekkevidde på 9–10 kilometer avhengig av ammunisjon og holder 0,1 graders vinkelnøyaktighet også i bevegelse.",
+            "Roboten har fått uttrekkbare støtteben bak, mens understellet ikke er endret. Fabrikktester har bekreftet at styresystemene fungerer sammen, og skarpskyting er planlagt i første kvartal 2027."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/from-logistics-to-combat-protector-ugv-equipped-with-sivalka-vm7-combat-module/"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraine-turns-its-heavy-logistics-ground-drone-into-a-multiple-rocket-launcher-25628"
+            }
+          ]
+        },
+        {
+          "title": "Defstrike: Ny simulator for piloter av avskjæringsdroner",
+          "image": "https://dev.ua/storage/images/17/38/53/34/derived/bedeb847c5d4b5f99222d5d8d911ff2c.webp",
+          "imageCredit": "dev.ua",
+          "imageAlt": "Skjermbilde fra Defstrike-simulatoren",
+          "paras": [
+            "Det ukrainske selskapet U-Force har utviklet Defstrike, en simulator for å trene piloter av avskjæringsdroner. Den har 400 kvadratkilometer digitalt terreng bygget fra satellittbilder og et bibliotek av dronemodeller med justerbare flyegenskaper.",
+            "Simulatoren gjengir kamerabilde, OSD-telemetri, batteriutlading og videolink. Instruktøren kan stille inn tid på døgnet, årstid og vær – vind, tåke, mørke og regndråper på linsen er med.",
+            "Den brukes med en vanlig RC-sender og viser bildet i FPV-briller eller på skjerm, og hver pilot får sin egen profil. Planlagte oppdateringer er eget terreng fra geodata og trening med flere piloter samtidig."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/u-force-has-developed-the-defstrike-simulator-for-interceptor-drone-pilots"
+            }
+          ]
+        },
+        {
+          "title": "358 dager bak sprengte broer: Droner og roboter holdt Orion-enheten i live ved Kupjansk",
+          "image": "https://dev.ua/storage/images/13/56/13/06/derived/256d585984e9e859d0153d68e9583da6.webp",
+          "imageCredit": "dev.ua",
+          "imageAlt": "Fra reportasjen om Orion-enheten",
+          "paras": [
+            "Orion, en hurtigreaksjonsenhet i den ukrainske grensevakten og del av Pomsta-brigaden, kom til Kupjansk-retningen i mai 2025. Sjefen Volodymyr Valtsjuk ble værende på venstre bredd av elva Oskil, og i januar 2026 ødela russiske angrep alle overgangene.",
+            "Hovedkvarteret i kjelleren av en høyblokk ble truffet av en FAB-3000-bombe og ble flyttet under jorda. Forsyninger kom med tunge bombedroner som Vampire, senere Granit og Nemesis, og enkelte båtturer om natta.",
+            "Ifølge enheten selv leverte robotene 145 257 kilo last med 99,57 prosent suksessrate, og en 30 kilometer dyp «drapssone» skal stoppe opptil 88 prosent av angrep på vei inn. Tallene er enhetens egne og ikke uavhengig bekreftet. En rotasjon tidlig i desember tok under 12 timer."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/358-days-in-the-kill-zone-behind-the-destroyed-crossings-how-the-commander-of-the-orion-survived-after-fab-3000-and-built-a-robot-front-near-kupyansk"
+            }
+          ]
+        },
+        {
+          "title": "Ukrainsk overflatedrone traff kai i havna i Jevpatorija",
+          "image": "https://s.militarnyi.com/OgLBHjJdaao8yQ8F/i/1200x630/p/6/62/65ad6a68fa068be0fa1d9533c9c96626.jpeg",
+          "imageCredit": "Krymskyj viter (Crimean Wind), via Militarnyi",
+          "imageAlt": "Eksplosjon i havna i Jevpatorija",
+          "paras": [
+            "En ukrainsk overflatedrone traff en kai i havna i okkuperte Jevpatorija på Krim om morgenen 28. desember. Telegram-kanalen Krymskyj viter meldte om to eksplosjoner, klokka 08.17 og 08.32.",
+            "Før angrepet sirklet fartøyet flere ganger i bukta, og beboere hørte skyting fra russiske mobile ildgrupper rett før smellene. Det er uklart om kaia var målet, eller om dronen ble satt ut av elektronisk krigføring."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukrainian-naval-drone-strikes-pier-at-port-of-yevpatoria/"
+            }
+          ]
+        },
+        {
+          "title": "Zaporizjzja får forsterket luftvern med EW og jetdrevne avskjærere",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-00.23.54-750x450.png",
+          "imageCredit": "Ukrainas forsvarsdepartement, via Unmanned Airspace",
+          "imageAlt": "Forsvarsministeren besøker luftvernets kommandopost i Zaporizjzja",
+          "paras": [
+            "Ukrainas forsvarsminister Jevhenij Khmara kunngjorde under et besøk ved kommandoposten til luftverngruppen «Zaporizjzja», sammen med statsminister Serhij Koretskyj, at regionens luftvern skal forsterkes med systemer for elektronisk krigføring, robotisert luftvernartilleri og jetdrevne avskjæringsdroner.",
+            "Departementet oppga ikke hvilke systemer, hvor mange eller når de leveres. Delegasjonen besøkte også steder der privat luftvern er satt inn."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/latest-news-and-information/ukraine-to-reinforce-zaporizhzhia-air-defence-with-ew-systems-and-jet-powered-interceptors/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig."
+}
