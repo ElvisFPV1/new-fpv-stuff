@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T21:03:27Z",
+"updated": "2026-12-29T22:14:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -99,12 +99,12 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 17
+"n": 19
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+"u": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+"s": "The War Zone",
+"c": "Resten av verden",
+"ts": 1798582229
+},
 {
 "t": "Apple Valley Police to Fly Their Own Drones Instead of Borrowing",
 "u": "https://dronexl.co/2026/12/29/apple-valley-minnesota-police-drones-policy-2027/",
@@ -1841,13 +1848,6 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797995642
-},
-{
-"t": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
-"u": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
-"s": "The War Zone",
-"c": "Resten av verden",
-"ts": 1797977490
 }
 ],
 "nodate": [
