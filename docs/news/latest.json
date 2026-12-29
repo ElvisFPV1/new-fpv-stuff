@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:12:16Z",
+"updated": "2026-12-29T10:21:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -270,6 +270,20 @@
 }
 ],
 "items": [
+{
+"t": "Fedorov's company is developing software for voice control of a swarm of drones. What is known about it",
+"u": "https://dev.ua/en/news/kompaniia-fedorova-rozrobliaie-soft-dlia-holosovoho-keruvannia-roiem-droniv-shcho-pro-tse-vidomo-1798538681",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798539360
+},
+{
+"t": "The drones used by the US to strike Cuba were primitive compared to the UAVs of Russia and Ukraine",
+"u": "https://dev.ua/en/news/kubynski-drony-kuriam-na-smikh-1798538361",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798539240
+},
 {
 "t": "Analog FPV on DJI Goggles N3 with the OpenN3Display Mod",
 "u": "https://www.firstquadcopter.com/news/analog-fpv-on-dji-goggles-n3-with-the-openn3display-mod/",
@@ -1893,13 +1907,6 @@
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1797936158
-},
-{
-"t": "DGAC confirms cyber attack on drone registration portal",
-"u": "https://www.unmannedairspace.info/uncategorized/dgac-confirms-cyber-attack-on-drone-registration-portal/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797934461
 }
 ],
 "nodate": [
