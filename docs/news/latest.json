@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T15:00:51Z",
+"updated": "2026-12-29T15:11:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1816,20 +1816,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797952500
-},
-{
-"t": "A Bomber and a Strike Drone in One—Meet Ukraine’s Starlink-Equipped RONNI-15-S",
-"u": "https://united24media.com/defense-tech/a-bomber-and-a-strike-drone-in-one-meet-ukraines-starlink-equipped-ronni-15-s-25462",
-"s": "United24 Media",
-"c": "Krigen i Ukraina",
-"ts": 1797951757
-},
-{
-"t": "The Human Infrastructure Behind Successful Drone Programs",
-"u": "https://www.commercialuavnews.com/the-human-infrastructure-behind-successful-drone-programs",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1797951645
 }
 ],
 "nodate": [
