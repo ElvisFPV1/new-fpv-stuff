@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T07:34:40Z",
+"updated": "2026-12-29T09:11:51Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1907,13 +1907,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797931899
-},
-{
-"t": "ParaZero receives follow-on order from US federal agency",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-receives-follow-on-order-from-us-federal-agency/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797930453
 }
 ],
 "nodate": [
