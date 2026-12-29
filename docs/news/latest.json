@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T07:23:55Z",
+"updated": "2026-12-29T07:34:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -285,13 +285,6 @@
 "ts": 1798495169
 },
 {
-"t": "Best Tiny Whoops: Beginner’s Guide, Drone Recommendations and Accessories",
-"u": "https://oscarliang.com/best-tiny-whoop/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1798494824
-},
-{
 "t": "House of RC 3.0 is here: our biggest release ever",
 "u": "https://www.suasnews.com/2026/12/house-of-rc-3-0-is-here-our-biggest-release-ever/",
 "s": "sUAS News",
@@ -439,18 +432,18 @@
 "ts": 1798466400
 },
 {
-"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
-"u": "https://oscarliang.com/dji-goggles-mods/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1798466170
-},
-{
 "t": "Ukrainian Naval Drone Strikes Pier at Port Of Yevpatoria",
 "u": "https://militarnyi.com/en/news/ukrainian-naval-drone-strikes-pier-at-port-of-yevpatoria/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798459354
+},
+{
+"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+"u": "https://oscarliang.com/dji-goggles-mods/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798459258
 },
 {
 "t": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
@@ -670,11 +663,11 @@
 "ts": 1798350169
 },
 {
-"t": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
-"u": "https://oscarliang.com/analog-android-phone-fpvdroid/",
+"t": "Best Tiny Whoops: Beginner’s Guide, Drone Recommendations and Accessories",
+"u": "https://oscarliang.com/best-tiny-whoop/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1798335845
+"ts": 1798329648
 },
 {
 "t": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
@@ -1090,13 +1083,6 @@
 "ts": 1798111739
 },
 {
-"t": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
-"u": "https://oscarliang.com/betafpv-nexradio-14/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1798110772
-},
-{
 "t": "SkyFall Wants to Replace Ukraine's DJI Mavics With a $4,300 Drone",
 "u": "https://dronexl.co/2026/12/24/skyfall-shrike-selena-dji-mavic-replacement-ukraine/",
 "s": "DroneXL",
@@ -1158,6 +1144,13 @@
 "s": "NRK",
 "c": "Norden",
 "ts": 1798093066
+},
+{
+"t": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
+"u": "https://oscarliang.com/betafpv-nexradio-14/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798070439
 },
 {
 "t": "Dutch Province Caps New Drone Airport at 357 Flights a Year",
@@ -1417,13 +1410,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798023480
-},
-{
-"t": "Best SD Cards for FPV Drones, Action Cameras, Goggles, Radios and Blackbox",
-"u": "https://oscarliang.com/sd-cards-fpv/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1798022467
 },
 {
 "t": "Intelic and defense partners test integrated counter-drone systems in the Netherlands",
@@ -1928,13 +1914,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797930453
-},
-{
-"t": "The Ministry of Defense contracted 2.3 times more drones in 2026: the number of interceptors increased fivefold",
-"u": "https://dev.ua/en/news/the-ministry-of-defense-contracted-23-times-more-drones-in-2026-the-number-of-interceptors-increased-fivefold",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1797924780
 }
 ],
 "nodate": [
