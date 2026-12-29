@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T20:44:31Z",
+"updated": "2026-12-29T21:00:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -1841,13 +1841,6 @@
 "s": "The War Zone",
 "c": "Resten av verden",
 "ts": 1797977490
-},
-{
-"t": "Pentagon Drone Defense Handbook Says Attackers Still Have the Edge",
-"u": "https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797973080
 }
 ],
 "nodate": [
