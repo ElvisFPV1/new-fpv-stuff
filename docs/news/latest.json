@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:21:56Z",
+"updated": "2026-12-29T16:33:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1827,13 +1827,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797958800
-},
-{
-"t": "The Road to $11 Billion: How Quantum Systems Became a Defense Technology Powerhouse",
-"u": "https://dronelife.com/2026/12/22/quantum-systems-11-billion-valuation/",
-"s": "DroneLife",
-"c": "Europa",
-"ts": 1797956626
 }
 ],
 "nodate": [
