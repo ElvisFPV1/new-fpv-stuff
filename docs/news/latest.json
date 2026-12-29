@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T06:21:56Z",
+"updated": "2026-12-29T06:32:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "Vi spurte 14 land om dronesone-filene: seks sier ja til fri bruk",
+"u": "https://droneavisa.no/dronesoner-europa-fri-bruk-myndighetene-svarer/",
+"s": "Droneavisa",
+"c": "Norge",
+"ts": 1798525800
+},
 {
 "t": "Were Cuba’s Drones Really A Threat?",
 "u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat",
@@ -1921,20 +1928,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797922223
-},
-{
-"t": "U.S. Plans to Order Hundreds of Ukrainian Vampire K2 Drones",
-"u": "https://www.uasvision.com/2026/12/22/u-s-plans-to-order-hundreds-of-ukrainian-vampire-k2-drones/",
-"s": "UAS Vision",
-"c": "Krigen i Ukraina",
-"ts": 1797921055
-},
-{
-"t": "Slik vil Aviant frakte blod med drone",
-"u": "https://droneavisa.no/aviant-blod-med-drone/",
-"s": "Droneavisa",
-"c": "Norge",
-"ts": 1797921000
 }
 ],
 "nodate": [
