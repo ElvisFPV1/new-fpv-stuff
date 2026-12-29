@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T20:31:47Z",
+"updated": "2026-12-29T20:44:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "FlytPath Asks If DJI Mini 5 Pro Is Still The Best Travel Drone",
+"u": "https://dronexl.co/2026/12/29/dji-mini-5-pro-after-one-year-flytpath-best-travel-drone-2026/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798576200
+},
 {
 "t": "San Diego Police Wanted These Drone Trucks Before Flock Went Dark",
 "u": "https://dronexl.co/2026/12/29/san-diego-police-drone-trucks-brinc-homeland-security-grant/",
@@ -1841,13 +1848,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797973080
-},
-{
-"t": "Asylon Drones and Robots Scan C-130 in Under 3 Hours, Land $30M+",
-"u": "https://dronexl.co/2026/12/22/asylon-c-130-drone-ground-robot-inspection-warner-robins/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797972180
 }
 ],
 "nodate": [
