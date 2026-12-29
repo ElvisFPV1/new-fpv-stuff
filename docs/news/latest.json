@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T19:03:07Z",
+"updated": "2026-12-29T19:24:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Drone Gave Crews First Look Inside Illinois Acetylene Plant",
+"u": "https://dronexl.co/2026/12/29/charleston-illinois-acetylene-plant-thermal-drone/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798571400
+},
 {
 "t": "Marysville Police: Man Fired at Drone Before 1-Mile Shelter Alert",
 "u": "https://dronexl.co/2026/12/29/marysville-washington-police-drone-shot-at-swat-standoff/",
