@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T14:12:49Z",
+"updated": "2026-12-29T14:22:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -271,6 +271,13 @@
 ],
 "items": [
 {
+"t": "DJI's Update Guarantee Ends Dec. 31 for Mini 4 Pro, Air 3, Mavic 3",
+"u": "https://dronexl.co/2026/12/29/dji-guaranteed-software-updates-december-31-2026/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798553400
+},
+{
 "t": "Ondas secures USD 15 million follow-on order for IRONWAVE systems",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ondas-secures-usd-15-million-follow-on-order-for-ironwave-systems/",
 "s": "Unmanned Airspace",
@@ -369,7 +376,7 @@
 "ts": 1798538584
 },
 {
-"t": "Kalashnikov Completes Delivery of SKAT UAVs, Including New High-Speed SKAT 220 Variant",
+"t": "Kalashnikov Group Completes Delivery of SKAT UAVs, Including New High-Speed SKAT 220 Variant",
 "u": "https://militarnyi.com/en/news/kalashnikov-completes-delivery-of-skat-uavs-including-new-high-speed-skat-220-variant/",
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
