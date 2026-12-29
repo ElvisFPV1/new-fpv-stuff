@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:33:09Z",
+"updated": "2026-12-29T16:42:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "ParaZero reports third DefendAir order as December sales exceed USD 350,000",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-reports-third-defendair-order-as-december-sales-exceed-usd-350000/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798561971
+},
 {
 "t": "Japan's Plan Swaps 30 Future Fighters for 80 Unnamed Combat Drones",
 "u": "https://dronexl.co/2026/12/29/japan-plan-swaps-30-fighters-80-combat-drones-cca/",
