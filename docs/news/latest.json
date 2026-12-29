@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T15:41:56Z",
+"updated": "2026-12-29T15:59:41Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -194,10 +194,14 @@
 ],
 "hot": [
 {
-"t": "Ondas secures USD 15 million follow-on order for IRONWAVE systems",
+"t": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
 "c": "Resten av verden",
-"ts": 1798553093,
+"ts": 1798559777,
 "l": [
+{
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/"
+},
 {
 "s": "Unmanned Airspace",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ondas-secures-usd-15-million-follow-on-order-for-ironwave-systems/"
@@ -270,6 +274,34 @@
 }
 ],
 "items": [
+{
+"t": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
+"u": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798559777
+},
+{
+"t": "The Developments That Changed the Drone Industry in 2026",
+"u": "https://dronelife.com/2026/12/29/2026-drone-industry-developments/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798559503
+},
+{
+"t": "US military strike on Cuba – identifying the dividing line between low-risk and high-risk drone threats",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-military-strike-on-cuba-identifying-the-dividing-line-between-low-risk-and-high-risk-drone-threats/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798559443
+},
+{
+"t": "Skydio's $3.1M Army Order Is for Tajikistan, Contract Record Shows",
+"u": "https://dronexl.co/2026/12/29/skydio-army-order-tajikistan-section-333/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798558200
+},
 {
 "t": "Cuba's Hobby Drone Can Reach U.S., Luckey Says. Most Estimates Say No",
 "u": "https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/",
@@ -1788,13 +1820,6 @@
 "s": "DroneLife",
 "c": "Europa",
 "ts": 1797956626
-},
-{
-"t": "How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar Technologies on the Drone Radio Show",
-"u": "https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1797954928
 }
 ],
 "nodate": [
