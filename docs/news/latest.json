@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T14:43:05Z",
+"updated": "2026-12-29T15:00:51Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -270,6 +270,20 @@
 }
 ],
 "items": [
+{
+"t": "Magyar shared how AI is used in the Unmanned Systems Forces and predicted how long the war would last",
+"u": "https://dev.ua/en/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798555860
+},
+{
+"t": "Griffon Wins $354M in Army Drone Orders, Led by Its Target Drone",
+"u": "https://dronexl.co/2026/12/29/griffon-aerospace-army-drone-marketplace-orders-354-million/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798555800
+},
 {
 "t": "DJI's Update Guarantee Ends Dec. 31 for Mini 4 Pro, Air 3, Mavic 3",
 "u": "https://dronexl.co/2026/12/29/dji-guaranteed-software-updates-december-31-2026/",
@@ -1816,20 +1830,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1797951645
-},
-{
-"t": "Birmingham Police Put Drones in Patrol SUVs, Staff Crime Center 24/7",
-"u": "https://dronexl.co/2026/12/22/birmingham-police-dfr-patrol-drones-crime-center/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797951540
-},
-{
-"t": "Heathrow Warned of Reported Drone on 27L Approach as Jets Kept Landing",
-"u": "https://dronexl.co/2026/12/22/heathrow-27l-drone-report-ba923-unconfirmed/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797950820
 }
 ],
 "nodate": [
