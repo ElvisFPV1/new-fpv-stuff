@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:12:21Z",
+"updated": "2026-12-29T17:22:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -275,10 +275,31 @@
 ],
 "items": [
 {
+"t": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
+"u": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798564397
+},
+{
+"t": "SES AI's 250,000-Cell Drone Battery Deal Is Firm for Only 20,000",
+"u": "https://dronexl.co/2026/12/29/ses-ai-250000-drone-battery-cells-20000-firm-order/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798564380
+},
+{
 "t": "European navies expand drone fleets and autonomous units: 2027 preview",
 "u": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
 "s": "Breaking Defense",
 "c": "Europa",
+"ts": 1798563600
+},
+{
+"t": "Airbound Is Hiring a Facility & Admin Associate in Hoskote",
+"u": "https://dronexl.co/2026/12/29/airbound-is-hiring-a-facility-and-admin-associate-in-hoskote/",
+"s": "DroneXL",
+"c": "Resten av verden",
 "ts": 1798563600
 },
 {
