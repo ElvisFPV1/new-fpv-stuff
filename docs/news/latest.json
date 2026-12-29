@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T11:22:16Z",
+"updated": "2026-12-29T11:32:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "Tusk: – Drone som falt ned over Polen var russisk",
+"u": "https://www.nrk.no/nyheter/tusk_-_-drone-som-falt-ned-over-polen-var-russisk-1.18098815",
+"s": "NRK",
+"c": "Krigen i Ukraina",
+"ts": 1798543713
+},
 {
 "t": "Fedorov's company is developing software for voice control of a swarm of drones. What is known about it",
 "u": "https://dev.ua/en/news/kompaniia-fedorova-rozrobliaie-soft-dlia-holosovoho-keruvannia-roiem-droniv-shcho-pro-tse-vidomo-1798538681",
