@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T15:14:42Z",
+"updated": "2026-12-29T15:22:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -1809,13 +1809,6 @@
 "s": "DroneLife",
 "c": "Europa",
 "ts": 1797953043
-},
-{
-"t": "NOAA Picks Seven Firms to Compete for $74.9M in Ocean Drone Work",
-"u": "https://dronexl.co/2026/12/22/noaa-ocean-drone-data-contract-saildrone-seasats/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797952500
 }
 ],
 "nodate": [
