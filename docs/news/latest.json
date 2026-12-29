@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:02:16Z",
+"updated": "2026-12-29T17:12:21Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "European navies expand drone fleets and autonomous units: 2027 preview",
+"u": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+"s": "Breaking Defense",
+"c": "Europa",
+"ts": 1798563600
+},
 {
 "t": "South Korean industry and military experts discuss hard-kill counter-drone deployment",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/south-korean-industry-and-military-experts-discuss-hard-kill-counter-drone-deployment/",
@@ -1841,13 +1848,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797960780
-},
-{
-"t": "L3Harris wins USD 25 million contract to sustain US Army Avenger air defence system",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797959189
 }
 ],
 "nodate": [
