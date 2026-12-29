@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T18:34:56Z",
+"updated": "2026-12-29T18:42:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "DJI Mavic 4 Pro Now Rejects Italy's Zone Map, Developer Says",
+"u": "https://dronexl.co/2026/12/29/dji-mavic-4-pro-italy-d-flight-zone-map-ed-318/",
+"s": "DroneXL",
+"c": "Europa",
+"ts": 1798569000
+},
 {
 "t": "Army Caps Griffon's 800 Attack Drones at $3,000, Parts Not Included",
 "u": "https://dronexl.co/2026/12/29/griffon-army-800-attack-drones-3000-parts-not-included/",
