@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T05:05:10Z",
+"updated": "2026-12-29T05:59:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1942,13 +1942,6 @@
 "s": "UAS Vision",
 "c": "Resten av verden",
 "ts": 1797920420
-},
-{
-"t": "Jinlai posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/fms-s-3a-viking-twin-50mm-pnp-jet",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797918258
 }
 ],
 "nodate": [
