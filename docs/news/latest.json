@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T09:21:59Z",
+"updated": "2026-12-29T09:32:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "Kalashnikov Completes Delivery of SKAT UAVs, Including New High-Speed SKAT 220 Variant",
+"u": "https://militarnyi.com/en/news/kalashnikov-completes-delivery-of-skat-uavs-including-new-high-speed-skat-220-variant/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798536211
+},
 {
 "t": "drone036 liked Adam Conway's blog post The Case for WiFi in Drones",
 "u": "https://diydrones.com/profiles/blogs/the-case-for-wifi-in-drones",
@@ -1907,13 +1914,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797932193
-},
-{
-"t": "Ukrainian Drones Strike Bridge in Henichesk, Disrupting Russia’s Alternative Route to Crimea",
-"u": "https://militarnyi.com/en/news/ukrainian-drones-strike-bridge-in-henichesk-disrupting-russias-alternative-route-to-crimea/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797931899
 }
 ],
 "nodate": [
