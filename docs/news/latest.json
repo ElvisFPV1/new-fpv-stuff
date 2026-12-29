@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:59:06Z",
+"updated": "2026-12-29T17:02:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,20 @@
 }
 ],
 "items": [
+{
+"t": "South Korean industry and military experts discuss hard-kill counter-drone deployment",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/south-korean-industry-and-military-experts-discuss-hard-kill-counter-drone-deployment/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798563589
+},
+{
+"t": "AeroVironment Can't Name Its $315M Buyer. Records Hint at Air Force",
+"u": "https://dronexl.co/2026/12/29/aerovironment-unnamed-315-million-buyer-air-force-seminole/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798563000
+},
 {
 "t": "ParaZero reports third DefendAir order as December sales exceed USD 350,000",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/parazero-reports-third-defendair-order-as-december-sales-exceed-usd-350000/",
@@ -1834,13 +1848,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797959189
-},
-{
-"t": "Gather AI Is Hiring a Contract Deployment Technician",
-"u": "https://dronexl.co/2026/12/22/gather-ai-is-hiring-a-contract-deployment-technician/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797958800
 }
 ],
 "nodate": [
