@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:43:42Z",
+"updated": "2026-12-29T17:59:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1869,13 +1869,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797963240
-},
-{
-"t": "Romania Leans on F-16s With Allied Drone Jammers Due in January",
-"u": "https://dronexl.co/2026/12/22/romania-nato-counter-drone-jammers-interceptors-january/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1797961500
 }
 ],
 "nodate": [
