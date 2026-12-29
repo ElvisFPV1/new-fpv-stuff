@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:31:54Z",
+"updated": "2026-12-29T17:43:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "IDF Sets a 1 Million Drone Goal, 8 Months After Seeking 12,000",
+"u": "https://dronexl.co/2026/12/29/idf-robotics-branch-one-million-drones-2028/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798565400
+},
 {
 "t": "Ukraine’s Brave1 Market “surpasses one million orders for unmanned systems”",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ukraines-brave1-market-surpasses-one-million-orders-for-unmanned-systems/",
@@ -1869,13 +1876,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1797961500
-},
-{
-"t": "Daegu 'UFO' Video Fits an RQ-170 Better Than a B-2, Korean Paper Says",
-"u": "https://dronexl.co/2026/12/22/daegu-mystery-aircraft-rq-170-stealth-drone-video/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797960780
 }
 ],
 "nodate": [
