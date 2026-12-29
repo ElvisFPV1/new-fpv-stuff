@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T11:02:26Z",
+"updated": "2026-12-29T11:12:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1872,13 +1872,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797938280
-},
-{
-"t": "1,400 km Without Landing: MQ-25 Stingray Refueling Drone Completes Its Longest Test Flight",
-"u": "https://militarnyi.com/en/news/1400-km-without-landing-mq-25-stingray-refueling-drone-completes-its-longest-test-flight/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797937652
 }
 ],
 "nodate": [
