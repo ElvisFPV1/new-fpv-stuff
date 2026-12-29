@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:23:20Z",
+"updated": "2026-12-29T13:32:03Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -1809,13 +1809,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1797946839
-},
-{
-"t": "Canadian Gunners Test Low-Cost Drones From Five Firms to Aim Artillery",
-"u": "https://dronexl.co/2026/12/22/canada-minerva-true-north-precision-sandbox-petawawa/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797946140
 }
 ],
 "nodate": [
