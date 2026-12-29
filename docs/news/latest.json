@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:58:28Z",
+"updated": "2026-12-29T11:02:26Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1879,13 +1879,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1797937652
-},
-{
-"t": "Denton's September Drone Hub Rules Drew No Public Speakers",
-"u": "https://dronexl.co/2026/12/22/denton-texas-drone-delivery-hub-rules-flytrex/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797937320
 }
 ],
 "nodate": [
