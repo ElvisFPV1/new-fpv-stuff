@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:32:03Z",
+"updated": "2026-12-29T13:41:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,20 @@
 }
 ],
 "items": [
+{
+"t": "DJI rolls out new firmware for Neo 2 drone and accessories",
+"u": "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1798551449
+},
+{
+"t": "Rose Bowl Drone Ban Starts Dec. 30, Two Days Before the Rose Parade",
+"u": "https://dronexl.co/2026/12/29/rose-parade-rose-bowl-drone-ban-december-30-pasadena/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798551000
+},
 {
 "t": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
 "u": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/",
@@ -1802,13 +1816,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797947040
-},
-{
-"t": "Eve Air Mobility completes full eVTOL transition to wing-borne flight",
-"u": "https://www.suasnews.com/2026/12/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797946839
 }
 ],
 "nodate": [
