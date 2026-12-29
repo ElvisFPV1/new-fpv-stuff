@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T18:42:32Z",
+"updated": "2026-12-29T18:58:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -1855,20 +1855,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1797968447
-},
-{
-"t": "FP-7 Ballistic Missiles Destroyed a Russian Drone Operator Base Near Primorske",
-"u": "https://militarnyi.com/en/news/fp-7-ballistic-missiles-destroyed-a-russian-drone-operator-base-near-primorske/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1797965383
-},
-{
-"t": "DRONE ONLY – Additional Restricted Airspace – National Security Act (Prohibited Places), effective from 24 December 2026",
-"u": "https://www.suasnews.com/2026/12/drone-only-additional-restricted-airspace-national-security-act-prohibited-places-effective-from-24-december-2026/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797965164
 }
 ],
 "nodate": [
