@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:22:27Z",
+"updated": "2026-12-29T17:31:54Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine’s Brave1 Market “surpasses one million orders for unmanned systems”",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ukraines-brave1-market-surpasses-one-million-orders-for-unmanned-systems/",
+"s": "Unmanned Airspace",
+"c": "Krigen i Ukraina",
+"ts": 1798565377
+},
 {
 "t": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
 "u": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/",
