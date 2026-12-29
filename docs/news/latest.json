@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T15:59:41Z",
+"updated": "2026-12-29T16:11:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Hong Kong Tests Heavy-Lift Drone and Two-Ton Cargo eVTOL",
+"u": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798560083
+},
 {
 "t": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
 "u": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/",
