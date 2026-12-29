@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T09:11:51Z",
+"updated": "2026-12-29T09:21:59Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,13 @@
 }
 ],
 "items": [
+{
+"t": "drone036 liked Adam Conway's blog post The Case for WiFi in Drones",
+"u": "https://diydrones.com/profiles/blogs/the-case-for-wifi-in-drones",
+"s": "DIY Drones",
+"c": "Hobby og FPV",
+"ts": 1798536085
+},
 {
 "t": "Vi spurte 14 land om dronesone-filene: seks sier ja til fri bruk",
 "u": "https://droneavisa.no/dronesoner-europa-fri-bruk-myndighetene-svarer/",
