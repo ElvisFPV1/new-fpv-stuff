@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T06:32:17Z",
+"updated": "2026-12-29T06:59:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1921,13 +1921,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1797924780
-},
-{
-"t": "NORAD Santa Tracker 2026: How to Track Santa",
-"u": "https://www.uasvision.com/2026/12/22/norad-santa-tracker-2026-how-to-track-santa/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1797922223
 }
 ],
 "nodate": [
