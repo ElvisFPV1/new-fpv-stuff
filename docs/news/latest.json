@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:21:32Z",
+"updated": "2026-12-29T10:32:11Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -209,21 +209,6 @@
 ]
 },
 {
-"t": "Were Cuba’s Drones Really A Threat?",
-"c": "Resten av verden",
-"ts": 1798495169,
-"l": [
-{
-"s": "The War Zone",
-"u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
-},
-{
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
-}
-]
-},
-{
 "t": "Ukraine Codifies Baton Superstar Drone With Starlink Connectivity and 80 km Range",
 "c": "Krigen i Ukraina",
 "ts": 1798491158,
@@ -265,6 +250,21 @@
 {
 "s": "sUAS News",
 "u": "https://www.suasnews.com/2026/12/lithuanias-first-shahed-type-drone-takes-off-from-a-car-roof-with-rocket-launch-tests-due-in-january/"
+}
+]
+},
+{
+"t": "Ukraine to reinforce Zaporizhzhia air defence with EW systems and jet-powered interceptors",
+"c": "Krigen i Ukraina",
+"ts": 1798428666,
+"l": [
+{
+"s": "Unmanned Airspace",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/ukraine-to-reinforce-zaporizhzhia-air-defence-with-ew-systems-and-jet-powered-interceptors/"
+},
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/27/russia-jet-drones-share-ukraine-attacks-truce-ends/"
 }
 ]
 }
