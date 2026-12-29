@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:41:32Z",
+"updated": "2026-12-29T14:00:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -270,6 +270,20 @@
 }
 ],
 "items": [
+{
+"t": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
+"u": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1798552640
+},
+{
+"t": "Over 400 dronepiloter rammet av dataangrep – flygeplaner på avveie",
+"u": "https://www.dronemag.no/over-400-dronepiloter-rammet-av-dataangrep-flygeplaner-pa-avveie/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1798551979
+},
 {
 "t": "DJI rolls out new firmware for Neo 2 drone and accessories",
 "u": "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone/",
@@ -1795,27 +1809,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797949920
-},
-{
-"t": "CAA Lets FPV UK Members Fly Whoops Without a Spotter. US Rules Don't",
-"u": "https://dronexl.co/2026/12/22/caa-fpv-uk-tiny-whoop-no-spotter-under-50g/",
-"s": "DroneXL",
-"c": "Hobby og FPV",
-"ts": 1797947880
-},
-{
-"t": "Poland Ordered 2,000 K-Crusher Interceptor Drones as Part of the Mały Łowik System",
-"u": "https://militarnyi.com/en/news/poland-ordered-2000-k-crusher-interceptor-drones-as-part-of-the-maly-lowik-system/",
-"s": "Militarnyi",
-"c": "Europa",
-"ts": 1797947828
-},
-{
-"t": "ACLED: Air and Drone Strikes Up 63% as Drones Spread to Gangs",
-"u": "https://dronexl.co/2026/12/22/acled-conflict-index-2026-air-drone-strikes-63-percent/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797947040
 }
 ],
 "nodate": [
