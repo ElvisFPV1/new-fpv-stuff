@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T12:41:55Z",
+"updated": "2026-12-29T13:01:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1823,20 +1823,6 @@
 "s": "DroneXL",
 "c": "Hobby og FPV",
 "ts": 1797944520
-},
-{
-"t": "Quantum Systems raises additional capital to accelerate global growth and become the global leader in hardware, software and AI for unmanned systems.",
-"u": "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
-"s": "sUAS News",
-"c": "Europa",
-"ts": 1797944176
-},
-{
-"t": "UAShield Expands Commercial Early Access Ahead of January Launch",
-"u": "https://www.suasnews.com/2026/12/uashield-expands-commercial-early-access-ahead-of-january-launch/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1797943727
 }
 ],
 "nodate": [
