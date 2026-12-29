@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T20:21:47Z",
+"updated": "2026-12-29T20:31:47Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "San Diego Police Wanted These Drone Trucks Before Flock Went Dark",
+"u": "https://dronexl.co/2026/12/29/san-diego-police-drone-trucks-brinc-homeland-security-grant/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798575000
+},
 {
 "t": "Taiwan's Post Office Will Test 10 Mail Drones on Mountain Routes",
 "u": "https://dronexl.co/2026/12/29/taiwan-chunghwa-post-mountain-mail-drones-january/",
@@ -1841,13 +1848,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797972180
-},
-{
-"t": "Benton Harbor Gets BRINC Drone Free for a Year, Eyes Grants to Keep It",
-"u": "https://dronexl.co/2026/12/22/benton-harbor-public-safety-brinc-drone-free-first-year/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1797971460
 }
 ],
 "nodate": [
