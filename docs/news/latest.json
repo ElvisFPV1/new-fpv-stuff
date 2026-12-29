@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:11:48Z",
+"updated": "2026-12-29T13:14:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 16
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
