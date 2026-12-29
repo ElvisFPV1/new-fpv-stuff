@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T09:32:02Z",
+"updated": "2026-12-29T09:42:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -1907,13 +1907,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797933720
-},
-{
-"t": "JIATF-401 publishes C-UAS “fundamentals” handbook",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/jiatf-401-publishes-c-uas-fundamentals-handbook/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1797932193
 }
 ],
 "nodate": [
