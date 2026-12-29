@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:32:11Z",
+"updated": "2026-12-29T10:58:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -1886,27 +1886,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1797937320
-},
-{
-"t": "Ukrainian Ground Robot Fights Back, Nets Russian Fiber-Optic FPV Drone",
-"u": "https://dronexl.co/2026/12/22/ukraine-ground-robot-net-gun-fiber-optic-fpv-drone-signum/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1797936300
-},
-{
-"t": "Drone maker Quantum Systems reaches $11 billion valuation, triples last year",
-"u": "https://dev.ua/en/news/drone-maker-quantum-systems-reaches-11-billion-valuation-triples-last-year",
-"s": "dev.ua",
-"c": "Europa",
-"ts": 1797936180
-},
-{
-"t": "Estonia introduces new drone flight restrictions over critical infrastructure and nature reserves",
-"u": "https://www.unmannedairspace.info/uncategorized/estonia-introduces-new-drone-flight-restrictions-over-critical-infrastructure-and-nature-reserves/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1797936158
 }
 ],
 "nodate": [
