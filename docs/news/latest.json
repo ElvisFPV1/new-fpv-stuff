@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T22:14:42Z",
+"updated": "2026-12-29T23:32:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Who Makes the Best Naked DJI O4 Pro Air Unit? Flywoo vs WalleFPV",
+"u": "https://oscarliang.com/flywoo-naked-o4-pro-air-unit/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798584493
+},
 {
 "t": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
 "u": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
