@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T22:06:00Z",
+"updated": "2026-12-29T00:02:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 20
+"n": 19
 },
 {
 "name": "Breaking Defense",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1949,13 +1949,6 @@
 "s": "DIY Drones",
 "c": "Hobby og FPV",
 "ts": 1797918258
-},
-{
-"t": "Best SD Cards for FPV Drones, Action Cameras, Goggles, Radios and Blackbox",
-"u": "https://oscarliang.com/sd-cards-fpv/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1797897616
 }
 ],
 "nodate": [
