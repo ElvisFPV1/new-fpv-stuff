@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:22:35Z",
+"updated": "2026-12-30T12:32:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -213,6 +213,21 @@
 ]
 },
 {
+"t": "\"Magyar\" created the MADE scientific institute, where technologies for unmanned warfare will be developed",
+"c": "Krigen i Ukraina",
+"ts": 1798633740,
+"l": [
+{
+"s": "dev.ua",
+"u": "https://dev.ua/en/news/madiar-made-1798632890"
+},
+{
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/"
+}
+]
+},
+{
 "t": "Autoflight 2-tonne cargo eVTOLs start trial flights in complex Hong Kong airspace",
 "c": "Resten av verden",
 "ts": 1798626864,
@@ -256,30 +271,29 @@
 "u": "https://oscarliang.com/dji-goggles-mods/"
 }
 ]
-},
-{
-"t": "Ukraine Codifies Baton Superstar Drone With Starlink Connectivity and 80 km Range",
-"c": "Krigen i Ukraina",
-"ts": 1798491158,
-"l": [
-{
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/ukraine-codifies-baton-superstar-drone-with-starlink-connectivity-and-80-km-range/"
-},
-{
-"s": "United24 Media",
-"u": "https://united24media.com/defense-tech/ukraine-approves-the-baton-superstar-drone-with-starlink-and-a-40-km-tactical-radius-25634"
-}
-]
 }
 ],
 "items": [
+{
+"t": "\"Magyar\" created the MADE scientific institute, where technologies for unmanned warfare will be developed",
+"u": "https://dev.ua/en/news/madiar-made-1798632890",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798633740
+},
 {
 "t": "ACUA secures UK funding for offshore counter-drone USV project",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/acua-secures-uk-funding-for-offshore-counter-drone-usv-project/",
 "s": "Unmanned Airspace",
 "c": "Europa",
 "ts": 1798633233
+},
+{
+"t": "DJI App Code Names a New 360 Drone, and the Neo 3's Pictures Are Gone",
+"u": "https://dronexl.co/2026/12/30/dji-wa160-360-drone-leak-neo-3-images-removed-fly-app/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798633200
 },
 {
 "t": "Finland to Purchase Counter-Drone Radars Following Incident With Russian Kh-101 Missile",
