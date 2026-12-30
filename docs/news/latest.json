@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:32:19Z",
+"updated": "2026-12-30T14:43:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1785,13 +1785,6 @@
 "s": "Commercial UAV News",
 "c": "Resten av verden",
 "ts": 1798037089
-},
-{
-"t": "Warren Police Drone Finds Stabbing Suspect Hiding Under a Deck",
-"u": "https://dronexl.co/2026/12/23/warren-police-drone-thermal-stabbing-suspect-deck/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798036320
 }
 ],
 "nodate": [
