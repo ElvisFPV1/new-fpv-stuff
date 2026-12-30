@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:02:24Z",
+"updated": "2026-12-30T14:12:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -275,6 +275,13 @@
 ],
 "items": [
 {
+"t": "Axon’s $1.2B Skydio Deal: 79% Went to Skydio’s Existing Investors",
+"u": "https://dronexl.co/2026/12/30/axon-skydio-stake-37-percent-cash-secondary-closing/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798639200
+},
+{
 "t": "Ukrainian APS Passes Combat Test & Intercepts Russian Drones",
 "u": "https://militarnyi.com/en/news/ukrainian-aps-passes-combat-test-intercepts-russian-drones/",
 "s": "Militarnyi",
@@ -287,6 +294,13 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798636800
+},
+{
+"t": "OpenPlaceRules Launches Open Registry for Local Drone Flight Rules",
+"u": "https://www.suasnews.com/2026/12/openplacerules-launches-open-registry-for-local-drone-flight-rules/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798636243
 },
 {
 "t": "LAPD Buys 10 Drone Docks With $1.66M in Retail Theft Grant Money",
