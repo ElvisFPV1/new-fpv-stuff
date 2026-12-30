@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:42:14Z",
+"updated": "2026-12-30T18:55:28Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1806,13 +1806,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798056180
-},
-{
-"t": "Drone safety reporting: Here’s how you can make the skies safer",
-"u": "https://www.suasnews.com/2026/12/drone-safety-reporting-heres-how-you-can-make-the-skies-safer/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1798052028
 }
 ],
 "nodate": [
