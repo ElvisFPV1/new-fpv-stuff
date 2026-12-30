@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T23:32:02Z",
+"updated": "2026-12-30T03:29:32Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 19
+"n": 20
 },
 {
 "name": "Breaking Defense",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1841,20 +1841,6 @@
 "s": "dev.ua",
 "c": "Norden",
 "ts": 1798007520
-},
-{
-"t": "ha yang posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/how-to-match-fpv-motors-escs-and-batteries",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797996031
-},
-{
-"t": "Franck Li posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/how-to-reduce-vibration-in-an-fpv-drone",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1797995642
 }
 ],
 "nodate": [
