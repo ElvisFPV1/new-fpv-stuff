@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-30",
+  "title": "Israel vil ha én million droner – og Ukrainas Brave1 Market har passert én million bestillinger",
+  "intro": "I dagens utgave: Ingen droner krenket norsk luftrom i 2026, over 400 dronepiloter er rammet av et dataangrep, og Droneavisa har sjekket hvilke land som deler dronesone-filene fritt – mens en DJI-oppdatering skaper sonetrøbbel i Italia. Israel oppretter en egen drone- og robotgren med mål om én million droner, US Army kjøper angrepsdroner til 3000 dollar, og DJIs oppdateringsgaranti går ut for mange populære modeller. For FPV-folket: nakne O4 Pro-enheter på under 19 gram. Fra Ukraina: Brave1 Market passerer én million bestillinger, og KI og stemmestyrte svermer.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Ingen droner krenket norsk luftrom i 2026 – men kampflyene rykket ut over dobbelt så ofte",
+          "image": "https://image.forsvaretsforum.no/540498.jpg?imageId=540498&x=0&y=0&cropw=99.44&croph=100&panox=0&panoy=0&panow=99.44&panoh=100&width=1200&height=683",
+          "imageCredit": "Forsvaret (illustrasjonsbilde), via Forsvarets forum",
+          "imageAlt": "Norsk kampfly (illustrasjonsbilde)",
+          "paras": [
+            "Forsvaret har registrert bare to russiske krenkelser av norsk luftrom i 2026, viser tall Forsvarets forum har fått. Den første skjedde i juli, da et russisk maritimt patruljefly kom inn i luftrommet vest for Andøya. Den andre kom i desember, da et transportfly fra den russiske grensevakten (FSB) krysset inn i luftrommet øst for Vardø. Forsvaret mener begge trolig skyldtes navigasjonsfeil hos pilotene.",
+            "Det mest interessante for droneinteresserte er det som ikke skjedde: Forsvaret registrerte ingen krenkelser fra ubemannede luftfartøy eller droner i 2026. Det er verdt å merke seg i et år der droner over flyplasser, militærbaser og kritisk infrastruktur har preget nyhetsbildet i store deler av Europa, og der både Polen, Moldova og Finland har hatt russiske droner eller missiler inn over grensen bare de siste ukene.",
+            "Samtidig har det vært travelt for kampflyene. Per 17. desember hadde norske jagerfly rykket ut på NATO-oppdrag med hurtig reaksjonsberedskap (QRA) 91 ganger og identifisert 122 fly. Til sammenligning var tallet 89 i november og 41 for hele 2025. Sjefen for Forsvarets operative hovedkvarter, viseadmiral Rune Andersen, sier Norge opptrer fast og forutsigbart. Forsvaret understreker at en QRA-utrykning ikke betyr at luftrommet er krenket. VG omtalte tallene først."
+          ],
+          "links": [
+            {
+              "name": "Forsvarets forum",
+              "url": "https://forsvaretsforum.no/forsvarets-operative-hovedkvarter-luftforsvaret-nato/norsk-luftrom-krenket-to-ganger-i-2026/540357"
+            }
+          ]
+        },
+        {
+          "title": "Over 400 dronepiloter rammet av dataangrep – flygeplaner på avveie",
+          "paras": [
+            "Dronemagasinet melder at mer enn 400 dronepiloter er rammet av et dataangrep, og at flygeplaner har kommet på avveie. Selve saken ligger bak Dronemagasinets betalingsmur, og vi har ikke funnet andre åpne kilder som beskriver hendelsen ennå. Vi kan derfor ikke si hvilken tjeneste det gjelder eller hvilke opplysninger som er lekket.",
+            "Saken kommer to uker etter at den tsjekkiske Remote ID-produsenten Dronetag bekreftet et dataangrep der eier- og enhetsdata ble stjålet. Det er ikke kjent om de to sakene henger sammen. Bruker du en tredjepartstjeneste til å sende inn flygeplaner eller registrere operasjoner, er det lurt å følge med på e-post fra tjenesten og bytte passord hvis du blir varslet. Vi følger saken."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/over-400-dronepiloter-rammet-av-dataangrep-flygeplaner-pa-avveie/"
+            }
+          ]
+        },
+        {
+          "title": "Droneavisa spurte 14 land om dronesone-filene: Seks sier ja til fri bruk",
+          "paras": [
+            "Droneavisa har spurt luftfartsmyndighetene i 14 europeiske land om hvem som får bruke de offisielle filene med dronesoner, og på hvilke vilkår. Seks av landene svarer at filene kan brukes fritt. Spørsmålet er viktig for apputviklere og for piloter som vil ha oppdaterte soner rett inn i dronen eller i egne planleggingsverktøy, i stedet for å være låst til én app.",
+            "Saken er en oppfølging av Droneavisas tidligere gjennomgang av ED-269-formatet land for land. Den passer også godt med dagens sak fra Italia, der en DJI-oppdatering har gjort at Mavic 4 Pro ikke lenger godtar den italienske sonefila (se Europa-delen)."
+          ],
+          "links": [
+            {
+              "name": "Droneavisa",
+              "url": "https://droneavisa.no/dronesoner-europa-fri-bruk-myndighetene-svarer/"
+            },
+            {
+              "name": "Droneavisa: ED-269 land for land",
+              "url": "https://droneavisa.no/ed-269-dronesoner-europa-lisens-land-for-land/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "DJI Mavic 4 Pro avviser Italias dronesonekart etter desember-oppdateringen",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-mavic-4-pro-hovering-pine-forest-triple-camera.webp",
+          "imageCredit": "Air Photography, via DroneXL",
+          "imageAlt": "DJI Mavic 4 Pro over en furuskog",
+          "paras": [
+            "En DJI Mavic 4 Pro har sluttet å laste inn Italias offisielle dronesonefil etter DJIs desember-oppdatering, melder DroneXL. Fila kommer fra d-Flight, Italias nasjonale droneportal. Problemet er formatet: Dronen vil nå ha ED-318, som EASA bruker for dronesoner fra 1. januar, mens d-Flight fortsatt publiserer den eldre ED-269-fila.",
+            "Oppdateringen det gjelder er flyfirmware v01.00.1100 og DJI Fly 1.21.22, sluppet 17. desember. DJIs utgivelsesnotater sier bare at «noen kjente feil» er rettet. Det italienske nettstedet Quadricottero omtalte problemet først.",
+            "En italiensk utvikler (GitHub-bruker fabiov64) har allerede laget et gratis program for Windows og Mac, UAS Zone Filter, som konverterer fila. Det har en svakhet: Programmet beholder bare en sone hvis midtpunktet ligger innenfor sirkelen du tegner, så store soner kan falle ut. Utvikleren sier at sonefiler fra Sveits og Spania så ut til å fungere. DroneXL har ikke testet programmet selv.",
+            "Saken viser hvor sårbart systemet er i overgangen mellom formatene. For norske piloter er det et godt råd å sjekke at sonefila faktisk er lastet inn etter en firmware-oppdatering, og å bruke dronesoner.no før man flyr."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/29/dji-mavic-4-pro-italy-d-flight-zone-map-ed-318/"
+            }
+          ]
+        },
+        {
+          "title": "DJI støtter forslaget om et europeisk tillitsmerke for droner",
+          "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mavic-4-pro-drone-gun-shot-down-alabama.jpg?quality=82&strip=all&resize=1200,628",
+          "imageCredit": "Representasjonsbilde / Unsplash, via DroneDJ",
+          "imageAlt": "DJI-drone i lufta (representasjonsbilde)",
+          "paras": [
+            "DJI sier de støtter det foreslåtte European Trusted Drone Label (ETDL) og ønsker EU-kommisjonens arbeid med merket velkommen, skriver DroneDJ. En studie støttet av kommisjonen, «Trusted by Design», la fram foreløpige funn på EU Drone Summit i november, og skal etter planen være ferdig i januar 2027.",
+            "DJI viser til Local Data Mode (innført i 2017), frivillig datadeling, firmware-oppdateringer uten nett og FlightHub 2 On-Premises, der dataene blir på kundens egne servere. Selskapet viser også til en sikkerhetsvurdering fra det amerikanske firmaet OnDefend i 2026, som ifølge DJI ikke fant noen kritiske, høye eller middels alvorlige sårbarheter.",
+            "DroneDJ påpeker at funnene kommer fra DJIs eget materiale og gjelder systemene som ble testet. Merket kan få stor betydning for hvilke droner offentlige etater i Europa velger i årene som kommer."
+          ],
+          "links": [
+            {
+              "name": "DroneDJ",
+              "url": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/"
+            }
+          ]
+        },
+        {
+          "title": "Polske Droneradar legger ned etter nesten elleve år",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/droneradar-closing.jpeg?fit=800%2C450&ssl=1",
+          "imageCredit": "Droneradar, via sUAS News",
+          "imageAlt": "Droneradar-logo",
+          "paras": [
+            "Det polske UTM-selskapet Droneradar legger ned etter nesten elleve år, skriver grunnlegger Paweł Korzec på sUAS News. Appen DroneRadar kom i desember 2015 og ble en av de første appene i Europa som viste piloter hvor de kunne fly.",
+            "Selskapet var med på å utvikle PansaUTM, som senere ble overtatt av den polske flysikringstjenesten PANSA, og bidro til å forme de europeiske U-space-reglene. Droneradar deltok blant annet i U-space-prosjektet ICARUS, PJ34-W3 AURA under SESAR JU og 5GDRONES under Horizon 2020.",
+            "2026 ble det siste året, og alle prosjektene er avsluttet. Morselskapet dlapilota.pl overtar noen av forpliktelsene. Korzec skal nå jobbe med bemannet luftfart, flysikkerhet, elektronisk synlighet (Electronic Conspicuity) og oppdagelse av GNSS-forstyrrelser."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/droneradar-closing-a-chapter-after-nearly-11-years/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Israel oppretter egen drone- og robotgren – målet er én million droner innen 2028",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/israeli-soldier-flying-quadcopter-sunset.webp",
+          "imageCredit": "IDF Spokesperson's Unit, CC BY-SA 3.0, via DroneXL",
+          "imageAlt": "Israelsk soldat flyr en quadkopter i solnedgang",
+          "paras": [
+            "Den israelske hæren IDF lanserte mandag 28. desember en helt ny forsvarsgren: Robotics, Autonomous Systems and Depth Operations Force. Den ble åpnet av forsvarssjef Eyal Zamir på flybasen Tel Nof, og ledes av generalmajor Dan Goldfus. Det er IDFs fjerde forsvarsgren og den første nye siden 1999, skriver DroneXL.",
+            "Målet er rundt én million droner innen utgangen av 2028, i tillegg til om lag 10 000 bakkeroboter og 1000 autonome fartøy. Til sammenligning lette IDF så sent som i april etter 12 000 FPV-droner. Ifølge Globes kjøpte IDF i 2025 5000 droner fra XTEND til rundt 3500 shekel (omtrent 1050 dollar) stykket, og Ynet melder at hæren vil ha noen systemer ned mot 500 dollar.",
+            "DroneXL understreker at millionen er et mål, ikke en bestilling. Avhengig av pris vil det koste et sted mellom en halv og seks milliarder dollar, etter nettstedets egne regnestykker."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/29/idf-robotics-branch-one-million-drones-2028/"
+            }
+          ]
+        },
+        {
+          "title": "US Army kjøper 800 angrepsdroner til maks 3000 dollar – men leverer rammer, motorer og batterier selv",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/army-soldier-preps-fpv-attack-drone-schofield-barracks.webp",
+          "imageCredit": "U.S. Army / Pvt. Kahtia Babb, via DroneXL",
+          "imageAlt": "Amerikansk soldat klargjør en FPV-drone (ikke en Griffon-drone)",
+          "paras": [
+            "Griffon Aerospace fikk 21. desember to kontrakter fra den amerikanske hæren på 800 små angrepsdroner: 400 sjutommers og 400 titommers, til en pris på maksimalt 3000 dollar per stykk. Det spesielle er at hæren selv leverer rammer, motorer og batterier. De 3000 dollarene dekker elektronikk, montering og testing – stridshodet er heller ikke inkludert.",
+            "Med bakkestasjoner er kontraktene verdt opptil rundt 2,68 millioner dollar. De første 40 av hver størrelse skal leveres 15. februar, og de resterende 720 innen 1. mars. Dronene skal til Tobyhanna Army Depot i Pennsylvania for konkurransen Gauntlet III i mars.",
+            "Griffon har allerede fått ordre for 354 millioner dollar gjennom hærens dronemarkedsplass. Tallene kommer fra FlightBrief og SAM.gov, slik DroneXL gjengir dem. Modellen med at kunden leverer motorer og batterier minner om hvordan mange ukrainske enheter bygger FPV-droner av standardiserte deler."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/29/griffon-army-800-attack-drones-3000-parts-not-included/"
+            }
+          ]
+        },
+        {
+          "title": "Ondas får ny ordre på 15 millioner dollar for IRONWAVE",
+          "image": "https://dronelife.com/wp-content/uploads/2026/12/Ondas_IRONWAVE_Fielded_System-e1798559705157.jpg",
+          "imageCredit": "Ondas, via DroneLife",
+          "imageAlt": "IRONWAVE-system i felt",
+          "paras": [
+            "Ondas har fått en oppfølgingsordre på 15 millioner dollar for flere IRONWAVE-systemer, melder DroneLife, Unmanned Airspace og sUAS News. Kunden er ikke navngitt, men ordren utvider et eksisterende program. Leveransene starter i første kvartal 2027.",
+            "IRONWAVE er et containerbasert system der bakkeroboter og droner deler kommando og kontroll, kommunikasjon og strøm. Ondas lanserte systemet rundt juni i år, før Eurosatory i Paris, og sier det har fløyet hundrevis av operative oppdrag. Ordren er en milepæl for selskapets nye Land Systems-divisjon, og Ondas venter flere ordre i 2027."
+          ],
+          "links": [
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/"
+            },
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ondas-secures-usd-15-million-follow-on-order-for-ironwave-systems/"
+            },
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2026/12/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave/"
+            }
+          ]
+        },
+        {
+          "title": "Skydios Army-ordre på 3,1 millioner dollar går til Tadsjikistan",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/soldiers-retrieve-skydio-x10d-rio-grande-valley.webp",
+          "imageCredit": "Department of War / Sgt. Yvonne Lewis, via DroneXL",
+          "imageAlt": "Amerikanske soldater henter en Skydio X10D (arkivfoto)",
+          "paras": [
+            "En ordre fra US Army til Skydio på 3 128 334,80 dollar gjelder egentlig Tadsjikistan, viser et føderalt kontraktsregister ifølge DroneXL. Ordren ble signert 28. september, og arbeidet går fra 1. desember 2026 til 1. mai 2029. Hærens internasjonale droneprosjektkontor fører den som et Section 333-prosjekt for å bygge partnerlands kapasitet.",
+            "Registeret oppgir verken dronemodell eller antall. Skydio fikk ordren gjennom en femårig rammeavtale signert 12. juni. Den amerikanske ambassaden ga dessuten seks dronesystemer til en verdi av 2,3 millioner dollar til Tadsjikistans nasjonalgarde 2. oktober, uten at produsenten ble oppgitt."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/29/skydio-army-order-tajikistan-section-333/"
+            }
+          ]
+        },
+        {
+          "title": "SES AI: Opptil 250 000 dronebattericeller – men bare 20 000 er fast bestilt",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/08/us-drone-dominance-program-seal.webp",
+          "imageCredit": "DroneXL",
+          "imageAlt": "Drone Dominance-logoen på XPonential 2026",
+          "paras": [
+            "SES AI har signert en ikke-bindende intensjonsavtale om å levere opptil 250 000 battericeller til droner til en amerikansk batteripakkeprodusent som ikke er navngitt. Bare 20 000 celler, rundt åtte prosent, er en fast ordre med levering i første kvartal 2027. Resten er en prognose, skriver DroneXL.",
+            "Cellene lages i Chungju i Sør-Korea og selges som NDAA-kompatible. Det amerikanske Drone Dominance-rammeverket gjør celler fra land som ikke er på svartelisten til en fordel i fase 3 (februar 2027) og et krav i fase 4 (august 2027). Fabrikken i Chungju lager én million celler i året og skal tredoble kapasiteten innen utgangen av juni 2027."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/29/ses-ai-250000-drone-battery-cells-20000-firm-order/"
+            }
+          ]
+        },
+        {
+          "title": "DJIs oppdateringsgaranti går ut 31. desember for Mini 4 Pro, Air 3, Mavic 3 og flere",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/dji-air-3-hovering-autumn-trees.webp",
+          "imageCredit": "Air Photography, via DroneXL",
+          "imageAlt": "DJI Air 3 foran høstfargede trær",
+          "paras": [
+            "DJIs støttesider oppgir «garanterte programvareoppdateringer» til 31. desember 2026 for minst ti droner: Mini 4 Pro, Air 3, Mavic 3, Mini 3, Mavic 3 Classic, Mavic 3 Pro, Avata, Avata 2, Inspire 3 og FlyCart 30, i tillegg til kontrollerne RC, RC 2 og RC Pro. Det polske nettstedet DronMag oppdaget fristen først, skriver DroneXL.",
+            "Sidene forklarer ikke hva garantien faktisk dekker. DroneXL peker på at Mavic 3M bare var lovet oppdateringer til utgangen av 2024, men likevel har fått firmware datert 21. desember 2026. Det betyr at fristen ikke nødvendigvis betyr slutt på oppdateringer – men det er ikke lenger noe løfte."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/29/dji-guaranteed-software-updates-december-31-2026/"
+            }
+          ]
+        },
+        {
+          "title": "DJI vant konkurranseklausul-sak: Bambu Lab regnes som konkurrent",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/bambu-lab-3d-printers-studio-51-drones.webp",
+          "imageCredit": "Russ, 51 Drones, via DroneXL",
+          "imageAlt": "Bambu Lab 3D-skrivere",
+          "paras": [
+            "Arbeidsvoldgiften i Shenzhen har pålagt tre tidligere DJI-ansatte å betale tilbake karantenegodtgjørelsen sin, pluss erstatning, fordi de gikk til 3D-skriverprodusenten Bambu Lab. Voldgiften mente selskapene konkurrerer i betydelig grad. DJI argumenterte med at Bambu Lab kan printe dronekropper og propeller, og kan lage forbrukerdroner.",
+            "Ifølge Bambu Lab er erstatningen på 1–2 millioner yuan (rundt 149 000–298 000 dollar), og selskapet vil dekke de ansattes kostnader. De tre vil gå til søksmål. Klausulene varte i 9–12 måneder og omfattet 18–21 selskaper. Kinesiske Yicai omtalte saken først."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/29/dji-bambu-lab-non-compete-ruling-three-ex-employees/"
+            }
+          ]
+        },
+        {
+          "title": "Mann skjøt mot politidrone under flukt i Marysville",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-night-flight-thermal-camera.webp",
+          "imageCredit": "Skydio (arkivfoto), via DroneXL",
+          "imageAlt": "Skydio X10 i nattflyging (arkivfoto)",
+          "paras": [
+            "Politiet i Marysville i delstaten Washington sier en mann i 20-årene avfyrte flere skudd mot en politidrone som fulgte etter ham søndag kveld 27. desember. Han skal ha trengt seg inn hos eks-kjæresten og flyktet til fots med en pistol. Skuddene bommet.",
+            "Politiet sendte ut et varsel om å holde seg innendørs innenfor en radius på én mile, og to SWAT-team forhandlet i flere timer før mannen ble pågrepet. Ingen ble skadet. Rapportene oppgir ikke hvilken dronemodell politiet brukte."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/29/marysville-washington-police-drone-shot-at-swat-standoff/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Naken DJI O4 Pro: Oscar Liang sammenligner Flywoo og WalleFPV",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/04/WalleFPV-Naked-DJI-O4-Pro-Air-Unit-weight-saving.jpg",
+          "imageCredit": "Oscar Liang, via oscarliang.com",
+          "imageAlt": "WalleFPV naken O4 Pro på vekt",
+          "paras": [
+            "Oscar Liang har publisert en sammenligning av de «nakne» DJI O4 Pro-luftenhetene fra Flywoo og WalleFPV. En naken luftenhet har fått fjernet hus og kjøleribbe og sitter i en enkel brakett av aluminium, for å spare vekt på mikrodroner og lette cinewhooper.",
+            "I sin test av WalleFPV-versjonen målte Liang vekten til 18,85 gram (kamera 8,84 g, sender 9,14 g og antenner 0,87 g), mot 32,54 gram for en vanlig O4 Pro. Det er 42 prosent lettere. Braketten er laget av 6061-aluminium, og settet har med ND8-, ND16-, ND32- og UV-filtre, siden DJIs egne ND-filtre ikke lenger passer. Et gjør-det-selv-sett koster rundt 260 dollar.",
+            "Prisen er varme. På benken, uten luftstrøm og med senderen på 1200 mW, kom overopphetingsvarselet etter 40 sekunder, mot to minutter for originalen, og enheten slo seg av etter to minutter. Liangs dom: Dette er det mange har ventet på hvis man jakter gram, flyr med god luftstrøm og sjelden krasjer. Han fraråder det i varmt klima, i lukkede rammer og for piloter som krasjer mye.",
+            "I den nye artikkelen setter han Flywoo-settet opp mot WalleFPV for å finne ut hvem som lager den beste nakne O4 Pro."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang: Flywoo vs WalleFPV",
+              "url": "https://oscarliang.com/flywoo-naked-o4-pro-air-unit/"
+            },
+            {
+              "name": "Oscar Liang: WalleFPV Naked O4 Pro",
+              "url": "https://oscarliang.com/wallefpv-naked-o4-pro/"
+            }
+          ]
+        },
+        {
+          "title": "SkyPixel-konkurransen er tilbake – over 260 000 dollar i premier",
+          "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-SkyPixel-12th-annual-contest-2027.jpg?quality=82&strip=all&resize=1200,628",
+          "imageCredit": "DJI / SkyPixel, via DroneDJ",
+          "imageAlt": "Plakat for SkyPixels 12. konkurranse",
+          "paras": [
+            "DJIs foto- og videokonkurranse SkyPixel er tilbake for 12. gang, med premier for over 260 000 dollar. Temaet er «Your World Your Story», med kategoriene Landskap og Mennesker, hver med foto og video. Innsendingen åpnet 28. desember, fristen er 16. april 2027, og vinnerne kåres 25. mai.",
+            "Fire årsvinnere får premiepakker verdt over 16 000 dollar hver, og topp ti-plasseringene er verdt 3239 dollar. Blant premiene er DJI Inspire 3, Hasselblad X2D II 100C og DJI Ronin 4D-8K. KI-genererte bilder og video er ikke tillatt, og minst 40 prosent av en video må være filmet med godkjent utstyr. DroneXL påpeker at det denne gangen ikke er noen egen kategori for luftfoto."
+          ],
+          "links": [
+            {
+              "name": "DroneDJ",
+              "url": "https://dronedj.com/2026/12/29/dji-skypixel-2027-photography-contest/"
+            },
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/28/dji-skypixel-12th-contest-260000-prizes/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Brave1 Market har passert én million bestillinger – FPV og fiberoptiske droner blant de mest populære",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/large_1mil-unmanned-systems-ordered-on-brave1-market-site-en-a8039c5133-750x450.webp",
+          "imageCredit": "Ukrainas forsvarsdepartement, via Unmanned Airspace",
+          "imageAlt": "Grafikk: én million ubemannede systemer bestilt på Brave1 Market",
+          "paras": [
+            "Den statlige ukrainske markedsplassen Brave1 Market har registrert over én million bestillinger av ubemannede systemer siden starten i august 2025, verdt over 75 milliarder hryvnia, ifølge det ukrainske forsvarsdepartementet. Per 29. desember 2026 hadde soldatene bestilt 1 025 626 droner, bakkeroboter og EW-systemer, og over 846 000 enheter var levert.",
+            "Bare i 2026 ble det bestilt over 750 000 enheter for mer enn 64 milliarder hryvnia. Over 500 enheter har handlet, 200 av dem nye i år. Avskjæringsdroner, FPV-quadkoptere og fiberoptiske droner er blant det som bestilles mest.",
+            "Katalogen har over 9000 produkter, og nesten 2000 av dem kan kjøpes med e-poeng – poeng enhetene får for bekreftede treff. Gjennomsnittlig leveringstid for droner på lager er ni dager."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ukraines-brave1-market-surpasses-one-million-orders-for-unmanned-systems/"
+            }
+          ]
+        },
+        {
+          "title": "Magyar: KI har doblet dybden i analysene til Ukrainas dronestyrker",
+          "image": "https://dev.ua/storage/images/19/20/23/25/derived/af94081acc269f65d795a3be90d5c35d.webp",
+          "imageCredit": "dev.ua",
+          "imageAlt": "Robert «Magyar» Brovdi",
+          "paras": [
+            "Sjefen for Ukrainas ubemannede styrker (USF), Robert «Magyar» Brovdi, sier kunstig intelligens har gjort at styrken har doblet dybden i analysene sine. Hvert fullført oppdrag legger nå til ti indikatorer i en felles rapporteringsplattform, og dataene samles inn med en app som også virker uten nett. Tidligere brukte analytikerne bare rundt 25 prosent av potensialet i dataene, sa han på en pressekonferanse gjengitt av dev.ua.",
+            "Brovdi la vekt på en sikker, lukket sløyfe for å hindre datalekkasjer. Han sa også at han ikke venter at Putin vil snakke om å avslutte krigen de neste to årene. Tidligere har han spådd at droneoperatører vil slutte å gjøre det meste av dagens oppgaver innen seks til åtte måneder etter hvert som KI blir bedre."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558"
+            }
+          ]
+        },
+        {
+          "title": "Fedorovs selskap lager programvare for å styre droneverm med stemmen",
+          "image": "https://dev.ua/storage/images/30/82/50/97/derived/94761a172b41fe5ea349517f1e9e144a.webp",
+          "imageCredit": "dev.ua",
+          "imageAlt": "Mykhajlo Fedorov",
+          "paras": [
+            "Tidligere forsvarsminister Mykhajlo Fedorov sier selskapet hans, Mission Defense Partners, utvikler programvare som skal gjøre det mulig å styre en sverm av droner med stemmen og sende ut droneformasjoner på kommando. Det sa han i en podkast gjengitt av dev.ua.",
+            "Hovedfokuset er likevel humanoide roboter som skal overta infanteriets oppgaver ved fronten, i det han kaller en fullt autonom skyttergrav. Selskapet jobber også med rimelige missiler og radarer, har inngått samarbeid med polske JRH ASI om roboter, KI og antidronesystemer, og vil finne mottiltak mot Russlands satellittgruppe Rassvet."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/kompaniia-fedorova-rozrobliaie-soft-dlia-holosovoho-keruvannia-roiem-droniv-shcho-pro-tse-vidomo-1798538681"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var alt for i dag. Neste utgave kommer i morgen tidlig – godt nyttår når den tid kommer!"
+}
