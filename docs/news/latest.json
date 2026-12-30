@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:22:00Z",
+"updated": "2026-12-30T10:41:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -213,9 +213,24 @@
 ]
 },
 {
+"t": "Autoflight 2-tonne cargo eVTOLs start trial flights in complex Hong Kong airspace",
+"c": "Resten av verden",
+"ts": 1798626864,
+"l": [
+{
+"s": "Unmanned Airspace",
+"u": "https://www.unmannedairspace.info/uncategorized/autoflight-2-tonne-cargo-evtols-start-trial-flights-in-complex-hong-kong-airspace/"
+},
+{
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/"
+}
+]
+},
+{
 "t": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
 "c": "Resten av verden",
-"ts": 1798547800,
+"ts": 1798616200,
 "l": [
 {
 "s": "DroneDJ",
@@ -256,24 +271,23 @@
 "u": "https://united24media.com/defense-tech/ukraine-approves-the-baton-superstar-drone-with-starlink-and-a-40-km-tactical-radius-25634"
 }
 ]
-},
-{
-"t": "US Strikes Havana Harbour Over ‘Offensive Drone Programme’ – Rubio Shows Decade-Old Skywalker X8",
-"c": "Resten av verden",
-"ts": 1798449016,
-"l": [
-{
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/us-strikes-havana-harbour-over-offensive-drone-programme-rubio-shows-decade-old-skywalker-x8/"
-},
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "Autoflight 2-tonne cargo eVTOLs start trial flights in complex Hong Kong airspace",
+"u": "https://www.unmannedairspace.info/uncategorized/autoflight-2-tonne-cargo-evtols-start-trial-flights-in-complex-hong-kong-airspace/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798626864
+},
+{
+"t": "Ukrainian KAZ against drones has passed its baptism of fire",
+"u": "https://dev.ua/en/news/ukrainskyi-kaz-proty-droniv-proishov-boiove-khreshchennia-1798625218",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798626420
+},
 {
 "t": "How Many Docks Does a DFR Program Need? A Coverage Planning Guide for Agencies",
 "u": "https://enterprise-insights.dji.com/blog/how-many-docks-does-a-dfr-program-need-a-coverage-planning-guide-for-agencies",
@@ -289,11 +303,39 @@
 "ts": 1798623828
 },
 {
+"t": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
+"u": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1798617440
+},
+{
+"t": "DJI rolls out new firmware for Neo 2 drone and accessories",
+"u": "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1798616249
+},
+{
+"t": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
+"u": "https://dronedj.com/2026/12/29/dji-skypixel-2027-photography-contest/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1798616200
+},
+{
 "t": "Brazilian platform flagged tankers over the Caribbean 40 minutes before Trump ordered the Cuba strike",
 "u": "https://www.suasnews.com/2026/12/brazilian-platform-flagged-tankers-over-the-caribbean-40-minutes-before-trump-ordered-the-cuba-strike/",
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1798614616
+},
+{
+"t": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
+"u": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/",
+"s": "DroneDJ",
+"c": "Europa",
+"ts": 1798614158
 },
 {
 "t": "Who Makes the Best Naked DJI O4 Pro Air Unit? Flywoo vs WalleFPV",
@@ -520,25 +562,11 @@
 "ts": 1798553093
 },
 {
-"t": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
-"u": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1798552640
-},
-{
 "t": "Over 400 dronepiloter rammet av dataangrep – flygeplaner på avveie",
 "u": "https://www.dronemag.no/over-400-dronepiloter-rammet-av-dataangrep-flygeplaner-pa-avveie/",
 "s": "Dronemagasinet",
 "c": "Norge",
 "ts": 1798551979
-},
-{
-"t": "DJI rolls out new firmware for Neo 2 drone and accessories",
-"u": "https://dronedj.com/2026/12/29/neo-2-firmware-dji-drone/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1798551449
 },
 {
 "t": "Ondas Secures $15 Million Follow-On Order for Combat-Proven IRONWAVE",
@@ -567,20 +595,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1798550137
-},
-{
-"t": "DJI backs proposed European Trusted Drone Label, calls for evidence-based security standards",
-"u": "https://dronedj.com/2026/12/29/dji-drone-security-europe-etdl/",
-"s": "DroneDJ",
-"c": "Europa",
-"ts": 1798549358
-},
-{
-"t": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
-"u": "https://dronedj.com/2026/12/29/dji-skypixel-2027-photography-contest/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1798547800
 },
 {
 "t": "Tusk: – Drone som falt ned over Polen var russisk",
@@ -1764,20 +1778,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798023480
-},
-{
-"t": "Intelic and defense partners test integrated counter-drone systems in the Netherlands",
-"u": "https://cuashub.com/en/content/intelic-and-defense-partners-test-integrated-counter-drone-systems-in-the-netherlands/",
-"s": "CUAS Hub",
-"c": "Europa",
-"ts": 1798022059
-},
-{
-"t": "Virginia State Police Ask Drone Pilots to Stay Clear of I-64 Rockslide",
-"u": "https://dronexl.co/2026/12/23/virginia-state-police-drone-warning-i-64-rockslide/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798021800
 }
 ],
 "nodate": [
