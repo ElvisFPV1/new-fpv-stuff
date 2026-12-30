@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:58:52Z",
+"updated": "2026-12-30T13:04:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1771,27 +1771,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798032540
-},
-{
-"t": "Nvidia Chips Powered Iranian Drones that Attacked U.S. Forces",
-"u": "https://www.uasvision.com/2026/12/23/nvidia-chips-powered-iranian-drones-that-attacked-u-s-forces/",
-"s": "UAS Vision",
-"c": "Resten av verden",
-"ts": 1798030942
-},
-{
-"t": "U.S. Weighs Hitting Cuba's Reported Russian and Iranian Drones",
-"u": "https://dronexl.co/2026/12/23/us-cuba-strike-planning-drones-russia-iran-nyt/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1798030920
-},
-{
-"t": "Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology",
-"u": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/",
-"s": "DroneLife",
-"c": "Europa",
-"ts": 1798030819
 }
 ],
 "nodate": [
