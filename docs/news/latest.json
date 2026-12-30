@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:32:12Z",
+"updated": "2026-12-30T12:50:30Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -213,7 +213,7 @@
 ]
 },
 {
-"t": "\"Magyar\" created the MADE scientific institute, where technologies for unmanned warfare will be developed",
+"t": "\"Magyar\" has created a scientific institute, MADE Institute, where technologies for unmanned warfare will be developed",
 "c": "Krigen i Ukraina",
 "ts": 1798633740,
 "l": [
@@ -275,7 +275,7 @@
 ],
 "items": [
 {
-"t": "\"Magyar\" created the MADE scientific institute, where technologies for unmanned warfare will be developed",
+"t": "\"Magyar\" has created a scientific institute, MADE Institute, where technologies for unmanned warfare will be developed",
 "u": "https://dev.ua/en/news/madiar-made-1798632890",
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
