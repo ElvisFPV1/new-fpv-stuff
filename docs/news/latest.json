@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:02:25Z",
+"updated": "2026-12-30T11:21:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -275,6 +275,13 @@
 ],
 "items": [
 {
+"t": "DJI Mini 5 Pro owners, it’s time for a software check",
+"u": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1798629405
+},
+{
 "t": "Autoflight 2-tonne cargo eVTOLs start trial flights in complex Hong Kong airspace",
 "u": "https://www.unmannedairspace.info/uncategorized/autoflight-2-tonne-cargo-evtols-start-trial-flights-in-complex-hong-kong-airspace/",
 "s": "Unmanned Airspace",
@@ -294,6 +301,13 @@
 "s": "DJI Enterprise",
 "c": "Resten av verden",
 "ts": 1798625308
+},
+{
+"t": "OpenAI Codex Helps Design a 65 mm Drone and Its Flight Controller",
+"u": "https://dronexl.co/2026/12/30/openai-codex-lantern-65-indoor-drone-design/",
+"s": "DroneXL",
+"c": "Hobby og FPV",
+"ts": 1798624920
 },
 {
 "t": "Zelenskyj: Russland avfyrte 55 raketter og 350 droner",
