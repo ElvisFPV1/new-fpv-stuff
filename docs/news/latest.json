@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T06:32:37Z",
+"updated": "2026-12-30T07:38:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -1827,13 +1827,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1798012485
-},
-{
-"t": "Analog FPV on DJI Goggles 3 for Free: Tinkerglass Review",
-"u": "https://www.firstquadcopter.com/reviews/analog-fpv-on-dji-goggles-3-tinkerglass-review/",
-"s": "First Quadcopter",
-"c": "Hobby og FPV",
-"ts": 1798011488
 }
 ],
 "nodate": [
