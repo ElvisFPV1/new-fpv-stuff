@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T20:20:24Z",
+"updated": "2026-12-30T20:30:27Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1813,13 +1813,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798058700
-},
-{
-"t": "Germany Holds 2 Latvians In Alleged Arson Plot On Drone Parts Maker",
-"u": "https://dronexl.co/2026/12/23/germany-latvians-arrested-arson-plot-drone-parts-firm/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1798057800
 }
 ],
 "nodate": [
