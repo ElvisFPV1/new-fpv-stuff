@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:10:48Z",
+"updated": "2026-12-30T17:21:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Unusual Machines Is Hiring a Battery Assembler in Torrance",
+"u": "https://dronexl.co/2026/12/30/unusual-machines-is-hiring-a-battery-assembler-in-torrance/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798650000
+},
 {
 "t": "DroneBooth Patent Puts DJI and Skydio Docks Where There’s No Power",
 "u": "https://dronexl.co/2026/12/30/flying-lion-dronebooth-patent-dji-dock-skydio-dock-off-grid/",
