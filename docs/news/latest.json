@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:21:29Z",
+"updated": "2026-12-30T18:32:14Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1792,13 +1792,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1798052028
-},
-{
-"t": "USDOT Opens $9M Drone Inspection Grants: Up To 15 Awards, No DJI",
-"u": "https://dronexl.co/2026/12/23/usdot-diig-drone-inspection-grants-open-15-awards-february-2027/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798050480
 }
 ],
 "nodate": [
