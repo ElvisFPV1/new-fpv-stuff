@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T16:21:16Z",
+"updated": "2026-12-30T16:27:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
