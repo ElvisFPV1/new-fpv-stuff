@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T03:29:32Z",
+"updated": "2026-12-30T06:32:37Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1834,13 +1834,6 @@
 "s": "First Quadcopter",
 "c": "Hobby og FPV",
 "ts": 1798011488
-},
-{
-"t": "A Danish startup is developing a passive sensor network for drone detection. It will be tested in Ukraine in a few months. How it works",
-"u": "https://dev.ua/en/news/danskyi-startap-rozrobliaie-pasyvnu-sensornu-merezhu-dlia-vyiavlennia-droniv-vzhe-za-kilka-misiatsiv-ii-vyprobuiut-v-ukraini-yak-vona-pratsiuie-1797963744",
-"s": "dev.ua",
-"c": "Norden",
-"ts": 1798007520
 }
 ],
 "nodate": [
