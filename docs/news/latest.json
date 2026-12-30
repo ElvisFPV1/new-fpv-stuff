@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T08:11:58Z",
+"updated": "2026-12-30T09:14:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -286,7 +286,7 @@
 "u": "https://oscarliang.com/flywoo-naked-o4-pro-air-unit/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1798584603
+"ts": 1798584493
 },
 {
 "t": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
@@ -1799,20 +1799,6 @@
 "s": "Unmanned Airspace",
 "c": "Resten av verden",
 "ts": 1798018705
-},
-{
-"t": "Vigilant Aerospace launches FlightHorizon TEMPO 3.0 at Oklahoma spaceport",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/vigilant-aerospace-launches-flighthorizon-tempo-3-0-at-oklahoma-spaceport/",
-"s": "Unmanned Airspace",
-"c": "Resten av verden",
-"ts": 1798016964
-},
-{
-"t": "‘The government provided the drones, but not the resources to operate them’ – Klym Khvostenko on the gaps that foundations are filling",
-"u": "https://militarnyi.com/en/articles/the-government-provided-the-drones-but-not-the-resources-to-operate-them-klym-khvostenko-on-the-gaps-that-foundations-are-filling/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1798016943
 }
 ],
 "nodate": [
