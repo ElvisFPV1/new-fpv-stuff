@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T16:27:00Z",
+"updated": "2026-12-30T16:33:43Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Army Admits Light Troops Lack a Drone Killer, Asks Industry for One",
+"u": "https://dronexl.co/2026/12/30/army-m-shorad-increment-4-drone-killer-light-infantry/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798647600
+},
 {
 "t": "Pentagon Wants X-Ray Drones to Look Inside Suspected Nuclear Bombs",
 "u": "https://dronexl.co/2026/12/30/pentagon-dtra-x-ray-drones-inspect-nuclear-bombs-sbir/",
