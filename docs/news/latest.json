@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T19:32:09Z",
+"updated": "2026-12-30T20:20:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -274,6 +274,20 @@
 }
 ],
 "items": [
+{
+"t": "EHang Lanka awarded AOC from Sri Lanka’s CAA – first eVTOL commercial flights next year",
+"u": "https://www.unmannedairspace.info/uncategorized/ehang-lanka-awarded-aoc-from-sri-lankas-caa-first-evtol-commercial-flights-next-year/",
+"s": "Unmanned Airspace",
+"c": "Resten av verden",
+"ts": 1798661357
+},
+{
+"t": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?",
+"u": "https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798660843
+},
 {
 "t": "Benton County's $1.7M Skydio F10 Deal Starts in 2028, Mostly Software",
 "u": "https://dronexl.co/2026/12/30/benton-county-skydio-f10-axon-1-7-million-2028/",
@@ -1806,20 +1820,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798057800
-},
-{
-"t": "Drones Attack Sites in Russian Rostov-on-Don, Causing Power Supply Problems",
-"u": "https://militarnyi.com/en/news/drones-attack-sites-in-russian-rostov-on-don-causing-power-supply-problems/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1798057052
-},
-{
-"t": "Shield AI's Upright X-BAT Engine Run Reveals a Hidden Second Intake",
-"u": "https://dronexl.co/2026/12/23/shield-ai-x-bat-vertical-engine-run-auxiliary-inlet/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798056180
 }
 ],
 "nodate": [
