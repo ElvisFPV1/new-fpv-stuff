@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:43:09Z",
+"updated": "2026-12-30T14:51:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,27 @@
 }
 ],
 "items": [
+{
+"t": "Advanced Air Mobility’s Biggest Challenge May Be on the Ground",
+"u": "https://dronelife.com/2026/12/30/advanced-air-mobility-infrastructure-challenges/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798641825
+},
+{
+"t": "Tre av årets ti mest leste saker handlet om én og samme drone",
+"u": "https://www.dronemag.no/tre-av-arets-ti-mest-leste-saker-handlet-om-en-og-samme-drone/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1798641751
+},
+{
+"t": "Trump Heard Iran Sent Drones to Cuba. US Intel Hasn’t Backed It Up",
+"u": "https://dronexl.co/2026/12/30/trump-israeli-intelligence-iran-drones-cuba-mar-a-lago-reuters/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798641600
+},
 {
 "t": "Mavic 4 Pro’s Everest ‘Record’ Was Beaten by a Mavic 3 in 2022",
 "u": "https://dronexl.co/2026/12/30/dji-mavic-4-pro-everest-highest-drone-flight-claim-mavic-3/",
@@ -1771,20 +1792,6 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1798037940
-},
-{
-"t": "Killeen Police Launch Rooftop DFR Jan. 1 With a Public Flight Map",
-"u": "https://dronexl.co/2026/12/23/killeen-police-drone-first-responder-january-2027/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798037160
-},
-{
-"t": "Behind the Scenes of a Drone Light Show",
-"u": "https://www.commercialuavnews.com/behind-the-scenes-of-a-drone-light-show",
-"s": "Commercial UAV News",
-"c": "Resten av verden",
-"ts": 1798037089
 }
 ],
 "nodate": [
