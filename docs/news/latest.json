@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:02:24Z",
+"updated": "2026-12-30T10:12:08Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "How Many Docks Does a DFR Program Need? A Coverage Planning Guide for Agencies",
+"u": "https://enterprise-insights.dji.com/blog/how-many-docks-does-a-dfr-program-need-a-coverage-planning-guide-for-agencies",
+"s": "DJI Enterprise",
+"c": "Resten av verden",
+"ts": 1798625308
+},
 {
 "t": "Zelenskyj: Russland avfyrte 55 raketter og 350 droner",
 "u": "https://www.nrk.no/nyheter/zelenskyj_-russland-avfyrte-55-raketter-og-350-droner-1.18098978",
@@ -1778,13 +1785,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798020960
-},
-{
-"t": "Replacing DJI Mavic and Matrice: Ukraine’s SkyFall Unveils Shrike SELENA Drone with Optical Navigation and AI",
-"u": "https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1798020619
 }
 ],
 "nodate": [
