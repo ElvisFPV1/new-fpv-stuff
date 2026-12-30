@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:50:36Z",
+"updated": "2026-12-30T10:52:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1783,6 +1783,7 @@
 "nodate": [
 "https://cuashub.com/en/content/improvised-explosive-device-lexicon/",
 "https://cuashub.com/en/content/jiatf-401-shifts-c-uas-evaluation-from-one-off-demos-to-continuous-testing/",
+"https://cuashub.com/en/content/u-n-releases-guidance-to-address-terrorist-use-of-uas/",
 "https://digitalstate.gov.ua/news/tech/aeromotors-masshtabuye-vlasne-vyrobnytstvo-dvyhuniv-dlia-droniv",
 "https://digitalstate.gov.ua/news/tech/brave1-to-present-ukrainian-drones-and-defense-tech-to-us-investors",
 "https://digitalstate.gov.ua/news/tech/ukraine-launches-national-student-fpv-drone-racing-league-to-boost-miltech-skills",
