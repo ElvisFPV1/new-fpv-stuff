@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T13:13:43Z",
+"updated": "2026-12-30T13:35:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,20 @@
 }
 ],
 "items": [
+{
+"t": "Ukrainian APS Passes Combat Test & Intercepts Russian Drones",
+"u": "https://militarnyi.com/en/news/ukrainian-aps-passes-combat-test-intercepts-russian-drones/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798636966
+},
+{
+"t": "Florida Bill Would Map Air Taxi Corridors Along Its Highways",
+"u": "https://dronexl.co/2026/12/30/florida-hb-83-aerial-highway-network-air-taxi/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798636800
+},
 {
 "t": "LAPD Buys 10 Drone Docks With $1.66M in Retail Theft Grant Money",
 "u": "https://dronexl.co/2026/12/30/lapd-skydio-drone-docks-retail-theft-grant-axon/",
@@ -1771,13 +1785,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798033440
-},
-{
-"t": "Ankeny, Iowa Votes 5-0 Against $10.4M Axon Deal That Bundled Drones",
-"u": "https://dronexl.co/2026/12/23/ankeny-iowa-rejects-10-4m-axon-drone-first-responder-deal/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798032540
 }
 ],
 "nodate": [
