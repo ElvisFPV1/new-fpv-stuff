@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:55:28Z",
+"updated": "2026-12-30T19:11:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 20
+"n": 19
 },
 {
 "name": "Breaking Defense",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "DJI says goodbye to four drones that changed commercial flying",
+"u": "https://dronedj.com/2026/12/30/dji-phantom-4-drone-support/",
+"s": "DroneDJ",
+"c": "Resten av verden",
+"ts": 1798657740
+},
 {
 "t": "Droneflyging nyttårsaften kan være risikofylt – her er gode råd",
 "u": "https://www.dronemag.no/droneflyging-nyttarsaften-kan-vaere-risikofylt-her-er-gode-rad/",
