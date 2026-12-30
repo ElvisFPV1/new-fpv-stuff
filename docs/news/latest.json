@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:52:25Z",
+"updated": "2026-12-30T11:02:25Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -1771,13 +1771,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798025535
-},
-{
-"t": "Quantum Systems Hits $11 Billion Valuation, Keeps Round Size Quiet",
-"u": "https://dronexl.co/2026/12/23/quantum-systems-11-billion-valuation-series-d-extension/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1798023480
 }
 ],
 "nodate": [
