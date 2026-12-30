@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T15:43:48Z",
+"updated": "2026-12-30T15:54:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine allocates EUR 1 billion from EU loan to expand defence production, including C-UAS",
+"u": "https://www.unmannedairspace.info/latest-news-and-information/ukraine-allocates-eur-1-billion-from-eu-loan-to-expand-defence-production-including-c-uas/",
+"s": "Unmanned Airspace",
+"c": "Krigen i Ukraina",
+"ts": 1798645885
+},
 {
 "t": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
 "u": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/",
@@ -1785,13 +1792,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798041859
-},
-{
-"t": "Ukrainian PG Robotics has created a technology for producing FPV drones in three sea containers",
-"u": "https://dev.ua/en/news/drony-z-konteineriv-pg-robotics-1798040229",
-"s": "dev.ua",
-"c": "Krigen i Ukraina",
-"ts": 1798040760
 }
 ],
 "nodate": [
