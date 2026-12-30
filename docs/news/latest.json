@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:02:25Z",
+"updated": "2026-12-30T12:12:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Parker Wants Residents' Input Before Its Drone Hub Freeze Ends",
+"u": "https://dronexl.co/2026/12/30/parker-colorado-drone-delivery-open-house-january-7/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798632000
+},
 {
 "t": "DJI Mini 5 Pro owners, it’s time for a software check",
 "u": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
@@ -1792,6 +1799,7 @@
 "https://en.defence-ua.com/news/iran_claims_it_downed_or_captured_11_us_mqm_170_outlaw_drones_in_40_days_target_drones_possibly_repurposed_for_spying-20689.html",
 "https://en.defence-ua.com/news/rare_russian_upyr_k_strike_drone_among_5067_aerial_targets_destroyed_by_ukraines_3rd_army_corps_video-20790.html",
 "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
+"https://en.defence-ua.com/news/russia_launches_over_400_missiles_and_drones_against_ukraine_hours_before_new_year_ceasefire-20927.html",
 "https://en.defence-ua.com/news/russian_drone_enters_poland_instead_attack_ukrainemilitary_suggests_likely_cause-20888.html",
 "https://en.defence-ua.com/news/russians_test_upgraded_geran_drone_at_destroyed_antonivskyi_bridge_near_kherson_video-20734.html",
 "https://en.defence-ua.com/news/thousands_of_hx_2_drones_have_already_arrived_in_ukraine_while_the_us_is_producing_as_many_as_it_wants_despite_having_no_contract-20710.html",
