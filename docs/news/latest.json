@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:50:30Z",
+"updated": "2026-12-30T12:58:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "BLM Would Write Drones Into Its Off-Road Vehicle Rules by Name",
+"u": "https://dronexl.co/2026/12/30/blm-drones-off-highway-vehicles-proposed-rule/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798634400
+},
 {
 "t": "\"Magyar\" has created a scientific institute, MADE Institute, where technologies for unmanned warfare will be developed",
 "u": "https://dev.ua/en/news/madiar-made-1798632890",
@@ -1785,13 +1792,6 @@
 "s": "DroneLife",
 "c": "Europa",
 "ts": 1798030819
-},
-{
-"t": "Russia Develops Kvadriga 2.0 Hybrid Transporter Capable of Operating as UGV",
-"u": "https://militarnyi.com/en/news/russia-develops-kvadriga-20-hybrid-transporter-capable-of-operating-as-ugv/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1798030385
 }
 ],
 "nodate": [
