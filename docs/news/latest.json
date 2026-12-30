@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:12:02Z",
+"updated": "2026-12-30T12:22:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,27 @@
 }
 ],
 "items": [
+{
+"t": "ACUA secures UK funding for offshore counter-drone USV project",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/acua-secures-uk-funding-for-offshore-counter-drone-usv-project/",
+"s": "Unmanned Airspace",
+"c": "Europa",
+"ts": 1798633233
+},
+{
+"t": "Finland to Purchase Counter-Drone Radars Following Incident With Russian Kh-101 Missile",
+"u": "https://militarnyi.com/en/news/finland-to-purchase-counter-drone-radars-following-incident-with-russian-kh-101-missile/",
+"s": "Militarnyi",
+"c": "Norden",
+"ts": 1798632965
+},
+{
+"t": "Politiet henla LT-anmeldelse av droneflyging over barnetoget 17. mai",
+"u": "https://www.dronemag.no/politiet-henla-lt-anmeldelse-av-droneflyging-over-barnetoget-17-mai/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1798632944
+},
 {
 "t": "Parker Wants Residents' Input Before Its Drone Hub Freeze Ends",
 "u": "https://dronexl.co/2026/12/30/parker-colorado-drone-delivery-open-house-january-7/",
@@ -1757,13 +1778,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798030385
-},
-{
-"t": "Secret Service Reviews Doral Drone Report on G20 Ban's Last Day",
-"u": "https://dronexl.co/2026/12/23/secret-service-doral-drone-day-after-g20-tfr/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798028040
 }
 ],
 "nodate": [
