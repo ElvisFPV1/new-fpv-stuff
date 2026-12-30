@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T09:56:00Z",
+"updated": "2026-12-30T10:02:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1785,20 +1785,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798020619
-},
-{
-"t": "Ukraine's F-16s Fly Through the Debris of the Drones They Kill",
-"u": "https://dronexl.co/2026/12/23/ukraine-f-16-drone-debris-damage-belgium-sabena/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1798020120
-},
-{
-"t": "Rheinmetall secures Swiss contract for eight Skyranger 35 counter-drone systems",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/rheinmetall-secures-swiss-contract-for-eight-skyranger-35-counter-drone-systems/",
-"s": "Unmanned Airspace",
-"c": "Europa",
-"ts": 1798019839
 }
 ],
 "nodate": [
