@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T15:32:14Z",
+"updated": "2026-12-30T15:43:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -213,6 +213,21 @@
 ]
 },
 {
+"t": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
+"c": "Resten av verden",
+"ts": 1798644828,
+"l": [
+{
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/"
+},
+{
+"s": "The War Zone",
+"u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+}
+]
+},
+{
 "t": "\"Magyar\" has created a scientific institute, MADE Institute, where technologies for unmanned warfare will be developed",
 "c": "Krigen i Ukraina",
 "ts": 1798633740,
@@ -256,24 +271,16 @@
 "u": "https://dronexl.co/2026/12/28/dji-skypixel-12th-contest-260000-prizes/"
 }
 ]
-},
-{
-"t": "Analog FPV on DJI Goggles N3 with the OpenN3Display Mod",
-"c": "Hobby og FPV",
-"ts": 1798538584,
-"l": [
-{
-"s": "First Quadcopter",
-"u": "https://www.firstquadcopter.com/news/analog-fpv-on-dji-goggles-n3-with-the-openn3display-mod/"
-},
-{
-"s": "Oscar Liang",
-"u": "https://oscarliang.com/dji-goggles-mods/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
+"u": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798644828
+},
 {
 "t": "AeroNous presents counter-drone systems to Chilean Army",
 "u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/aeronous-presents-counter-drone-systems-to-chilean-army/",
