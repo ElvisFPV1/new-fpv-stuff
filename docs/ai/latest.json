@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:55:10Z",
+"updated": "2026-12-31T18:00:04Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -334,6 +334,13 @@
 ],
 "items": [
 {
+"t": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+"u": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+"s": "AWS Machine Learning",
+"c": "AI ellers",
+"ts": 1798739775
+},
+{
 "t": "Spackit",
 "u": "https://www.futuretools.io/tools/spackit-b94795ad",
 "s": "FutureTools",
@@ -374,13 +381,6 @@
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798737902
-},
-{
-"t": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV2hSQWxubmQ3SE5nME1hM2pldVFDSVAyaktYT0lpa1EtYlhHQ2xhOGFUZlV3TXFIckhOdkRkbG1fOVFSaEd2V2t2TlduQ0NtTXNHOW05YkZpWFVYcjBibzdzSl9OMHhhOXc?oc=5",
-"s": "The Register",
-"c": "AI ellers",
-"ts": 1798737668
 },
 {
 "t": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",

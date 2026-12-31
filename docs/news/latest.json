@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:55:10Z",
+"updated": "2026-12-31T18:00:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Launch & Recovery Systems, Fuel Solutions, Datalinks & Propulsion Testing for UAVs",
+"u": "https://www.unmannedsystemstechnology.com/2026/12/launch-recovery-systems-fuel-solutions-datalinks-propulsion-testing-for-uavs/",
+"s": "Unmanned Systems Technology",
+"c": "Resten av verden",
+"ts": 1798739970
+},
 {
 "t": "Buena Park Votes 3-2 to Tie Its Police Drones to Axon Until 2037",
 "u": "https://dronexl.co/2026/12/31/buena-park-axon-10-year-skydio-drone-contract-3-2-vote/",
