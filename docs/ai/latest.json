@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T22:22:14Z",
+"updated": "2026-12-31T22:40:40Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -334,11 +334,25 @@
 ],
 "items": [
 {
+"t": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+"u": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+"s": "SiliconANGLE",
+"c": "Chatboter og modeller",
+"ts": 1798756514
+},
+{
 "t": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
 "u": "https://latent.space/p/2026-recap/",
 "s": "Latent Space",
 "c": "Koding og agenter",
 "ts": 1798753060
+},
+{
+"t": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+"u": "https://twitter.com/thdxr/status/2138493207973376212",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798751555
 },
 {
 "t": "No needle needed! Play your records with an iPhone camera and GPT instead",
@@ -1118,7 +1132,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1676,13 +1690,6 @@
 "s": "SiliconANGLE",
 "c": "AI ellers",
 "ts": 1798154520
-},
-{
-"t": "In defense of OpenAI’s anti-capitalist poet AI agents",
-"u": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-"s": "TechCrunch",
-"c": "Koding og agenter",
-"ts": 1798151562
 }
 ],
 "nodate": [
