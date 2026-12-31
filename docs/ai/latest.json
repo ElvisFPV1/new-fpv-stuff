@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:19:46Z",
+"updated": "2026-12-31T18:24:33Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -334,6 +334,13 @@
 ],
 "items": [
 {
+"t": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+"u": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+"s": "ZDNET",
+"c": "AI ellers",
+"ts": 1798740308
+},
+{
 "t": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
 "u": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
 "s": "AWS Machine Learning",
@@ -360,6 +367,13 @@
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798737902
+},
+{
+"t": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV2hSQWxubmQ3SE5nME1hM2pldVFDSVAyaktYT0lpa1EtYlhHQ2xhOGFUZlV3TXFIckhOdkRkbG1fOVFSaEd2V2t2TlduQ0NtTXNHOW05YkZpWFVYcjBibzdzSl9OMHhhOXc?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798737668
 },
 {
 "t": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh",
@@ -493,6 +507,13 @@
 "s": "The Decoder",
 "c": "AI ellers",
 "ts": 1798710957
+},
+{
+"t": "Agnes-3.1-Flash (image text to text) from Agnes-AI",
+"u": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+"s": "Hugging Face",
+"c": "Kjør selv",
+"ts": 1798710556
 },
 {
 "t": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
