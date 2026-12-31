@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:00:11Z",
+"updated": "2026-12-31T16:23:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -38,8 +38,8 @@
 },
 {
 "name": "Defense Advancement",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "UAS Weekly",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Blackbird Drone Makes Record Time at Bambu Lab Race in South Africa",
+"u": "https://dronelife.com/2026/12/31/blackbird-drone-makes-record-time-at-bambu-lab-race-in-south-africa/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798733833
+},
 {
 "t": "Aurora Police Drone Helps Find Missing Boy Near Active Train Tracks",
 "u": "https://dronexl.co/2026/12/31/aurora-illinois-police-drone-finds-missing-boy-train-tracks/",
