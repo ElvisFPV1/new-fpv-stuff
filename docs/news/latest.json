@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T21:03:57Z",
+"updated": "2026-12-31T22:03:03Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 21
+"n": 20
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -232,17 +232,17 @@
 ]
 },
 {
-"t": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
-"c": "Resten av verden",
-"ts": 1798644828,
+"t": "Should You Buy DJI Goggles 3 or N3 Just for Analog FPV?",
+"c": "Hobby og FPV",
+"ts": 1798745914,
 "l": [
 {
-"s": "DroneLife",
-"u": "https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/"
+"s": "Oscar Liang",
+"u": "https://oscarliang.com/buy-dji-g3-n3-analog/"
 },
 {
-"s": "The War Zone",
-"u": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+"s": "First Quadcopter",
+"u": "https://www.firstquadcopter.com/news/analog-fpv-on-dji-goggles-n3-with-the-openn3display-mod/"
 }
 ]
 },
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Should You Buy DJI Goggles 3 or N3 Just for Analog FPV?",
+"u": "https://oscarliang.com/buy-dji-g3-n3-analog/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798745914
+},
 {
 "t": "DJI Zenmuse P2 Gets Korean Radio Certification Six Years After the P1",
 "u": "https://dronexl.co/2026/12/31/dji-zenmuse-p2-korea-radio-registry-zp2/",
