@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T01:46:12Z",
+"updated": "2026-12-31T06:23:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1792,13 +1792,6 @@
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1798094293
-},
-{
-"t": "Har funnet missil eller drone som ble skutt ned i Finland",
-"u": "https://www.nrk.no/nyheter/har-funnet-missil-eller-drone-som-ble-skutt-ned-i-finland-1.18098247",
-"s": "NRK",
-"c": "Norden",
-"ts": 1798093066
 }
 ],
 "nodate": [
