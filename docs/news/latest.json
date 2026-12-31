@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T20:29:42Z",
+"updated": "2026-12-31T21:03:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 20
+"n": 21
 },
 {
 "name": "Breaking Defense",
@@ -1754,13 +1754,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798174800
-},
-{
-"t": "Vigilant's Spaceport Drone Software Now Warns When a Radar Goes Dark",
-"u": "https://dronexl.co/2026/12/24/vigilant-aerospace-flighthorizon-tempo-3-0-oklahoma-infinity-one-spaceport/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798145820
 }
 ],
 "nodate": [
