@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:13:42Z",
+"updated": "2026-12-31T15:21:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1733,13 +1733,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798126020
-},
-{
-"t": "Poland to Send Ukraine Two MiG-29s After Drone Swap Stalled",
-"u": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1798125240
 }
 ],
 "nodate": [
