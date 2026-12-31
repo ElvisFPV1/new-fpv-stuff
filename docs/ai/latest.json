@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:20:09Z",
+"updated": "2026-12-31T19:31:07Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "No Film School",
@@ -287,6 +287,21 @@
 ]
 },
 {
+"t": "The Rundown's 2026 year in review",
+"c": "AI ellers",
+"ts": 1798714800,
+"l": [
+{
+"s": "The Rundown AI",
+"u": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review"
+},
+{
+"s": "Creative Bloq",
+"u": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason"
+}
+]
+},
+{
 "t": "Alibaba's Qwen-Image-3.5 promises pixel-level stability through hundreds of edits",
 "c": "Bilde, video og lyd",
 "ts": 1798657200,
@@ -315,24 +330,23 @@
 "u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
 }
 ]
-},
-{
-"t": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
-"c": "AI ellers",
-"ts": 1798585852,
-"l": [
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
-},
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "AI is coming up with math that even experts find strange",
+"u": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798745278
+},
+{
+"t": "Every new Democrat in the House has campaign money from people at Anthropic",
+"u": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798743634
+},
 {
 "t": "The AI graveyard: a running list of projects and startups that didn’t make it",
 "u": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
@@ -1655,13 +1669,6 @@
 "s": "PetaPixel",
 "c": "Bilde, video og lyd",
 "ts": 1798142442
-},
-{
-"t": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-"u": "https://latent.space/p/greptile/",
-"s": "Latent Space",
-"c": "AI ellers",
-"ts": 1798140142
 }
 ],
 "nodate": [
