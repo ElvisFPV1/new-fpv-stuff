@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:13:48Z",
+"updated": "2026-12-31T23:21:53Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -268,25 +268,6 @@
 ]
 },
 {
-"t": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-"c": "Chatboter og modeller",
-"ts": 1798552927,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXBlWktYRDJkNHVYRHpDcTNKRU5wQzdNRTFNZjlockUyOE1nYUlwTjNKWVdaMGp1alRnTFpaRkloLWlLOE0zeXQzUWRCU2tfX3g0QTVkamJYN1c5T3B0c2FUNm5nVV8wWFIwd3RQazI3SFJyaWpXcXowb1lTUU01VWxPSm03dDh4R01RZnNPYTNWU1FKaG13eko1Z256cFpRQkR0SXBBTDR3cUlQSmVDRHFpdk5OUFVlYXAw?oc=5"
-},
-{
-"s": "The Verge",
-"u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-},
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
-}
-]
-},
-{
 "t": "Alibaba's Qwen-Image-3.5 promises pixel-level stability through hundreds of edits",
 "c": "Bilde, video og lyd",
 "ts": 1798657200,
@@ -328,6 +309,21 @@
 {
 "s": "The Decoder",
 "u": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+}
+]
+},
+{
+"t": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+"c": "AI ellers",
+"ts": 1798542010,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVNGZ0Q1cVdpQUY4cTNnU2RaTmNEUnhaTHRBVUw2TWVudVlTMzRacmhFTzZoVTBPZWpXS1dIQjZTRlBqNk5rM2hfcjZ3TWIyemdMVEhQZEYtRE9fbHBuS1pwNEdjMm9TeDkxUU9CblpoN2JpRkYwTXRGZ19GSnR6UGNURGppeGp4Q0Z2LTlpUDk0Nm1CZWU4MWtaU2JMZFh0c0N5eTBLT0lYdUtR?oc=5"
+},
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/"
 }
 ]
 }
@@ -649,6 +645,13 @@
 "ts": 1798689722
 },
 {
+"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798688947
+},
+{
 "t": "River-1-Base (text generation) from riverai-org",
 "u": "https://huggingface.co/riverai-org/River-1-Base",
 "s": "Hugging Face",
@@ -766,13 +769,6 @@
 "s": "AlternativeTo",
 "c": "AI ellers",
 "ts": 1798656055
-},
-{
-"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798655640
 },
 {
 "t": "Medical journal NEJM AI makes AI checks a standard part of peer review",
@@ -1146,7 +1142,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
