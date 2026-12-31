@@ -61,6 +61,10 @@ def category(src, title):
     return CATS[d]
 
 
+def wanted(src, t):
+    return len(t) >= 8 and not SKIP_RE.search(t) and (not src.get("ai_only") or bool(AI_RE.search(t)))
+
+
 def clean(t):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(t or "")))).strip()
 
@@ -225,8 +229,9 @@ def main():
         old = json.load(open(OUT, encoding="utf-8"))
     except Exception:
         old = {}
-    names = {s["name"] for s in sources}
-    prev = {it["u"]: it for it in old.get("items", []) if it["s"] in names}
+    by = {s["name"]: s for s in sources}
+    # earlier headlines go through today's rules again, so a changed rule or a removed source works at once
+    prev = {it["u"]: {**it, "c": category(by[it["s"]], it["t"])} for it in old.get("items", []) if it["s"] in by and wanted(by[it["s"]], it["t"])}
     nodate = list(old.get("nodate", []))
     known = frozenset(prev) | frozenset(nodate)
     with ThreadPoolExecutor(16) as ex:
@@ -240,7 +245,7 @@ def main():
         n = 0
         for it in sorted(items, key=lambda x: -(x["ts"] or 0)):
             t = it["t"]
-            if len(t) < 8 or SKIP_RE.search(t) or (src.get("ai_only") and not AI_RE.search(t)):
+            if not wanted(src, t):
                 continue
             was = prev.get(it["u"])
             ts = min(it["ts"] or (was["ts"] if was else now), now)
