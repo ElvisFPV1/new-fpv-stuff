@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:35:50Z",
+"updated": "2026-12-31T17:11:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -23,13 +23,13 @@
 },
 {
 "name": "NRK",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 20
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -88,8 +88,8 @@
 },
 {
 "name": "Unmanned Systems Technology",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "UAS Vision",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -279,6 +279,13 @@
 ],
 "items": [
 {
+"t": "Army Pays Teradar $11.5M to Build Drone Sensors It Says Beat Radar",
+"u": "https://dronexl.co/2026/12/31/army-teradar-11-5-million-terahertz-drone-sensors-vpats/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798735200
+},
+{
 "t": "Future of Air Taxis? Joby Thinks That It’s Quieter Rotors",
 "u": "https://dronelife.com/2026/12/31/future-of-air-taxis-joby-thinks-that-its-quieter-rotors/",
 "s": "DroneLife",
@@ -396,6 +403,13 @@
 "s": "Forsvarets forum",
 "c": "Norge",
 "ts": 1798701509
+},
+{
+"t": "Multi-Sensor Airspace Awareness & Counter-UAS Software for Drone Detection, Tracking & Incident Response",
+"u": "https://www.unmannedsystemstechnology.com/2026/12/multi-sensor-airspace-awareness-counter-uas-software-for-drone-detection-tracking-incident-response/",
+"s": "Unmanned Systems Technology",
+"c": "Resten av verden",
+"ts": 1798679582
 },
 {
 "t": "Review: Flywoo Firefly W18 – A 1S Tiny Whoop With DJI O4 Pro!",
@@ -1754,13 +1768,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798133580
-},
-{
-"t": "Scout AI Is Hiring a Test Program Manager in Sunnyvale",
-"u": "https://dronexl.co/2026/12/24/scout-ai-is-hiring-a-test-program-manager-in-sunnyvale/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798131600
 }
 ],
 "nodate": [
