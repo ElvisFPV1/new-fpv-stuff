@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:32:45Z",
+"updated": "2026-12-31T14:51:44Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -184,7 +184,7 @@
 {
 "name": "United24 Media",
 "ok": true,
-"n": 23
+"n": 22
 },
 {
 "name": "Digital State UA",
@@ -1733,13 +1733,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798124340
-},
-{
-"t": "Swarmer Unwinds Vataga Drone Deal 39 Days After Closing It",
-"u": "https://dronexl.co/2026/12/24/swarmer-unwinds-vataga-drone-deal-meta-bureau-fees-cut-sec-filings/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798123500
 }
 ],
 "nodate": [
