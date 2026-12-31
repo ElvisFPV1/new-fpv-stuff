@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T20:29:42Z",
+"updated": "2026-12-31T20:45:35Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -335,10 +335,10 @@
 "items": [
 {
 "t": "No needle needed! Play your records with an iPhone camera and GPT instead",
-"u": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMS00YzNrSTEwWWhPTWFWcDA0SWFYMFE0TmxIVUlxXzVFenZtN2Y0enluLWtXUEktTWpIemtwTTkwT0JUdmFuWGFIanNYZnhZeUVfUVRlNEhLWkdyMWg2VGg2WkxwZ01hNWc?oc=5",
 "s": "The Register",
 "c": "AI ellers",
-"ts": 1798746170
+"ts": 1798746333
 },
 {
 "t": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
@@ -1676,13 +1676,6 @@
 "s": "SiliconANGLE",
 "c": "Koding og agenter",
 "ts": 1798146544
-},
-{
-"t": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
-"u": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
-"s": "SiliconANGLE",
-"c": "AI ellers",
-"ts": 1798144857
 }
 ],
 "nodate": [
