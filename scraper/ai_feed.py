@@ -99,6 +99,7 @@ def article(url):
         m = re.search(pat, raw, re.I | re.S)
         if m:
             t = re.sub(r"\s+[|\\–—-]\s+(Anthropic|Runway|ElevenLabs|Stanford HAI|AI Magazine|Futurepedia|Future Tools|Toolify)\b.*$", "", clean(m.group(1)))
+            t = re.sub(r"^Future Tools - ", "", t)
             break
     ts = None
     for pat in (r'article:published_time"\s+content="([^"]+)', r'content="([^"]+)"\s+property="article:published_time',
@@ -231,7 +232,7 @@ def main():
         old = {}
     by = {s["name"]: s for s in sources}
     # earlier headlines go through today's rules again, so a changed rule or a removed source works at once
-    prev = {it["u"]: {**it, "c": category(by[it["s"]], it["t"])} for it in old.get("items", []) if it["s"] in by and wanted(by[it["s"]], it["t"])}
+    prev = {it["u"]: {**it, "t": re.sub(r"^Future Tools - ", "", it["t"]), "c": category(by[it["s"]], it["t"])} for it in old.get("items", []) if it["s"] in by and wanted(by[it["s"]], it["t"])}
     nodate = list(old.get("nodate", []))
     known = frozenset(prev) | frozenset(nodate)
     with ThreadPoolExecutor(16) as ex:
