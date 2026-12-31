@@ -1,0 +1,54 @@
+[TechCrunch] 20 from https://techcrunch.com/category/artificial-intelligence/feed/
+[The Verge] 10 from https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+[The Decoder] 10 from https://the-decoder.com/feed/
+[VentureBeat] 7 from https://venturebeat.com/category/ai/feed/
+[Wired] 10 from https://www.wired.com/feed/tag/ai/latest/rss
+[Ars Technica] 20 from https://arstechnica.com/ai/feed/
+[MIT Technology Review] 10 from https://www.technologyreview.com/topic/artificial-intelligence/feed/
+[AI News] FAILED https://www.artificialintelligence-news.com/feed/: HTTP 502; https://www.artificialintelligence-news.com/rss.xml: HTTP 502; https://www.artificialintelligence-news.com/feed.xml: HTTP 502
+[Reuters] 100 from Google News
+[The Register] 50 from https://www.theregister.com/software/ai_ml/headlines.atom
+[ZDNET] 25 from https://www.zdnet.com/topic/artificial-intelligence/rss.xml
+[Computerworld] 20 from https://www.computerworld.com/artificial-intelligence/feed/
+[SiliconANGLE] 30 from https://siliconangle.com/category/ai/feed/
+[IEEE Spectrum] 30 from https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss
+[AI Magazine] 8 from https://aimagazine.com/news (page)
+[Futurepedia] FAILED page: HTTP 404
+[There's An AI For That] FAILED page: HTTP 403
+[Product Hunt] 50 from https://www.producthunt.com/feed?category=artificial-intelligence
+[Ben's Bites] 20 from https://www.bensbites.com/feed
+[FutureTools] 0 from https://www.futuretools.io/newly-added (page)
+[Toolify] FAILED page: HTTP 403
+[Hugging Face] 107 from https://huggingface.co/blog/feed.xml
+[GitHub] 8 from api
+[AlternativeTo] 15 from https://feed.alternativeto.net/news/all
+[PetaPixel] 35 from Google News
+[No Film School] 30 from https://nofilmschool.com/feeds/feed.rss
+[Creative Bloq] 25 from https://www.creativebloq.com/feeds/tag/ai
+[Adobe Blog] 1 from Google News
+[Canva] 95 from Google News
+[Runway] 4 from https://runwayml.com/news (page)
+[Stability AI] 20 from https://stability.ai/news-updates?format=rss
+[ElevenLabs] 8 from https://elevenlabs.io/blog (page)
+[OpenAI] 1492 from https://openai.com/news/rss.xml
+[Anthropic] 8 from https://www.anthropic.com/news (page)
+[Google DeepMind] 100 from https://deepmind.google/blog/rss.xml
+[Google] 20 from https://blog.google/technology/ai/rss/
+[Microsoft] 10 from https://news.microsoft.com/source/topics/ai/feed/
+[Meta AI] 8 from https://ai.meta.com/blog/ (page)
+[NVIDIA] 18 from https://blogs.nvidia.com/feed/
+[AWS Machine Learning] 20 from https://aws.amazon.com/blogs/machine-learning/feed/
+[IBM Research] 20 from https://research.ibm.com/rss
+[The Rundown AI] 20 from https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml
+[TLDR AI] 20 from https://tldr.tech/api/rss/ai
+[The Batch] 41 from Google News
+[Import AI] FAILED https://importai.substack.com/feed: HTTP 403; discover: HTTP 403; https://importai.substack.com/feed/: HTTP 403; https://importai.substack.com/rss.xml: HTTP 403; https://importai.substack.com/feed.xml: HTTP 403
+[Latent Space] 20 from https://www.latent.space/feed
+[Simon Willison] 15 from https://simonwillison.net/atom/entries/
+[Hacker News] 20 from https://hnrss.org/newest?points=150
+[Stanford HAI] 8 from https://hai.stanford.edu/news (page)
+Wrote 184 headlines from 44 of 49 sources.
+
+real	0m7.787s
+user	0m1.640s
+sys	0m0.228s

@@ -1,0 +1,1689 @@
+{
+"updated": "2026-12-31T10:35:29Z",
+"sources": [
+{
+"name": "TechCrunch",
+"url": "https://techcrunch.com/category/artificial-intelligence/",
+"ok": true
+},
+{
+"name": "The Verge",
+"url": "https://www.theverge.com/ai-artificial-intelligence",
+"ok": true
+},
+{
+"name": "The Decoder",
+"url": "https://the-decoder.com/",
+"ok": true
+},
+{
+"name": "VentureBeat",
+"url": "https://venturebeat.com/category/ai/",
+"ok": true
+},
+{
+"name": "Wired",
+"url": "https://www.wired.com/tag/artificial-intelligence/",
+"ok": true
+},
+{
+"name": "Ars Technica",
+"url": "https://arstechnica.com/ai/",
+"ok": true
+},
+{
+"name": "MIT Technology Review",
+"url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+"ok": true
+},
+{
+"name": "AI News",
+"url": "https://www.artificialintelligence-news.com/",
+"ok": false
+},
+{
+"name": "Reuters",
+"url": "https://www.reuters.com/technology/",
+"ok": true
+},
+{
+"name": "The Register",
+"url": "https://www.theregister.com/",
+"ok": true
+},
+{
+"name": "ZDNET",
+"url": "https://www.zdnet.com/topic/artificial-intelligence/",
+"ok": true
+},
+{
+"name": "Computerworld",
+"url": "https://www.computerworld.com/",
+"ok": true
+},
+{
+"name": "SiliconANGLE",
+"url": "https://siliconangle.com/",
+"ok": true
+},
+{
+"name": "IEEE Spectrum",
+"url": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+"ok": true
+},
+{
+"name": "AI Magazine",
+"url": "https://aimagazine.com/",
+"ok": true
+},
+{
+"name": "Futurepedia",
+"url": "https://www.futurepedia.io/",
+"ok": false
+},
+{
+"name": "There's An AI For That",
+"url": "https://theresanaiforthat.com/",
+"ok": false
+},
+{
+"name": "Product Hunt",
+"url": "https://www.producthunt.com/topics/artificial-intelligence",
+"ok": true
+},
+{
+"name": "Ben's Bites",
+"url": "https://www.bensbites.com/",
+"ok": true
+},
+{
+"name": "FutureTools",
+"url": "https://www.futuretools.io/",
+"ok": true
+},
+{
+"name": "Toolify",
+"url": "https://www.toolify.ai/",
+"ok": false
+},
+{
+"name": "Hugging Face",
+"url": "https://huggingface.co/",
+"ok": true
+},
+{
+"name": "GitHub",
+"url": "https://github.com/topics/artificial-intelligence",
+"ok": true
+},
+{
+"name": "AlternativeTo",
+"url": "https://alternativeto.net/",
+"ok": true
+},
+{
+"name": "PetaPixel",
+"url": "https://petapixel.com/",
+"ok": true
+},
+{
+"name": "No Film School",
+"url": "https://nofilmschool.com/",
+"ok": true
+},
+{
+"name": "Creative Bloq",
+"url": "https://www.creativebloq.com/",
+"ok": true
+},
+{
+"name": "Adobe Blog",
+"url": "https://blog.adobe.com/",
+"ok": true
+},
+{
+"name": "Canva",
+"url": "https://www.canva.com/newsroom/",
+"ok": true
+},
+{
+"name": "Runway",
+"url": "https://runwayml.com/blog/",
+"ok": true
+},
+{
+"name": "Stability AI",
+"url": "https://stability.ai/news",
+"ok": true
+},
+{
+"name": "ElevenLabs",
+"url": "https://elevenlabs.io/blog",
+"ok": true
+},
+{
+"name": "OpenAI",
+"url": "https://openai.com/news/",
+"ok": true
+},
+{
+"name": "Anthropic",
+"url": "https://www.anthropic.com/news",
+"ok": true
+},
+{
+"name": "Google DeepMind",
+"url": "https://deepmind.google/discover/blog/",
+"ok": true
+},
+{
+"name": "Google",
+"url": "https://blog.google/technology/ai/",
+"ok": true
+},
+{
+"name": "Microsoft",
+"url": "https://blogs.microsoft.com/ai/",
+"ok": true
+},
+{
+"name": "Meta AI",
+"url": "https://ai.meta.com/blog/",
+"ok": true
+},
+{
+"name": "NVIDIA",
+"url": "https://blogs.nvidia.com/",
+"ok": true
+},
+{
+"name": "AWS Machine Learning",
+"url": "https://aws.amazon.com/blogs/machine-learning/",
+"ok": true
+},
+{
+"name": "IBM Research",
+"url": "https://research.ibm.com/blog",
+"ok": true
+},
+{
+"name": "The Rundown AI",
+"url": "https://www.therundown.ai/",
+"ok": true
+},
+{
+"name": "TLDR AI",
+"url": "https://tldr.tech/ai",
+"ok": true
+},
+{
+"name": "The Batch",
+"url": "https://www.deeplearning.ai/the-batch/",
+"ok": true
+},
+{
+"name": "Import AI",
+"url": "https://importai.substack.com/",
+"ok": false
+},
+{
+"name": "Latent Space",
+"url": "https://www.latent.space/",
+"ok": true
+},
+{
+"name": "Simon Willison",
+"url": "https://simonwillison.net/",
+"ok": true
+},
+{
+"name": "Hacker News",
+"url": "https://news.ycombinator.com/",
+"ok": true
+},
+{
+"name": "Stanford HAI",
+"url": "https://hai.stanford.edu/news",
+"ok": true
+}
+],
+"hot": [
+{
+"t": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+"c": "Bilde, video og lyd",
+"ts": 1798698829,
+"l": [
+{
+"s": "Latent Space",
+"u": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+},
+{
+"s": "AlternativeTo",
+"u": "https://alternativeto.net/news/2026/12/alibaba-s-qwen-image-3-5-promises-pixel-level-stability-through-hundreds-of-edits/"
+},
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+}
+]
+},
+{
+"t": "Google reports Gemini model code theft from testing environment",
+"c": "Koding og agenter",
+"ts": 1798656055,
+"l": [
+{
+"s": "AlternativeTo",
+"u": "https://alternativeto.net/news/2026/12/google-reports-gemini-model-code-theft-from-testing-environment/"
+},
+{
+"s": "The Verge",
+"u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+},
+{
+"s": "Reuters",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+}
+]
+},
+{
+"t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+"c": "AI ellers",
+"ts": 1798623694,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/"
+},
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
+},
+{
+"s": "The Verge",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+}
+]
+},
+{
+"t": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
+"c": "AI ellers",
+"ts": 1798647972,
+"l": [
+{
+"s": "ZDNET",
+"u": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/"
+},
+{
+"s": "The Verge",
+"u": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+}
+]
+},
+{
+"t": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+"c": "Koding og agenter",
+"ts": 1798641984,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+},
+{
+"s": "Latent Space",
+"u": "https://latent.space/p/ai-media-2026/"
+}
+]
+}
+],
+"items": [
+{
+"t": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+"u": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798713000
+},
+{
+"t": "Washington's latest encryption warning names the algorithms companies should replace first",
+"u": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798710957
+},
+{
+"t": "Claude Sift Beacon Evidence",
+"u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798707046
+},
+{
+"t": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798705389
+},
+{
+"t": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+"u": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+"s": "Latent Space",
+"c": "Bilde, video og lyd",
+"ts": 1798698829
+},
+{
+"t": "Anthropic Claude Desktop Privacy Class Action Complaint",
+"u": "https://www.hallattorneys.com/dockets/anthropic",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798696562
+},
+{
+"t": "Discover Trifibre Ltd’s AI Learning Profile",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83YkFhV2hhOGwxNE9iY3dSU2p6eGtDOWlQZXJ5YTY5Qi1xX1VDN3NPeG11cDEzeFFROGVMcFM1QUw3bnN2Rk43MjlObzFaazhTcHFETGpfTF9OZ0RaMnBtd0xrWnNpSGs?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798693592
+},
+{
+"t": "Request Your Claude Data",
+"u": "https://declauding.org/",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798690923
+},
+{
+"t": "Unsloth Creative Studio: Create images, video and audio with local AI",
+"u": "https://www.producthunt.com/products/unsloth",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798689722
+},
+{
+"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798688947
+},
+{
+"t": "Why Jupyter, Not VS code studio",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wM1M5UFY1SXRqUzJFZlByMkZLNVdsT3pmbGJWUE9HcHUxSTVmNmpiWFc3RERqZ2NQbUJPcWd4OVNEU3BobTRQVlQ3eW9OdXZWb1pLWlRYOUEwbDkxRTJ1aUdIN1ZoanJwVG5fR2JxS2JuZkNOcUtPS01SbEpNZw?oc=5",
+"s": "The Batch",
+"c": "Koding og agenter",
+"ts": 1798684683
+},
+{
+"t": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+"u": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798679672
+},
+{
+"t": "Week 4: introduction to data Engineering:Assignment 3: Building End-to-End Batch and Streaming Data Pipelines Based on Sta",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUThHZkVKdXB6a0FjcE5vcHBmZWJUR1NQenJGTWtGYy0wNkdCWjFqbmtoenpWM2Z3SGdWaURUelk3ZE5XOXdZY0RkbkJqQUdVUEVPWGtKQ3RoNFBHOFBORDRkYlNrZ1hwMFF6bXpMWHI5MlBHNlpmTk1mYkozMVVJMGI3a1lDQV9UdzRScTh4YkNoV1kzNUFVWTNzZ0VaLXc4ZUQ5MmlEeXpyV0lsR1M1NXhtYVd3bDZKUi1yd1VjWGgteE14anN0M1FzYXMzcllvQ2ZmeWthRmdnNjY1ZUhwZUV2V2dpZi05QTlHbW1MM0Nub25lUlE?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798675189
+},
+{
+"t": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+"u": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798673836
+},
+{
+"t": "DeepLearning.AI: Learning Path",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WbzY2SEVpNmtGMmY5a2RjTnExT1IxdWhKR3Q0dnJMYnZITmVxRVNiTWI5VUVZR0ZHampfVDVRV1Y4d0I0QU14UFhHbXlfVzJzVWtV?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798673500
+},
+{
+"t": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+"u": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+"s": "AWS Machine Learning",
+"c": "Nye verktøy",
+"ts": 1798673418
+},
+{
+"t": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+"u": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+"s": "Latent Space",
+"c": "Koding og agenter",
+"ts": 1798670731
+},
+{
+"t": "How to use your Android phone one-handed: 6 settings that make it easier",
+"u": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
+"s": "ZDNET",
+"c": "Nye verktøy",
+"ts": 1798668014
+},
+{
+"t": "PlotFinder: find a film from a half-remembered plot",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3JQRzl6cEhZempxcHd0TmstYjMyZnMyb3ZKc2NBejVER0JReXNTVEtna0pueTFrU0dKSGtxUm0tTHVYd0RUSHJiS0V3bHpVRDlJU3E3ekdlcjFqbkRIamR4enRtajhaZFl4ckRVLWljc0N5QUZyTkZsUnNiSzF0NHFoX09PR2pTZDJZSzh1MzFUZ1VBcGlHUw?oc=5",
+"s": "The Batch",
+"c": "Bilde, video og lyd",
+"ts": 1798667839
+},
+{
+"t": "Transformers in Practice",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3Q2TktEOEpheDZGNTBzMHpPdWZTWDVzTEwxVFFPNkVaRXZEbUI3NDQyclRmQkhtWXFCUGh5akZsbUlwU2FBdHdYWFhhX1pOQ1hZcVg5VnRScTdHdjg3YUVtazVUNWRXTTBlcWlxT09JRXpydUlnZmhCeUkzWUdwZ1FSU0dUYVRnUDJfb0p1aUtLd3FRZ3c5NEk5czkybW5lQ1BZVE9oMlVIb05YVldKdWd0WlJTU2RP?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798667795
+},
+{
+"t": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798664011
+},
+{
+"t": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798663489
+},
+{
+"t": "Domyn leads Italy's bid to host EU AI gigafactory",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckoxYkRDQ1FTLTRvWnBxOXNHNktnTmZYak5nSnA4cUVNWDVUNFVVWlc5QVZTc180RVB2ZVhDV3FpVUtTUTR4U19tT0lHb3M4Ym9Zbjlka1dXTFBnZDl1bGpidEtBRk93dnQzVzFZTlFrU0FHeEZxUnlpcUllalFvc2lzSE1DbnMzZVJ2dy1PdnhET2M0MThDNUJCeU1uZ3M?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798662780
+},
+{
+"t": "Getting Started with Mistral",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmFsQVMtRVQ4aG1WR1A5c0loUFRDZG5oeWNVLUxuN19kWkt3Ql90SG5PcENfQVNyVFcwdkdlTVNPS2ZpWU1HNG1iS0kzUWV0alZaMURLZHJ6bzFrQWN1dXp4YVRqSFh6NGRNN3JRVTZzd2Nrd0tGZUJwcGJIc2lGM296WUEyUlIyM0E?oc=5",
+"s": "The Batch",
+"c": "Kjør selv",
+"ts": 1798662727
+},
+{
+"t": "Nobody asked for this AI future",
+"u": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798661645
+},
+{
+"t": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798660116
+},
+{
+"t": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+"u": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+"s": "AWS Machine Learning",
+"c": "Koding og agenter",
+"ts": 1798658783
+},
+{
+"t": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
+"u": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+"s": "ZDNET",
+"c": "AI ellers",
+"ts": 1798657203
+},
+{
+"t": "Alibaba's Qwen-Image-3.5 promises pixel-level stability through hundreds of edits",
+"u": "https://alternativeto.net/news/2026/12/alibaba-s-qwen-image-3-5-promises-pixel-level-stability-through-hundreds-of-edits/",
+"s": "AlternativeTo",
+"c": "Bilde, video og lyd",
+"ts": 1798657200
+},
+{
+"t": "US judge will not block Meta layoffs allegedly guided by AI tools",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVBOWENwVnBXRDNrLVNNRlJodVEyd2t2UGQwYm5yRENockhkS0dWWTFoTlhiRzV3bGMzUlVBT2pkUWFPUnN4Qk5nRkMzaWdobDlhN0Fxc1g3QllGVnJzaEwyTmxiTGxmMFNlaDJYcGVDWXlRRVJlLW9RdWRRZEpibzhqWGRKTnViY0JqMmpwYk1tX3R6NEk2WURFNE44MFd2b1ZBWFJDSEtlbzFRMlh5aGF2cEhMblBEX0E?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798656329
+},
+{
+"t": "Google reports Gemini model code theft from testing environment",
+"u": "https://alternativeto.net/news/2026/12/google-reports-gemini-model-code-theft-from-testing-environment/",
+"s": "AlternativeTo",
+"c": "Koding og agenter",
+"ts": 1798656055
+},
+{
+"t": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+"u": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798654667
+},
+{
+"t": "SpaceX used Anthropic AI to train Grok",
+"u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798654174
+},
+{
+"t": "Investors eye space as extension of AI infrastructure bets​",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798652703
+},
+{
+"t": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+"u": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"s": "The Decoder",
+"c": "Chatboter og modeller",
+"ts": 1798652115
+},
+{
+"t": "0security: Open source AI agents that find and fix security holes",
+"u": "https://www.producthunt.com/products/0security",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798650110
+},
+{
+"t": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798649146
+},
+{
+"t": "When AI agents call, South Korea says it's OK to hang up",
+"u": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"s": "The Decoder",
+"c": "Koding og agenter",
+"ts": 1798648736
+},
+{
+"t": "How LLMs work, an intuitive and visual guide",
+"u": "https://www.jonathanlhuang.com/llms/",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798648709
+},
+{
+"t": "Dropbox transforms product launch process with AWS Quick",
+"u": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+"s": "AWS Machine Learning",
+"c": "Nye verktøy",
+"ts": 1798648367
+},
+{
+"t": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+"u": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+"s": "AWS Machine Learning",
+"c": "AI ellers",
+"ts": 1798648252
+},
+{
+"t": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
+"u": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+"s": "ZDNET",
+"c": "AI ellers",
+"ts": 1798647972
+},
+{
+"t": "Claude’s office suite is a logical step toward workplace slopification",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+"s": "The Verge",
+"c": "Chatboter og modeller",
+"ts": 1798646847
+},
+{
+"t": "Sony can now use PlayStation player data to train AI models, updated privacy policy shows",
+"u": "https://alternativeto.net/news/2026/12/sony-can-now-use-playstation-player-data-to-train-ai-models-updated-privacy-policy-shows/",
+"s": "AlternativeTo",
+"c": "Nye verktøy",
+"ts": 1798646400
+},
+{
+"t": "The best headphones we tested in 2026 aren’t from Sony or Bose",
+"u": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
+"s": "ZDNET",
+"c": "Nye verktøy",
+"ts": 1798644583
+},
+{
+"t": "What we know about the hack that hit Google's AI models",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798644449
+},
+{
+"t": "An Advanced Level Professional AI Certificate is Missing on deeplearning.ai",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjFDbEdHcjFua0poRjdLMF91VjVCRnVVaHNkelJ1b1dCUjVXeUdLd2dCbjQ3b1h0R0JCN1VlV0Jvd01YNnRhRW1VT2s0SEliQ3J3RmVNS21pM0pCOU8yTFdqYVZ0LVBlZnlrVzd1d1VsSHZYME1mZHV4d3k3dGFBaUJkLVZjd2kzVHJaU0t2RElfX0NwQjEwNmtzNmZ6NG1yOTQyVk8zNGxWTEVfZmU3d1NMOHotTzVXMXc?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798644440
+},
+{
+"t": "How to get the AI pop-ups in your Google Docs to go away",
+"u": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+"s": "TechCrunch",
+"c": "Nye verktøy",
+"ts": 1798644420
+},
+{
+"t": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798643630
+},
+{
+"t": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
+"u": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+"s": "ZDNET",
+"c": "AI ellers",
+"ts": 1798642813
+},
+{
+"t": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+"u": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+"s": "The Decoder",
+"c": "Koding og agenter",
+"ts": 1798641984
+},
+{
+"t": "Google’s Gemini AI code breach is being investigated by the FBI",
+"u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+"s": "The Verge",
+"c": "Koding og agenter",
+"ts": 1798640927
+},
+{
+"t": "Top Tech 2027",
+"u": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+"s": "IEEE Spectrum",
+"c": "AI ellers",
+"ts": 1798638695
+},
+{
+"t": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+"u": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"s": "The Decoder",
+"c": "Bilde, video og lyd",
+"ts": 1798637214
+},
+{
+"t": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+"u": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+"s": "The Decoder",
+"c": "Chatboter og modeller",
+"ts": 1798629693
+},
+{
+"t": "Google pulls yet another Pixel AI feature that it hyped at launch",
+"u": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+"s": "The Verge",
+"c": "Nye verktøy",
+"ts": 1798628448
+},
+{
+"t": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+"u": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+"s": "Wired",
+"c": "Koding og agenter",
+"ts": 1798628400
+},
+{
+"t": "Grading our 2026 AI predictions",
+"u": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions",
+"s": "The Rundown AI",
+"c": "Nye verktøy",
+"ts": 1798628400
+},
+{
+"t": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+"u": "https://latent.space/p/ainews-gemini-4-breach/",
+"s": "Latent Space",
+"c": "Koding og agenter",
+"ts": 1798627207
+},
+{
+"t": "Discover Vikash sharma’s AI Learning Profile",
+"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRW9kd2pqZWs4ZU80Sy13eUlGUkt4blFZSmxwbXNDbUFkQU1rMmNYMnFHS0JCdWFOQmhIaFBMbWRRczBiaDlTVmd5RlVodW9QVzZsV25feTNtZmtxbUdiRFJWN2ZlSy1GLV9WYWdmc3NuU3U3UGxUMUI4VThMbnU0OVZiNVYzd21DUlJLN0xwRTQwalFwanBsdVVRQUFub01KTl9ra2NYblp6SUJaQ3pWUVktQ01iRldzSTYzd21nVk05VFBjVFdhZFg4SmpfaGJVVEtFc195TktCb1ZNMkFhUjBrT2NfWnhsOWZJekxFa1hHZXFMd1o4YUM4aExudjNB?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798627040
+},
+{
+"t": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798626803
+},
+{
+"t": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+"u": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+"s": "The Decoder",
+"c": "Koding og agenter",
+"ts": 1798625303
+},
+{
+"t": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
+"u": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
+"s": "Creative Bloq",
+"c": "Bilde, video og lyd",
+"ts": 1798624800
+},
+{
+"t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+"u": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798623694
+},
+{
+"t": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798619908
+},
+{
+"t": "AI USB Hub: Let your AI agent reboot one USB device at a time",
+"u": "https://www.producthunt.com/products/ai-usb-hub",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798609456
+},
+{
+"t": "How to Compare Reranker Leaderboards for Your Retrieval Task",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdFdpaE44RmN2WDREWmVFeGE5c1JIQXphMGR1d0xxWmdRNEtqSzk0b1h0MmFKR0EtelZqYW9fd2VTUE0ybEFNek1Hd0JhcTZReXVlWmpiQklRVW5KemFsdzJRWjFDOV9wWkwwVTNyM0NlcC1TNHJIakRycTl5MnNUTWV6MXo4RXNJY3NwdmY3RW9PeW92YVZURHhET09VeFd4NUM0TWF3?oc=5",
+"s": "The Batch",
+"c": "Nye verktøy",
+"ts": 1798605068
+},
+{
+"t": "CPM-o Desktop: Talk to your AI agent while it works",
+"u": "https://www.producthunt.com/products/minicpm-4-0",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798599365
+},
+{
+"t": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798599060
+},
+{
+"t": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
+"u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798596806
+},
+{
+"t": "DeepLearning.AI",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2VldFX20tYlpQLXhBRXVkMG84TnV6dC1rdEtRTHFVRmxDTkFMMV9hSExPWWtTbjZjSk5TR3Bkdm1CNUlDZU5zM01zZWU4c181NWdYUFcxNlppeUFLTFE?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798593616
+},
+{
+"t": "Can you find the bug? A free exercise in debugging a RAG bot",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObmJ0Z1l4MlhGdzdOc3RoMXdpS0kwNVRHZEVHR2ZwLThadVlINnB5YU9SYTJQMHhXWmx2MTQ4c0FvNXZ6b3Rtd1hENmZMMWtwWEFPSmx4VE1STUN2TGdxbmctYWRSNTZ1b2dzRmRlS3d0RUFiWkQ2czc2d2YzYTVRNWRtNkxacUpfLVlydVZReDEyS0RDenlGUFFjS1g2WGFYZUZQXw?oc=5",
+"s": "The Batch",
+"c": "Nye verktøy",
+"ts": 1798592985
+},
+{
+"t": "Tiny models for Islamic inheritance and text-to-SQL, feedback welcome",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOVR5THkycW9WRFdzOUZJTGVRbWpBMXBoMzd0dThFMFQ1aUg0SXNvTzh4dno1c1l4T3VSelhETzYwajNCSm5lYldkMDE4T1Bhb3RGRlFqcXhuUklkSHJPMkZfbkVGNm5uX1MyRzcxOWdfd1lLOGdaelNKZ2xDREl0a2tFUV9vUTlfd1VQNVBGX0x2Ty0wanp1a21tbnpIUXJ2R09pSUJSUWJPZzJoSGJsYw?oc=5",
+"s": "The Batch",
+"c": "Bilde, video og lyd",
+"ts": 1798592931
+},
+{
+"t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+"u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798588946
+},
+{
+"t": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+"u": "https://tldr.tech/ai/2026-12-30",
+"s": "TLDR AI",
+"c": "Koding og agenter",
+"ts": 1798588800
+},
+{
+"t": "We dug, we pestered, we published: our favorite scoops of 2026",
+"u": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798586636
+},
+{
+"t": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+"u": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798585852
+},
+{
+"t": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+"u": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+"s": "IEEE Spectrum",
+"c": "AI ellers",
+"ts": 1798585776
+},
+{
+"t": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798585370
+},
+{
+"t": "Google says hacker stole code of two Gemini AI models in data breach",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+"s": "Reuters",
+"c": "Koding og agenter",
+"ts": 1798582408
+},
+{
+"t": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+"u": "https://latent.space/p/dailygram/",
+"s": "Latent Space",
+"c": "Koding og agenter",
+"ts": 1798581426
+},
+{
+"t": "workflou: AI wrote your app. Now see how it works.",
+"u": "https://www.producthunt.com/products/workflou",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798581323
+},
+{
+"t": "Tesser: A cloud machine for every coding agent and worktree",
+"u": "https://www.producthunt.com/products/tesser-2",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798580296
+},
+{
+"t": "ZDNET is judging the official Best of CES 2027 awards – here’s how to enter",
+"u": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+"s": "ZDNET",
+"c": "Nye verktøy",
+"ts": 1798578109
+},
+{
+"t": "Datasette video advent calendar retrospective",
+"u": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+"s": "Simon Willison",
+"c": "Bilde, video og lyd",
+"ts": 1798575875
+},
+{
+"t": "Jennifer Reif — AI Dev New York City 2026",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81S3ZRZVlKUlE3MGdzSEdrRnNDb3RTNlRmSkNZM1VzRXZ1NTFfWWJaQ19ZbWotSUdHakRGSWhWOFVIdlMyQnB3VEMwaXBGd0pZRzZITnVXRkgtTkROYTg3ZXdFNDZaZFA5TXNQQW5zTWZoOHhoQThuTGNfa2hxZw?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798575364
+},
+{
+"t": "XPeng CEO says humanoid robots could become more profitable than its cars",
+"u": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798575300
+},
+{
+"t": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+"u": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798571167
+},
+{
+"t": "Mistral AI confirms intrusion into Vibe sandboxes exposed customer code and session data",
+"u": "https://alternativeto.net/news/2026/12/mistral-ai-confirms-intrusion-into-vibe-sandboxes-exposed-customer-code-and-session-data/",
+"s": "AlternativeTo",
+"c": "Kjør selv",
+"ts": 1798570800
+},
+{
+"t": "Firecrawl People Search: Search 250M+ people directly in ChatGPT and Claude",
+"u": "https://www.producthunt.com/products/extract-by-firecrawl",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798567413
+},
+{
+"t": "Ora AI Coding Lab - Running Audit Failure with 403 error",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSDkwaWFhcWh4R1FzSWJPRTFadXFmVmNfLUVpeGE4Z2NLV2dSaHQwYXhmRkZIWWtCR1Y3WlVqTlJScE1nd3BlRkhxTTJvc2hEdWI1MS1hUmF6QU5aVzhaU05tanVYVzFaUmJYaUo2SG5kQTVwVU1zTGllLW5LSWpGQTB6RzFIelp5eEFfMzhPejVXR29YdXFSSk9EYU1udw?oc=5",
+"s": "The Batch",
+"c": "Koding og agenter",
+"ts": 1798566893
+},
+{
+"t": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
+"u": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
+"s": "ZDNET",
+"c": "Nye verktøy",
+"ts": 1798564745
+},
+{
+"t": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798563780
+},
+{
+"t": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1pDV3pVSXFjeEhDbnJ3T2c4OVREUnctbS1fd3RaV0o5Y3hvNmppTGZDYTFmWDJSMmNlaEU1TFhUMnRNNzVuX1R3R1o5YzUyZ05pQ2NSVVhwV1A4dEZ2UFl3TzJHbk4xdDhrTjh2X2o0cXN3RHhRTi1NUkVDVnl4dFpPSWNNYl9LMTZ1dzFaN3BCYUI0d2k0S1l0eHBTRVdSelFWY1BXOGFBT3pmQVFyTlpfdzhFWFEwVkQ3Z3RWdw?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798561905
+},
+{
+"t": "Left on README: See how you treat your coding agents, and what they cost",
+"u": "https://www.producthunt.com/products/left-on-readme",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798561056
+},
+{
+"t": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798560780
+},
+{
+"t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+"u": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798560300
+},
+{
+"t": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798560234
+},
+{
+"t": "AI will get cheaper to use, and pricier to build, in 2027",
+"u": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798559100
+},
+{
+"t": "60 of our biggest announcements in 2026",
+"u": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+"s": "Google",
+"c": "Chatboter og modeller",
+"ts": 1798556400
+},
+{
+"t": "The latest AI news we announced in December 2026",
+"u": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"s": "Google",
+"c": "Chatboter og modeller",
+"ts": 1798556400
+},
+{
+"t": "A guide to Congress’ big plans for Big Tech",
+"u": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798553879
+},
+{
+"t": "PlayStation has been training AI on your personal data for months",
+"u": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798553643
+},
+{
+"t": "The Top 5 AI Stories of 2026",
+"u": "https://spectrum.ieee.org/top-ai-news-2026",
+"s": "IEEE Spectrum",
+"c": "AI ellers",
+"ts": 1798552803
+},
+{
+"t": "A staged workflow for different AI agents building and deploying one app",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHNqeVJUeEVfczlES3pCOFRTSmJlV3V6cWZwdFVpcnI0Z1kwMDEwMi1GZFdJN1lsZm1nRHBsWGJDMUptSXFCc3VjTVBzSy1ycWktUlg5am0wR0YwaE9OT25qQng1dlhmUDJDQzFLRGg4TWNSWVl2VEdPZ1dtUHVpNUpnY1hncVFZZ0lYVWpSTGhyRlZfMHpqMTFtZEsyZUgzMWV4Rlh0ZGpqQy14Ym82d2pTaDNKQQ?oc=5",
+"s": "The Batch",
+"c": "Koding og agenter",
+"ts": 1798550332
+},
+{
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"u": "https://www.producthunt.com/products/meta",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798546343
+},
+{
+"t": "AI adoption in software engineering - https://lnkd.in/dShPwVzC",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS1hfekhmWTllbWxncm5rTTJiR293Z3VDbGRGUUMybW00Q3R1YnNGeU1HamQyWUZBUEVIbXpkUjlBZjMxOXVQLVpiX1ZFSlU3SEdZNzJ6RGtaR3p4aHh1UmtnM3h6eXBtVUhLLTI2ejVQUFdIbjgzcURoT2VoUjA4cDFkSkhPSDlDWVVIZmVmSU5QNy1lN3dFMS1zdGpCYjJQSVUw?oc=5",
+"s": "The Batch",
+"c": "Koding og agenter",
+"ts": 1798545422
+},
+{
+"t": "Building AI Assistants: Getting API Error with GPT5.6 Luna on Practice with AI Coding Lab",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVM0M0hST0JiWnlBZF82Snl0YUdHYWdGUVJORlg2RG43bklObFFuaHBKUE1QdlotRk5aTHZqNGNTRjF6dlRZVkVGcjExdDNFZlgwb0hjdmo1OTNJQ1ZRY0NnYTJTa1VVaTJvekNWZTMzU0NmV0Y4OWxmbFNLTXREX2Jodmd6QmVVZG5SZUxPZzItSi0xcXcxLTBwS2R6T0JZbi1haktoNXJGeHN1R193MHFtQjFXOEdGNER1dno2dDBreXNLQlRvR2VQcw?oc=5",
+"s": "The Batch",
+"c": "Koding og agenter",
+"ts": 1798545410
+},
+{
+"t": "Equities end lower as AI worries, rising yields stir caution",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798543500
+},
+{
+"t": "Anthropic removes Claude feature that silently scanned your devices",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+"s": "The Verge",
+"c": "Chatboter og modeller",
+"ts": 1798542689
+},
+{
+"t": "Get Ready for AI in Your Brain",
+"u": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798542000
+},
+{
+"t": "MSI Stealth 16 AI+ (2026) review: this sure doesn’t look like a gaming laptop",
+"u": "https://www.creativebloq.com/reviews/msi-stealth-16-ai-2026-review-this-sure-doesnt-look-like-a-gaming-laptop",
+"s": "Creative Bloq",
+"c": "Bilde, video og lyd",
+"ts": 1798542000
+},
+{
+"t": "The Worst Hacks of 2026",
+"u": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798538400
+},
+{
+"t": "AI’s year of math breakthroughs",
+"u": "https://therundownai.beehiiv.com/p/ai-s-year-of-math-breakthroughs",
+"s": "The Rundown AI",
+"c": "Nye verktøy",
+"ts": 1798538400
+},
+{
+"t": "Ideogram Canvas: Build reusable AI workflows for image, video and 3D",
+"u": "https://www.producthunt.com/products/ideogram",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798538185
+},
+{
+"t": "Remote for Aware Sessions: Share a live coding agent session with a link",
+"u": "https://www.producthunt.com/products/aware-10",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798532650
+},
+{
+"t": "Finished 5 DeepLearning.AI certificates + 11 short courses in 3 days — my study loop",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVEtEdml4eGVqdzVkS1FhcU9xZ0FjOXBBUTVJczVTaTlNWTkyU3RVcEM2blhLNkhRdnJWSTJvNE9sNE5LdktwbFVreUtWWVJLMXVpUG9kQXVNNl9lcVlvQ20wOVlaTmpaR0N0dUNrUHpPWk5KM29hRmFaNEwwYk16SHJzblJFeWJndjJ2a09iZEdBdV83dk1IcDFadnpiOEtnaXFFejFZZk5IOTNIdDhWQzFYLVEtSEo1UmVNUWlGQWc?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798532216
+},
+{
+"t": "Apple’s biggest AI advantage is Silicon, not Siri",
+"u": "https://www.computerworld.com/article/4264381/apples-biggest-ai-advantage-is-silicon-not-siri.html",
+"s": "Computerworld",
+"c": "Chatboter og modeller",
+"ts": 1798531369
+},
+{
+"t": "Trinkets: Tiny animated SVG illustrations",
+"u": "https://www.producthunt.com/products/trinkets",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798529314
+},
+{
+"t": "GitHub Copilot Automations for JetBrains: Schedule recurring AI coding tasks in JetBrains IDEs",
+"u": "https://www.producthunt.com/products/github-copilot",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798528420
+},
+{
+"t": "Nuko: AI-friendly browser-based motion design tool",
+"u": "https://www.producthunt.com/products/nuko",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798526305
+},
+{
+"t": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+"u": "https://latent.space/p/ainews-declaude/",
+"s": "Latent Space",
+"c": "Koding og agenter",
+"ts": 1798525640
+},
+{
+"t": "NVIDIA Open Computer Agent (NOCA): Open-source AI agent for secure computer automation",
+"u": "https://www.producthunt.com/products/nvidia",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798518780
+},
+{
+"t": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+"u": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798515140
+},
+{
+"t": "Step Code: StepFun’s coding agent for long-running tasks",
+"u": "https://www.producthunt.com/products/step-3-5-flash",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798513567
+},
+{
+"t": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+"u": "https://tldr.tech/ai/2026-12-29",
+"s": "TLDR AI",
+"c": "Kjør selv",
+"ts": 1798502400
+},
+{
+"t": "Anthropic removes Claude Desktop module that collected user device data",
+"u": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+"s": "SiliconANGLE",
+"c": "Chatboter og modeller",
+"ts": 1798499659
+},
+{
+"t": "AI’s gift to workers in 2027 could be more security holes to patch",
+"u": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798497028
+},
+{
+"t": "Can a word-guessing game keep AI under control?",
+"u": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798493220
+},
+{
+"t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+"u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798489981
+},
+{
+"t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798487960
+},
+{
+"t": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+"u": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+"s": "SiliconANGLE",
+"c": "Chatboter og modeller",
+"ts": 1798484042
+},
+{
+"t": "Researcher Used an iPhone Camera and AI to Reconstruct Sound From a Vinyl Record",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmtRN09fTHJnOXZGWWo0aTNIZVpDbXZhWDBSY3BFa1M1cDhKRjFsZGdTWTl3Y1A3VzYxbHppcWRPYmlKdEJUMTZXZGR3ZFpIanYydEJWLWpabG1RT0VXQmM1VlF0cVRPSzR3b3cydWlGMGNzVThCOVNFTDBEM0NHMTUxWWNNXzRNVUQyTjJ3ZFR5VzE3cUpINV9MVTlIMVh1Tm8wdTcwck9xbUFjX3AzVDl0WDU?oc=5",
+"s": "PetaPixel",
+"c": "Bilde, video og lyd",
+"ts": 1798479517
+},
+{
+"t": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it",
+"u": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
+"s": "ZDNET",
+"c": "AI ellers",
+"ts": 1798477182
+},
+{
+"t": "MAGI-2-ComfyUI (text to video) from Alissonerdx",
+"u": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+"s": "Hugging Face",
+"c": "Bilde, video og lyd",
+"ts": 1798476567
+},
+{
+"t": "6 ways to stick to your 2027 resolutions with Search",
+"u": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+"s": "Google",
+"c": "Chatboter og modeller",
+"ts": 1798473600
+},
+{
+"t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798470790
+},
+{
+"t": "Brain-Like Computing Is Coming to Consumers in 2027",
+"u": "https://spectrum.ieee.org/neuromorphic-gadgets",
+"s": "IEEE Spectrum",
+"c": "AI ellers",
+"ts": 1798470003
+},
+{
+"t": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+"u": "https://latent.space/p/ai-media-2026/",
+"s": "Latent Space",
+"c": "Koding og agenter",
+"ts": 1798470000
+},
+{
+"t": "Latte: Queue up Claude Code, close your laptop, go to bed",
+"u": "https://www.producthunt.com/products/latte",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798469496
+},
+{
+"t": "Ask by AllthingsPM: Ask a product question, see who said it and where",
+"u": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798468367
+},
+{
+"t": "LLaDA3.0-Live (text to speech) from inclusionAI",
+"u": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+"s": "Hugging Face",
+"c": "Bilde, video og lyd",
+"ts": 1798467513
+},
+{
+"t": "12 times attackers exploited critical AI-discovered bugs in 2026",
+"u": "https://www.computerworld.com/article/4265403/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2.html",
+"s": "Computerworld",
+"c": "AI ellers",
+"ts": 1798466921
+},
+{
+"t": "Tencent Hy Hypa: Tencent's cost-efficient 220B model, 1M context, with vision",
+"u": "https://www.producthunt.com/products/hunyuan-a13b",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798464305
+},
+{
+"t": "2026 was the year that AI changed security forever",
+"u": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+"s": "Ars Technica",
+"c": "AI ellers",
+"ts": 1798462838
+},
+{
+"t": "TinyASR by Telegram: Offline speech to text in 75 languages, about 35 MB a model",
+"u": "https://www.producthunt.com/products/telegram-messenger",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798460307
+},
+{
+"t": "Younger People Are Increasingly Rejecting AI-Generated Content",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWllNHh3MGtMZnNxTEVUNFlpN3dkbTJtZDRUSjJwa2xFS1daRVFmd3FyVG1XQVdBeHNkS3lhY0FQem1zN3I2NWRQMWo3Wk9MVnRyVEdOcEFyTVRVYWtFSXhjblN1TFdCcFJ6Tjlkd0kzVEg0NlQydXhSZ2NtVWZ1UXg0S1IzYUJBNWdOakdBY21jSGhYVlJHSk1uV1o?oc=5",
+"s": "PetaPixel",
+"c": "Bilde, video og lyd",
+"ts": 1798457221
+},
+{
+"t": "Math Drama Is Officially the Sexiest Drama",
+"u": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798455600
+},
+{
+"t": "The Most Dangerous People on the Internet in 2026",
+"u": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798452000
+},
+{
+"t": "AI’s wildest year, rewound",
+"u": "https://therundownai.beehiiv.com/p/ai-s-wildest-year-rewound",
+"s": "The Rundown AI",
+"c": "Nye verktøy",
+"ts": 1798452000
+},
+{
+"t": "MiniCPM-o-5_5 (any to any) from openbmb",
+"u": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+"s": "Hugging Face",
+"c": "Kjør selv",
+"ts": 1798442069
+},
+{
+"t": "MiniCPM-o-5_5-gguf (any to any) from openbmb",
+"u": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+"s": "Hugging Face",
+"c": "Kjør selv",
+"ts": 1798434518
+},
+{
+"t": "mobius-1-flash (zero shot classification) from vllm-sr",
+"u": "https://huggingface.co/vllm-sr/mobius-1-flash",
+"s": "Hugging Face",
+"c": "Kjør selv",
+"ts": 1798421784
+},
+{
+"t": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+"u": "https://tldr.tech/ai/2026-12-28",
+"s": "TLDR AI",
+"c": "Chatboter og modeller",
+"ts": 1798416000
+},
+{
+"t": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+"u": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798409700
+},
+{
+"t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+"u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+"s": "TechCrunch",
+"c": "Chatboter og modeller",
+"ts": 1798399942
+},
+{
+"t": "Asia-Pacific ends 2026 on high cyber alert",
+"u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798390800
+},
+{
+"t": "Dedicated cryptanalysis safeguards for Gemini",
+"u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+"s": "Google DeepMind",
+"c": "Chatboter og modeller",
+"ts": 1798383031
+},
+{
+"t": "The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHNHdGZ4MU5MMXlrX1JjMWZJZnVkVjlBU2dqV05idmU5cVBCM1BZZlJZcWhJVTQyYXhfMHRFdTdsd09ZanpOOUNsRDY1enZnV2NNSHBBTGxYbGpSdEJfT2VvRklqWF9RaUtjQ29vb2ZjVUxGd2RwcjB4LVRYRmMyT0RIVE1KRE9wMGlqU0dZZWVta3pWYlcyYmJ3Z0NwRHUxU3c?oc=5",
+"s": "PetaPixel",
+"c": "Bilde, video og lyd",
+"ts": 1798383029
+},
+{
+"t": "2026 was the year AI finally became a PR disaster for brands",
+"u": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
+"s": "Creative Bloq",
+"c": "Bilde, video og lyd",
+"ts": 1798379231
+},
+{
+"t": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXEzRmdZVXBCOWxKQmp2QmFjMnFjR0E0eDltdDFfYmViUnFJVVBDNWFHb05CRXZTUzBNQVBSLUpNOWU3NmdoRWZuYnppbkppQkxHTkdXSmJ5VHhOUVEzNk96STlHdHVEcnZ3QzF4ODdqenpPTndKWENHNXMxdWI2Vk9CSVRvVUJnWEJkT0JZcGdwam5sVEtwYjNsLWtTZjE0bVE?oc=5",
+"s": "PetaPixel",
+"c": "Bilde, video og lyd",
+"ts": 1798378261
+},
+{
+"t": "Vibe Printing Is the Future of Manufacturing",
+"u": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798369200
+},
+{
+"t": "It’s Official. I’m a Widget Guy Now",
+"u": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798367400
+},
+{
+"t": "H3-Vanish-Anything (video to video) from subash",
+"u": "https://huggingface.co/subash/H3-Vanish-Anything",
+"s": "Hugging Face",
+"c": "Bilde, video og lyd",
+"ts": 1798365278
+},
+{
+"t": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+"u": "https://latent.space/p/goodfire-2/",
+"s": "Latent Space",
+"c": "Koding og agenter",
+"ts": 1798328660
+},
+{
+"t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+"u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798320632
+},
+{
+"t": "Study finds AI chatbots abandon safe medical advice when users push back",
+"u": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+"s": "TechCrunch",
+"c": "Chatboter og modeller",
+"ts": 1798309512
+},
+{
+"t": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+"u": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798300820
+},
+{
+"t": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+"u": "https://spectrum.ieee.org/analog-ai-chips",
+"s": "IEEE Spectrum",
+"c": "AI ellers",
+"ts": 1798297202
+},
+{
+"t": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+"u": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+"s": "Wired",
+"c": "Chatboter og modeller",
+"ts": 1798281000
+},
+{
+"t": "You’ll Need to Update Your Phone More Often Now",
+"u": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798279200
+},
+{
+"t": "Tundra: Ampere-first LLM inference engine.",
+"u": "https://github.com/alesha-pro/Tundra",
+"s": "GitHub",
+"c": "Chatboter og modeller",
+"ts": 1798272049
+},
+{
+"t": "2026 was the year AI pace-quitting became a thing",
+"u": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798241129
+},
+{
+"t": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+"u": "https://tldr.tech/ai/2026-12-25",
+"s": "TLDR AI",
+"c": "Chatboter og modeller",
+"ts": 1798156800
+},
+{
+"t": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+"u": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798154520
+},
+{
+"t": "In defense of OpenAI’s anti-capitalist poet AI agents",
+"u": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+"s": "TechCrunch",
+"c": "Koding og agenter",
+"ts": 1798151562
+},
+{
+"t": "OpenAI resumes use of experimental model that organized AI agent wedding",
+"u": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+"s": "SiliconANGLE",
+"c": "Koding og agenter",
+"ts": 1798146544
+},
+{
+"t": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+"u": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798144857
+},
+{
+"t": "Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnIxbzNqcUl4ZmpaQTMxcTRVYklsZlRDT2xMQnoxWlp1Uk4wbHBOeHhCUlNSMkx3WG5RazhUY0JxWHNxeDE4c0JPbEpGa2lzRVFQZllMX0l1bnJjWnZXQmJGWXA3eEZvaXhTb2VWN3NLMjJrbXJ1YVlwWWtxbWh5T216a25aaU5KSlJxN3ZNUWZDd2FhN2tYRlluNmdLZkdq?oc=5",
+"s": "PetaPixel",
+"c": "Bilde, video og lyd",
+"ts": 1798142442
+},
+{
+"t": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+"u": "https://latent.space/p/greptile/",
+"s": "Latent Space",
+"c": "Koding og agenter",
+"ts": 1798140142
+},
+{
+"t": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+"u": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+"s": "SiliconANGLE",
+"c": "Chatboter og modeller",
+"ts": 1798133155
+},
+{
+"t": "Why tech made us feel insane this year",
+"u": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798128088
+},
+{
+"t": "Popular to-do app Things now works with ChatGPT and Claude",
+"u": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+"s": "TechCrunch",
+"c": "Chatboter og modeller",
+"ts": 1798124400
+},
+{
+"t": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF (image text to text) from ISTA-DASLab",
+"u": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+"s": "Hugging Face",
+"c": "Bilde, video og lyd",
+"ts": 1798115880
+}
+],
+"nodate": [
+"https://aimagazine.com/news/inside-shutterstock-google-clouds-multimodal-ai-platform",
+"https://aimagazine.com/news/how-siemens-intelligent-building-systems-serve-data-centres",
+"https://aimagazine.com/news/ai-puts-47tn-of-profits-in-play-what-happens-to-yours",
+"https://aimagazine.com/news/how-suse-and-nvidia-help-enterprises-build-sovereign-ai-1",
+"https://aimagazine.com/news/sophie-graham-cso-at-ifs-on-ai-and-sustainability",
+"https://aimagazine.com/news/abnormal-ai-explains-why-behavioral-ai-is-key-to-security",
+"https://aimagazine.com/news/igxglobal-and-hpe-turning-ai-ambition-into-business-value",
+"https://aimagazine.com/news/avanade-ceo-and-chief-ai-officer-on-ai-transformation",
+"https://www.futuretools.io/tools/docugen-ai-b8f2e955",
+"https://www.futuretools.io/tools/litepal-30879f7a",
+"https://www.futuretools.io/tools/obto-dd95c68f",
+"https://www.futuretools.io/tools/mothli-0f3898b9",
+"https://www.futuretools.io/tools/lyxar-d3902f30",
+"https://www.futuretools.io/tools/voice-for-you-75db6001",
+"https://www.futuretools.io/tools/mise-bbb6dfbe",
+"https://www.futuretools.io/tools/dren-aa2e51c4",
+"https://www.futuretools.io/tools/nityasha-59ce11a6",
+"https://www.futuretools.io/tools/plura-be33ec35",
+"https://www.futuretools.io/tools/scribeshot-8377cba5",
+"https://www.futuretools.io/tools/foreloai-39247084",
+"https://www.futuretools.io/tools/gliakit-studio-1c6221cb",
+"https://www.futuretools.io/tools/satcove-ba022e96",
+"https://runwayml.com/news/research",
+"https://runwayml.com/research/introducing-gwm-worlds-2",
+"https://runwayml.com/research/publications",
+"https://runwayml.com/research/introducing-act-one",
+"https://runwayml.com/research/rna-sessions",
+"https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+"https://elevenlabs.io/blog/elevenai",
+"https://elevenlabs.io/blog/kotoba",
+"https://elevenlabs.io/blog/nyc-summit",
+"https://elevenlabs.io/blog/realtime",
+"https://elevenlabs.io/blog/tender-22bn",
+"https://elevenlabs.io/blog/eleven-v4",
+"https://elevenlabs.io/blog/elevenlabs-cli-v1",
+"https://www.anthropic.com/news/announcements",
+"https://www.anthropic.com/news/updating-claudes-constitution",
+"https://www.anthropic.com/news/piloting-a-speed-limit",
+"https://www.anthropic.com/news/expanding-safeguards-ai-research",
+"https://www.anthropic.com/news/safeguards",
+"https://www.anthropic.com/news/joint-statement-cryptography",
+"https://www.anthropic.com/news/features",
+"https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+"https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+"https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+"https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+"https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+"https://ai.meta.com/blog/introducing-muse-spark-msl/",
+"https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai/",
+"https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/",
+"https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts",
+"https://hai.stanford.edu/news/from-the-workplace-to-the-world-stage-six-stanford-hai-seminars-explore-the-latest-ai-research",
+"https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+"https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium",
+"https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
+"https://hai.stanford.edu/news/ais-future-is-still-a-choice",
+"https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants",
+"https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom"
+]
+}
