@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:19:58Z",
+"updated": "2026-12-31T10:32:36Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1771,13 +1771,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798109100
-},
-{
-"t": "CES 2027 Drones: Voice Missions, Rescue Swarms and a New Controller",
-"u": "https://dronexl.co/2026/12/24/ces-2027-drones-preview-innovation-awards-schaeffler/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798108200
 }
 ],
 "nodate": [
