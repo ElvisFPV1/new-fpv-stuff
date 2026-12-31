@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:32:35Z",
+"updated": "2026-12-31T15:44:59Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -333,6 +333,20 @@
 }
 ],
 "items": [
+{
+"t": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+"u": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+"s": "AWS Machine Learning",
+"c": "AI ellers",
+"ts": 1798731500
+},
+{
+"t": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+"u": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+"s": "AWS Machine Learning",
+"c": "AI ellers",
+"ts": 1798731480
+},
 {
 "t": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",

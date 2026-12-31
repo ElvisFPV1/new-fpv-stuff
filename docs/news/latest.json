@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:32:35Z",
+"updated": "2026-12-31T15:44:59Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "NNSA Tests Lasers and Microwaves to Stop Drones at Nuclear Sites",
+"u": "https://dronexl.co/2026/12/31/nnsa-lasers-microwaves-stop-drones-nuclear-sites/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798730400
+},
 {
 "t": "U.S. Intelligence Finds No Evidence to Support Trump’s Claims of Cuban Threat: Drones Lack the Range, No Missiles Found",
 "u": "https://militarnyi.com/en/news/us-intelligence-finds-no-evidence-to-support-trumps-claims-of-cuban-threat-drones-lack-the-range-no-missiles-found/",
