@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI-nyheter</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai</link><description>Daglige AI-nyheter på norsk</description><language>nb</language><atom:link href="https://elvisfpv1.github.io/new-fpv-stuff/ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Things lar ChatGPT og Claude rydde i gjøremålslista di</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/things-lar-chatgpt-og-claude-rydde-i-gjoremalslista-di</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/things-lar-chatgpt-og-claude-rydde-i-gjoremalslista-di</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>Gjøremålsappen Things, som Apple kåret til årets Mac-app i 2026, kan nå kobles til AI-assistenter. Støtten kom med versjon 3.26 den 22. desember og er en åpen betatest for alle brukere.
+
+Det finnes to måter å koble til på. Kjører koblingen lokalt på Mac-en, kan ChatGPT eller Claude lese listene dine, flytte og utsette oppgaver og krysse dem av. Går den via Things Cloud, virker den også på tvers av enheter og med Grok, men da kan assistenten bare legge til nye oppgaver, ikke lese dem du har.
+
+Begge er slått av til du skrur dem på selv. Utvikleren Cultured Code advarer om at den lokale koblingen gir AI-selskapet full tilgang til Things-dataene dine, og at det som hentes fram, blir liggende i chatloggen. Oppdater alle enhetene før du kobler til skyvarianten, for eldre versjoner slutter å synkronisere.
+
+Kilder: 9to5Mac, TechCrunch</description></item>
+<item><title>Slik blir du kvitt AI-forslagene i Google Docs</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/slik-blir-du-kvitt-ai-forslagene-i-google-docs</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/slik-blir-du-kvitt-ai-forslagene-i-google-docs</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>Er du lei av at Gemini dukker opp mens du skriver? På en privat Google-konto ligger bryteren i Gmail, ikke i Docs. Åpne Gmail på nett, gå til innstillingene og fanen «Generelt», og finn valget for smarte funksjoner i Google Workspace. Slå dem av og lagre.
+
+Det har en bieffekt: Engadget påpeker at du samtidig mister enkle ting som stave- og grammatikkforslag, og at Kalender slutter å hente avtaler fra Gmail. Vil du bare bli kvitt linja nederst i dokumentet, kan den slås av for seg i Gemini-menyen i Docs.
+
+Har du kontoen gjennom jobb eller skole, er det administratoren som bestemmer om Gemini kan skrus helt av.
+
+Kilder: TechCrunch, Engadget, Lafayette College – trinn for trinn</description></item>
+<item><title>Gemini i desember: ny agent, bedre samtalemodus og Skills i stedet for Gems</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/gemini-i-desember-ny-agent-bedre-samtalemodus-og-skills-i-st</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/gemini-i-desember-ny-agent-bedre-samtalemodus-og-skills-i-st</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Chatboter og modeller</category><description>Google har oppsummert desember, og flere av nyhetene merkes rett i Gemini-appen. Samtalemodusen Gemini Live er oppgradert og rulles ut gratis på iPhone og Android på over 70 språk. Den nye modellen Gemini Helium er tilgjengelig for alle i appen når modellvalget står på «Auto».
+
+Gemini har også fått en egen agent som jobber videre med flere oppgaver i én løpende samtale, sier fra om viktige e-poster og samordner avtaler. Google oppgir ikke i oppsummeringen hvilke land eller abonnementer som får den, så ikke bli overrasket om den mangler hos deg.
+
+Har du laget egne Gems, blir de nå til Skills. De er gratis også uten abonnement, men krever privat konto og at du er over 18 år. Forskjellen er at en Skill kan brukes i hvilken som helst samtale, og at du kan kombinere flere. Gems på private konti flyttes automatisk.
+
+Kilder: Google, Wired, Android Authority</description></item>
+<item><title>Claude-appen samlet inn maskindata i det skjulte – oppdater den</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/claude-appen-samlet-inn-maskindata-i-det-skjulte-oppdater-de</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/claude-appen-samlet-inn-maskindata-i-det-skjulte-oppdater-de</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Chatboter og modeller</category><description>Anthropic har fjernet en skjult modul kalt Umber Finch fra Claude Desktop. Modulen undersøkte maskinen den sto på, og ble avslørt av en utenforstående utvikler i romjula. Selskapet har beklaget og sier dataene slettes.
+
+Ifølge Anthropic gjaldt det under ti prosent av kontoene på Free, Pro, Max og Ultra mellom 15. og 27. desember, mens bedriftskonti og Claude Code i terminalen var unntatt. Det som ble sendt, var blant annet maskinvaredetaljer, status for antivirus og diskkryptering, om VPN var i bruk, og serienumre omgjort til koder.
+
+Selskapet sier formålet var å finne folk som oppretter konti i stort antall og selger tilgangen videre, og at chatter, dokumenter og tastetrykk ikke ble lest. Det innrømmer samtidig at koden hadde tilgang til mer enn testen trengte.
+
+Bruker du appen på Mac eller Windows, bør du oppdatere. I den vanlige utgaven er koden borte fra og med versjon 20.3155.2. Velg «Check for Updates» i Claude-menyen på Mac eller i hjelpemenyen på Windows.
+
+Kilder: The Decoder, Gridinsoft, The Verge</description></item>
+<item><title>Qwen-Image-3.5 skal tåle hundrevis av redigeringer uten at bildet forfaller</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/qwen-image-3-5-skal-tale-hundrevis-av-redigeringer-uten-at-b</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/qwen-image-3-5-skal-tale-hundrevis-av-redigeringer-uten-at-b</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Bilde, video og lyd</category><description>Den som har redigert samme bilde mange ganger med AI, kjenner problemet: Ansikter, tekst og detaljer glir litt ut for hver runde. Alibaba sier den nye modellen Qwen-Image-3.5 holder på detaljene gjennom hundrevis av endringer.
+
+Modellen kan både lage og redigere bilder, kombinere opptil ti referansebilder og levere filer med gjennomsiktig bakgrunn uten ekstra steg.
+
+Påstandene er Alibabas egne. Latent Space melder at denne versjonen ikke er åpen, så du kan ikke regne med å laste den ned og kjøre den selv slik du kunne med den første Qwen-Image.
+
+Kilder: The Decoder, Latent Space</description></item>
+<item><title>Google: Nano Banana 3 deler bildet i lag, og Lyria 4 lar deg skrive om ett vers</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/google-nano-banana-3-deler-bildet-i-lag-og-lyria-4-lar-deg-s</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/google-nano-banana-3-deler-bildet-i-lag-og-lyria-4-lar-deg-s</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Bilde, video og lyd</category><description>To av Googles desembernyheter er laget for finpuss. Bildemodellen Nano Banana 3 kan endre enkeltobjekter, dele et bilde i redigerbare lag, lage gjennomsiktig bakgrunn og skalere opp til 8K.
+
+Musikkmodellen Lyria 4 deler låta i seksjoner med tidskoder og kjenner igjen instrumentene. Dermed kan du endre ett vers eller ett instrument uten å lage hele låta på nytt. Den finnes blant annet i Gemini-appen og Google Flow Music.
+
+Google viser også en agent i Flow som setter sammen videoer på 60 sekunder med flere klipp, fortellerstemme og musikk. Den er foreløpig bare for utvalgte Ultra-abonnenter.
+
+Kilder: Google</description></item>
+<item><title>Copilot i JetBrains kan jobbe etter timeplan</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/copilot-i-jetbrains-kan-jobbe-etter-timeplan</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/copilot-i-jetbrains-kan-jobbe-etter-timeplan</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Koding og agenter</category><description>Bruker du GitHub Copilot i for eksempel IntelliJ eller PyCharm, kan du nå la den kjøre faste oppgaver på bestemte klokkeslett. Automatiseringene kom som forhåndsversjon 30. november, og oppdateringen 24. desember la til tidsplaner i cron-format.
+
+Oppgavene kjøres på din egen maskin, så både utviklingsverktøyet og Copilot må være åpne når tiden er inne. Du kan stoppe en kjøring underveis. JetBrains-versjoner eldre enn 2025.3 får ikke lenger Copilot-oppdateringer.
+
+Kilder: GitHub, Technobezz</description></item>
+<item><title>Pillowfort: lag små spill i nettleseren uten å kode</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/pillowfort-lag-sma-spill-i-nettleseren-uten-a-kode</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/pillowfort-lag-sma-spill-i-nettleseren-uten-a-kode</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Koding og agenter</category><description>Google Labs har lagt ut Pillowfort, et eksperiment der du bygger spillbare 2D- og 3D-spill på et lerret i nettleseren. Google oppgir verken pris eller hvilke land som har tilgang i oppsummeringen sin.
+
+Tjenesten Playground er samtidig utvidet til over 30 nye land og mer enn 40 språk.
+
+Kilder: Google</description></item>
+<item><title>Telegrams TinyASR gjør tale til tekst uten nett – på rundt 35 MB</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/telegrams-tinyasr-gjor-tale-til-tekst-uten-nett-pa-rundt-35</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/telegrams-tinyasr-gjor-tale-til-tekst-uten-nett-pa-rundt-35</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Kjør selv</category><description>Telegram har lagt ut TinyASR, en samling små modeller som skriver ned tale direkte på telefonen, PC-en eller i nettleseren. De dekker 75 språk, og hver språkpakke er på rundt 30–38 MB. Ingenting trenger å sendes til en server.
+
+Den enkleste måten å teste på er demoen i nettleseren. Kildene vi har lest, nevner ikke norsk spesielt, så sjekk språklista på Hugging Face først.
+
+Telegrams egne tester viser at store modeller som Whisper Large v3 fortsatt er mer treffsikre på engelsk og de fleste store europeiske språkene. Poenget med TinyASR er størrelsen og at den virker frakoblet.
+
+Koden og modellene har GPL-lisens. Til eget bruk er det uproblematisk, men gir du ut en app med TinyASR i, må du også dele kildekoden til appen.
+
+Kilder: Voice AI Space, TestingCatalog, Prøv demoen</description></item>
+<item><title>Unsloth samler bilder, video og lyd i ett gratis program på egen maskin</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/unsloth-samler-bilder-video-og-lyd-i-ett-gratis-program-pa-e</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/unsloth-samler-bilder-video-og-lyd-i-ett-gratis-program-pa-e</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Kjør selv</category><description>Unsloth, som er kjent for verktøy til å trene AI-modeller, har lansert Creative Studio på Product Hunt. Det lover bilder, video og lyd med AI som kjører lokalt.
+
+Skrivebordsprogrammet er gratis, har åpen kildekode og finnes til Mac, Windows og Linux. Fra før kan det kjøre språkmodeller, lage bilder med blant annet FLUX og Qwen-Image og lage video med Wan og LTX. Du velger og laster ned modellene inne i programmet.
+
+Regn med at video krever mest av maskinen. Vil du bare prøve, er det lurt å begynne med en liten bildemodell.
+
+Kilder: Product Hunt, Unsloth – dokumentasjon, DataCamp – veiledning</description></item>
+<item><title>MiniCPM-o 5.5 ser, hører og snakker samtidig – på en Mac med 32 GB minne</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/minicpm-o-5-5-ser-horer-og-snakker-samtidig-pa-en-mac-med-32</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/minicpm-o-5-5-ser-horer-og-snakker-samtidig-pa-en-mac-med-32</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Kjør selv</category><description>Kinesiske OpenBMB la 29. desember ut MiniCPM-o 5.5, en åpen modell du kan snakke med mens den følger med på kameraet. Du kan avbryte den midt i en setning, og den kan bruke andre programmer underveis. Lisensen er Apache 2.0, så den kan brukes fritt.
+
+Den komprimerte utgaven er på knapt 20 GB og trenger en Mac med Apple-brikke og minst 32 GB minne. På akkurat 32 GB må verktøybruken slås av, ellers hakker stemmen. Referansestemmene er på kinesisk og engelsk.
+
+Forvent ikke en ferdig assistent. I OpenBMBs egen test av handlinger styrt av lyd og bilde lykkes omtrent ett av tre forsøk. Det finnes også en demo i nettleseren, men der må du godta at samtalen tas opp.
+
+Kilder: Pasquale Pillitteri, Hugging Face</description></item>
+<item><title>Google bekrefter tyveri av Gemini-kode i jula</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/google-bekrefter-tyveri-av-gemini-kode-i-jula</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/google-bekrefter-tyveri-av-gemini-kode-i-jula</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>AI ellers</category><description>En ukjent angriper kom seg inn i et testmiljø hos Google 24. og 25. desember og kopierte kode fra to av selskapets modeller, Gemini 4 Hydrogen og Gemini 4 Carbon. Innbruddet skjedde ved hjelp av en ansatts innlogging, og Google varslet om det 29. desember.
+
+Google har ikke funnet tegn til at brukerdata eller kundedata er berørt, og ber ikke brukerne om å gjøre noe. Selskapet har ikke sagt om også modellvektene, altså selve det ferdigtrente innholdet i modellen, ble tatt.
+
+Kilder: The Decoder, 9to5Google, SecurityWeek</description></item>
+<item><title>New York Times: SpaceX brukte Claude til å trene Grok</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/new-york-times-spacex-brukte-claude-til-a-trene-grok</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/new-york-times-spacex-brukte-claude-til-a-trene-grok</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>AI ellers</category><description>SpaceX skal i over ett år ha brukt Anthropics modeller i treningen av Grok, ifølge New York Times. Avisen har snakket med mer enn et dusin nåværende og tidligere ansatte. Svar fra Grok ble sammenlignet med svar fra Claude, og noen av Claudes svar ble brukt som treningsdata.
+
+Det er i strid med Anthropics vilkår. Etter klager fra Anthropic skal SpaceX ha stanset prosjektene, og Grok-teamet har mistet tilgangen for godt. Metoden kalles destillering og er blitt et stadig vanligere stridstema mellom AI-selskapene.
+
+Kilder: The Decoder, New York Times</description></item>
+<item><title>SeedWorld fra ByteDance lager interaktive verdener – men bare for inviterte</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/seedworld-fra-bytedance-lager-interaktive-verdener-men-bare</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/seedworld-fra-bytedance-lager-interaktive-verdener-men-bare</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>AI ellers</category><description>TikTok-eieren ByteDance viser fram SeedWorld, en modell som lager verdener du kan bevege deg i, med fysikk, lyd og langtidshukommelse. Kamera, gjenstander og hendelser kan styres med mus, tastatur eller stemme.
+
+Forskerne sier at trening i slike verdener også har hjulpet virkelige roboter til å løse flere oppgaver. Foreløpig er versjon 1.0 bare åpen for utvalgte bedrifter.
+
+Kilder: The Decoder</description></item>
+</channel></rss>

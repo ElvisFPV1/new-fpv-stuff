@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-31",
+  "title": "Telegram slipper gratis tale-til-tekst som virker uten nett – og gjøremålsappen Things kobles til ChatGPT og Claude",
+  "intro": "Dette er den første utgaven av AI-nyhetene. Hovedvekten ligger på verktøy du kan ta i bruk selv: tale til tekst på egen maskin, et gratis program for bilder, video og lyd, nye funksjoner i Gemini og en gjøremålsliste som chatboten kan rydde i. Mot slutten kommer det viktigste fra AI-verdenen ellers, blant annet kodetyveriet hos Google.",
+  "sections": [
+    {
+      "name": "Nye verktøy",
+      "stories": [
+        {
+          "title": "Things lar ChatGPT og Claude rydde i gjøremålslista di",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+          "imageCredit": "Things, via TechCrunch",
+          "imageAlt": "Things-appen koblet til AI-assistenter",
+          "paras": [
+            "Gjøremålsappen Things, som Apple kåret til årets Mac-app i 2026, kan nå kobles til AI-assistenter. Støtten kom med versjon 3.26 den 22. desember og er en åpen betatest for alle brukere.",
+            "Det finnes to måter å koble til på. Kjører koblingen lokalt på Mac-en, kan ChatGPT eller Claude lese listene dine, flytte og utsette oppgaver og krysse dem av. Går den via Things Cloud, virker den også på tvers av enheter og med Grok, men da kan assistenten bare legge til nye oppgaver, ikke lese dem du har.",
+            "Begge er slått av til du skrur dem på selv. Utvikleren Cultured Code advarer om at den lokale koblingen gir AI-selskapet full tilgang til Things-dataene dine, og at det som hentes fram, blir liggende i chatloggen. Oppdater alle enhetene før du kobler til skyvarianten, for eldre versjoner slutter å synkronisere."
+          ],
+          "links": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+            }
+          ]
+        },
+        {
+          "title": "Slik blir du kvitt AI-forslagene i Google Docs",
+          "paras": [
+            "Er du lei av at Gemini dukker opp mens du skriver? På en privat Google-konto ligger bryteren i Gmail, ikke i Docs. Åpne Gmail på nett, gå til innstillingene og fanen «Generelt», og finn valget for smarte funksjoner i Google Workspace. Slå dem av og lagre.",
+            "Det har en bieffekt: Engadget påpeker at du samtidig mister enkle ting som stave- og grammatikkforslag, og at Kalender slutter å hente avtaler fra Gmail. Vil du bare bli kvitt linja nederst i dokumentet, kan den slås av for seg i Gemini-menyen i Docs.",
+            "Har du kontoen gjennom jobb eller skole, er det administratoren som bestemmer om Gemini kan skrus helt av."
+          ],
+          "links": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/ai/how-to-de-gemini-your-google-apps-170000462.html?src=rss"
+            },
+            {
+              "name": "Lafayette College – trinn for trinn",
+              "url": "https://help.lafayette.edu/disabling-gemini-smart-features-in-google-workspace/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chatboter og modeller",
+      "stories": [
+        {
+          "title": "Gemini i desember: ny agent, bedre samtalemodus og Skills i stedet for Gems",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+          "imageCredit": "Google",
+          "imageAlt": "Illustrasjon til Googles oppsummering av desember",
+          "paras": [
+            "Google har oppsummert desember, og flere av nyhetene merkes rett i Gemini-appen. Samtalemodusen Gemini Live er oppgradert og rulles ut gratis på iPhone og Android på over 70 språk. Den nye modellen Gemini Helium er tilgjengelig for alle i appen når modellvalget står på «Auto».",
+            "Gemini har også fått en egen agent som jobber videre med flere oppgaver i én løpende samtale, sier fra om viktige e-poster og samordner avtaler. Google oppgir ikke i oppsummeringen hvilke land eller abonnementer som får den, så ikke bli overrasket om den mangler hos deg.",
+            "Har du laget egne Gems, blir de nå til Skills. De er gratis også uten abonnement, men krever privat konto og at du er over 18 år. Forskjellen er at en Skill kan brukes i hvilken som helst samtale, og at du kan kombinere flere. Gems på private konti flyttes automatisk."
+          ],
+          "links": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+            },
+            {
+              "name": "Wired",
+              "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+            },
+            {
+              "name": "Android Authority",
+              "url": "https://androidauthority.com/gemini-skills-expand-free-accounts-3716627"
+            }
+          ]
+        },
+        {
+          "title": "Claude-appen samlet inn maskindata i det skjulte – oppdater den",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "imageCredit": "The Verge",
+          "imageAlt": "Illustrasjon med Claude-logoen",
+          "paras": [
+            "Anthropic har fjernet en skjult modul kalt Umber Finch fra Claude Desktop. Modulen undersøkte maskinen den sto på, og ble avslørt av en utenforstående utvikler i romjula. Selskapet har beklaget og sier dataene slettes.",
+            "Ifølge Anthropic gjaldt det under ti prosent av kontoene på Free, Pro, Max og Ultra mellom 15. og 27. desember, mens bedriftskonti og Claude Code i terminalen var unntatt. Det som ble sendt, var blant annet maskinvaredetaljer, status for antivirus og diskkryptering, om VPN var i bruk, og serienumre omgjort til koder.",
+            "Selskapet sier formålet var å finne folk som oppretter konti i stort antall og selger tilgangen videre, og at chatter, dokumenter og tastetrykk ikke ble lest. Det innrømmer samtidig at koden hadde tilgang til mer enn testen trengte.",
+            "Bruker du appen på Mac eller Windows, bør du oppdatere. I den vanlige utgaven er koden borte fra og med versjon 20.3155.2. Velg «Check for Updates» i Claude-menyen på Mac eller i hjelpemenyen på Windows."
+          ],
+          "links": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+            },
+            {
+              "name": "Gridinsoft",
+              "url": "https://blog.gridinsoft.com/umber-finch-claude-desktop/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bilde, video og lyd",
+      "stories": [
+        {
+          "title": "Qwen-Image-3.5 skal tåle hundrevis av redigeringer uten at bildet forfaller",
+          "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35-1200x678.png",
+          "imageCredit": "The Decoder",
+          "imageAlt": "Eksempelbilde i saken om Qwen-Image-3.5",
+          "paras": [
+            "Den som har redigert samme bilde mange ganger med AI, kjenner problemet: Ansikter, tekst og detaljer glir litt ut for hver runde. Alibaba sier den nye modellen Qwen-Image-3.5 holder på detaljene gjennom hundrevis av endringer.",
+            "Modellen kan både lage og redigere bilder, kombinere opptil ti referansebilder og levere filer med gjennomsiktig bakgrunn uten ekstra steg.",
+            "Påstandene er Alibabas egne. Latent Space melder at denne versjonen ikke er åpen, så du kan ikke regne med å laste den ned og kjøre den selv slik du kunne med den første Qwen-Image."
+          ],
+          "links": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+            },
+            {
+              "name": "Latent Space",
+              "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audi"
+            }
+          ]
+        },
+        {
+          "title": "Google: Nano Banana 3 deler bildet i lag, og Lyria 4 lar deg skrive om ett vers",
+          "paras": [
+            "To av Googles desembernyheter er laget for finpuss. Bildemodellen Nano Banana 3 kan endre enkeltobjekter, dele et bilde i redigerbare lag, lage gjennomsiktig bakgrunn og skalere opp til 8K.",
+            "Musikkmodellen Lyria 4 deler låta i seksjoner med tidskoder og kjenner igjen instrumentene. Dermed kan du endre ett vers eller ett instrument uten å lage hele låta på nytt. Den finnes blant annet i Gemini-appen og Google Flow Music.",
+            "Google viser også en agent i Flow som setter sammen videoer på 60 sekunder med flere klipp, fortellerstemme og musikk. Den er foreløpig bare for utvalgte Ultra-abonnenter."
+          ],
+          "links": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Koding og agenter",
+      "stories": [
+        {
+          "title": "Copilot i JetBrains kan jobbe etter timeplan",
+          "paras": [
+            "Bruker du GitHub Copilot i for eksempel IntelliJ eller PyCharm, kan du nå la den kjøre faste oppgaver på bestemte klokkeslett. Automatiseringene kom som forhåndsversjon 30. november, og oppdateringen 24. desember la til tidsplaner i cron-format.",
+            "Oppgavene kjøres på din egen maskin, så både utviklingsverktøyet og Copilot må være åpne når tiden er inne. Du kan stoppe en kjøring underveis. JetBrains-versjoner eldre enn 2025.3 får ikke lenger Copilot-oppdateringer."
+          ],
+          "links": [
+            {
+              "name": "GitHub",
+              "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+            },
+            {
+              "name": "Technobezz",
+              "url": "https://www.technobezz.com/news/github-copilot-jetbrains-adds-cron-scheduling"
+            }
+          ]
+        },
+        {
+          "title": "Pillowfort: lag små spill i nettleseren uten å kode",
+          "paras": [
+            "Google Labs har lagt ut Pillowfort, et eksperiment der du bygger spillbare 2D- og 3D-spill på et lerret i nettleseren. Google oppgir verken pris eller hvilke land som har tilgang i oppsummeringen sin.",
+            "Tjenesten Playground er samtidig utvidet til over 30 nye land og mer enn 40 språk."
+          ],
+          "links": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kjør selv",
+      "stories": [
+        {
+          "title": "Telegrams TinyASR gjør tale til tekst uten nett – på rundt 35 MB",
+          "paras": [
+            "Telegram har lagt ut TinyASR, en samling små modeller som skriver ned tale direkte på telefonen, PC-en eller i nettleseren. De dekker 75 språk, og hver språkpakke er på rundt 30–38 MB. Ingenting trenger å sendes til en server.",
+            "Den enkleste måten å teste på er demoen i nettleseren. Kildene vi har lest, nevner ikke norsk spesielt, så sjekk språklista på Hugging Face først.",
+            "Telegrams egne tester viser at store modeller som Whisper Large v3 fortsatt er mer treffsikre på engelsk og de fleste store europeiske språkene. Poenget med TinyASR er størrelsen og at den virker frakoblet.",
+            "Koden og modellene har GPL-lisens. Til eget bruk er det uproblematisk, men gir du ut en app med TinyASR i, må du også dele kildekoden til appen."
+          ],
+          "links": [
+            {
+              "name": "Voice AI Space",
+              "url": "https://www.voiceaispace.com/articles/telegram-tinyasr-on-device-speech-recognition"
+            },
+            {
+              "name": "TestingCatalog",
+              "url": "https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/"
+            },
+            {
+              "name": "Prøv demoen",
+              "url": "https://dkaraush.github.io/tinyasr/web/"
+            }
+          ]
+        },
+        {
+          "title": "Unsloth samler bilder, video og lyd i ett gratis program på egen maskin",
+          "image": "https://unsloth.ai/cgi/image/unsloth_loading_page_render_IswSIHyKOTf-9L-SSjPML.png?format=raw",
+          "imageCredit": "Unsloth",
+          "imageAlt": "Unsloth-illustrasjon",
+          "paras": [
+            "Unsloth, som er kjent for verktøy til å trene AI-modeller, har lansert Creative Studio på Product Hunt. Det lover bilder, video og lyd med AI som kjører lokalt.",
+            "Skrivebordsprogrammet er gratis, har åpen kildekode og finnes til Mac, Windows og Linux. Fra før kan det kjøre språkmodeller, lage bilder med blant annet FLUX og Qwen-Image og lage video med Wan og LTX. Du velger og laster ned modellene inne i programmet.",
+            "Regn med at video krever mest av maskinen. Vil du bare prøve, er det lurt å begynne med en liten bildemodell."
+          ],
+          "links": [
+            {
+              "name": "Product Hunt",
+              "url": "https://www.producthunt.com/products/unsloth"
+            },
+            {
+              "name": "Unsloth – dokumentasjon",
+              "url": "https://unsloth.ai/docs/new/studio"
+            },
+            {
+              "name": "DataCamp – veiledning",
+              "url": "https://www.datacamp.com/tutorial/how-to-use-unsloth-desktop-for-local-ai-workflows"
+            }
+          ]
+        },
+        {
+          "title": "MiniCPM-o 5.5 ser, hører og snakker samtidig – på en Mac med 32 GB minne",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM-o-5_5.png",
+          "imageCredit": "Hugging Face",
+          "imageAlt": "Modellkortet for MiniCPM-o 5.5",
+          "paras": [
+            "Kinesiske OpenBMB la 29. desember ut MiniCPM-o 5.5, en åpen modell du kan snakke med mens den følger med på kameraet. Du kan avbryte den midt i en setning, og den kan bruke andre programmer underveis. Lisensen er Apache 2.0, så den kan brukes fritt.",
+            "Den komprimerte utgaven er på knapt 20 GB og trenger en Mac med Apple-brikke og minst 32 GB minne. På akkurat 32 GB må verktøybruken slås av, ellers hakker stemmen. Referansestemmene er på kinesisk og engelsk.",
+            "Forvent ikke en ferdig assistent. I OpenBMBs egen test av handlinger styrt av lyd og bilde lykkes omtrent ett av tre forsøk. Det finnes også en demo i nettleseren, men der må du godta at samtalen tas opp."
+          ],
+          "links": [
+            {
+              "name": "Pasquale Pillitteri",
+              "url": "https://pasqualepillitteri.it/en/news/49613/minicpm-o-5-5-full-duplex-voice-model-tools"
+            },
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI ellers",
+      "stories": [
+        {
+          "title": "Google bekrefter tyveri av Gemini-kode i jula",
+          "paras": [
+            "En ukjent angriper kom seg inn i et testmiljø hos Google 24. og 25. desember og kopierte kode fra to av selskapets modeller, Gemini 4 Hydrogen og Gemini 4 Carbon. Innbruddet skjedde ved hjelp av en ansatts innlogging, og Google varslet om det 29. desember.",
+            "Google har ikke funnet tegn til at brukerdata eller kundedata er berørt, og ber ikke brukerne om å gjøre noe. Selskapet har ikke sagt om også modellvektene, altså selve det ferdigtrente innholdet i modellen, ble tatt."
+          ],
+          "links": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+            },
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+            },
+            {
+              "name": "SecurityWeek",
+              "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/amp/"
+            }
+          ]
+        },
+        {
+          "title": "New York Times: SpaceX brukte Claude til å trene Grok",
+          "image": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
+          "imageCredit": "The Decoder",
+          "imageAlt": "xAI-logoen på en vegg",
+          "paras": [
+            "SpaceX skal i over ett år ha brukt Anthropics modeller i treningen av Grok, ifølge New York Times. Avisen har snakket med mer enn et dusin nåværende og tidligere ansatte. Svar fra Grok ble sammenlignet med svar fra Claude, og noen av Claudes svar ble brukt som treningsdata.",
+            "Det er i strid med Anthropics vilkår. Etter klager fra Anthropic skal SpaceX ha stanset prosjektene, og Grok-teamet har mistet tilgangen for godt. Metoden kalles destillering og er blitt et stadig vanligere stridstema mellom AI-selskapene."
+          ],
+          "links": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+            },
+            {
+              "name": "New York Times",
+              "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+            }
+          ]
+        },
+        {
+          "title": "SeedWorld fra ByteDance lager interaktive verdener – men bare for inviterte",
+          "image": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-1200x675.png",
+          "imageCredit": "The Decoder",
+          "imageAlt": "Skjermbilde fra en demo av SeedWorld",
+          "paras": [
+            "TikTok-eieren ByteDance viser fram SeedWorld, en modell som lager verdener du kan bevege deg i, med fysikk, lyd og langtidshukommelse. Kamera, gjenstander og hendelser kan styres med mus, tastatur eller stemme.",
+            "Forskerne sier at trening i slike verdener også har hjulpet virkelige roboter til å løse flere oppgaver. Foreløpig er versjon 1.0 bare åpen for utvalgte bedrifter."
+          ],
+          "links": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Vil du prøve bare én ting i kveld, er TinyASR-demoen den raskeste: Den åpnes rett i nettleseren. Godt nytt år!"
+}
