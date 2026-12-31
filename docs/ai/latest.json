@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T11:43:20Z",
+"updated": "2026-12-31T11:51:42Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -367,6 +367,13 @@
 "s": "The Decoder",
 "c": "AI ellers",
 "ts": 1798710957
+},
+{
+"t": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+"u": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798708593
 },
 {
 "t": "Claude Sift Beacon Evidence",
