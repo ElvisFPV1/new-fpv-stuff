@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:44:59Z",
+"updated": "2026-12-31T16:00:11Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -334,6 +334,13 @@
 ],
 "items": [
 {
+"t": "Is anthropomorphism skewing our understanding of AI risks?",
+"u": "https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798732266
+},
+{
 "t": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
 "u": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
 "s": "AWS Machine Learning",
@@ -355,11 +362,18 @@
 "ts": 1798729324
 },
 {
+"t": "ChatGPT Desktop uploads local code with training and analytics off",
+"u": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+"s": "Hacker News",
+"c": "Kjør selv",
+"ts": 1798729285
+},
+{
 "t": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
 "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
 "s": "Reuters",
 "c": "AI ellers",
-"ts": 1798726625
+"ts": 1798726630
 },
 {
 "t": "Here’s to a Year of Innovating Interestingly",
@@ -992,7 +1006,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
