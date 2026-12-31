@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:25:02Z",
+"updated": "2026-12-31T17:34:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Buena Park Votes 3-2 to Tie Its Police Drones to Axon Until 2037",
+"u": "https://dronexl.co/2026/12/31/buena-park-axon-10-year-skydio-drone-contract-3-2-vote/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798737600
+},
 {
 "t": "Croatian Drone Maker Plans Virginia HQ, With No Jobs or Dollars Named",
 "u": "https://dronexl.co/2026/12/31/croatian-drone-maker-technologic-chesapeake-virginia-letter-of-intent/",
@@ -1775,13 +1782,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798134360
-},
-{
-"t": "Air Force Reserve Evaluated Anti-Drone Lasers at Homestead for G20",
-"u": "https://dronexl.co/2026/12/24/482d-fighter-wing-homestead-counter-drone-g20/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798133580
 }
 ],
 "nodate": [

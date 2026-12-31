@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:25:02Z",
+"updated": "2026-12-31T17:34:00Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -376,6 +376,13 @@
 "ts": 1798737902
 },
 {
+"t": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798734705
+},
+{
 "t": "Wall St set for weakest year since 2022 as AI jitters, rate hikes hurt",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
 "s": "Reuters",
@@ -409,13 +416,6 @@
 "s": "Hacker News",
 "c": "Kjør selv",
 "ts": 1798729285
-},
-{
-"t": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798726630
 },
 {
 "t": "Here’s to a Year of Innovating Interestingly",
@@ -1648,13 +1648,6 @@
 "s": "The Register",
 "c": "AI ellers",
 "ts": 1798137736
-},
-{
-"t": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
-"u": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
-"s": "SiliconANGLE",
-"c": "Chatboter og modeller",
-"ts": 1798133155
 }
 ],
 "nodate": [
