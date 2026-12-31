@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:35:50Z",
+"updated": "2026-12-31T16:42:38Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -139,7 +139,7 @@
 {
 "name": "Adobe Blog",
 "url": "https://blog.adobe.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "Canva",
@@ -334,6 +334,13 @@
 ],
 "items": [
 {
+"t": "Wall St set for weakest year since 2022 as AI jitters, rate hikes hurt",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798732729
+},
+{
 "t": "Is anthropomorphism skewing our understanding of AI risks?",
 "u": "https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/",
 "s": "SiliconANGLE",
@@ -353,13 +360,6 @@
 "s": "AWS Machine Learning",
 "c": "AI ellers",
 "ts": 1798731480
-},
-{
-"t": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798729324
 },
 {
 "t": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -1006,7 +1006,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
