@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T21:43:25Z",
+"updated": "2026-12-31T21:52:45Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Product Hunt",
@@ -621,11 +621,11 @@
 "ts": 1798689722
 },
 {
-"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798688947
+"t": "River-1-Base (text generation) from riverai-org",
+"u": "https://huggingface.co/riverai-org/River-1-Base",
+"s": "Hugging Face",
+"c": "Kjør selv",
+"ts": 1798685564
 },
 {
 "t": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
@@ -738,6 +738,13 @@
 "s": "AlternativeTo",
 "c": "AI ellers",
 "ts": 1798656055
+},
+{
+"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798655640
 },
 {
 "t": "Medical journal NEJM AI makes AI checks a standard part of peer review",
@@ -1111,7 +1118,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
