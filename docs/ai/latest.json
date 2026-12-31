@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:52:39Z",
+"updated": "2026-12-31T13:05:50Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -268,6 +268,44 @@
 ]
 },
 {
+"t": "Google reports Gemini model code theft from testing environment",
+"c": "AI ellers",
+"ts": 1798656055,
+"l": [
+{
+"s": "AlternativeTo",
+"u": "https://alternativeto.net/news/2026/12/google-reports-gemini-model-code-theft-from-testing-environment/"
+},
+{
+"s": "The Register",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWXB3YlBEU0VWOU9XOWc2LXZuVi1GUm9HMkc4X3RCYWVTUXduWXRVMmloQTlaY2xBcFVrOWRHWG5iNW12cWxZTmlMVWJESjZLSXNubklVM2pia2xNQ3RBaDlYS2dicFBzMGc?oc=5"
+},
+{
+"s": "The Decoder",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2dId2lrMW40WUdwUkJuNkFQYmdIdkV3RXdKeXYzNmxMQ25HbWxmVTFFNVNMZnVhckdzOU50V2pIa3JlbDJqb3pUWmJKNWNXckJqUWMzTmVBT0FoZ1ZWaUhMeHE5ZkZJS1lCNEFaRUJmSlNBZ3RZYklDQ0hKNzNnNHFKSkNzUkU?oc=5"
+}
+]
+},
+{
+"t": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+"c": "Chatboter og modeller",
+"ts": 1798552927,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXBlWktYRDJkNHVYRHpDcTNKRU5wQzdNRTFNZjlockUyOE1nYUlwTjNKWVdaMGp1alRnTFpaRkloLWlLOE0zeXQzUWRCU2tfX3g0QTVkamJYN1c5T3B0c2FUNm5nVV8wWFIwd3RQazI3SFJyaWpXcXowb1lTUU01VWxPSm03dDh4R01RZnNPYTNWU1FKaG13eko1Z256cFpRQkR0SXBBTDR3cUlQSmVDRHFpdk5OUFVlYXAw?oc=5"
+},
+{
+"s": "The Verge",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+},
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
+}
+]
+},
+{
 "t": "The Rundown's 2026 year in review",
 "c": "AI ellers",
 "ts": 1798714800,
@@ -283,52 +321,29 @@
 ]
 },
 {
-"t": "Google reports Gemini model code theft from testing environment",
-"c": "AI ellers",
-"ts": 1798656055,
+"t": "How to get the AI pop-ups in your Google Docs to go away",
+"c": "Nye verktøy",
+"ts": 1798644420,
 "l": [
 {
-"s": "AlternativeTo",
-"u": "https://alternativeto.net/news/2026/12/google-reports-gemini-model-code-theft-from-testing-environment/"
+"s": "TechCrunch",
+"u": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
 },
 {
-"s": "The Decoder",
-"u": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
-}
-]
-},
-{
-"t": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-"c": "Koding og agenter",
-"ts": 1798641984,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
-},
-{
-"s": "Latent Space",
-"u": "https://latent.space/p/ai-media-2026/"
-}
-]
-},
-{
-"t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-"c": "AI ellers",
-"ts": 1798623694,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/"
-},
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
+"s": "Wired",
+"u": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
 }
 ]
 }
 ],
 "items": [
+{
+"t": "2026 was the year AI plagiarism became a real problem in art and design",
+"u": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
+"s": "Creative Bloq",
+"c": "Bilde, video og lyd",
+"ts": 1798722000
+},
 {
 "t": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
 "u": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
@@ -510,6 +525,13 @@
 "s": "AWS Machine Learning",
 "c": "Koding og agenter",
 "ts": 1798658783
+},
+{
+"t": "- the-decoder.com",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzkwXzJqQ2xacDNIWFJuc1p4V2Uwa1RCQ2JLOFdLbkpmUFV6Yk5ncE0xWWk0YUhablNCTG5lZ1lKRF9EU0hIQ19CT25yN25BX3Q4TlktbXRVT2ttR0ZLMkI3U3FPRXdLNlZmSEl1ZkhTdWZIaFlTTEdKbVptQ21naWRSdDYtdEJ0NmJXNXhTc3dyODhyS3FNUjdEd0p3WUlxTnc?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798658256
 },
 {
 "t": "Alibaba's Qwen-Image-3.5 promises pixel-level stability through hundreds of edits",
@@ -827,6 +849,13 @@
 "ts": 1798567413
 },
 {
+"t": "Hacker steals code from two of Google's Gemini AI models",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2dId2lrMW40WUdwUkJuNkFQYmdIdkV3RXdKeXYzNmxMQ25HbWxmVTFFNVNMZnVhckdzOU50V2pIa3JlbDJqb3pUWmJKNWNXckJqUWMzTmVBT0FoZ1ZWaUhMeHE5ZkZJS1lCNEFaRUJmSlNBZ3RZYklDQ0hKNzNnNHFKSkNzUkU?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798565723
+},
+{
 "t": "Left on README: See how you treat your coding agents, and what they cost",
 "u": "https://www.producthunt.com/products/left-on-readme",
 "s": "Product Hunt",
@@ -876,6 +905,13 @@
 "ts": 1798553643
 },
 {
+"t": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXBlWktYRDJkNHVYRHpDcTNKRU5wQzdNRTFNZjlockUyOE1nYUlwTjNKWVdaMGp1alRnTFpaRkloLWlLOE0zeXQzUWRCU2tfX3g0QTVkamJYN1c5T3B0c2FUNm5nVV8wWFIwd3RQazI3SFJyaWpXcXowb1lTUU01VWxPSm03dDh4R01RZnNPYTNWU1FKaG13eko1Z256cFpRQkR0SXBBTDR3cUlQSmVDRHFpdk5OUFVlYXAw?oc=5",
+"s": "The Decoder",
+"c": "Chatboter og modeller",
+"ts": 1798552927
+},
+{
 "t": "The Top 5 AI Stories of 2026",
 "u": "https://spectrum.ieee.org/top-ai-news-2026",
 "s": "IEEE Spectrum",
@@ -895,6 +931,13 @@
 "s": "The Verge",
 "c": "Chatboter og modeller",
 "ts": 1798542689
+},
+{
+"t": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVNGZ0Q1cVdpQUY4cTNnU2RaTmNEUnhaTHRBVUw2TWVudVlTMzRacmhFTzZoVTBPZWpXS1dIQjZTRlBqNk5rM2hfcjZ3TWIyemdMVEhQZEYtRE9fbHBuS1pwNEdjMm9TeDkxUU9CblpoN2JpRkYwTXRGZ19GSnR6UGNURGppeGp4Q0Z2LTlpUDk0Nm1CZWU4MWtaU2JMZFh0c0N5eTBLT0lYdUtR?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798542010
 },
 {
 "t": "Get Ready for AI in Your Brain",
@@ -1667,6 +1710,10 @@
 "https://www.toolify.ai/tool/layer-ai",
 "https://www.toolify.ai/tool/ebby-co",
 "https://www.toolify.ai/tool/freetcf",
-"https://www.toolify.ai/tool/abridge"
+"https://www.toolify.ai/tool/abridge",
+"https://www.deeplearning.ai/the-batch/issue-372",
+"https://www.deeplearning.ai/the-batch/issue-371",
+"https://www.deeplearning.ai/the-batch/issue-370",
+"https://www.deeplearning.ai/the-batch/issue-369"
 ]
 }

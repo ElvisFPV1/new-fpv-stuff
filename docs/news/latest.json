@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:52:38Z",
+"updated": "2026-12-31T13:05:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Drone speed record: Australian accelerates 3D-printed quadcopter to 727.4 km/h",
+"u": "https://dev.ua/en/news/rekord-shvydkosti-dlia-droniv-1798718992",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798721580
+},
 {
 "t": "'Mole' Exposed in Achilles Brigade for Leaking Long-Range Drone Launches into Russia’s Rear",
 "u": "https://militarnyi.com/en/news/mole-exposed-in-achilles-brigade-for-leaking-long-range-drone-launches-into-russias-rear/",
@@ -1775,13 +1782,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798118160
-},
-{
-"t": "Pentagon Will Score Jet-Drone Interceptors on Cost Per Kill",
-"u": "https://dronexl.co/2026/12/24/diu-drone-dominance-high-speed-intercept-prize-challenge-jet-drones/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798117320
 }
 ],
 "nodate": [
