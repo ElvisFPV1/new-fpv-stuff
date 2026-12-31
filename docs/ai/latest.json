@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:59:14Z",
+"updated": "2026-12-31T11:03:03Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -14,7 +14,7 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "VentureBeat",
@@ -44,12 +44,12 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/",
-"ok": false
+"ok": true
 },
 {
 "name": "The Register",
 "url": "https://www.theregister.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "ZDNET",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "No Film School",
@@ -139,12 +139,12 @@
 {
 "name": "Adobe Blog",
 "url": "https://blog.adobe.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": false
+"ok": true
 },
 {
 "name": "Runway",
@@ -333,6 +333,13 @@
 }
 ],
 "items": [
+{
+"t": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+"u": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+"s": "Wired",
+"c": "AI ellers",
+"ts": 1798714800
+},
 {
 "t": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
 "u": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
@@ -1048,13 +1055,6 @@
 "ts": 1798468200
 },
 {
-"t": "DeepLearning.AI",
-"u": "https://www.deeplearning.ai/the-batch/search",
-"s": "The Batch",
-"c": "AI ellers",
-"ts": 1798468200
-},
-{
 "t": "2026 in Personal Agents from OpenClaw to Muse",
 "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0xDUzZodVR3N0ZzTXEzZ1Z3ZURodXdhMkRaMksxc0V5VENaWjlNeEJ2VnhHU2ItTUJkanFtZmRVVkMtcnNQckMtUW9pMDhZdFBHaWlVQ2k2N0hVVGxMV0FZUTNBS1JNcjNCcTJ5aEhFSnhxY01JWnhpOFFhSndkVmwtM3JQa3lVZ1I1cmkzSGVaNlRIcThiQ3B1UnNqUQ?oc=5",
 "s": "The Batch",
@@ -1461,13 +1461,6 @@
 "https://www.anthropic.com/news/ipo-close",
 "https://ai.meta.com/blog/alta-daily-fashion-app-segment-anything/",
 "https://ai.meta.com/blog/world-resources-institute-dino-canopy-height-maps-v2/",
-"https://www.deeplearning.ai/the-batch/issue-384",
-"https://www.deeplearning.ai/the-batch/issue-383",
-"https://www.deeplearning.ai/the-batch/issue-382",
-"https://www.deeplearning.ai/the-batch/issue-381",
-"https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro",
-"https://www.deeplearning.ai/the-batch/issue-286",
-"https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1",
 "https://hai.stanford.edu/news/most-read-stories-of-2026",
 "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
 "https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with"
