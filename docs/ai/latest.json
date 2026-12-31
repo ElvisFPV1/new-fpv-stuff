@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T22:03:03Z",
+"updated": "2026-12-31T22:11:46Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -621,13 +621,6 @@
 "ts": 1798689722
 },
 {
-"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798688947
-},
-{
 "t": "River-1-Base (text generation) from riverai-org",
 "u": "https://huggingface.co/riverai-org/River-1-Base",
 "s": "Hugging Face",
@@ -745,6 +738,13 @@
 "s": "AlternativeTo",
 "c": "AI ellers",
 "ts": 1798656055
+},
+{
+"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798655640
 },
 {
 "t": "Medical journal NEJM AI makes AI checks a standard part of peer review",
