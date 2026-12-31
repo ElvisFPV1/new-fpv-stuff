@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T13:05:50Z",
+"updated": "2026-12-31T13:21:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1768,20 +1768,6 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1798119000
-},
-{
-"t": "Air Bases With U.S. Aircraft and Nuclear Submarine Bases: Britain Has Banned Drone Flights Over More Than 150 Military Facilities",
-"u": "https://militarnyi.com/en/news/air-bases-with-us-aircraft-and-nuclear-submarine-bases-britain-has-banned-drone-flights-over-more-than-150-military-facilities/",
-"s": "Militarnyi",
-"c": "Europa",
-"ts": 1798118405
-},
-{
-"t": "UK Bans Drones Over 155 More Bases, but the Takedown Law Isn't Live",
-"u": "https://dronexl.co/2026/12/24/uk-no-drone-zones-155-bases-takedown-power/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1798118160
 }
 ],
 "nodate": [
