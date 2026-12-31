@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:44:43Z",
+"updated": "2026-12-31T12:52:39Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -1626,6 +1626,47 @@
 "https://www.deeplearning.ai/the-batch/issue-376",
 "https://www.deeplearning.ai/the-batch/issue-375",
 "https://www.deeplearning.ai/the-batch/issue-374",
-"https://www.deeplearning.ai/the-batch/issue-373"
+"https://www.deeplearning.ai/the-batch/issue-373",
+"https://aimagazine.com/ai-strategy/inside-the-ai-shift-saving-william-grant-sons-8-4m-a-year-1",
+"https://www.toolify.ai/tool/ritto-ai",
+"https://www.toolify.ai/tool/policyworks-peppol-e-invoice-validator",
+"https://www.toolify.ai/tool/myresultlab",
+"https://www.toolify.ai/tool/letterpress-1",
+"https://www.toolify.ai/tool/jupiterwise",
+"https://www.toolify.ai/tool/vaani-developer-platform",
+"https://www.toolify.ai/tool/noca",
+"https://www.toolify.ai/tool/watchtranslate",
+"https://www.toolify.ai/tool/stickfigure-ai",
+"https://www.toolify.ai/tool/3d-gpt",
+"https://www.toolify.ai/tool/belmi",
+"https://www.toolify.ai/tool/ai-model-router",
+"https://www.toolify.ai/tool/magi-2-5",
+"https://www.toolify.ai/tool/bujci",
+"https://www.toolify.ai/tool/saymesh",
+"https://www.toolify.ai/tool/dfirst",
+"https://www.toolify.ai/tool/comistitch",
+"https://www.toolify.ai/tool/aisdr",
+"https://www.toolify.ai/tool/mugshotremoval-ai",
+"https://www.toolify.ai/tool/perth-digital-edge-seo-audit",
+"https://www.toolify.ai/tool/bazichart",
+"https://www.toolify.ai/tool/asktender",
+"https://www.toolify.ai/tool/codayak",
+"https://www.toolify.ai/tool/creatego-agency",
+"https://www.toolify.ai/tool/cardboard",
+"https://www.toolify.ai/tool/abliterated-ai",
+"https://www.toolify.ai/tool/muse-video-2-0",
+"https://www.toolify.ai/tool/hippocratic-ai",
+"https://www.toolify.ai/tool/embarko",
+"https://www.toolify.ai/tool/overloop-ai",
+"https://www.toolify.ai/tool/parse",
+"https://www.toolify.ai/tool/rival-ads",
+"https://www.toolify.ai/tool/ui-sdk-by-vercel",
+"https://www.toolify.ai/tool/alkymetrics-by-alkemy",
+"https://www.toolify.ai/tool/turbopuffer",
+"https://www.toolify.ai/tool/ryla",
+"https://www.toolify.ai/tool/layer-ai",
+"https://www.toolify.ai/tool/ebby-co",
+"https://www.toolify.ai/tool/freetcf",
+"https://www.toolify.ai/tool/abridge"
 ]
 }

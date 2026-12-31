@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:44:43Z",
+"updated": "2026-12-31T12:52:38Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -291,6 +291,13 @@
 "s": "United24 Media",
 "c": "Krigen i Ukraina",
 "ts": 1798718802
+},
+{
+"t": "CATL-Powered AutoFlight Hybrid eVTOL Sets 905.6 km Record, Expanding Regional Air Mobility",
+"u": "https://www.suasnews.com/2026/12/catl-powered-autoflight-hybrid-evtol-sets-905-6-km-record-expanding-regional-air-mobility/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798717408
 },
 {
 "t": "MAA Publishes Regulatory Notice 2026/06 on Hosting Civil and Military UAS Over MOD Estate",
