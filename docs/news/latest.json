@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T07:22:47Z",
+"updated": "2026-12-31T07:32:03Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1785,13 +1785,6 @@
 "s": "dev.ua",
 "c": "Krigen i Ukraina",
 "ts": 1798099920
-},
-{
-"t": "BRINC promises 96% uptime with new Responder drone upgrade",
-"u": "https://dronedj.com/2026/12/23/brinc-battery-swapping-dfr-drone/",
-"s": "DroneDJ",
-"c": "Resten av verden",
-"ts": 1798097480
 }
 ],
 "nodate": [
