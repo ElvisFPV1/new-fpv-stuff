@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T13:21:53Z",
+"updated": "2026-12-31T13:42:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1761,13 +1761,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798119900
-},
-{
-"t": "Neros Says Bandit Interceptor Is Shipping to Ukraine, SOCOM, Marines",
-"u": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1798119000
 }
 ],
 "nodate": [

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T13:21:54Z",
+"updated": "2026-12-31T13:42:24Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -337,6 +337,13 @@
 }
 ],
 "items": [
+{
+"t": "Claude made a biology problem more complicated than it needed to be, critics say",
+"u": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+"s": "The Decoder",
+"c": "Chatboter og modeller",
+"ts": 1798723872
+},
 {
 "t": "2026 was the year AI plagiarism became a real problem in art and design",
 "u": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
