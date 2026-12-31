@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:01:56Z",
+"updated": "2026-12-31T12:12:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -194,6 +194,25 @@
 ],
 "hot": [
 {
+"t": "Ukraine’s SkyFall Unveils Jam-Resistant Drone Module Built From 2 Million Combat Missions",
+"c": "Krigen i Ukraina",
+"ts": 1798718802,
+"l": [
+{
+"s": "United24 Media",
+"u": "https://united24media.com/defense-tech/ukraines-skyfall-unveils-jam-resistant-drone-module-built-from-2-million-combat-missions-25719"
+},
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/ukraines-skyfall-unveils-new-quattro-v6-navigation-module-to-protect-drones-from-ew/"
+},
+{
+"s": "dev.ua",
+"u": "https://dev.ua/en/news/skyfall-predstavyla-quattro-v6-1798711040"
+}
+]
+},
+{
 "t": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
 "c": "Resten av verden",
 "ts": 1798559777,
@@ -209,21 +228,6 @@
 {
 "s": "sUAS News",
 "u": "https://www.suasnews.com/2026/12/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave/"
-}
-]
-},
-{
-"t": "Ukraine’s SkyFall Unveils New QUATTRO v6 Navigation Module to Protect Drones from EW",
-"c": "Krigen i Ukraina",
-"ts": 1798716026,
-"l": [
-{
-"s": "Militarnyi",
-"u": "https://militarnyi.com/en/news/ukraines-skyfall-unveils-new-quattro-v6-navigation-module-to-protect-drones-from-ew/"
-},
-{
-"s": "dev.ua",
-"u": "https://dev.ua/en/news/skyfall-predstavyla-quattro-v6-1798711040"
 }
 ]
 },
@@ -274,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine’s SkyFall Unveils Jam-Resistant Drone Module Built From 2 Million Combat Missions",
+"u": "https://united24media.com/defense-tech/ukraines-skyfall-unveils-jam-resistant-drone-module-built-from-2-million-combat-missions-25719",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1798718802
+},
 {
 "t": "MAA Publishes Regulatory Notice 2026/06 on Hosting Civil and Military UAS Over MOD Estate",
 "u": "https://www.suasnews.com/2026/12/maa-publishes-regulatory-notice-2026-06-on-hosting-civil-and-military-uas-over-mod-estate/",
@@ -1790,6 +1801,7 @@
 "https://en.defence-ua.com/news/ethiopia_becomes_first_operator_of_chinas_wing_loong_iii_drone_weeks_after_receiving_12_su_35s_fighters_from_russia-20687.html",
 "https://en.defence-ua.com/news/germany_orders_skorpion_2_mining_systems_that_lay_400_anti_tank_mines_in_10_minutes_and_fit_unmanned_ground_vehicles-20921.html",
 "https://en.defence-ua.com/news/how_could_ukraines_potential_eurofighter_typhoons_be_equipped_with_apkws_rockets_to_fight_russian_shahed_geran_drones-20696.html",
+"https://en.defence-ua.com/news/how_could_ukraines_protector_ugv_be_turned_into_air_defense_system-20934.html",
 "https://en.defence-ua.com/news/iran_claims_it_downed_or_captured_11_us_mqm_170_outlaw_drones_in_40_days_target_drones_possibly_repurposed_for_spying-20689.html",
 "https://en.defence-ua.com/news/rare_russian_upyr_k_strike_drone_among_5067_aerial_targets_destroyed_by_ukraines_3rd_army_corps_video-20790.html",
 "https://en.defence-ua.com/news/russia_attacks_ukraine_with_zircon_iskander_m_s_400_kh_101_missiles_and_123_drones-20652.html",
