@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:05:10Z",
+"updated": "2026-12-31T14:13:37Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -1554,6 +1554,13 @@
 "s": "Latent Space",
 "c": "AI ellers",
 "ts": 1798140142
+},
+{
+"t": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xNVpoeXBNUmZ6R2tRcEtvUmZtMUFZc0RMdUxYSVQ4Q2pvTmFDYnNKdzB2dzg2ZGNXLWNVN2JfYjQxMmpnZ3JqQllvRm9LWDdBTUZBaW54RG1xek1KUDVkY3JQZnJKSUszZzVv?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798137736
 },
 {
 "t": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
