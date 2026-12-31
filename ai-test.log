@@ -13,7 +13,7 @@
 [SiliconANGLE] 30 from https://siliconangle.com/category/ai/feed/
 [IEEE Spectrum] 30 from https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss
 [AI Magazine] 8 from https://aimagazine.com/news (page)
-[Futurepedia] FAILED page: HTTP 404
+[Futurepedia] FAILED page: no links matched
 [There's An AI For That] FAILED page: HTTP 403
 [Product Hunt] 50 from https://www.producthunt.com/feed?category=artificial-intelligence
 [Ben's Bites] 20 from https://www.bensbites.com/feed
@@ -24,10 +24,10 @@
 [AlternativeTo] 15 from https://feed.alternativeto.net/news/all
 [PetaPixel] 35 from Google News
 [No Film School] 30 from https://nofilmschool.com/feeds/feed.rss
-[Creative Bloq] 25 from https://www.creativebloq.com/feeds/tag/ai
+[Creative Bloq] 25 from https://www.creativebloq.com/feeds.xml
 [Adobe Blog] 1 from Google News
 [Canva] 95 from Google News
-[Runway] 4 from https://runwayml.com/news (page)
+[Runway] 0 from https://runwayml.com/news (page)
 [Stability AI] 20 from https://stability.ai/news-updates?format=rss
 [ElevenLabs] 8 from https://elevenlabs.io/blog (page)
 [OpenAI] 1492 from https://openai.com/news/rss.xml
@@ -35,20 +35,20 @@
 [Google DeepMind] 100 from https://deepmind.google/blog/rss.xml
 [Google] 20 from https://blog.google/technology/ai/rss/
 [Microsoft] 10 from https://news.microsoft.com/source/topics/ai/feed/
-[Meta AI] 8 from https://ai.meta.com/blog/ (page)
+[Meta AI] 2 from https://ai.meta.com/blog/ (page)
 [NVIDIA] 18 from https://blogs.nvidia.com/feed/
 [AWS Machine Learning] 20 from https://aws.amazon.com/blogs/machine-learning/feed/
 [IBM Research] 20 from https://research.ibm.com/rss
 [The Rundown AI] 20 from https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml
 [TLDR AI] 20 from https://tldr.tech/api/rss/ai
-[The Batch] 41 from Google News
-[Import AI] FAILED https://importai.substack.com/feed: HTTP 403; discover: HTTP 403; https://importai.substack.com/feed/: HTTP 403; https://importai.substack.com/rss.xml: HTTP 403; https://importai.substack.com/feed.xml: HTTP 403
+[The Batch] 5 from Google News
+[Import AI] 10 from https://jack-clark.net/feed/
 [Latent Space] 20 from https://www.latent.space/feed
 [Simon Willison] 15 from https://simonwillison.net/atom/entries/
 [Hacker News] 20 from https://hnrss.org/newest?points=150
-[Stanford HAI] 8 from https://hai.stanford.edu/news (page)
-Wrote 184 headlines from 44 of 49 sources.
+[Stanford HAI] 3 from https://hai.stanford.edu/news (page)
+Wrote 189 headlines from 45 of 49 sources.
 
-real	0m7.787s
-user	0m1.640s
-sys	0m0.228s
+real	0m7.399s
+user	0m1.446s
+sys	0m0.144s

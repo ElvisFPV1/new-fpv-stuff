@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:35:29Z",
+"updated": "2026-12-31T10:37:39Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -224,7 +224,7 @@
 {
 "name": "Import AI",
 "url": "https://importai.substack.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Latent Space",
@@ -269,7 +269,7 @@
 },
 {
 "t": "Google reports Gemini model code theft from testing environment",
-"c": "Koding og agenter",
+"c": "AI ellers",
 "ts": 1798656055,
 "l": [
 {
@@ -376,7 +376,7 @@
 "t": "Anthropic Claude Desktop Privacy Class Action Complaint",
 "u": "https://www.hallattorneys.com/dockets/anthropic",
 "s": "Hacker News",
-"c": "Chatboter og modeller",
+"c": "AI ellers",
 "ts": 1798696562
 },
 {
@@ -551,7 +551,7 @@
 "t": "Google reports Gemini model code theft from testing environment",
 "u": "https://alternativeto.net/news/2026/12/google-reports-gemini-model-code-theft-from-testing-environment/",
 "s": "AlternativeTo",
-"c": "Koding og agenter",
+"c": "AI ellers",
 "ts": 1798656055
 },
 {
@@ -642,7 +642,7 @@
 "t": "Sony can now use PlayStation player data to train AI models, updated privacy policy shows",
 "u": "https://alternativeto.net/news/2026/12/sony-can-now-use-playstation-player-data-to-train-ai-models-updated-privacy-policy-shows/",
 "s": "AlternativeTo",
-"c": "Nye verktøy",
+"c": "AI ellers",
 "ts": 1798646400
 },
 {
@@ -698,7 +698,7 @@
 "t": "Google’s Gemini AI code breach is being investigated by the FBI",
 "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
 "s": "The Verge",
-"c": "Koding og agenter",
+"c": "AI ellers",
 "ts": 1798640927
 },
 {
@@ -733,14 +733,14 @@
 "t": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
 "u": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
 "s": "Wired",
-"c": "Koding og agenter",
+"c": "AI ellers",
 "ts": 1798628400
 },
 {
 "t": "Grading our 2026 AI predictions",
 "u": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions",
 "s": "The Rundown AI",
-"c": "Nye verktøy",
+"c": "AI ellers",
 "ts": 1798628400
 },
 {
@@ -768,7 +768,7 @@
 "t": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
 "u": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
 "s": "The Decoder",
-"c": "Koding og agenter",
+"c": "AI ellers",
 "ts": 1798625303
 },
 {
@@ -859,7 +859,7 @@
 "t": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
 "u": "https://tldr.tech/ai/2026-12-30",
 "s": "TLDR AI",
-"c": "Koding og agenter",
+"c": "AI ellers",
 "ts": 1798588800
 },
 {
@@ -1132,7 +1132,7 @@
 "t": "AI’s year of math breakthroughs",
 "u": "https://therundownai.beehiiv.com/p/ai-s-year-of-math-breakthroughs",
 "s": "The Rundown AI",
-"c": "Nye verktøy",
+"c": "AI ellers",
 "ts": 1798538400
 },
 {
@@ -1213,6 +1213,13 @@
 "ts": 1798513567
 },
 {
+"t": "December 28, 2026",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qREFmcTFfNDJVQTlzbm9jN1dDeUtTZ2ZDTHlycHNJbFUxWUkzOWxMWDd3X3JDd3A1MXZZRGpfX3FuOUxVaG1UVjB2R0M4NUVrRWEtWHRjaFM1ZkJJZkc2cV9FcFc4Q09uclE?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798512571
+},
+{
 "t": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
 "u": "https://tldr.tech/ai/2026-12-29",
 "s": "TLDR AI",
@@ -1279,7 +1286,7 @@
 "t": "MAGI-2-ComfyUI (text to video) from Alissonerdx",
 "u": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
 "s": "Hugging Face",
-"c": "Bilde, video og lyd",
+"c": "Kjør selv",
 "ts": 1798476567
 },
 {
@@ -1325,11 +1332,32 @@
 "ts": 1798468367
 },
 {
+"t": "The Rise of Automated Software Factories and their Problems",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNODk5NzRhb3BZZHpkR1ZEcEhramlnMGI2MXNaNDViNGEtY2pFUlo1MGc0V3lsQkRVcFdUQVFob0c2M1VlMGVJSmNLbi1IUU9JS2p0akh5TXpNb0hNeFFrTG5zc2dMSVhNREtoMUpwUVJjdnk3dzhDRlYyM1JTclpqdnhvM0lmeDhMX05wSHZSb3pzUHUwTms1MHgwY2plYnNxQ2pUa2E4ekZEME9zcWxWcV9WcHlTcjZjanU1bEZPWGJSQjZ4Z0ZKV2FHWVN1c3hZ?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798468200
+},
+{
+"t": "2026 in Personal Agents from OpenClaw to Muse",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0xDUzZodVR3N0ZzTXEzZ1Z3ZURodXdhMkRaMksxc0V5VENaWjlNeEJ2VnhHU2ItTUJkanFtZmRVVkMtcnNQckMtUW9pMDhZdFBHaWlVQ2k2N0hVVGxMV0FZUTNBS1JNcjNCcTJ5aEhFSnhxY01JWnhpOFFhSndkVmwtM3JQa3lVZ1I1cmkzSGVaNlRIcThiQ3B1UnNqUQ?oc=5",
+"s": "The Batch",
+"c": "Koding og agenter",
+"ts": 1798467600
+},
+{
 "t": "LLaDA3.0-Live (text to speech) from inclusionAI",
 "u": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
 "s": "Hugging Face",
-"c": "Bilde, video og lyd",
+"c": "Kjør selv",
 "ts": 1798467513
+},
+{
+"t": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVzNZWk1TT3AyY1ZMV1VSLXpMUkhyYjhZS2dMbnYwMFpiaDVhcGJGYXp4WDBZTXJ0SE4yNnY0UXVYZDljeEN3RGN6T2lMNUhqbDhEeFBYdVJEdVVHaXJOZnVwb3ZROG01WS1OaWpsWThUNDdEOUFRV1pWc0tDcmV2M0Rrc28yNW1lYmdhMW1yRjZ0Yk1DbU5Pdk1iYl82UWhDcXd3LTBKTURNUU1ZZUxxOVI0dHgyZEFuVUNac1F6TQ?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798467300
 },
 {
 "t": "12 times attackers exploited critical AI-discovered bugs in 2026",
@@ -1337,6 +1365,13 @@
 "s": "Computerworld",
 "c": "AI ellers",
 "ts": 1798466921
+},
+{
+"t": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPanRHclFxMEM2b0ZnVnAzSFpqR1dYNWdqd01NSzRWWW1VWVVwRlBncmVoOXNzaWVBc2w3al83c3k5S1RxVzZYZDFIRUUzWkYzbTZFYkpHOE5ZOFlGQWJzWFdsZDE0Vm9qUjNOS082em80ZVFaNVFmeFl4aDdJaGdoVmluaXRDb0NLLVBJTW04aDM1MEg0X1NkbWpxZVpIRmRkRXQ2RE9nMVROYUY0Ni1KLVc4R3BhWHp2dnl0V0pZR21RWDJYMnhyYUdDeXhoM0U?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798466400
 },
 {
 "t": "Tencent Hy Hypa: Tencent's cost-efficient 220B model, 1M context, with vision",
@@ -1384,7 +1419,7 @@
 "t": "AI’s wildest year, rewound",
 "u": "https://therundownai.beehiiv.com/p/ai-s-wildest-year-rewound",
 "s": "The Rundown AI",
-"c": "Nye verktøy",
+"c": "AI ellers",
 "ts": 1798452000
 },
 {
@@ -1482,7 +1517,7 @@
 "t": "H3-Vanish-Anything (video to video) from subash",
 "u": "https://huggingface.co/subash/H3-Vanish-Anything",
 "s": "Hugging Face",
-"c": "Bilde, video og lyd",
+"c": "Kjør selv",
 "ts": 1798365278
 },
 {
@@ -1538,7 +1573,7 @@
 "t": "Tundra: Ampere-first LLM inference engine.",
 "u": "https://github.com/alesha-pro/Tundra",
 "s": "GitHub",
-"c": "Chatboter og modeller",
+"c": "Kjør selv",
 "ts": 1798272049
 },
 {
@@ -1594,7 +1629,7 @@
 "t": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
 "u": "https://latent.space/p/greptile/",
 "s": "Latent Space",
-"c": "Koding og agenter",
+"c": "AI ellers",
 "ts": 1798140142
 },
 {
@@ -1622,7 +1657,7 @@
 "t": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF (image text to text) from ISTA-DASLab",
 "u": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
 "s": "Hugging Face",
-"c": "Bilde, video og lyd",
+"c": "Kjør selv",
 "ts": 1798115880
 }
 ],
@@ -1684,6 +1719,34 @@
 "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
 "https://hai.stanford.edu/news/ais-future-is-still-a-choice",
 "https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants",
-"https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom"
+"https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom",
+"https://aimagazine.com/news/how-netapp-and-fsas-technologies-are-scaling-sovereign-ai",
+"https://aimagazine.com/news/how-salesforce-brings-identity-and-memory-to-every-ai-agent",
+"https://aimagazine.com/news/why-accenture-and-jio-built-a-us-480m-autonomous-ai-firm",
+"https://aimagazine.com/news/how-alphabet-backed-discovery-loop-secured-us-1-2bn-for-ai",
+"https://aimagazine.com/news/lutz-beck-transforming-enterprise-culture-with-agentic-ai",
+"https://aimagazine.com/news/apple-anthropic-openai-post-quantum-cryptography-shift",
+"https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories",
+"https://aimagazine.com/news/openai-rolling-out-dots-in-the-uk-with-tesco-checkatrade",
+"https://elevenlabs.io/blog/elections",
+"https://elevenlabs.io/blog/canada",
+"https://elevenlabs.io/blog/procedures",
+"https://elevenlabs.io/blog/introducing-ads-engine-in-elevencreative",
+"https://elevenlabs.io/blog/expanding-in-california",
+"https://elevenlabs.io/blog/poland-invests-in-elevenlabs",
+"https://elevenlabs.io/blog/uk-mou-and-expansion",
+"https://elevenlabs.io/blog/introducing-flows-agent",
+"https://www.anthropic.com/news/model-hardware-standard-arm",
+"https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+"https://www.anthropic.com/news/security",
+"https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+"https://www.anthropic.com/news/risk-report-updates",
+"https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+"https://www.anthropic.com/news/ipo-close",
+"https://ai.meta.com/blog/alta-daily-fashion-app-segment-anything/",
+"https://ai.meta.com/blog/world-resources-institute-dino-canopy-height-maps-v2/",
+"https://hai.stanford.edu/news/most-read-stories-of-2026",
+"https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+"https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with"
 ]
 }
