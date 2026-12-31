@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:21:44Z",
+"updated": "2026-12-31T00:02:19Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1792,13 +1792,6 @@
 "s": "NRK",
 "c": "Norden",
 "ts": 1798093066
-},
-{
-"t": "Buying A New Radio? Maybe You Should Wait! BetaFPV NexRadio 14 Sneaky Peek",
-"u": "https://oscarliang.com/betafpv-nexradio-14/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1798070439
 }
 ],
 "nodate": [
@@ -1882,6 +1875,7 @@
 "https://en.defence-ua.com/weapon_and_tech/ukraines_21st_brigade_deploys_ai_assisted_merops_interceptors_against_russian_shahed_drones-20804.html",
 "https://en.defence-ua.com/weapon_and_tech/what_could_be_new_version_of_aim_9x_missile_used_in_ukraine_to_shoot_down_russian_missiles_drones_what_makes_it_special-20596.html",
 "https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
+"https://militarnyi.com/en/news/drones-attack-sites-in-russian-rostov-on-don-causing-power-supply-problems/",
 "https://militarnyi.com/en/news/japan-cuts-missile-purchases-drone-orders/",
 "https://united24media.com/defense-tech/german-ukrainian-defense-venture-rolls-out-10000-drones-in-ten-months-and-is-already-scaling-up-25236",
 "https://united24media.com/defense-tech/germanys-new-eur67b-space-weapons-plan-includes-lasers-jamming-and-robotic-satellites-24934",
