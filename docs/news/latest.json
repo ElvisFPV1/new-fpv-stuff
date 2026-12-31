@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T06:27:29Z",
+"updated": "2026-12-31T06:42:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -1785,13 +1785,6 @@
 "s": "DroneDJ",
 "c": "Resten av verden",
 "ts": 1798097480
-},
-{
-"t": "Armed Man Fatally Shot by Police After Aiming Rifle at Colorado Springs DFR Drone",
-"u": "https://www.suasnews.com/2026/12/armed-man-fatally-shot-by-police-after-aiming-rifle-at-colorado-springs-dfr-drone/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1798094293
 }
 ],
 "nodate": [
