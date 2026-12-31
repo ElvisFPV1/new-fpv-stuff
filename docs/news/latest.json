@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:32:36Z",
+"updated": "2026-12-31T10:54:34Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -1764,13 +1764,6 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1798109880
-},
-{
-"t": "IDC: DJI Takes 73% of Handheld Cameras as Gimbals Surge 150%",
-"u": "https://dronexl.co/2026/12/24/dji-73-percent-handheld-camera-market-idc-q3-2026/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798109100
 }
 ],
 "nodate": [
