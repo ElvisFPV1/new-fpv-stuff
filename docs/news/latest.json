@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T13:42:24Z",
+"updated": "2026-12-31T13:55:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 16
 },
 {
 "name": "Defense Express",
@@ -1754,13 +1754,6 @@
 "s": "DroneXL",
 "c": "Norden",
 "ts": 1798120680
-},
-{
-"t": "Iraq Couldn't Export Oil, Official Says, After Drones Attack 3 Tankers",
-"u": "https://dronexl.co/2026/12/24/drones-hit-three-tankers-basra-iraq-halts-oil-exports/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798119900
 }
 ],
 "nodate": [
