@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:34:00Z",
+"updated": "2026-12-31T17:55:10Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -334,46 +334,53 @@
 ],
 "items": [
 {
-"t": "Future Tools - Spackit",
+"t": "Spackit",
 "u": "https://www.futuretools.io/tools/spackit-b94795ad",
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798737902
 },
 {
-"t": "Future Tools - Cadding",
+"t": "Cadding",
 "u": "https://www.futuretools.io/tools/cadding-7dbd1ddd",
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798737902
 },
 {
-"t": "Future Tools - Magent",
+"t": "Magent",
 "u": "https://www.futuretools.io/tools/magent-de3e3181",
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798737902
 },
 {
-"t": "Future Tools - Ciny",
+"t": "Ciny",
 "u": "https://www.futuretools.io/tools/ciny-7c123344",
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798737902
 },
 {
-"t": "Future Tools - SwarmPane",
+"t": "SwarmPane",
 "u": "https://www.futuretools.io/tools/swarmpane-56b7d3f9",
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798737902
 },
 {
-"t": "Future Tools - Sonik AI",
+"t": "Sonik AI",
 "u": "https://www.futuretools.io/tools/sonik-ai-e8e6d3b3",
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798737902
+},
+{
+"t": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV2hSQWxubmQ3SE5nME1hM2pldVFDSVAyaktYT0lpa1EtYlhHQ2xhOGFUZlV3TXFIckhOdkRkbG1fOVFSaEd2V2t2TlduQ0NtTXNHOW05YkZpWFVYcjBibzdzSl9OMHhhOXc?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798737668
 },
 {
 "t": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
