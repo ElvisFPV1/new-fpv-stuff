@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:00:11Z",
+"updated": "2026-12-31T16:12:12Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -1006,7 +1006,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1613,13 +1613,6 @@
 "s": "SiliconANGLE",
 "c": "Chatboter og modeller",
 "ts": 1798133155
-},
-{
-"t": "Why tech made us feel insane this year",
-"u": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-"s": "TechCrunch",
-"c": "AI ellers",
-"ts": 1798128088
 }
 ],
 "nodate": [

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:00:11Z",
+"updated": "2026-12-31T16:12:12Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -38,8 +38,8 @@
 },
 {
 "name": "Defense Advancement",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "UAS Weekly",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 16
 },
 {
 "name": "Defense Express",
