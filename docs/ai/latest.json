@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T22:49:03Z",
+"updated": "2026-12-31T22:52:12Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "Product Hunt",
@@ -1132,7 +1132,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
