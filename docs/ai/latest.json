@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:42:00Z",
+"updated": "2026-12-31T18:52:02Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -1062,7 +1062,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1655,13 +1655,6 @@
 "s": "Latent Space",
 "c": "AI ellers",
 "ts": 1798140142
-},
-{
-"t": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xNVpoeXBNUmZ6R2tRcEtvUmZtMUFZc0RMdUxYSVQ4Q2pvTmFDYnNKdzB2dzg2ZGNXLWNVN2JfYjQxMmpnZ3JqQllvRm9LWDdBTUZBaW54RG1xek1KUDVkY3JQZnJKSUszZzVv?oc=5",
-"s": "The Register",
-"c": "AI ellers",
-"ts": 1798137736
 }
 ],
 "nodate": [
