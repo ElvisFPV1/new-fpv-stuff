@@ -24,10 +24,10 @@
 [AlternativeTo] 15 from https://feed.alternativeto.net/news/all
 [PetaPixel] 35 from Google News
 [No Film School] 30 from https://nofilmschool.com/feeds/feed.rss
-[Creative Bloq] 25 from https://www.creativebloq.com/feeds.xml
+[Creative Bloq] 25 from https://www.creativebloq.com/feeds/tag/ai
 [Adobe Blog] 1 from Google News
 [Canva] 95 from Google News
-[Runway] 0 from https://runwayml.com/news (page)
+[Runway] 4 from https://runwayml.com/news (page)
 [Stability AI] 20 from https://stability.ai/news-updates?format=rss
 [ElevenLabs] 8 from https://elevenlabs.io/blog (page)
 [OpenAI] 1492 from https://openai.com/news/rss.xml
@@ -35,7 +35,7 @@
 [Google DeepMind] 100 from https://deepmind.google/blog/rss.xml
 [Google] 20 from https://blog.google/technology/ai/rss/
 [Microsoft] 10 from https://news.microsoft.com/source/topics/ai/feed/
-[Meta AI] 2 from https://ai.meta.com/blog/ (page)
+[Meta AI] 8 from https://ai.meta.com/blog/ (page)
 [NVIDIA] 18 from https://blogs.nvidia.com/feed/
 [AWS Machine Learning] 20 from https://aws.amazon.com/blogs/machine-learning/feed/
 [IBM Research] 20 from https://research.ibm.com/rss
@@ -46,9 +46,9 @@
 [Latent Space] 20 from https://www.latent.space/feed
 [Simon Willison] 15 from https://simonwillison.net/atom/entries/
 [Hacker News] 20 from https://hnrss.org/newest?points=150
-[Stanford HAI] 3 from https://hai.stanford.edu/news (page)
-Wrote 189 headlines from 45 of 49 sources.
+[Stanford HAI] 8 from https://hai.stanford.edu/news (page)
+Wrote 148 headlines from 45 of 49 sources.
 
-real	0m7.399s
-user	0m1.446s
-sys	0m0.144s
+real	0m9.039s
+user	0m1.585s
+sys	0m0.161s
