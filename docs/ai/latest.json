@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:52:02Z",
+"updated": "2026-12-31T19:20:09Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Product Hunt",
@@ -898,6 +898,13 @@
 "u": "https://tldr.tech/ai/2026-12-30",
 "s": "TLDR AI",
 "c": "AI ellers",
+"ts": 1798588800
+},
+{
+"t": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"u": "https://huggingface.co/blog/agentic-resource-discovery",
+"s": "Hugging Face",
+"c": "Koding og agenter",
 "ts": 1798588800
 },
 {
@@ -1851,6 +1858,46 @@
 "https://www.futuretools.io/tools/cadding-7dbd1ddd",
 "https://www.futuretools.io/tools/magent-de3e3181",
 "https://www.futuretools.io/tools/ciny-7c123344",
-"https://www.futuretools.io/tools/spackit-b94795ad"
+"https://www.futuretools.io/tools/spackit-b94795ad",
+"https://theresanaiforthat.com/ai/sherlocks-ai/",
+"https://theresanaiforthat.com/ai/genstore/",
+"https://theresanaiforthat.com/ai/call-prompter/",
+"https://theresanaiforthat.com/ai/funizy/",
+"https://theresanaiforthat.com/ai/koinonos/",
+"https://theresanaiforthat.com/ai/bootstrap-king/",
+"https://theresanaiforthat.com/ai/visapod/",
+"https://theresanaiforthat.com/ai/iqanai/",
+"https://theresanaiforthat.com/ai/thynkk/",
+"https://theresanaiforthat.com/ai/flowmate/",
+"https://theresanaiforthat.com/ai/tendem/",
+"https://theresanaiforthat.com/ai/eevi/",
+"https://theresanaiforthat.com/ai/remio/",
+"https://theresanaiforthat.com/ai/notis-ai/",
+"https://theresanaiforthat.com/ai/cinely/",
+"https://theresanaiforthat.com/ai/artlist-image-editor/",
+"https://theresanaiforthat.com/ai/edittextimage/",
+"https://theresanaiforthat.com/ai/room-ai/",
+"https://theresanaiforthat.com/ai/homeexterior-ai/",
+"https://theresanaiforthat.com/ai/leadpatrol/",
+"https://theresanaiforthat.com/ai/musicfy-ai/",
+"https://theresanaiforthat.com/ai/genrank/",
+"https://theresanaiforthat.com/ai/fableclip/",
+"https://theresanaiforthat.com/ai/karpo/",
+"https://theresanaiforthat.com/ai/wren/",
+"https://theresanaiforthat.com/ai/pixbulk/",
+"https://theresanaiforthat.com/ai/branda/",
+"https://theresanaiforthat.com/ai/viraflow/",
+"https://theresanaiforthat.com/ai/mochify/",
+"https://theresanaiforthat.com/ai/whyiq-ai/",
+"https://theresanaiforthat.com/ai/blink-new/",
+"https://theresanaiforthat.com/ai/dataflow/",
+"https://theresanaiforthat.com/ai/intedat/",
+"https://theresanaiforthat.com/ai/norton-neo-browser/",
+"https://theresanaiforthat.com/ai/miroai/",
+"https://theresanaiforthat.com/ai/the-tailor/",
+"https://theresanaiforthat.com/ai/new-years-resolutions-by-base44/",
+"https://theresanaiforthat.com/ai/pixmas/",
+"https://theresanaiforthat.com/ai/hypertxt/",
+"https://theresanaiforthat.com/ai/wp-now/"
 ]
 }
