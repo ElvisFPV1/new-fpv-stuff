@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-31",
+  "title": "Ukrainsk aktivt vern mot FPV-droner besto sin første kamptest – og Finland kjøper droneradarer for 80 millioner euro",
+  "intro": "Årets siste utgave handler om nyttårsaften med drone, en henlagt sak fra 17. mai i Oslo og Finlands radarkjøp etter at en russisk kryssermissil ble skutt ned over landet. Vi ser også på en britisk dronebåt som skal jakte droner til havs, politidroner på nyttårspatrulje i USA, en kodedesignet 65 mm-whoop fra OpenAI og et nytt ukrainsk system som automatisk skyter ned FPV-droner som nærmer seg kjøretøy. Godt nytt år!",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Nyttårsaften med drone: Mørke, fyrverkeri, folkemengder og alkohol gjør flygingen krevende",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/30181959/img-3784w.jpg",
+          "imageCredit": "Dronemagasinet",
+          "imageAlt": "Fyrverkeri over en by, fotografert fra lufta",
+          "paras": [
+            "Mange fikk ny drone under juletreet, og nyttårsaften frister med spektakulære fotomuligheter. Dronemagasinet minner om at kombinasjonen av mørke, fyrverkeri, store folkemengder og alkohol kan gjøre det krevende å fly, og at det er regler man bør kjenne til før dronen sendes til værs.",
+            "I en egen sak gir magasinet tips til hvordan man får blinkskuddet. Eksempelbildet deres er tatt med en DJI Mavic 3 med telelinse over Oslofjorden, på trygg avstand fra fyrverkeriet ved havna i Drøbak, med én sekunds lukkertid. Poenget er å bruke zoomen i stedet for å fly nær rakettene og folk, og la den lange eksponeringen gjøre jobben.",
+            "Selve rådene og kamerainnstillingene ligger bak betalingsmuren hos Dronemagasinet. Grunnreglene står uansett fast: hold god avstand til folkemengder, ikke fly i forbudssoner, og husk at du skal ha dronen i synsvidde også i mørket."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet – råd for nyttårsaften",
+              "url": "https://www.dronemag.no/droneflyging-nyttarsaften-kan-vaere-risikofylt-her-er-gode-rad/"
+            },
+            {
+              "name": "Dronemagasinet – slik tar du blinkskuddet",
+              "url": "https://www.dronemag.no/slik-tar-du-blinkskuddet-pa-nyttarsaften-med-drone-kamera-eller-mobil/"
+            }
+          ]
+        },
+        {
+          "title": "Politiet henla saken om drone over barnetoget 17. mai – Luftfartstilsynet klager",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/05/29072113/skjermbilde-2026-05-28-kl.-21.38.32w.jpg",
+          "imageCredit": "Skjermfoto/Instagram, via Dronemagasinet",
+          "imageAlt": "Skjermbilde fra dronevideo over barnetoget på Karl Johans gate",
+          "paras": [
+            "17. mai fløy en drone høyst sannsynlig over barnetoget og menneskemengden på Karl Johans gate i Oslo. Luftfartstilsynet anmeldte saken til politiet, som nå har henlagt den. Luftfartstilsynet klager på henleggelsen, skriver Dronemagasinet.",
+            "Magasinet peker på at Oslo-politiet ellers håndhever forbudssonen i sentrum strengt. Turister som fløy lavt over vannet ved Operaen ble pågrepet, fikk dronen inndratt og et forelegg på 12 000 kroner. Da en drone hang utenfor Grand Hotel under barnetoget, reagerte ikke politiet.",
+            "Opptakene ble brukt av et eventselskap som var leid inn til et arrangement på en takterrasse. Dronemagasinet omtalte flygingen første gang 29. mai."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet",
+              "url": "https://www.dronemag.no/politiet-henla-lt-anmeldelse-av-droneflyging-over-barnetoget-17-mai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Finland kjøper droneradarer fra Robin Radar for rundt 80 millioner euro etter Kh-101-hendelsen",
+          "image": "https://s.militarnyi.com/5OYKk_kGFrVQBG0n/i/1200x630/p/2/c2/47a52fdce1210b510cff1053dbe3fc22.jpeg",
+          "imageCredit": "Nederlands forsvarsdepartement, via Militarnyi",
+          "imageAlt": "IRIS-radar fra Robin Radar montert på et kjøretøy",
+          "paras": [
+            "Det finske forsvarsdepartementet kunngjorde 29. desember at landet skal kjøpe radarsystemer for å oppdage og følge droner fra det nederlandske selskapet Robin Radar Systems. Avtalen er verdt rundt 80 millioner euro, og forsvarsminister Antti Häkkänen har gitt klarsignal. Kjøpet er en del av Finlands program for å bygge ut luftvernet. Antall radarer, modeller og leveringstid er ikke offentliggjort.",
+            "Robins IRIS-radar er en mobil 3D-radar med 360 graders dekning. Den bruker nevrale nettverk og mikro-doppler for å skille droner fra fugler, og kan brukes i fart opp til 100 km/t. En programvareoppdatering basert på erfaringer fra Ukraina økte rekkevidden fra 5 til 12 kilometer. Nederland bestilte 51 slike radarer til Ukraina i 2024.",
+            "Kjøpet kommer etter at finske F/A-18 Hornet-fly 23. desember skjøt ned en russisk Kh-101 kryssermissil nær Pyhäjärvi i Nord-Österbotten. Ifølge det finske presidentkontoret har Putin nå erkjent at missilet var russisk, og skyldt på en teknisk feil."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/finland-to-purchase-counter-drone-radars-following-incident-with-russian-kh-101-missile/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Britisk dronebåt skal jakte droner til havs – ACUA Ocean får støtte til prosjektet SENTINEL",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/Integrated-C-UAS-System-on-USV-Pioneer-750x450.png",
+          "imageCredit": "ACUA Ocean, via Unmanned Airspace",
+          "imageAlt": "Illustrasjon av antidronesystem montert på det ubemannede overflatefartøyet PIONEER",
+          "paras": [
+            "Det britiske maritime teknologiselskapet ACUA Ocean har fått statlig støtte til å bygge et sjøbasert antidronesystem på sitt ubemannede overflatefartøy PIONEER. Prosjektet heter SENTINEL og er ett av 25 Innovate UK-prosjekter som deler en statlig satsing på 15,8 millioner pund på droneteknologi med både sivil og militær nytte. Partnere er Drone Evolution og Greyridge Defence Advisory.",
+            "Målet er å beskytte havner, energianlegg og annen kritisk infrastruktur langs kysten. Båten skal ligge ute som en fast vaktpost til havs og gi tidligere varsel. Den skal oppdage droner ved å lytte etter radiolinkene de styres med, og bruke radar og kameraer for droner som ikke sender radiosignaler.",
+            "Fiendtlige droner skal kunne forstyrres elektronisk over åpent hav, men bare med tillatelse og etter fastsatte engasjementsregler. Alle beslutninger tas av operatører i ACUAs kontrollsenter i Plymouth. Drone Evolution stiller med sin Scimitar-drone som «angriper» i øvelser med rødt mot blått lag, og Greyridge utvikler konseptet for hvordan systemet skal brukes.",
+            "Myndighetene CAA, Military Aviation Authority og Defence Maritime Regulator skal involveres. Skarpe forsøk mot droner er planlagt sommeren 2027. Prosjektet bygger på et samarbeid fra juli i år med Frankenburg Technologies og Babcock om missilbasert dronevern på PIONEER-båtene."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/acua-secures-uk-funding-for-offshore-counter-drone-usv-project"
+            }
+          ]
+        },
+        {
+          "title": "Ukraina setter av én milliard euro av EU-lånet til egen forsvarsproduksjon – også antidrone",
+          "image": "https://www.unmannedairspace.info/wp-content/uploads/2026/12/large_1bln-support-from-eu-site-en-baeed0eda2-750x450.webp",
+          "imageCredit": "Ukrainas forsvarsdepartement, via Unmanned Airspace",
+          "imageAlt": "Grafikk om én milliard euro i EU-støtte til ukrainsk forsvarsproduksjon",
+          "paras": [
+            "Ukrainas regjering godkjente 29. desember et utkast til avtale med EU-kommisjonen om å bruke én milliard euro av neste års midler fra EUs Ukraine Support Loan til å bygge ut landets egen forsvarsproduksjon.",
+            "Pengene går gjennom Ukraine Support Instrument under det europeiske forsvarsindustriprogrammet EDIP. Tre områder er prioritert: luft- og missilforsvar, missiler og ammunisjon, og ubemannede systemer, inkludert systemer mot droner. Det ukrainske forsvarsdepartementet gjennomfører på ukrainsk side.",
+            "Hele lånet gir Ukraina inntil 90 milliarder euro for 2026 og 2027, hvorav inntil 60 milliarder til forsvar. I 2026 fikk Ukraina 28,3 milliarder euro til forsvar gjennom ordningen."
+          ],
+          "links": [
+            {
+              "name": "Unmanned Airspace",
+              "url": "https://www.unmannedairspace.info/latest-news-and-information/ukraine-allocates-eur-1-billion-from-eu-loan-to-expand-defence-production-including-c-uas/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Reuters: Trump fikk høre at Iran sendte droner til Cuba – amerikansk etterretning har ikke bekreftet det",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-cuba-strike-drones-workbench.webp",
+          "imageCredit": "Pete Hegseth, via X / DroneXL",
+          "imageAlt": "Vingedroner på arbeidsbenker, som amerikanske myndigheter sier er cubanske",
+          "paras": [
+            "Reuters melder, med tre kilder, at president Trump sommeren 2025 ble fortalt at Iran hadde levert droner til Cuba som kunne brukes mot USA. Informasjonen kom fra israelsk etterretning, og ifølge to av kildene ble Trumps hjem Mar-a-Lago nevnt som mulig mål. To andre kilder sier at amerikanske etterretningstjenester ikke har bekreftet opplysningene.",
+            "Saken kom dagen etter de amerikanske angrepene mot Havanna, som administrasjonen begrunnet med Cubas angrepsdroner. Reuters kunne ikke fastslå om orienteringen spilte noen rolle for angrepet. Amerikansk etterretning skal vise at Cuba har forsøkt å skaffe droneteknologi fra Iran, men ikke at noe er levert.",
+            "DroneXL påpeker at ingen av vingedronene på bildene som er lagt ut ligner på Shahed-136. Ett av flyene veide 6,834 kilo på en vekt, og de fleste rekkeviddeanslagene DroneXL har sett, tilsier at hobbyflyskroget på bildene ikke kan nå Florida med last. Eksperter og politikere har kalt Cubas droneteknologi primitiv."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/30/trump-israeli-intelligence-iran-drones-cuba-mar-a-lago-reuters/"
+            }
+          ]
+        },
+        {
+          "title": "LAPD kjøpte ti Skydio-dokker for 1,66 millioner dollar – betalt med penger mot butikktyveri",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/axon-air-skydio-drone-hovering-over-dock.webp",
+          "imageCredit": "Axon, via DroneXL",
+          "imageAlt": "Skydio-drone som svever over en dronedokk",
+          "paras": [
+            "Politiet i Los Angeles har kjøpt ti dokker for Skydio X10-dronen med penger fra et delstatlig tilskudd mot organisert butikktyveri. Byens regnskap viser en betaling til Axon 22. desember på 1,66 millioner dollar før skatt, fordelt på ni poster.",
+            "Hver dokk kostet 62 500 dollar, til sammen 625 000 dollar. I tillegg kommer en serviceavtale over 36 måneder til 581 076 dollar, utplassering for 180 000 dollar, dataabonnement for 106 193 dollar og to X10-patruljesett for 41 400 dollar. Med moms blir summen rundt 1,73 millioner dollar.",
+            "LAPDs plan er 24 dokker på 12 steder: 17 på åtte politistasjoner og sju ved kjøpesentre som The Grove og Palisades Village. Hver takdokk dekker en radius på 3–5 kilometer. Ifølge DroneXL nevnte ikke den opprinnelige søknaden om tilskuddet droner i det hele tatt. Siden november er Axon eneste forhandler av Skydio-droner til politi og nødetater i USA og Canada."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/30/lapd-skydio-drone-docks-retail-theft-grant-axon/"
+            }
+          ]
+        },
+        {
+          "title": "Politidroner skal jakte ulovlig fyrverkeri over Oahu i natt",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/honolulu-police-department-suv-waikiki.webp",
+          "imageCredit": "Jason Lawrence, Wikimedia Commons (CC BY 4.0), via DroneXL",
+          "imageAlt": "Politibil fra Honolulu Police Department i Waikiki",
+          "paras": [
+            "Politiet i Honolulu flyr droner over hele Oahu nyttårsaften for å finne ulovlig fyrverkeri. Rundt 70 ekstra betjenter er på jobb, og delstatens politietat stiller med over 50 til. Politisjef David Lazar sier dronene skal gi mannskapene sanntidsoversikt. Hvor mange droner og hvilken modell er ikke oppgitt.",
+            "Sist nyttårsaften kom det inn 592 fyrverkerimeldinger mellom klokka 18 og 06, mot 395 året før. Det endte med 29 forelegg og to pågripelser. Allerede da fløy et dusin delstatsdroner på 122 meters høyde. I februar brukte etterforskere droneopptak til å finne ni eiendommer som hadde arrangert fyrverkerifester.",
+            "ACLU i Hawaii har bedt lovgiverne om regler for politiets droner. Over 1000 amerikanske politietater har nå godkjenning for droner som første respons."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/30/honolulu-police-drones-new-years-eve-fireworks-2026/"
+            }
+          ]
+        },
+        {
+          "title": "US Army innrømmer at lett infanteri mangler dronevern – ber industrien om en løsning",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/dzyne-dronebuster-us-army-soldier-palau.webp",
+          "imageCredit": "U.S. Army / Sgt. Austin Steinborn, via DVIDS / DroneXL",
+          "imageAlt": "Soldat med håndholdt Dronebuster-jammer",
+          "paras": [
+            "Den amerikanske hæren ber industrien om et flyttbart antidronesystem for lett infanteri, under navnet M-SHORAD Increment 4. Utlysningen sier rett ut at de lette styrkene i dag mangler et eget, mobilt luftvern.",
+            "Systemet skal være én pall-montert pakke som kan flyttes mellom lette kjøretøy som Infantry Squad Vehicle og robotkjøretøy. Det skal kombinere sensorer, kanoner eller missiler, ikke-kinetiske våpen og elektronisk krigføring, og kobles til IBCS-M. Det må få plass i et C-130-fly, tåle å slippes i fallskjerm og kunne henges under helikopter. Soldatene skal kunne vedlikeholde og reparere det selv i felt.",
+            "Forslag skal leveres innen 5. februar. Pris og antall er ikke oppgitt. Hæren har nylig inngått en avtale på 200 millioner dollar med D-Fend og en første Dronebuster-ordre på 865 716 dollar."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/30/army-m-shorad-increment-4-drone-killer-light-infantry/"
+            }
+          ]
+        },
+        {
+          "title": "I dag slutter DJI å gi service på Phantom 4 RTK, Phantom 4 Multispectral og Mavic 2 Enterprise Advanced",
+          "image": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-phantom-4-drone-rtk-service-support-end-2026.jpg?quality=82&strip=all&resize=1200,628",
+          "imageCredit": "DroneDJ",
+          "imageAlt": "DJI Phantom 4 RTK",
+          "paras": [
+            "31. desember 2026 avslutter DJI service og støtte for Phantom 4 RTK (også SE-versjonen), Phantom 4 Multispectral og Mavic 2 Enterprise Advanced, i tillegg til RoboMaster S1, EP og EP Core. Dronene slutter ikke å fly 1. januar, men DJI gir ikke lenger teknisk støtte, svar på henvendelser eller reparasjoner.",
+            "Phantom 4 RTK kom i 2018 med innebygd RTK og et 20 MP 1-tommers kamera med mekanisk lukker. Phantom 4 Multispectral har et RGB-kamera og fem monokrome kameraer på 2,08 MP hver (blått, grønt, rødt, red edge og nær-infrarødt). Mavic 2 Enterprise Advanced har 48 MP kamera og en termisk sensor på 640 × 512.",
+            "DJI peker på Mavic 3 Enterprise eller Matrice 4E som erstatning for Phantom 4 RTK, Mavic 3 Multispectral for Multispectral-modellen og Mavic 3 Thermal eller Matrice 4T for Mavic 2 Enterprise Advanced. Eiere rådes til å avslutte åpne reparasjonssaker, kjøpe reservedeler mens de finnes og ta sikkerhetskopi av flyloggene."
+          ],
+          "links": [
+            {
+              "name": "DroneDJ",
+              "url": "https://dronedj.com/2026/12/30/dji-phantom-4-drone-support/"
+            }
+          ]
+        },
+        {
+          "title": "DJI WA160 dukker opp i appkoden – tyder på en ny 360-drone, mens Neo 3-bildene er fjernet",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/dji-avata-360-firmware-v01000800-in-flight.webp",
+          "imageCredit": "Drone Supremacy, via DroneXL",
+          "imageAlt": "DJI Avata 360 i lufta",
+          "paras": [
+            "DroneNR har funnet kodenavnet «DJI WA160» i Android-koden til DJI Fly 1.21.22 og DJI Mimo 2.14.0. I Mimo ligger navnet 14 ganger i en mappe kalt «dual_fisheye_stitching», altså programvare for å sy sammen opptak fra to fiskeøyelinser. Koden nevner også D-Log M og 10-bit farger.",
+            "Etter DJIs navnemønster (Avata 360 er WA530, Mini 4 Pro WA140 og Mini 5 Pro WA150) ser WA160 mer ut som en kameradrone enn en ny Avata. Det finnes ingen bilder, spesifikasjoner eller priser, og DJI har ikke bekreftet noe.",
+            "Samtidig har DJI Fly 1.21.22 fjernet produktbildene, tilkoblingsvideoene og logoen for Neo 3, samt bildet av RC600-kontrolleren. Neo 3 ble tidligere anslått til rundt 600 euro i Europa, og DroneXL regner nå tidlig 2027 som mest sannsynlig lansering."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/30/dji-wa160-360-drone-leak-neo-3-images-removed-fly-app/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "OpenAI Codex tegnet en 65 mm innendørsdrone – med egen F405-flygekontroller",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/lantern-65-indoor-quadcopter-parts-layout.webp",
+          "imageCredit": "OpenAI / YouTube, via DroneXL",
+          "imageAlt": "Delelayout for innendørsdronen Lantern 65",
+          "paras": [
+            "OpenAI har lagt ut en video der Codex-programvaren hjelper til med å konstruere «Lantern 65», en innendørs quad med 65 mm motor-til-motor-avstand og en anslått vekt på 41,5 gram. Videoen ble lagt ut 15. desember og er en demo av OpenAIs eget produkt.",
+            "Flygekontrolleren er tegnet fra bunnen: et firelagskort med 46 komponenter, STM32 F405-prosessor og ICM-42688-P-gyro. Prisen er rundt 68 dollar per kort ved bestilling av fem hos JLCPCB (326,43 dollar for fem ferdig monterte kort, merket som estimat uten bestilling). Motorene er BetaFPV 0702SE II på 27 000 KV, som BetaFPV selger for 43,99 dollar for fire. Propellene er 31 mm fra Gemfan, og ramme, dekk og canopy skal printes i PA12-nylon. ESC-en sitter på et eget bærekort, og delelista har 42 linjer.",
+            "Det mest nyttige for whoop-byggere er tilpasningssjekken: et tidlig kortomriss kolliderte med rammen på åtte steder, mens det endelige kortet har 1,6 mm klaring. En KiCad-sjekk flyttet også en motorleder fra 0,232 til 0,753 mm fra kanten.",
+            "Dronen er bare fløyet i simulator (Isaac Sim), der den fløy gjennom fire ringer, tok en rull og landet. OpenAI skriver selv at dette ikke beviser at fastvare, sensorer eller ekte flyging fungerer. Batteri, kamera og videosystem er ikke oppgitt, og ingen ferdig drone er bygget."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/30/openai-codex-lantern-65-indoor-drone-design/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "Ukrainsk aktivt vern mot FPV-droner besto sin første kamptest",
+          "image": "https://s.militarnyi.com/q6L3Uacf7Ipwfddh/i/1200x630/p/b/d6/8ed64acbcde7178dbedb40ec167fed6b.jpg",
+          "imageCredit": "Ukrainas forsvarsdepartement, via Militarnyi",
+          "imageAlt": "Ukrainske aktive beskyttelsessystemer på et ubemannet bakkekjøretøy og et pansret kjøretøy",
+          "paras": [
+            "Et ukrainskutviklet aktivt beskyttelsessystem (APS, på ukrainsk KAZ) er testet i strid for første gang, melder det ukrainske forsvarsdepartementet. De første bekreftede avskjæringene av russiske droner ble registrert hos 92. separate angrepsbrigade. Systemet er finansiert gjennom Brave1-klyngen.",
+            "I motsetning til tradisjonelle aktive vernsystemer, som er laget mot panservernmissiler, er dette bygget for å stoppe svært manøvrerbare FPV-droner. Det oppdager og ødelegger droner nær kjøretøyet automatisk. Systemet består av et tårn, optisk deteksjon og LiDAR-sensorer, og har åpen arkitektur slik at radar eller akustiske sensorer kan kobles til.",
+            "Det kan monteres på pansrede kjøretøy, pickuper og ubemannede bakkekjøretøy. Departementet sier det er betydelig billigere enn vestlige og russiske alternativer, og at det er laget for masseproduksjon fra starten. Flere systemer fra samme Brave1-medlem er allerede kodifisert og i bruk. Navn, produsent og tekniske data holdes hemmelig.",
+            "Minst 15 ukrainske team jobber nå med slike systemer, og Brave1 gjorde aktivt vern til et prioritert område for tilskudd i juli. Ratel Robotics begynte i desember å utstyre Ratel H-bakkeroboter med aktivt dronevern. Ukrainske bakkeroboter gjennomførte over 203 000 oppdrag de første elleve månedene av 2026, nesten 32 000 bare i november."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukrainian-aps-passes-combat-test-intercepts-russian-drones/"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/ukrainskyi-kaz-proty-droniv-proishov-boiove-khreshchennia-1798625218"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/war-in-ukraine/ukraines-new-active-protection-system-intercepts-russian-drones-in-first-combat-test-25696"
+            }
+          ]
+        },
+        {
+          "title": "280 jetdrevne Shahed-droner timer før nyttårsvåpenhvilen",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/ukrainian-interceptor-drone-glowing-exhaust-clouds.webp",
+          "imageCredit": "SBU / video publisert av president Volodymyr Zelenskyj, via DroneXL",
+          "imageAlt": "Ukrainsk avskjæringsdrone med glødende eksos mot skyer",
+          "paras": [
+            "Fra klokka 18 den 29. desember til sent på formiddagen 30. desember sendte Russland 350 langtrekkende droner mot Ukraina, ifølge det ukrainske luftforsvaret. 280 av dem var jetdrevne Shahed-varianter – omtrent fire av fem. I samme bølge kom 15 ballistiske missiler og 40 kryssermissiler, i tillegg til lokkedroner av typen Gerbera og Parodija.",
+            "Dronene ble sendt fra blant annet Orjol, Millerovo, Kursk, Brjansk, Sjatalovo og Primorsko-Akhtarsk i Russland, og fra Hvardiiske og Tsjauda på det okkuperte Krim. Klokka 11.30 hadde luftforsvaret skutt ned eller jammet 310 av 350 droner (89 prosent), 38 av 40 kryssermissiler og 2 av 15 ballistiske missiler.",
+            "Angrepet ga strømbrudd i Kyiv, Odesa og Dnipropetrovsk oblast og vannkutt i fire bydeler i Kyiv. I Kryvyj Rih ble 223 gruvearbeidere stengt inne under jorda da strømmen gikk. En person ble drept i Brovary. Våpenhvilen over nyttår skulle etter planen starte klokka 23.01 Kyiv-tid 30. desember."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/30/russia-280-jet-shaheds-ukraine-new-year-truce/"
+            },
+            {
+              "name": "NRK",
+              "url": "https://www.nrk.no/nyheter/zelenskyj_-russland-avfyrte-55-raketter-og-350-droner-1.18098978"
+            }
+          ]
+        },
+        {
+          "title": "Magyar starter MADE Institute – privat forskningsinstitutt for ubemannet krigføring",
+          "image": "https://dev.ua/storage/images/12/09/22/69/derived/af81eab0c83e2d2fa4b64c5ad0dfbbd5.webp",
+          "imageCredit": "Suspilne, via dev.ua",
+          "imageAlt": "Robert Brovdi, sjef for Ukrainas ubemannede systemstyrker",
+          "paras": [
+            "Robert Brovdi, kjent som «Magyar» og sjef for Ukrainas ubemannede systemstyrker, har grunnlagt MADE Institute (Magyar Advanced Defence Edge). Det er et privat forskningsinstitutt som skal studere droner, hvordan de endrer krigføringen og økonomien bak dem.",
+            "Instituttet skal få ny teknologi raskt ut til fronten, utdanne spesialister til forsvarsindustrien og rekruttere veteraner med kamperfaring. Navnene i ledelsen holdes hemmelig av sikkerhetshensyn.",
+            "Det internasjonale styret består av Christopher Donahue (tidligere sjef for US Army Europe and Africa), Curtis Buzzard (tidligere leder av Security Assistance Group–Ukraine), Stuart Nasse (leder av den internasjonale dronekoalisjonen) og Bert de Smit (leder for Ukraina-avdelingen i det nederlandske forsvarsdepartementet)."
+          ],
+          "links": [
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/madiar-made-1798632890"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var årets siste utgave. Fly trygt i kveld, hold dronen langt unna fyrverkeri og folkemengder – og godt nytt år! Neste utgave kommer i morgen tidlig."
+}
