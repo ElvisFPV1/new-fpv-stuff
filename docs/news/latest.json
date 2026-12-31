@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:01:53Z",
+"updated": "2026-12-31T18:19:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 22
+"n": 21
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1768,13 +1768,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798136880
-},
-{
-"t": "ParaZero Gets First German Order for Counter-Drone Net Pods",
-"u": "https://dronexl.co/2026/12/24/parazero-first-german-order-defendair-net-pods-homeland-security/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1798136100
 }
 ],
 "nodate": [
