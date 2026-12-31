@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T06:42:24Z",
+"updated": "2026-12-31T07:22:47Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Finkjemmer strender for droner",
+"u": "https://www.forsvaretsforum.no/droner-estland-russland/dronedeler-dukker-stadig-opp-pa-estiske-strender/540918",
+"s": "Forsvarets forum",
+"c": "Norge",
+"ts": 1798701509
+},
 {
 "t": "Review: Flywoo Firefly W18 – A 1S Tiny Whoop With DJI O4 Pro!",
 "u": "https://oscarliang.com/flywoo-firefly-w18-1s-whoop-o4-pro/",
