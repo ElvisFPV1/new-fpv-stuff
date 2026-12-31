@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:51:44Z",
+"updated": "2026-12-31T14:59:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -1726,13 +1726,6 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1798125240
-},
-{
-"t": "Powerus Delivers 1,600 Drones to Unnamed Asia-Pacific Defense Buyer",
-"u": "https://dronexl.co/2026/12/24/powerus-1600-drones-asia-pacific-customer-2-75-million/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798124340
 }
 ],
 "nodate": [
