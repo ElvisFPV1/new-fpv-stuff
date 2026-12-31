@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T21:03:57Z",
+"updated": "2026-12-31T21:12:23Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -614,13 +614,6 @@
 "ts": 1798689722
 },
 {
-"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798688947
-},
-{
 "t": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
 "u": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
 "s": "Hacker News",
@@ -731,6 +724,13 @@
 "s": "AlternativeTo",
 "c": "AI ellers",
 "ts": 1798656055
+},
+{
+"t": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798655640
 },
 {
 "t": "Medical journal NEJM AI makes AI checks a standard part of peer review",
@@ -1669,13 +1669,6 @@
 "s": "TechCrunch",
 "c": "Koding og agenter",
 "ts": 1798151562
-},
-{
-"t": "OpenAI resumes use of experimental model that organized AI agent wedding",
-"u": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
-"s": "SiliconANGLE",
-"c": "Koding og agenter",
-"ts": 1798146544
 }
 ],
 "nodate": [
