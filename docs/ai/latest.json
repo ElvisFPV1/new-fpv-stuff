@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:32:01Z",
+"updated": "2026-12-31T18:42:00Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -416,6 +416,13 @@
 "s": "AWS Machine Learning",
 "c": "AI ellers",
 "ts": 1798731480
+},
+{
+"t": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+"u": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798729764
 },
 {
 "t": "ChatGPT Desktop uploads local code with training and analytics off",
