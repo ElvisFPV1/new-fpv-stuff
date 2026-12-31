@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T11:03:03Z",
+"updated": "2026-12-31T11:12:15Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -287,6 +287,21 @@
 ]
 },
 {
+"t": "The Rundown's 2026 year in review",
+"c": "AI ellers",
+"ts": 1798714800,
+"l": [
+{
+"s": "The Rundown AI",
+"u": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review"
+},
+{
+"s": "Creative Bloq",
+"u": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason"
+}
+]
+},
+{
 "t": "Google reports Gemini model code theft from testing environment",
 "c": "AI ellers",
 "ts": 1798656055,
@@ -315,28 +330,27 @@
 "u": "https://latent.space/p/ai-media-2026/"
 }
 ]
-},
-{
-"t": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-"c": "AI ellers",
-"ts": 1798625303,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
-},
-{
-"s": "TLDR AI",
-"u": "https://tldr.tech/ai/2026-12-30"
-}
-]
 }
 ],
 "items": [
 {
+"t": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+"u": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priorityanthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritat-machen/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798715275
+},
+{
 "t": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
 "u": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
 "s": "Wired",
+"c": "AI ellers",
+"ts": 1798714800
+},
+{
+"t": "The Rundown's 2026 year in review",
+"u": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+"s": "The Rundown AI",
 "c": "AI ellers",
 "ts": 1798714800
 },
@@ -1463,6 +1477,25 @@
 "https://ai.meta.com/blog/world-resources-institute-dino-canopy-height-maps-v2/",
 "https://hai.stanford.edu/news/most-read-stories-of-2026",
 "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
-"https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with"
+"https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with",
+"https://aimagazine.com/news/nvidia-extrahop-agentic-soc-alliance-boost-ai-security",
+"https://aimagazine.com/news/meet-saj-abbas-barclays-first-group-head-of-ai-governance",
+"https://aimagazine.com/news/openai-godaddy-chatgpt-powering-agentic-commerce",
+"https://aimagazine.com/news/anthropic-paces-ai-development-amid-quantum-security-shifts",
+"https://elevenlabs.io/blog/warsaw-summit-homecoming",
+"https://elevenlabs.io/blog/voice-ai-for-greece",
+"https://elevenlabs.io/blog/introducing-dubbing-v2",
+"https://elevenlabs.io/blog/introducing-music-v2",
+"https://elevenlabs.io/blog/22-million-earned-by-voice-creators-on-elevenlabs",
+"https://elevenlabs.io/blog/elevenlabs-expands-presence-in-australia-new-zealand",
+"https://elevenlabs.io/blog/500m-arr-and-new-investors",
+"https://elevenlabs.io/blog/introducing-elevenmusic",
+"https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+"https://www.anthropic.com/news/roadshow-launch",
+"https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+"https://www.anthropic.com/news/expanding-partnership-gsa",
+"https://www.anthropic.com/news/partnerships",
+"https://www.anthropic.com/news/s1-sec",
+"https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
 ]
 }
