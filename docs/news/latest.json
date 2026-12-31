@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:21:24Z",
+"updated": "2026-12-31T17:25:02Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
