@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T11:03:03Z",
+"updated": "2026-12-31T11:30:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -213,6 +213,21 @@
 ]
 },
 {
+"t": "Ukraine’s SkyFall Unveils New QUATTRO v6 Navigation Module to Protect Drones from EW",
+"c": "Krigen i Ukraina",
+"ts": 1798716026,
+"l": [
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/ukraines-skyfall-unveils-new-quattro-v6-navigation-module-to-protect-drones-from-ew/"
+},
+{
+"s": "dev.ua",
+"u": "https://dev.ua/en/news/skyfall-predstavyla-quattro-v6-1798711040"
+}
+]
+},
+{
 "t": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
 "c": "Resten av verden",
 "ts": 1798644828,
@@ -256,24 +271,16 @@
 "u": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/"
 }
 ]
-},
-{
-"t": "Analog FPV on DJI Goggles N3 with the OpenN3Display Mod",
-"c": "Hobby og FPV",
-"ts": 1798538584,
-"l": [
-{
-"s": "First Quadcopter",
-"u": "https://www.firstquadcopter.com/news/analog-fpv-on-dji-goggles-n3-with-the-openn3display-mod/"
-},
-{
-"s": "Oscar Liang",
-"u": "https://oscarliang.com/dji-goggles-mods/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "Ukraine’s SkyFall Unveils New QUATTRO v6 Navigation Module to Protect Drones from EW",
+"u": "https://militarnyi.com/en/news/ukraines-skyfall-unveils-new-quattro-v6-navigation-module-to-protect-drones-from-ew/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798716026
+},
 {
 "t": "SkyFall introduced the QUATTRO v6 navigation module — new drone protection against electronic warfare based on 2 million missions",
 "u": "https://dev.ua/en/news/skyfall-predstavyla-quattro-v6-1798711040",
@@ -1750,13 +1757,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798113286
-},
-{
-"t": "Poland To Deploy Drone Detection System Along Borders with Russia, Belarus, and Ukraine",
-"u": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1798111739
 }
 ],
 "nodate": [
