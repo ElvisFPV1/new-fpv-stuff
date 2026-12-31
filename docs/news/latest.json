@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:21:40Z",
+"updated": "2026-12-31T15:32:35Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1726,13 +1726,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798131600
-},
-{
-"t": "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers",
-"u": "https://dronexl.co/2026/12/24/iraq-tests-anti-drone-system-defence-industries-commission/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798126020
 }
 ],
 "nodate": [
