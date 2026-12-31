@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:34:07Z",
+"updated": "2026-12-31T12:44:43Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+"u": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798720409
+},
 {
 "t": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
 "u": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priorityanthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritat-machen/",
@@ -1476,13 +1483,6 @@
 "s": "TechCrunch",
 "c": "Chatboter og modeller",
 "ts": 1798124400
-},
-{
-"t": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF (image text to text) from ISTA-DASLab",
-"u": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-"s": "Hugging Face",
-"c": "Kjør selv",
-"ts": 1798115880
 }
 ],
 "nodate": [
