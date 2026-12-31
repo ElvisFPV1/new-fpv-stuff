@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:59:52Z",
+"updated": "2026-12-31T15:02:23Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -302,21 +302,6 @@
 ]
 },
 {
-"t": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-"c": "Koding og agenter",
-"ts": 1798641984,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
-},
-{
-"s": "Latent Space",
-"u": "https://latent.space/p/ai-media-2026/"
-}
-]
-},
-{
 "t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
 "c": "AI ellers",
 "ts": 1798623694,
@@ -328,6 +313,21 @@
 {
 "s": "SiliconANGLE",
 "u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
+}
+]
+},
+{
+"t": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+"c": "AI ellers",
+"ts": 1798585852,
+"l": [
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+},
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
 }
 ]
 }
@@ -1585,13 +1585,6 @@
 "s": "TechCrunch",
 "c": "AI ellers",
 "ts": 1798128088
-},
-{
-"t": "Popular to-do app Things now works with ChatGPT and Claude",
-"u": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-"s": "TechCrunch",
-"c": "Chatboter og modeller",
-"ts": 1798124400
 }
 ],
 "nodate": [
