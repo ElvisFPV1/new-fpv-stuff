@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:52:29Z",
+"updated": "2026-12-31T20:02:08Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -1104,7 +1104,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1683,13 +1683,6 @@
 "s": "SiliconANGLE",
 "c": "AI ellers",
 "ts": 1798144857
-},
-{
-"t": "Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnIxbzNqcUl4ZmpaQTMxcTRVYklsZlRDT2xMQnoxWlp1Uk4wbHBOeHhCUlNSMkx3WG5RazhUY0JxWHNxeDE4c0JPbEpGa2lzRVFQZllMX0l1bnJjWnZXQmJGWXA3eEZvaXhTb2VWN3NLMjJrbXJ1YVlwWWtxbWh5T216a25aaU5KSlJxN3ZNUWZDd2FhN2tYRlluNmdLZkdq?oc=5",
-"s": "PetaPixel",
-"c": "Bilde, video og lyd",
-"ts": 1798142442
 }
 ],
 "nodate": [
