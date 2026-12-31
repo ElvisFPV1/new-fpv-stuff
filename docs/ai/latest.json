@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:11:17Z",
+"updated": "2026-12-31T17:21:25Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Product Hunt",
@@ -333,6 +333,48 @@
 }
 ],
 "items": [
+{
+"t": "Future Tools - Cadding",
+"u": "https://www.futuretools.io/tools/cadding-7dbd1ddd",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798737685
+},
+{
+"t": "Future Tools - Magent",
+"u": "https://www.futuretools.io/tools/magent-de3e3181",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798737685
+},
+{
+"t": "Future Tools - Ciny",
+"u": "https://www.futuretools.io/tools/ciny-7c123344",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798737685
+},
+{
+"t": "Future Tools - Spackit",
+"u": "https://www.futuretools.io/tools/spackit-b94795ad",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798737685
+},
+{
+"t": "Future Tools - SwarmPane",
+"u": "https://www.futuretools.io/tools/swarmpane-56b7d3f9",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798737685
+},
+{
+"t": "Future Tools - Sonik AI",
+"u": "https://www.futuretools.io/tools/sonik-ai-e8e6d3b3",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798737685
+},
 {
 "t": "Wall St set for weakest year since 2022 as AI jitters, rate hikes hurt",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
@@ -1801,6 +1843,54 @@
 "https://www.deeplearning.ai/the-batch/issue-372",
 "https://www.deeplearning.ai/the-batch/issue-371",
 "https://www.deeplearning.ai/the-batch/issue-370",
-"https://www.deeplearning.ai/the-batch/issue-369"
+"https://www.deeplearning.ai/the-batch/issue-369",
+"https://theresanaiforthat.com/ai/sherlocks-ai/",
+"https://theresanaiforthat.com/ai/genstore/",
+"https://theresanaiforthat.com/ai/call-prompter/",
+"https://theresanaiforthat.com/ai/funizy/",
+"https://theresanaiforthat.com/ai/koinonos/",
+"https://theresanaiforthat.com/ai/bootstrap-king/",
+"https://theresanaiforthat.com/ai/visapod/",
+"https://theresanaiforthat.com/ai/iqanai/",
+"https://theresanaiforthat.com/ai/thynkk/",
+"https://theresanaiforthat.com/ai/flowmate/",
+"https://theresanaiforthat.com/ai/tendem/",
+"https://theresanaiforthat.com/ai/eevi/",
+"https://theresanaiforthat.com/ai/remio/",
+"https://theresanaiforthat.com/ai/notis-ai/",
+"https://theresanaiforthat.com/ai/cinely/",
+"https://theresanaiforthat.com/ai/artlist-image-editor/",
+"https://theresanaiforthat.com/ai/edittextimage/",
+"https://theresanaiforthat.com/ai/room-ai/",
+"https://theresanaiforthat.com/ai/homeexterior-ai/",
+"https://theresanaiforthat.com/ai/leadpatrol/",
+"https://theresanaiforthat.com/ai/musicfy-ai/",
+"https://theresanaiforthat.com/ai/genrank/",
+"https://theresanaiforthat.com/ai/fableclip/",
+"https://theresanaiforthat.com/ai/karpo/",
+"https://theresanaiforthat.com/ai/wren/",
+"https://theresanaiforthat.com/ai/pixbulk/",
+"https://theresanaiforthat.com/ai/branda/",
+"https://theresanaiforthat.com/ai/viraflow/",
+"https://theresanaiforthat.com/ai/mochify/",
+"https://theresanaiforthat.com/ai/whyiq-ai/",
+"https://theresanaiforthat.com/ai/blink-new/",
+"https://theresanaiforthat.com/ai/dataflow/",
+"https://theresanaiforthat.com/ai/intedat/",
+"https://theresanaiforthat.com/ai/norton-neo-browser/",
+"https://theresanaiforthat.com/ai/miroai/",
+"https://theresanaiforthat.com/ai/the-tailor/",
+"https://theresanaiforthat.com/ai/new-years-resolutions-by-base44/",
+"https://theresanaiforthat.com/ai/pixmas/",
+"https://theresanaiforthat.com/ai/hypertxt/",
+"https://theresanaiforthat.com/ai/wp-now/",
+"https://www.futuretools.io/tools/huetray-b93bac09",
+"https://www.futuretools.io/tools/pulselake-512c0ca8",
+"https://www.futuretools.io/tools/swarmpane-56b7d3f9",
+"https://www.futuretools.io/tools/sonik-ai-e8e6d3b3",
+"https://www.futuretools.io/tools/cadding-7dbd1ddd",
+"https://www.futuretools.io/tools/magent-de3e3181",
+"https://www.futuretools.io/tools/ciny-7c123344",
+"https://www.futuretools.io/tools/spackit-b94795ad"
 ]
 }

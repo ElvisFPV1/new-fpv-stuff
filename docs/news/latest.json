@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:11:17Z",
+"updated": "2026-12-31T17:21:24Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -262,22 +262,36 @@
 ]
 },
 {
-"t": "Autoflight 2-tonne cargo eVTOLs start trial flights in complex Hong Kong airspace",
+"t": "DJI Mini 5 Pro owners, it’s time for a software check",
 "c": "Resten av verden",
-"ts": 1798626864,
+"ts": 1798629405,
 "l": [
 {
-"s": "Unmanned Airspace",
-"u": "https://www.unmannedairspace.info/uncategorized/autoflight-2-tonne-cargo-evtols-start-trial-flights-in-complex-hong-kong-airspace/"
+"s": "DroneDJ",
+"u": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/"
 },
 {
-"s": "DroneLife",
-"u": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/"
+"s": "DroneXL",
+"u": "https://dronexl.co/2026/12/29/dji-guaranteed-software-updates-december-31-2026/"
 }
 ]
 }
 ],
 "items": [
+{
+"t": "Croatian Drone Maker Plans Virginia HQ, With No Jobs or Dollars Named",
+"u": "https://dronexl.co/2026/12/31/croatian-drone-maker-technologic-chesapeake-virginia-letter-of-intent/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798736400
+},
+{
+"t": "Sphere Defense Is Hiring a Senior Embedded Software Engineer",
+"u": "https://dronexl.co/2026/12/31/sphere-defense-is-hiring-a-senior-embedded-software-engineer/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798736400
+},
 {
 "t": "Army Pays Teradar $11.5M to Build Drone Sensors It Says Beat Radar",
 "u": "https://dronexl.co/2026/12/31/army-teradar-11-5-million-terahertz-drone-sensors-vpats/",
