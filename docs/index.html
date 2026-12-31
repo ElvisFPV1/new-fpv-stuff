@@ -10,6 +10,7 @@
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Dronenyheter" href="news/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI-nyheter" href="ai/feed.xml">
 <meta name="apple-mobile-web-app-title" content="Drones">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -191,15 +192,15 @@ html:has(.sheet[open]){overflow:hidden}
 
 /* news: a daily written drone-news digest in Norwegian. Same quiet type as About,
    one photo per story from the source, orange rule above each section. */
-#news{max-width:720px;padding-top:20px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+:is(#news,#ai){max-width:720px;padding-top:20px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
 .nw-kick{margin:0;font:400 13px/1.6 var(--pix);color:var(--mute);display:flex;flex-wrap:wrap;gap:2px 18px}
 .nw-kick b{font-weight:400;color:var(--ink)}
-#news h2{font:700 clamp(26px,4.6vw,38px)/1.12 Archivo,sans-serif;margin:8px 0 14px;text-wrap:balance}
+:is(#news,#ai) h2{font:700 clamp(26px,4.6vw,38px)/1.12 Archivo,sans-serif;margin:8px 0 14px;text-wrap:balance}
 .nw-intro{font-size:18px;line-height:1.55;margin:0}
 .nw-filter{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 0 8px;padding:4px 0 2px;border-bottom:1px solid var(--line)}
 .nw-empty{margin:28px 0 0;font-size:15px;color:var(--mute)}
 .nw-live{margin:14px 0 36px}
-#news .nw-live h2{font:400 15px/1.4 var(--pix);letter-spacing:.03em;margin:0;padding-top:10px;border-top:3px solid var(--acc);display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+:is(#news,#ai) .nw-live h2{font:400 15px/1.4 var(--pix);letter-spacing:.03em;margin:0;padding-top:10px;border-top:3px solid var(--acc);display:flex;justify-content:space-between;gap:12px;align-items:baseline}
 .nw-live h2 small{font:400 12px Archivo,sans-serif;color:var(--mute);letter-spacing:0}
 .nw-live ul{list-style:none;padding:0;margin:6px 0 0}
 .nw-live li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}
@@ -208,7 +209,7 @@ html:has(.sheet[open]){overflow:hidden}
 .nw-live a:hover{text-decoration:underline;text-underline-offset:3px}
 .nw-live li small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
 .nw-live .more{margin-top:12px}
-#news .nw-sec{margin:44px 0 0;padding-top:10px;border-top:3px solid var(--acc);font:400 15px/1.4 var(--pix);letter-spacing:.03em;scroll-margin-top:12px}
+:is(#news,#ai) .nw-sec{margin:44px 0 0;padding-top:10px;border-top:3px solid var(--acc);font:400 15px/1.4 var(--pix);letter-spacing:.03em;scroll-margin-top:12px}
 .nw-story{margin:26px 0 0}
 .nw-story+.nw-story{padding-top:26px;border-top:1px solid var(--line)}
 .nw-story h3{font:650 22px/1.25 Archivo,sans-serif;margin:0 0 12px;text-wrap:balance}
@@ -248,7 +249,7 @@ html:has(.sheet[open]){overflow:hidden}
 .nw-act button:hover,.nw-act a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .nw-act button[aria-pressed=true]{color:var(--acctext);font-weight:650}
 .nw-act .nw-open{display:none;color:var(--ink)}
-#news .nw-rel{margin:0 0 6px;font-size:14px;line-height:1.5;color:var(--mute)}
+:is(#news,#ai) .nw-rel{margin:0 0 6px;font-size:14px;line-height:1.5;color:var(--mute)}
 .nw-rel a{color:var(--ink);text-underline-offset:3px}
 .nw-short .nw-story:not(.open) :is(.nw-fig,.nw-src,.nw-rel,p:not(.nw-p1)){display:none}
 .nw-short .nw-story:not(.open) .nw-p1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:4px;font-size:16px}
@@ -257,7 +258,7 @@ html:has(.sheet[open]){overflow:hidden}
 .nw-short .nw-act .nw-open{display:inline-flex}
 .nw-end{display:block}
 .nw-hot{margin:0 0 28px}
-#news .nw-hot h2+p{margin:6px 0 0}
+:is(#news,#ai) .nw-hot h2+p{margin:6px 0 0}
 .nw-hot li small a{color:var(--mute);text-decoration:underline;text-underline-offset:2px}
 .nw-res ul{list-style:none;margin:14px 0 0;padding:0}
 .nw-res li{border-bottom:1px solid var(--line);padding:14px 0}
@@ -282,7 +283,7 @@ html:has(.sheet[open]){overflow:hidden}
 <body>
 <header class="wrap mast">
   <h1>DRONES, CUAS AND NEWS</h1>
-  <nav class="nav" aria-label="Views"><a href="#fpv" id="nav-feed">FPV</a><a href="#drones" id="nav-cam"><span class="l">Camera drones</span><span class="s">Drones</span></a><a href="#cuas" id="nav-cuas">C-UAS</a><a href="#news" id="nav-news" aria-current="page">News</a><a href="#saved" id="nav-sav">Saved</a><a href="#about" id="nav-about">About</a></nav>
+  <nav class="nav" aria-label="Views"><a href="#fpv" id="nav-feed">FPV</a><a href="#drones" id="nav-cam"><span class="l">Camera drones</span><span class="s">Drones</span></a><a href="#cuas" id="nav-cuas">C-UAS</a><a href="#news" id="nav-news" aria-current="page">News</a><a href="#ai" id="nav-ai">AI</a><a href="#saved" id="nav-sav">Saved</a><a href="#about" id="nav-about">About</a></nav>
   <p class="lede" id="lede">New FPV gear from shops and makers, newest first. Prices in NOK before shipping, VAT and customs.</p>
   <p class="osd" id="osd" aria-label="Status"><span><b id="osd-st">--/--</b> <span id="osd-w">stores</span> read</span><span><b id="osd-n">---</b> items</span><span>updated <b id="ago">--</b></span></p>
   <p class="status" id="meta">Loading the product list…</p>
@@ -318,6 +319,19 @@ html:has(.sheet[open]){overflow:hidden}
   <nav class="nw-arch" id="nw-arch" aria-label="Tidligere utgaver" hidden></nav>
 </section>
 
+<section class="wrap" id="ai" lang="nb" hidden>
+  <div class="chips nw-filter" id="ai-filter" role="group" aria-label="Velg kategorier"></div>
+  <div class="nw-tools"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input id="ai-q" type="search" placeholder="Søk i alle saker" aria-label="Søk i alle saker" autocomplete="off" enterkeyhint="search"></label>
+    <button type="button" id="ai-short" aria-pressed="false">Kort</button><button type="button" id="ai-saved" aria-pressed="false">Lagret</button></div>
+  <div class="facet nw-topics" id="ai-topics" role="group" aria-label="Emner" hidden></div>
+  <p class="nw-unread" id="ai-unread" hidden></p>
+  <section class="nw-res" id="ai-res" aria-live="polite" hidden></section>
+  <section class="nw-live" id="ai-live" aria-label="Siste nytt" hidden></section>
+  <div id="ai-body" aria-live="polite"><p class="status">Laster dagens AI-nyheter…</p></div>
+  <nav class="nw-arch" id="ai-arch" aria-label="Tidligere utgaver" hidden></nav>
+</section>
+
 <section class="wrap" id="about" hidden>
   <h2>How this page works</h2>
   <p>The page has three product tabs. <b>FPV</b> lists new FPV gear from shops and makers. <b>Camera drones</b> lists ready-to-fly camera drones for consumers, industry, mapping, film, farming and public safety. <b>C-UAS</b> lists counter-drone products: everything that finds drones and everything that stops them. A product is only shown on one tab, and only once: when several stores or makers have the same product, the others are listed under "Also at".</p>
@@ -337,6 +351,8 @@ html:has(.sheet[open]){overflow:hidden}
   <p>Counter-drone products are split into <b>Detection</b> (radar, acoustic, RF, visual EO/IR and Remote ID receivers; RF is split again into analog video scanners, the small detectors that look for FPV video signals, and other RF sensors) and <b>Countermeasures</b> (jammers, interceptor drones, shotguns and anti-drone shot, laser, microwave, 40 mm, guns and cannons, missiles and rockets, nets and capture, and takeover and spoofing). Systems that do both, and command-and-control software, are also under <b>Command &amp; control</b>. Antennas, mounts, cables and other extras for jammers and detectors are under <b>Accessories</b>. Pick a category and then a type in the row below it. Jammers can also be filtered and sorted by frequency band.</p>
   <p>Most of these makers don't sell online and don't publish prices, so most cards say "Price on request" and link to the maker's product page. New products are found in the makers' sitemaps and product pages; a product that couldn't be matched to its own page links to the maker's home page. When a maker's page has no picture of a product, the picture comes from an image search, so now and then it may show a similar product. Russian makers are listed as Orcs in the country menu.</p>
   <p id="about-meta"></p>
+  <h2>AI</h2>
+  <p>News about artificial intelligence, in Norwegian, set up like the News tab. Most of it is about tools you can use yourself; the rest covers how AI in general is developing. The headlines at the top come straight from the sources below every 10 minutes, and a written edition is added every morning.</p>
   <h2>Sources</h2>
   <h3>FPV shops and makers</h3>
   <table><thead><tr><th>Source</th><th>Status</th><th>Products</th></tr></thead><tbody id="about-src"></tbody></table>
@@ -344,6 +360,8 @@ html:has(.sheet[open]){overflow:hidden}
   <table><thead><tr><th>Maker</th><th>Country</th><th>Products</th></tr></thead><tbody id="about-cam"></tbody></table>
   <h3>C-UAS makers</h3>
   <table><thead><tr><th>Maker</th><th>Country</th><th>Products</th></tr></thead><tbody id="about-cuas"></tbody></table>
+  <h3>AI news</h3>
+  <table><thead><tr><th>Source</th><th>Status</th></tr></thead><tbody id="about-ai"></tbody></table>
 </section>
 
 <main class="wrap" id="feed">
@@ -905,16 +923,142 @@ function showNews(want){
       $('nw-more').onclick=nwMore;nwApply();nwAfter();nwArch(posts,d);nwJump();document.title='Dronenyheter '+noDate(d)+' – DRONES, CUAS AND NEWS';nwFill()})})
   .catch(()=>{$('nw-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
 let nwT=0;addEventListener('scroll',()=>{if(!nwT)nwT=setTimeout(()=>{nwT=0;nwSeen();nwFill()},150)},{passive:true});
-function route(){const h=location.hash,ab=h==='#about',nw=h===''||h==='#'||h==='#news'||h.startsWith('#news/'),feed=!ab&&!nw,m=h==='#cuas'?'cuas':h==='#drones'?'cam':h==='#saved'||h.startsWith('#saved=')?'sav':'fpv';
-  $('about').hidden=!ab;$('news').hidden=!nw;$('feed').hidden=ab||nw;$('barwrap').hidden=ab||nw;$('ledger').hidden=ab||nw;
-  $('lede').hidden=nw;$('osd').hidden=nw;$('meta').hidden=nw;
-  $('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-news').setAttribute('aria-current',nw?'page':'false');
+// AI: the same kind of tab as News, with its own files in ai/, its own categories and its own choices on this device.
+// Copy of the News functions above with ai names; the News tab and docs/news/ belong to another project and are left alone.
+// With no category chosen, only every third general headline is shown, so that tools come first.
+let AIIDX=null,AISHOWN='';
+function aiPosts(){return AIIDX?Promise.resolve(AIIDX):fetch('ai/index.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>AIIDX=d)}
+function aiStory(st,d){const links=(st.links||[]).map(l=>`<a href="${esc(okUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} ↗</a>`).join(' · '),k=d+'/'+nwSlug(st.title),on=AISAVED.some(x=>x.k===k);
+  return `<article class="nw-story" data-k="${esc(k)}"><h3>${esc(st.title)}</h3>${nwFig(st)}${(st.paras||[]).map((t,i)=>`<p${i?'':' class="nw-p1"'}>${esc(t)}</p>`).join('')}${links?`<p class="nw-src">Les mer: ${links}</p>`:''}<div class="nw-act"><button type="button" class="nw-open" aria-expanded="false">Vis hele saken</button><button type="button" class="nw-save" aria-pressed="${on}">${on?'Lagret':'Lagre'}</button><button type="button" class="nw-share">Del</button></div></article>`}
+function aiEdition(p,first){
+  const secs=p.sections||[],d=esc(p.date);
+  return `<article class="nw-ed${first?'':' nw-older'}" id="ai-${d}" aria-label="AI-nyheter ${esc(noDate(p.date))}">
+  ${first?'':'<p class="nw-prev">Forrige utgave</p>'}
+  <p class="nw-kick"><span>AI-nyheter</span><span><b>${esc(noDate(p.date))}</b></span></p>
+  <h2>${esc(p.title)}</h2>${p.intro?`<p class="nw-intro">${esc(p.intro)}</p>`:''}
+  ${secs.map((s,i)=>`<div class="nw-group" data-cat="${esc(s.name)}"><h2 class="nw-sec" id="ai-${d}-s${i}">${esc(s.name)}</h2>${(s.stories||[]).map(x=>aiStory(x,p.date)).join('')}</div>`).join('')}
+  <p class="nw-empty" hidden>Ingen saker i de valgte kategoriene i denne utgaven.</p>
+  ${p.outro?`<p class="nw-outro">${esc(p.outro)}</p>`:''}<span class="nw-end" data-d="${d}"></span></article>`}
+let AISAVED=lsGet('nfs-ai-saved',[]);if(!Array.isArray(AISAVED))AISAVED=[];
+let AIREAD=lsGet('nfs-ai-read',null);if(!Array.isArray(AIREAD))AIREAD=null;
+let AIPOSTS=[],AISEARCH=null,AIREL=null,AIVIEW='',AIFOCUS='';
+// Category filter: "Alle" or any combination of sections; remembered on this device.
+const AI_CATS=['Nye verktøy','Chatboter og modeller','Bilde, video og lyd','Koding og agenter','Kjør selv','AI ellers'];
+let AICAT=new Set();try{const m=JSON.parse(localStorage.getItem('nfs-ai-cat')||'[]');if(Array.isArray(m))AICAT=new Set(m.filter(x=>AI_CATS.includes(x)))}catch(e){}
+function aiFilterBar(){$('ai-filter').innerHTML=[['','Alle'],...AI_CATS.map(c=>[c,c])].map(([k,l])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${k?AICAT.has(k):!AICAT.size}">${esc(l)}</button>`).join('')}
+function aiApply(){document.querySelectorAll('#ai-body .nw-ed').forEach(ed=>{let n=0;
+  ed.querySelectorAll('.nw-group').forEach(g=>{const on=!AICAT.size||AICAT.has(g.dataset.cat);g.hidden=!on;if(on)n++});
+  const e=ed.querySelector('.nw-empty');if(e)e.hidden=n>0})}
+$('ai-filter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
+  if(!k)AICAT.clear();else{AICAT.has(k)?AICAT.delete(k):AICAT.add(k);if(AICAT.size===AI_CATS.length)AICAT.clear()}
+  try{localStorage.setItem('nfs-ai-cat',JSON.stringify([...AICAT]))}catch(e){}
+  aiFilterBar();aiApply();aiLiveDraw();if(AIVIEW)aiResults();aiFill()});
+aiFilterBar();
+// "Siste nytt": headlines collected every 10 minutes by the site's GitHub job (news/latest.json), in the source's own language.
+let AILIVE=null,AILIVEN=5,AILIVET=0;
+function aiLiveDraw(){const box=$('ai-live');if(!AILIVE||AIVIEW||AIFOCUS){box.hidden=true;return}
+  let k=0;const all=(AILIVE.items||[]).filter((x,i)=>AICAT.size?AICAT.has(x.c):x.c!=='AI ellers'||++k%3===0);box.hidden=false;
+  const list=all.slice(0,AILIVEN),hot=(AILIVE.hot||[]).filter(x=>!AICAT.size||AICAT.has(x.c)).slice(0,3);
+  box.innerHTML=(hot.length?`<div class="nw-hot"><h2><span>Mest omtalt</span><small>Saker flere kilder skriver om nå</small></h2><ul>${hot.map(x=>`<li><time>${esc(nwAgo(x.ts))}</time><div><a href="${esc(okUrl(x.l[0].u))}" target="_blank" rel="noopener">${esc(x.t)}</a><small>${x.l.map(l=>`<a href="${esc(okUrl(l.u))}" target="_blank" rel="noopener">${esc(l.s)}</a>`).join(' · ')}</small></div></li>`).join('')}</ul></div>`:'')+`<h2><span>Siste nytt</span><small>Oppdateres hvert 10. minutt · overskrifter fra kildene</small></h2>`+
+    (list.length?`<ul>${list.map(x=>`<li><time>${esc(nwAgo(x.ts))}</time><div><a href="${esc(okUrl(x.u))}" target="_blank" rel="noopener">${esc(x.t)}</a><small>${esc(x.s)} · ${esc(x.c)}</small></div></li>`).join('')}</ul>`:'<p class="nw-empty">Ingen nye overskrifter i de valgte kategoriene akkurat nå.</p>')+
+    (all.length>AILIVEN?`<button type="button" class="more" id="ai-live-more">Vis flere overskrifter</button>`:'');
+  const b=$('ai-live-more');if(b)b.onclick=()=>{AILIVEN+=20;aiLiveDraw()}}
+function aiLive(){if($('ai').hidden||document.hidden)return;AILIVET=Date.now();
+  fetch('ai/latest.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{AILIVE=d;aiLiveDraw()}).catch(()=>{})}
+setInterval(aiLive,5*6e4);setInterval(()=>{if(AILIVE)aiLiveDraw()},6e4);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-AILIVET>6e4)aiLive()});
+function aiArch(posts,cur){const a=$('ai-arch');AIPOSTS=posts;aiUnread(cur);if(AIVIEW||posts.length<2){a.hidden=true;return}a.hidden=false;
+  a.innerHTML=`<h3>Alle utgaver</h3><ul>${posts.map(x=>`<li><a href="#ai/${esc(x.date)}"${x.date===cur?' aria-current="page"':''}><span>${AIREAD&&!AIREAD.includes(x.date)&&x.date!==cur?'<b>Ulest</b>':''}${esc(x.title)}</span><small>${esc(noDate(x.date))}</small></a></li>`).join('')}</ul>`}
+// Older editions load one at a time below the current one as the reader scrolls down.
+let AIQ=[],AIBUSY=false,AIRUN=0;
+function aiGet(d){return fetch('ai/'+d+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})}
+function aiMore(){if(AIBUSY||!AIQ.length||$('ai').hidden||AIVIEW)return;AIBUSY=true;const run=AIRUN,d=AIQ.shift();
+  aiGet(d).then(p=>{if(run!==AIRUN)return;$('ai-list').insertAdjacentHTML('beforeend',aiEdition(p,false));aiApply();aiAfter()}).catch(()=>{})
+  .finally(()=>{if(run!==AIRUN)return;AIBUSY=false;$('ai-more').hidden=!AIQ.length;aiFill()})}
+function aiFill(){const m=$('ai-more');if(m&&!m.hidden&&!AIVIEW&&m.getBoundingClientRect().top<innerHeight+1200)aiMore()}
+// After an edition is drawn: links to earlier coverage, and notice when its end is reached (then it counts as read).
+function aiSeen(){if($('ai').hidden||AIVIEW)return;document.querySelectorAll('#ai-body .nw-end:not([data-o])').forEach(x=>{if(scrollY>0&&x.getBoundingClientRect().top<innerHeight){x.dataset.o=1;aiMarkRead(x.dataset.d)}})}
+function aiMarkRead(d){if(!AIREAD||AIREAD.includes(d))return;AIREAD.push(d);lsSet('nfs-ai-read',AIREAD.slice().sort().slice(-400));aiUnread(AISHOWN)}
+function aiAfter(){if(!AIREL){AIREL={};fetch('ai/related.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{AIREL=d;aiRel()}).catch(()=>{})}else aiRel()}
+// Fetch the newest editions in the background, so sw.js has them when there is no connection on the way to work.
+let AIKEPT=false;function aiKeep(){if(AIKEPT||!navigator.serviceWorker||!navigator.serviceWorker.controller)return;AIKEPT=true;AIPOSTS.slice(0,5).forEach(x=>{if(x.date!==AISHOWN)aiGet(x.date).catch(()=>{})});aiIndex().catch(()=>{})}
+setTimeout(aiKeep,6000);
+function aiRel(){document.querySelectorAll('#ai-body .nw-story:not([data-r])').forEach(a=>{const r=AIREL[a.dataset.k];if(!r)return;a.dataset.r=1;
+  a.querySelector('.nw-act').insertAdjacentHTML('beforebegin',`<p class="nw-rel">Tidligere om temaet: ${r.map(([d,t])=>`<a href="#ai/${esc(d)}/${nwSlug(t)}">${esc(t)}</a> (${esc(nwShortDate(d))})`).join(' · ')}</p>`)})}
+function aiUnread(cur){const p=$('ai-unread');if(!AIREAD){if(!AIPOSTS.length)return;AIREAD=AIPOSTS.slice(1).map(x=>x.date);lsSet('nfs-ai-read',AIREAD)}
+  const u=AIPOSTS.filter(x=>x.date!==cur&&!AIREAD.includes(x.date));p.hidden=!u.length||!!AIVIEW||!!AIFOCUS;
+  if(u.length)p.innerHTML=`Du har ${u.length} ${u.length===1?'ulest utgave':'uleste utgaver'}: `+u.slice(0,7).map(x=>`<a href="#ai/${esc(x.date)}">${esc(noDate(x.date).replace(/ \d{4}$/,''))}</a>`).join(' ')}
+// Search, topics and saved stories share one result list. The address keeps the choice, so Back returns to it.
+function aiIndex(){return AISEARCH?Promise.resolve(AISEARCH):fetch('ai/search.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>AISEARCH=d)}
+let AIRESN=30;
+function aiTopicBar(){const t=AIVIEW.startsWith('emne/')?AIVIEW.slice(5):'';$('ai-topics').innerHTML=((AISEARCH||{}).topics||[]).map(x=>`<button type="button" data-t="${esc(x)}" aria-pressed="${x===t}">${esc(x)}</button>`).join('')}
+function aiResults(){const v=AIVIEW,box=$('ai-res');
+  const draw=(head,all,none)=>{if(v!==AIVIEW)return;const L=all.filter(x=>!AICAT.size||AICAT.has(x.c));
+    box.innerHTML=`<h2>${esc(head)}</h2><p class="nw-kick"><span>${L.length} ${L.length===1?'sak':'saker'}${AICAT.size?' i de valgte kategoriene':''}</span></p>`+(L.length?`<ul>${L.slice(0,AIRESN).map(x=>`<li><a href="#ai/${esc(x.k||x.d+'/'+nwSlug(x.t))}">${esc(x.t)}</a><p>${esc(x.x)}</p><small>${esc(noDate(x.d))} · ${esc(x.c)}</small></li>`).join('')}</ul>`:`<p class="status">${esc(none)}</p>`)+(L.length>AIRESN?'<button type="button" class="more" id="ai-res-more">Vis flere</button>':'');
+    const b=$('ai-res-more');if(b)b.onclick=()=>{AIRESN+=30;aiResults()}};
+  if(v==='lagret'){draw('Lagrede saker',AISAVED,'Trykk «Lagre» under en sak, så finner du den igjen her. Lista ligger bare på denne enheten.');return}
+  aiIndex().then(ix=>{aiTopicBar();
+    if(v.startsWith('emne/')){const t=v.slice(5);draw(t,ix.items.filter(x=>x.g.includes(t)),'Ingen saker om dette emnet ennå.');return}
+    const q=v.slice(4),ws=q.toLowerCase().split(/\s+/).filter(Boolean),hit=[];
+    ix.items.forEach(x=>{const t=x.t.toLowerCase(),r=(t+' '+x.x+' '+x.w+' '+x.s.join(' ')).toLowerCase();if(ws.every(w=>r.includes(w)))hit.push([ws.filter(w=>t.includes(w)).length,x])});
+    hit.sort((a,b)=>b[0]-a[0]||b[1].d.localeCompare(a[1].d));draw('Søk: '+q,hit.map(x=>x[1]),'Ingen treff. Prøv et kortere ord eller et produktnavn.')})
+  .catch(()=>{if(v===AIVIEW)box.innerHTML='<p class="status">Søket er ikke tilgjengelig akkurat nå. Prøv igjen om litt.</p>'})}
+function aiSetView(v){if(v!==AIVIEW)AIRESN=30;AIVIEW=v;const on=!!v;$('ai-res').hidden=!on;$('ai-body').hidden=on;
+  $('ai-saved').setAttribute('aria-pressed',v==='lagret');aiSavedLabel();
+  const q=$('ai-q');if(document.activeElement!==q)q.value=v.startsWith('sok/')?v.slice(4):'';
+  $('ai-topics').hidden=!(v.startsWith('emne/')||v.startsWith('sok/')||document.activeElement===q);aiTopicBar();
+  if(on)aiResults();aiLiveDraw()}
+function aiSavedLabel(){$('ai-saved').textContent='Lagret'+(AISAVED.length?' '+AISAVED.length:'')}
+// Going to a view without filling the history with one step per typed letter.
+function aiGo(h,replace){if(replace)history.replaceState(history.state,'',h);else history.pushState(null,'',h);showAi(h.slice(4))}
+let aiQT=0;$('ai-q').addEventListener('input',()=>{clearTimeout(aiQT);aiQT=setTimeout(()=>{const q=$('ai-q').value.trim();aiGo(q?'#ai/sok/'+encodeURIComponent(q):'#ai',AIVIEW.startsWith('sok/')||!q)},180)});
+$('ai-q').addEventListener('focus',()=>{$('ai-topics').hidden=false;aiIndex().then(aiTopicBar).catch(()=>{})});
+$('ai-q').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
+$('ai-topics').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const same=AIVIEW==='emne/'+b.dataset.t;$('ai-q').value='';aiGo(same?'#ai':'#ai/emne/'+encodeURIComponent(b.dataset.t))});
+$('ai-saved').onclick=()=>aiGo(AIVIEW==='lagret'?'#ai':'#ai/lagret');
+function aiShort(on){$('ai').classList.toggle('nw-short',on);$('ai-short').setAttribute('aria-pressed',on)}
+aiShort(lsGet('nfs-ai-short',false)===true);
+$('ai-short').onclick=()=>{const on=!$('ai').classList.contains('nw-short');aiShort(on);lsSet('nfs-ai-short',on);aiFill()};
+$('ai-body').addEventListener('click',e=>{const b=e.target.closest('.nw-act button');if(!b)return;const a=b.closest('.nw-story'),k=a.dataset.k,t=a.querySelector('h3').textContent;
+  if(b.classList.contains('nw-open')){const o=a.classList.toggle('open');b.textContent=o?'Vis mindre':'Vis hele saken';b.setAttribute('aria-expanded',o)}
+  else if(b.classList.contains('nw-save')){const i=AISAVED.findIndex(x=>x.k===k);
+    if(i>=0)AISAVED.splice(i,1);else{const p=a.querySelector('.nw-p1'),x=p?p.textContent:'';AISAVED.unshift({k,d:k.slice(0,10),t,c:a.closest('.nw-group').dataset.cat,x:x.length>170?x.slice(0,170).replace(/\s\S*$/,'')+'…':x})}
+    lsSet('nfs-ai-saved',AISAVED);b.setAttribute('aria-pressed',i<0);b.textContent=i<0?'Lagret':'Lagre';aiSavedLabel()}
+  else{const url=location.origin+location.pathname+'#ai/'+k,say=m=>{b.textContent=m;setTimeout(()=>b.textContent='Del',2000)};
+    if(navigator.share)navigator.share({title:t,url}).catch(()=>{});
+    else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>say('Lenke kopiert'),()=>say('Kunne ikke kopiere'));else prompt('Kopier lenken:',url)}});
+// Open one story from a link: show it in full, below the filter row.
+function aiJump(){if(!AIFOCUS)return;const a=[...document.querySelectorAll('#ai-body .nw-story')].find(x=>x.dataset.k===AIFOCUS);if(!a)return;
+  const g=a.closest('.nw-group');if(g.hidden)g.hidden=false;a.classList.add('open');const o=a.querySelector('.nw-open');o.textContent='Vis mindre';o.setAttribute('aria-expanded',true);
+  requestAnimationFrame(()=>a.scrollIntoView())}
+function showAi(want){
+  try{want=decodeURIComponent(want||'')}catch(e){want=''}
+  const view=/^(sok\/.+|emne\/.+|lagret$)/.test(want)?want:'';
+  AIFOCUS=!view&&/^\d{4}-\d\d-\d\d\/./.test(want)?want:'';aiSetView(view);
+  if(view){$('ai-arch').hidden=true;$('ai-unread').hidden=true;document.title='AI-nyheter – DRONES, CUAS AND NEWS';if(!AIPOSTS.length)aiPosts().then(i=>{AIPOSTS=i.posts||[]}).catch(()=>{});return}
+  want=want.slice(0,10);
+  if(Date.now()-AILIVET>6e4)aiLive();
+  aiPosts().then(idx=>{const posts=(idx.posts||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
+    if(!posts.length)throw new Error('empty');
+    const i=Math.max(0,posts.findIndex(x=>x.date===want)),d=posts[i].date;
+    if(d===AISHOWN){aiArch(posts,d);aiJump();return}
+    const run=++AIRUN;
+    return aiGet(d).then(p=>{if(run!==AIRUN)return;AISHOWN=d;AIBUSY=false;AIQ=posts.slice(i+1).map(x=>x.date);
+      $('ai-body').innerHTML=`<div id="ai-list">${aiEdition(p,true)}</div><button type="button" class="more" id="ai-more"${AIQ.length?'':' hidden'}>Vis forrige utgave</button>
+      <p class="nw-note">Oppsummert og oversatt fra kildene som er lenket under hver sak. Bildene tilhører kildene og fotografene som er oppgitt. Gamle utgaver blir liggende, så du kan scrolle bakover og ta igjen det du har gått glipp av. Du kan også følge sakene i en <a href="ai/feed.xml">RSS-leser</a>.</p>`;
+      $('ai-more').onclick=aiMore;aiApply();aiAfter();aiArch(posts,d);aiJump();document.title='AI-nyheter '+noDate(d)+' – DRONES, CUAS AND NEWS';aiFill()})})
+  .catch(()=>{$('ai-body').innerHTML='<p class="status">Fant ingen nyheter akkurat nå. Last inn siden på nytt for å prøve igjen.</p>'})}
+let aiT=0;addEventListener('scroll',()=>{if(!aiT)aiT=setTimeout(()=>{aiT=0;aiSeen();aiFill()},150)},{passive:true});
+function route(){const h=location.hash,ab=h==='#about',ai=h==='#ai'||h.startsWith('#ai/'),nw=h===''||h==='#'||h==='#news'||h.startsWith('#news/'),feed=!ab&&!nw&&!ai,m=h==='#cuas'?'cuas':h==='#drones'?'cam':h==='#saved'||h.startsWith('#saved=')?'sav':'fpv';
+  $('about').hidden=!ab;$('news').hidden=!nw;$('ai').hidden=!ai;$('feed').hidden=$('barwrap').hidden=$('ledger').hidden=!feed;
+  $('lede').hidden=$('osd').hidden=$('meta').hidden=nw||ai;
+  $('nav-about').setAttribute('aria-current',ab?'page':'false');$('nav-news').setAttribute('aria-current',nw?'page':'false');$('nav-ai').setAttribute('aria-current',ai?'page':'false');
   [['fpv','nav-feed'],['cam','nav-cam'],['cuas','nav-cuas'],['sav','nav-sav']].forEach(([k,id])=>$(id).setAttribute('aria-current',feed&&m===k?'page':'false'));
   if(feed){$('lede').textContent=MODES[m].lede;document.title=MODES[m].title;
     $('sv').hidden=m!=='sav';$('osd').hidden=$('ledger').hidden=m==='sav';if(ST.fpv){if(m==='sav')savBuild();savImport()}
     if(m!==MODE){if(ST[m]){saveMode();loadMode(m);chips();apply();window.scrollTo(0,0)}else MODE=m}}
-  else if(!nw){document.title='DRONES, CUAS AND NEWS';$('lede').textContent='New FPV gear, camera drones and counter-drone (C-UAS) products from shops and makers, newest first, on one page. Prices are in NOK before shipping, VAT and customs.'}
-  if(nw){showNews(h.slice(6));window.scrollTo(0,0)}else if(ab)window.scrollTo(0,0)}
+  else if(ab){document.title='DRONES, CUAS AND NEWS';$('lede').textContent='New FPV gear, camera drones and counter-drone (C-UAS) products from shops and makers, newest first, on one page. Prices are in NOK before shipping, VAT and customs.'}
+  if(nw){showNews(h.slice(6));window.scrollTo(0,0)}else if(ai){showAi(h.slice(4));window.scrollTo(0,0)}else if(ab)window.scrollTo(0,0)}
 let LOADED=null;// set once the lists may be loaded
 window.addEventListener('hashchange',()=>{route();if(LOADED)LOADED()});route();
 let UPD=0,busy=false;
@@ -965,12 +1109,15 @@ function restore(m){try{const s=ST[m],M=JSON.parse(localStorage.getItem(MODES[m]
 const regOfSrc=x=>x.region||(x.ua?'ua':x.k==='elefun'?'no':'other');
 // Opening on News: the news comes first and the product lists load right after it, or at once when a product tab is opened.
 let going=false;const go=()=>{if(going)return;going=true;getAll().then(D=>prepare(D,true)).catch(err=>{going=false;$('meta').textContent='Couldn’t load the product list right now. Reload the page to try again.'})};
-LOADED=()=>{if($('news').hidden){if(!going)go();else if(UPDS&&Date.now()-lastCheck>12e4)check()}};
-if($('news').hidden)go();else setTimeout(go,1500);
+// Sources of the AI tab, for the About page.
+let AISRC=false;function aiAbout(){if(AISRC||$('about').hidden)return;AISRC=true;fetch('ai/latest.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{$('about-ai').innerHTML=d.sources.slice().sort(byName).map(s=>`<tr><td><a href="${esc(okUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td class="${s.ok?'st-ok':'st-off'}">${s.ok?'Read':'Not readable'}</td></tr>`).join('')}).catch(()=>{AISRC=false})}
+aiAbout();window.addEventListener('hashchange',aiAbout);
+LOADED=()=>{if($('news').hidden&&$('ai').hidden){if(!going)go();else if(UPDS&&Date.now()-lastCheck>12e4)check()}};
+if($('news').hidden&&$('ai').hidden)go();else setTimeout(go,1500);
 // Look for newer lists while the page is open, and whenever it comes back to the screen.
 let PENDING=null,lastCheck=Date.now();
 function check(){
-  if(busy||document.hidden||!UPDS||!$('news').hidden||$('sheet').open)return;busy=true;lastCheck=Date.now();
+  if(busy||document.hidden||!UPDS||!$('news').hidden||!$('ai').hidden||$('sheet').open)return;busy=true;lastCheck=Date.now();
   getAll().then(D=>{
     if(stamps(D)===UPDS)return;
     const known=new Set(Object.values(ST).flatMap(s=>s.ALL.flatMap(o=>[o.u,...o.also.map(a=>a.u)])));

@@ -33,7 +33,7 @@ AI_RE = re.compile(r"\b(a\.?i\.?|ai-\w+|\w+-ai|artificial intelligence|machine l
 SKIP_RE = re.compile(r"\b(coupons?|promo codes?|% off|\$\d+ off|black friday|cyber monday|webinar|sponsored|best deals?|deals? (of|on)|"
                      r"stocks?|shares (rise|fall|jump|slip)|horoscope|crossword|nyt connections)\b", re.I)
 BUSINESS = re.compile(r"\b(raises?|funding|valuation|ipo|acqui\w+|lawsuit|sues?|sued|court|judge|regulat\w+|senate|congress|eu ai act|"
-                      r"layoffs?|data cent(er|re)s?|investors?|billion|copyright|ban(s|ned)?|antitrust|earnings|chips?|tariffs?)\b", re.I)
+                      r"layoffs?|data cent(er|re)s?|investors?|billion|copyright|ban(s|ned)?|antitrust|earnings|chips?|tariffs?|hack(s|ed|er|ers|ing)?|breach\w*|theft|stolen|stole|fbi|privacy|complaint|class action|investigat\w+|arrests?|employees|chief|ceo)\b", re.I)
 MEDIA = re.compile(r"\b(images?|photos?|photoshop|lightroom|video|film(s|making)?|movies?|music|songs?|audio|voices?|speech|dubbing|text-to-\w+|"
                    r"midjourney|sora|veo|runway|firefly|kling|luma|pika|suno|udio|elevenlabs|stable diffusion|flux|nano banana|canva|figma|"
                    r"davinci resolve|premiere|3d|animation|design(er)?)\b", re.I)
@@ -51,6 +51,8 @@ def category(src, title):
     d = src.get("cat", "other")
     if src.get("tools") or src["name"] == "Product Hunt":
         return CATS["tools"]
+    if src.get("api") and re.search(r"^[\w.-]+(:| \([a-z0-9 ]+\) from) ", title):
+        return CATS["local"]  # models and projects from Hugging Face and GitHub
     if BUSINESS.search(title):
         return CATS["other"]
     for key, rx in (("media", MEDIA), ("local", LOCAL), ("code", CODE), ("models", MODELS), ("tools", TOOLS)):
@@ -204,7 +206,7 @@ def fetch(src, known):
     if not src.get("tools"):
         p = urlparse(src["url"])
         host = p.netloc.removeprefix("www.")
-        g = f"https://news.google.com/rss/search?q={quote(f'site:{host} AI when:{KEEP_DAYS}d')}&hl=en-US&gl=US&ceid=US:en"
+        g = f"https://news.google.com/rss/search?q={quote(f"site:{src.get('google', host)} AI when:{KEEP_DAYS}d")}&hl=en-US&gl=US&ceid=US:en"
         try:
             items = parse_feed(get(g))
             for it in items:
