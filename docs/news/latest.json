@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T09:52:31Z",
+"updated": "2026-12-31T10:19:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "SkyFall introduced the QUATTRO v6 navigation module — new drone protection against electronic warfare based on 2 million missions",
+"u": "https://dev.ua/en/news/skyfall-predstavyla-quattro-v6-1798711040",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798711740
+},
 {
 "t": "Rebel FPV Drone with Starlink Attacks Myanmar Junta’s K-8 Jet",
 "u": "https://militarnyi.com/en/news/rebel-fpv-drone-with-starlink-attacks-myanmar-juntas-k-8-jet/",
@@ -1771,20 +1778,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798108200
-},
-{
-"t": "Denton's Figures: 3 Drone Hubs Within 300 Feet of Residential Lots",
-"u": "https://dronexl.co/2026/12/24/denton-drone-hubs-closer-than-300-foot-rule/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798107420
-},
-{
-"t": "Litchi Returns With 3D Planning for Mini 5 Pro and Mavic 4 Pro",
-"u": "https://dronexl.co/2026/12/24/litchi-hub-relaunch-plans/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798106580
 }
 ],
 "nodate": [
