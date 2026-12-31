@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:34:37Z",
+"updated": "2026-12-31T19:43:45Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -334,6 +334,13 @@
 ],
 "items": [
 {
+"t": "No needle needed! Play your records with an iPhone camera and GPT instead",
+"u": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798746170
+},
+{
 "t": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
 "u": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
 "s": "SiliconANGLE",
@@ -416,6 +423,13 @@
 "s": "Reuters",
 "c": "AI ellers",
 "ts": 1798734705
+},
+{
+"t": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+"u": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798734144
 },
 {
 "t": "Is anthropomorphism skewing our understanding of AI risks?",
