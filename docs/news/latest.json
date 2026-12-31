@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:00:04Z",
+"updated": "2026-12-31T18:01:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 21
+"n": 22
 },
 {
 "name": "Breaking Defense",
@@ -1775,13 +1775,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798136100
-},
-{
-"t": "NASA Tests Its Rocket Moon Drones' Software on a Commercial Drone",
-"u": "https://dronexl.co/2026/12/24/nasa-moonfall-lunar-drones-jpl-design-complete-field-tests-commercial-drone/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798135260
 }
 ],
 "nodate": [

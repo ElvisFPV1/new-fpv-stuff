@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:00:04Z",
+"updated": "2026-12-31T18:01:54Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -339,34 +339,6 @@
 "s": "AWS Machine Learning",
 "c": "AI ellers",
 "ts": 1798739775
-},
-{
-"t": "Spackit",
-"u": "https://www.futuretools.io/tools/spackit-b94795ad",
-"s": "FutureTools",
-"c": "Nye verktøy",
-"ts": 1798737902
-},
-{
-"t": "Cadding",
-"u": "https://www.futuretools.io/tools/cadding-7dbd1ddd",
-"s": "FutureTools",
-"c": "Nye verktøy",
-"ts": 1798737902
-},
-{
-"t": "Magent",
-"u": "https://www.futuretools.io/tools/magent-de3e3181",
-"s": "FutureTools",
-"c": "Nye verktøy",
-"ts": 1798737902
-},
-{
-"t": "Ciny",
-"u": "https://www.futuretools.io/tools/ciny-7c123344",
-"s": "FutureTools",
-"c": "Nye verktøy",
-"ts": 1798737902
 },
 {
 "t": "SwarmPane",
