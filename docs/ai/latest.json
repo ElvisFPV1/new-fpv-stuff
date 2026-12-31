@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:13:37Z",
+"updated": "2026-12-31T14:21:47Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -249,25 +249,6 @@
 ],
 "hot": [
 {
-"t": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-"c": "Bilde, video og lyd",
-"ts": 1798698829,
-"l": [
-{
-"s": "Latent Space",
-"u": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
-},
-{
-"s": "AlternativeTo",
-"u": "https://alternativeto.net/news/2026/12/alibaba-s-qwen-image-3-5-promises-pixel-level-stability-through-hundreds-of-edits/"
-},
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
-}
-]
-},
-{
 "t": "Google reports Gemini model code theft from testing environment",
 "c": "AI ellers",
 "ts": 1798656055,
@@ -302,6 +283,21 @@
 {
 "s": "SiliconANGLE",
 "u": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
+}
+]
+},
+{
+"t": "Alibaba's Qwen-Image-3.5 promises pixel-level stability through hundreds of edits",
+"c": "Bilde, video og lyd",
+"ts": 1798657200,
+"l": [
+{
+"s": "AlternativeTo",
+"u": "https://alternativeto.net/news/2026/12/alibaba-s-qwen-image-3-5-promises-pixel-level-stability-through-hundreds-of-edits/"
+},
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
 }
 ]
 },
@@ -497,6 +493,13 @@
 "s": "Hacker News",
 "c": "AI ellers",
 "ts": 1798679672
+},
+{
+"t": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+"u": "https://tldr.tech/ai/2026-12-31",
+"s": "TLDR AI",
+"c": "Bilde, video og lyd",
+"ts": 1798675200
 },
 {
 "t": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
