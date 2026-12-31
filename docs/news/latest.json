@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:19:46Z",
+"updated": "2026-12-31T18:32:01Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -262,22 +262,29 @@
 ]
 },
 {
-"t": "DJI Mini 5 Pro owners, it’s time for a software check",
+"t": "Autoflight 2-tonne cargo eVTOLs start trial flights in complex Hong Kong airspace",
 "c": "Resten av verden",
-"ts": 1798629405,
+"ts": 1798626864,
 "l": [
 {
-"s": "DroneDJ",
-"u": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/"
+"s": "Unmanned Airspace",
+"u": "https://www.unmannedairspace.info/uncategorized/autoflight-2-tonne-cargo-evtols-start-trial-flights-in-complex-hong-kong-airspace/"
 },
 {
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/29/dji-guaranteed-software-updates-december-31-2026/"
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/"
 }
 ]
 }
 ],
 "items": [
+{
+"t": "DJI Zenmuse P2 Gets Korean Radio Certification Six Years After the P1",
+"u": "https://dronexl.co/2026/12/31/dji-zenmuse-p2-korea-radio-registry-zp2/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798741200
+},
 {
 "t": "Launch & Recovery Systems, Fuel Solutions, Datalinks & Propulsion Testing for UAVs",
 "u": "https://www.unmannedsystemstechnology.com/2026/12/launch-recovery-systems-fuel-solutions-datalinks-propulsion-testing-for-uavs/",
@@ -1761,13 +1768,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798142580
-},
-{
-"t": "Air Force Drone Cell Gets Budget Role, Acquisition Link 'Complicated'",
-"u": "https://dronexl.co/2026/12/24/air-force-autonomous-warfare-integration-cell-awic-drone-robotics/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798136880
 }
 ],
 "nodate": [

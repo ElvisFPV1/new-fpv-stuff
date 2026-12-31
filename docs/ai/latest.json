@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:24:33Z",
+"updated": "2026-12-31T18:32:01Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -333,6 +333,13 @@
 }
 ],
 "items": [
+{
+"t": "The AI graveyard: a running list of projects and startups that didn’t make it",
+"u": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798741800
+},
 {
 "t": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
 "u": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
@@ -1048,7 +1055,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
