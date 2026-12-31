@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T13:58:59Z",
+"updated": "2026-12-31T14:32:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1740,13 +1740,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798123500
-},
-{
-"t": "Remote Aero Says Sweden Cleared Its Sub-250g Drone for BVLOS Over 4G",
-"u": "https://dronexl.co/2026/12/24/remote-aero-sweden-bvlos-approval-sub-250g-4g-gothenburg/",
-"s": "DroneXL",
-"c": "Norden",
-"ts": 1798122720
 }
 ],
 "nodate": [
