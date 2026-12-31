@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:21:53Z",
+"updated": "2026-12-31T23:32:27Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -1142,7 +1142,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1686,13 +1686,6 @@
 "s": "TLDR AI",
 "c": "Chatboter og modeller",
 "ts": 1798156800
-},
-{
-"t": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
-"u": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
-"s": "SiliconANGLE",
-"c": "AI ellers",
-"ts": 1798154520
 }
 ],
 "nodate": [
