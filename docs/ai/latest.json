@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:50:02Z",
+"updated": "2026-12-31T23:52:39Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -335,6 +335,13 @@
 "s": "Simon Willison",
 "c": "Chatboter og modeller",
 "ts": 1798760016
+},
+{
+"t": "2026’s biggest power play",
+"u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798757412
 },
 {
 "t": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
@@ -1142,7 +1149,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1357,13 +1364,6 @@
 "s": "Google",
 "c": "Chatboter og modeller",
 "ts": 1798473600
-},
-{
-"t": "2026’s biggest power play",
-"u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-"s": "The Verge",
-"c": "AI ellers",
-"ts": 1798472487
 },
 {
 "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
