@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:12:12Z",
+"updated": "2026-12-31T12:29:53Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -268,25 +268,6 @@
 ]
 },
 {
-"t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-"c": "AI ellers",
-"ts": 1798623694,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/"
-},
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
-},
-{
-"s": "The Verge",
-"u": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-}
-]
-},
-{
 "t": "The Rundown's 2026 year in review",
 "c": "AI ellers",
 "ts": 1798714800,
@@ -311,8 +292,8 @@
 "u": "https://alternativeto.net/news/2026/12/google-reports-gemini-model-code-theft-from-testing-environment/"
 },
 {
-"s": "The Verge",
-"u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+"s": "The Decoder",
+"u": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
 }
 ]
 },
@@ -328,6 +309,21 @@
 {
 "s": "Latent Space",
 "u": "https://latent.space/p/ai-media-2026/"
+}
+]
+},
+{
+"t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+"c": "AI ellers",
+"ts": 1798623694,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/"
+},
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
 }
 ]
 }
@@ -430,6 +426,20 @@
 "s": "Hacker News",
 "c": "AI ellers",
 "ts": 1798679672
+},
+{
+"t": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LSlNhWEpsZWtXbzQxSFJHaEdUZTIyUUdXVHlPYjREQ0VubzVvWXNnMTd0blU5Z3JhREE0QzlyaGlvVFNpLTJEQVc0dTBCSWl5VlE4U2RVSE1wdTlNTXFid3VzemhsZUhlbmc?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798675187
+},
+{
+"t": "AI Agents You Can Audit: Moving Beyond the Pilot Chatbot in Regulated Industries",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JODY0TlhIaUJQY2lTSWgxQ3o3eGppNFY5ZlctUTlTbFNlQWF6a2tHSjB5RGdwaHE1T2kyVXRoc3VKMS1jeHdScDlIVDdscTlmZS1nbHgydkl1SVdFY0hoYW5tMA?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798674476
 },
 {
 "t": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
@@ -614,6 +624,13 @@
 "ts": 1798637214
 },
 {
+"t": "Google cries thief as attacker steals code from two AI models",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWXB3YlBEU0VWOU9XOWc2LXZuVi1GUm9HMkc4X3RCYWVTUXduWXRVMmloQTlaY2xBcFVrOWRHWG5iNW12cWxZTmlMVWJESjZLSXNubklVM2pia2xNQ3RBaDlYS2dicFBzMGc?oc=5",
+"s": "The Register",
+"c": "Koding og agenter",
+"ts": 1798629806
+},
+{
 "t": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
 "u": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
 "s": "The Decoder",
@@ -675,6 +692,13 @@
 "s": "Product Hunt",
 "c": "Nye verktøy",
 "ts": 1798609456
+},
+{
+"t": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HLVdOU0Q0VVdTVzNfdnJ4Y3lTUUw4TVpfc0lRblAtYzNjMm9NaUFwYjBYWmI0Zl9hZzlMdlJPeS10Z2xfZHByUTFTTnZHTWtYcjhadlNjbnNQMTV3V0g3d3hjbUtHUDdGdHc?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798599496
 },
 {
 "t": "CPM-o Desktop: Talk to your AI agent while it works",
@@ -768,6 +792,13 @@
 "ts": 1798575300
 },
 {
+"t": "AI-free Haiku OS seeing lots of AI-related activity",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zMkl2UWZZbVE3eGU2WVZnVWRKZ0s3Ul9HLWNzMk5mb1ZiVU9ILXdXRlpXSEZQTXViblYwQ2U5LVREeE5zaE9FYVBxaDA0UktneEtYMUtaTzBZM00wU0Z1UTluTUJvSUtUTGc?oc=5",
+"s": "The Register",
+"c": "Chatboter og modeller",
+"ts": 1798574637
+},
+{
 "t": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
 "u": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
 "s": "The Decoder",
@@ -845,7 +876,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -871,6 +902,13 @@
 "s": "Creative Bloq",
 "c": "Bilde, video og lyd",
 "ts": 1798542000
+},
+{
+"t": "Anthropic under fire for hoovering up metadata on Claude users",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94OG9NQ2RqZXE0dFRnOXI1MmFrYzNpUm5NbEV6anp6RGFRdHNiZFh0cGlBbkxkXzFsRFZvQk52TnVOR1pqbU5FYi03M0NjXzdMX1llbExfVFFtWHpkTGNoVzNtSFNKcU9BMFE?oc=5",
+"s": "The Register",
+"c": "Chatboter og modeller",
+"ts": 1798539187
 },
 {
 "t": "The Worst Hacks of 2026",
@@ -999,6 +1037,13 @@
 "ts": 1798489981
 },
 {
+"t": "Enterprise Tech Intelligence Powered by AI",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ya3prVUEwMmdpYmg1MjR1T1drbEVvWGdFZ2JHUm1WMFlESV9YbGQ1Z0JYMEpTaURCdExxOGdWdVVBMDR2QnVacTlvQlhqQQ?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798488464
+},
+{
 "t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
 "s": "The Verge",
@@ -1062,6 +1107,13 @@
 "ts": 1798470000
 },
 {
+"t": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYUFdCelhuV2MzakplN0g1akptdkk1aHdfUnNkV0xSYlQ4bGdZT01IM2pPcnR4MndWdlVDSEptTE9fczR0b0V1RUM4YnNta1ZwQXRfeUNTcnRVSnVPWWNrX2tCbEVvTV9rbkE?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798469616
+},
+{
 "t": "Latte: Queue up Claude Code, close your laptop, go to bed",
 "u": "https://www.producthunt.com/products/latte",
 "s": "Product Hunt",
@@ -1078,6 +1130,13 @@
 {
 "t": "The Rise of Automated Software Factories and their Problems",
 "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNODk5NzRhb3BZZHpkR1ZEcEhramlnMGI2MXNaNDViNGEtY2pFUlo1MGc0V3lsQkRVcFdUQVFob0c2M1VlMGVJSmNLbi1IUU9JS2p0akh5TXpNb0hNeFFrTG5zc2dMSVhNREtoMUpwUVJjdnk3dzhDRlYyM1JTclpqdnhvM0lmeDhMX05wSHZSb3pzUHUwTms1MHgwY2plYnNxQ2pUa2E4ekZEME9zcWxWcV9WcHlTcjZjanU1bEZPWGJSQjZ4Z0ZKV2FHWVN1c3hZ?oc=5",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798468200
+},
+{
+"t": "DeepLearning.AI",
+"u": "https://www.deeplearning.ai/the-batch/search",
 "s": "The Batch",
 "c": "AI ellers",
 "ts": 1798468200
@@ -1167,6 +1226,13 @@
 "ts": 1798452000
 },
 {
+"t": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tUmVTdUxKdFVqcXlWX0RlYnNyR0xtX1UxcE5OMm9temFvalEwenJha1BMa29jSkYxeGtpYjc3VVRzYl8tUU8wMjJJekpxNmc5MVRFNmY3S0xfMDc0MFhsNW1EVWw2bGZz?oc=5",
+"s": "The Register",
+"c": "Chatboter og modeller",
+"ts": 1798450860
+},
+{
 "t": "MiniCPM-o-5_5 (any to any) from openbmb",
 "u": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
 "s": "Hugging Face",
@@ -1242,6 +1308,13 @@
 "s": "PetaPixel",
 "c": "Bilde, video og lyd",
 "ts": 1798378261
+},
+{
+"t": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWZGNqMG9EaG4xYkFyOXBuTDVMOFJBcWdVYzRJdkFjUjdSZ0ZEUmxKblowdGtVTnZZaWVFU1lVTTM4V0xZb1lKMWw4aVlfOVBhdkNKRk51VEFpWEtsSHM2VFpXcl9aZG5W?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798372216
 },
 {
 "t": "Vibe Printing Is the Future of Manufacturing",
@@ -1326,6 +1399,13 @@
 "s": "TechCrunch",
 "c": "AI ellers",
 "ts": 1798241129
+},
+{
+"t": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZmJHSXhBZml4Q3p4YWxqQmRpVkR0MlZsVVhqNFNLWGoya3kxNDRkclN0WjNoUE42Q3lpSkxkc3l3eGFISGtSb3JGY0dUdEk2emwyQW52aVhwMlYzQTVwTG9PdU5nYnZsZF9V?oc=5",
+"s": "The Register",
+"c": "Koding og agenter",
+"ts": 1798181539
 },
 {
 "t": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
@@ -1531,6 +1611,13 @@
 "https://elevenlabs.io/blog/masterclass",
 "https://elevenlabs.io/blog/introducing-scribe-v2",
 "https://elevenlabs.io/blog/liberty-global-partnership",
-"https://elevenlabs.io/blog/introducing-elevenlabs-image-and-video"
+"https://elevenlabs.io/blog/introducing-elevenlabs-image-and-video",
+"https://www.deeplearning.ai/the-batch/issue-384",
+"https://www.deeplearning.ai/the-batch/issue-383",
+"https://www.deeplearning.ai/the-batch/issue-382",
+"https://www.deeplearning.ai/the-batch/issue-381",
+"https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro",
+"https://www.deeplearning.ai/the-batch/issue-286",
+"https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1"
 ]
 }

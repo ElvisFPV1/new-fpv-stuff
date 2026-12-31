@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:12:12Z",
+"updated": "2026-12-31T12:29:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 16
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1894,6 +1894,7 @@
 "https://www.forsvaretsforum.no/drone-droner-forsvaret/ny-luftovervaking-i-finnmark-skal-oppdage-droner/530980",
 "https://www.forsvaretsforum.no/drone-droner-mark-rutte/romania-har-skutt-ned-seks-droner-sa-langt-i-ar/529309",
 "https://www.forsvaretsforum.no/drone-droner-russland/russland-bygget-dronebase-pa-seks-uker/528555",
+"https://www.forsvaretsforum.no/droner-estland-russland/dronedeler-flyter-opp-pa-estiske-strender/540918",
 "https://www.forsvaretsforum.no/droner-evakuering-krig/ukraina-har-evakuert-sarede-med-droner-for-forste-gang/530134",
 "https://www.forsvaretsforum.no/droner-jamming-materiell/slik-skal-russiske-droner-motsta-ukrainsk-jamming/530956",
 "https://www.forsvaretsforum.no/droner-kyiv-russland/ukraina-angriper-russiske-kontrollsentre-for-droner/531912",
