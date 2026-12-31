@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T22:52:12Z",
+"updated": "2026-12-31T23:02:53Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -334,6 +334,13 @@
 ],
 "items": [
 {
+"t": "2026’s biggest power play",
+"u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798757412
+},
+{
 "t": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
 "u": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
 "s": "SiliconANGLE",
@@ -374,6 +381,13 @@
 "s": "TechCrunch",
 "c": "AI ellers",
 "ts": 1798745278
+},
+{
+"t": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798744859
 },
 {
 "t": "Every new Democrat in the House has campaign money from people at Anthropic",
@@ -1347,13 +1361,6 @@
 "s": "Google",
 "c": "Chatboter og modeller",
 "ts": 1798473600
-},
-{
-"t": "2026’s biggest power play",
-"u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-"s": "The Verge",
-"c": "AI ellers",
-"ts": 1798472487
 },
 {
 "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
