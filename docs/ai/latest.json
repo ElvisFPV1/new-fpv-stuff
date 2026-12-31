@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:02:23Z",
+"updated": "2026-12-31T15:13:43Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -334,6 +334,13 @@
 ],
 "items": [
 {
+"t": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798729324
+},
+{
 "t": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
 "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
 "s": "Reuters",
@@ -381,13 +388,6 @@
 "s": "Hacker News",
 "c": "Koding og agenter",
 "ts": 1798719393
-},
-{
-"t": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798718199
 },
 {
 "t": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
@@ -1109,6 +1109,13 @@
 "s": "The Batch",
 "c": "AI ellers",
 "ts": 1798512571
+},
+{
+"t": "Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZUlKOEdkNXpEaWpmZllDUTBBbmNNOWxvUHQzODkxQlJMejlqMHZKOTlRRTNxMEVFdGZpQlhRX1V0NldNWFpicjcwR3JsV1ZoZVAyZUdQbHlBZnd1b2VvamFYLXZobnJrLVpqemctTTgzZ3NTdU9qSmtRcEtrTGFpdDJxWXpZYzAtMXNkRjhNdTdseDltbDN1ZnF3NExTaXUzSUV3aktrSFJQbkZHanQ2anhwNnkta3JXYUpIVk4zeTFtcGJx?oc=5",
+"s": "Meta AI",
+"c": "Chatboter og modeller",
+"ts": 1798509718
 },
 {
 "t": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",

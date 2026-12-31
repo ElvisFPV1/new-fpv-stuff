@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:59:52Z",
+"updated": "2026-12-31T15:13:42Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -278,6 +278,20 @@
 }
 ],
 "items": [
+{
+"t": "U.S. Intelligence Finds No Evidence to Support Trump’s Claims of Cuban Threat: Drones Lack the Range, No Missiles Found",
+"u": "https://militarnyi.com/en/news/us-intelligence-finds-no-evidence-to-support-trumps-claims-of-cuban-threat-drones-lack-the-range-no-missiles-found/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798729415
+},
+{
+"t": "CIA Found Cuban-Made Drones Couldn't Reach the US, Officials Say",
+"u": "https://dronexl.co/2026/12/31/cia-cuban-made-drones-couldnt-reach-us-officials-say/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798728000
+},
 {
 "t": "Drone speed record: Australian accelerates 3D-printed quadcopter to 727.4 km/h",
 "u": "https://dev.ua/en/news/rekord-shvydkosti-dlia-droniv-1798718992",
