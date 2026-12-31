@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:29:53Z",
+"updated": "2026-12-31T12:34:07Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -876,7 +876,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1618,6 +1618,14 @@
 "https://www.deeplearning.ai/the-batch/issue-381",
 "https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro",
 "https://www.deeplearning.ai/the-batch/issue-286",
-"https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1"
+"https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1",
+"https://www.deeplearning.ai/the-batch/issue-380",
+"https://www.deeplearning.ai/the-batch/issue-379",
+"https://www.deeplearning.ai/the-batch/issue-378",
+"https://www.deeplearning.ai/the-batch/issue-377",
+"https://www.deeplearning.ai/the-batch/issue-376",
+"https://www.deeplearning.ai/the-batch/issue-375",
+"https://www.deeplearning.ai/the-batch/issue-374",
+"https://www.deeplearning.ai/the-batch/issue-373"
 ]
 }
