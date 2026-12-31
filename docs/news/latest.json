@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T08:19:31Z",
+"updated": "2026-12-31T09:52:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,13 @@
 }
 ],
 "items": [
+{
+"t": "Rebel FPV Drone with Starlink Attacks Myanmar Junta’s K-8 Jet",
+"u": "https://militarnyi.com/en/news/rebel-fpv-drone-with-starlink-attacks-myanmar-juntas-k-8-jet/",
+"s": "Militarnyi",
+"c": "Hobby og FPV",
+"ts": 1798710642
+},
 {
 "t": "How to Upgrade ELRS on SPI Receivers (Betaflight Update Guide)",
 "u": "https://www.firstquadcopter.com/news/how-to-upgrade-elrs-on-spi-receivers-betaflight-update-guide/",
@@ -1778,13 +1785,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798106580
-},
-{
-"t": "Oliver Hartley posted a blog post",
-"u": "https://diydrones.com/profiles/blogs/dedicated-grapheneos-pixel-field-ground-station-phone",
-"s": "DIY Drones",
-"c": "Hobby og FPV",
-"ts": 1798105827
 }
 ],
 "nodate": [
