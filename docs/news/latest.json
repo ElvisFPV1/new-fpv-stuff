@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:23:48Z",
+"updated": "2026-12-31T16:35:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -23,13 +23,13 @@
 },
 {
 "name": "NRK",
-"ok": true,
-"n": 20
+"ok": false,
+"n": 0
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -278,6 +278,20 @@
 }
 ],
 "items": [
+{
+"t": "Future of Air Taxis? Joby Thinks That It’s Quieter Rotors",
+"u": "https://dronelife.com/2026/12/31/future-of-air-taxis-joby-thinks-that-its-quieter-rotors/",
+"s": "DroneLife",
+"c": "Resten av verden",
+"ts": 1798734093
+},
+{
+"t": "Pentagon's Swarm Forge Will Test How Many Drones One Soldier Can Fly",
+"u": "https://dronexl.co/2026/12/31/pentagon-swarm-forge-one-operator-drone-test-200000-drones/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798734000
+},
 {
 "t": "Blackbird Drone Makes Record Time at Bambu Lab Race in South Africa",
 "u": "https://dronelife.com/2026/12/31/blackbird-drone-makes-record-time-at-bambu-lab-race-in-south-africa/",

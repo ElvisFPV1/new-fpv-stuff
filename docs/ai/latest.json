@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:14:06Z",
+"updated": "2026-12-31T16:35:50Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -404,6 +404,13 @@
 "ts": 1798722000
 },
 {
+"t": "- the-decoder.com",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb011WTVBcmphSl9zTnlRVUZBNTFhRm8xWDZ4LTU1UjFUSU02N2xVNTFkcUJUWmJHVWloYlVQTVhsa3RTS08tNk40SlpUczN4T2UwejJneFZxYm9KS3FBUXpvbl92T1BPT0VJMTlEM1hyZ1JEUkEybktsN1pCZ1gteUp4bTluNG5iaE93eE9yYkVjY2hMZ0tvQUJXdG5sYXhTQ3FTVUpQUnBfN0N0RnI0U3VlekxhY3VM?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798721046
+},
+{
 "t": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
 "u": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
 "s": "The Decoder",
@@ -612,13 +619,6 @@
 "s": "AWS Machine Learning",
 "c": "Koding og agenter",
 "ts": 1798658783
-},
-{
-"t": "- the-decoder.com",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzkwXzJqQ2xacDNIWFJuc1p4V2Uwa1RCQ2JLOFdLbkpmUFV6Yk5ncE0xWWk0YUhablNCTG5lZ1lKRF9EU0hIQ19CT25yN25BX3Q4TlktbXRVT2ttR0ZLMkI3U3FPRXdLNlZmSEl1ZkhTdWZIaFlTTEdKbVptQ21naWRSdDYtdEJ0NmJXNXhTc3dyODhyS3FNUjdEd0p3WUlxTnc?oc=5",
-"s": "The Decoder",
-"c": "AI ellers",
-"ts": 1798658256
 },
 {
 "t": "Alibaba's Qwen-Image-3.5 promises pixel-level stability through hundreds of edits",
