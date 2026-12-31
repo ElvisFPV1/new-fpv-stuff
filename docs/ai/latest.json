@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:38:47Z",
+"updated": "2026-12-31T10:59:14Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -14,7 +14,7 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "VentureBeat",
@@ -44,12 +44,12 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/",
-"ok": true
+"ok": false
 },
 {
 "name": "The Register",
 "url": "https://www.theregister.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "ZDNET",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "No Film School",
@@ -139,12 +139,12 @@
 {
 "name": "Adobe Blog",
 "url": "https://blog.adobe.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": true
+"ok": false
 },
 {
 "name": "Runway",
@@ -1048,6 +1048,13 @@
 "ts": 1798468200
 },
 {
+"t": "DeepLearning.AI",
+"u": "https://www.deeplearning.ai/the-batch/search",
+"s": "The Batch",
+"c": "AI ellers",
+"ts": 1798468200
+},
+{
 "t": "2026 in Personal Agents from OpenClaw to Muse",
 "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0xDUzZodVR3N0ZzTXEzZ1Z3ZURodXdhMkRaMksxc0V5VENaWjlNeEJ2VnhHU2ItTUJkanFtZmRVVkMtcnNQckMtUW9pMDhZdFBHaWlVQ2k2N0hVVGxMV0FZUTNBS1JNcjNCcTJ5aEhFSnhxY01JWnhpOFFhSndkVmwtM3JQa3lVZ1I1cmkzSGVaNlRIcThiQ3B1UnNqUQ?oc=5",
 "s": "The Batch",
@@ -1428,6 +1435,41 @@
 "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
 "https://hai.stanford.edu/news/ais-future-is-still-a-choice",
 "https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants",
-"https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom"
+"https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom",
+"https://aimagazine.com/news/how-netapp-and-fsas-technologies-are-scaling-sovereign-ai",
+"https://aimagazine.com/news/how-salesforce-brings-identity-and-memory-to-every-ai-agent",
+"https://aimagazine.com/news/why-accenture-and-jio-built-a-us-480m-autonomous-ai-firm",
+"https://aimagazine.com/news/how-alphabet-backed-discovery-loop-secured-us-1-2bn-for-ai",
+"https://aimagazine.com/news/lutz-beck-transforming-enterprise-culture-with-agentic-ai",
+"https://aimagazine.com/news/apple-anthropic-openai-post-quantum-cryptography-shift",
+"https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories",
+"https://aimagazine.com/news/openai-rolling-out-dots-in-the-uk-with-tesco-checkatrade",
+"https://elevenlabs.io/blog/elections",
+"https://elevenlabs.io/blog/canada",
+"https://elevenlabs.io/blog/procedures",
+"https://elevenlabs.io/blog/introducing-ads-engine-in-elevencreative",
+"https://elevenlabs.io/blog/expanding-in-california",
+"https://elevenlabs.io/blog/poland-invests-in-elevenlabs",
+"https://elevenlabs.io/blog/uk-mou-and-expansion",
+"https://elevenlabs.io/blog/introducing-flows-agent",
+"https://www.anthropic.com/news/model-hardware-standard-arm",
+"https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+"https://www.anthropic.com/news/security",
+"https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+"https://www.anthropic.com/news/risk-report-updates",
+"https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+"https://www.anthropic.com/news/ipo-close",
+"https://ai.meta.com/blog/alta-daily-fashion-app-segment-anything/",
+"https://ai.meta.com/blog/world-resources-institute-dino-canopy-height-maps-v2/",
+"https://www.deeplearning.ai/the-batch/issue-384",
+"https://www.deeplearning.ai/the-batch/issue-383",
+"https://www.deeplearning.ai/the-batch/issue-382",
+"https://www.deeplearning.ai/the-batch/issue-381",
+"https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro",
+"https://www.deeplearning.ai/the-batch/issue-286",
+"https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1",
+"https://hai.stanford.edu/news/most-read-stories-of-2026",
+"https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+"https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with"
 ]
 }
