@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T22:03:03Z",
+"updated": "2026-12-31T23:13:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -458,7 +458,7 @@
 "u": "https://oscarliang.com/flywoo-firefly-w18-1s-whoop-o4-pro/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1798671411
+"ts": 1798673097
 },
 {
 "t": "Matternet's First Annual Report Says Its Cash Runs Out Within a Year",
@@ -801,7 +801,7 @@
 "u": "https://oscarliang.com/flywoo-naked-o4-pro-air-unit/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1798584493
+"ts": 1798584603
 },
 {
 "t": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
@@ -886,6 +886,13 @@
 "s": "Unmanned Airspace",
 "c": "Krigen i Ukraina",
 "ts": 1798565377
+},
+{
+"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
+"u": "https://oscarliang.com/dji-goggles-mods/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798564999
 },
 {
 "t": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
@@ -1112,6 +1119,13 @@
 "ts": 1798495169
 },
 {
+"t": "Best Tiny Whoops: Beginner’s Guide, Drone Recommendations and Accessories",
+"u": "https://oscarliang.com/best-tiny-whoop/",
+"s": "Oscar Liang",
+"c": "Hobby og FPV",
+"ts": 1798494824
+},
+{
 "t": "House of RC 3.0 is here: our biggest release ever",
 "u": "https://www.suasnews.com/2026/12/house-of-rc-3-0-is-here-our-biggest-release-ever/",
 "s": "sUAS News",
@@ -1264,13 +1278,6 @@
 "s": "Militarnyi",
 "c": "Krigen i Ukraina",
 "ts": 1798459354
-},
-{
-"t": "Every Analog Mod for DJI Goggles (G3, N3, G2 and Integra) Compared: Which One Should You Choose?",
-"u": "https://oscarliang.com/dji-goggles-mods/",
-"s": "Oscar Liang",
-"c": "Hobby og FPV",
-"ts": 1798459258
 },
 {
 "t": "ideaForge Crosses 1 Million Customer Flights, Outlines 2027 Autonomous UAV Strategy",
@@ -1490,11 +1497,11 @@
 "ts": 1798350169
 },
 {
-"t": "Best Tiny Whoops: Beginner’s Guide, Drone Recommendations and Accessories",
-"u": "https://oscarliang.com/best-tiny-whoop/",
+"t": "Analog FPV Video on Your Android Phone? (fpvDROID Setup & Testing)",
+"u": "https://oscarliang.com/analog-android-phone-fpvdroid/",
 "s": "Oscar Liang",
 "c": "Hobby og FPV",
-"ts": 1798329648
+"ts": 1798335845
 },
 {
 "t": "From Prisons to Power Plants: South Carolina Looks to Expand Drone Restrictions, Even Before Earlier Law Takes Effect",
