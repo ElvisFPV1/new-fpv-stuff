@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T06:45:05Z",
+"updated": "2027-01-01T06:54:28Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -1226,7 +1226,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1756,13 +1756,6 @@
 "s": "TechCrunch",
 "c": "AI ellers",
 "ts": 1798241129
-},
-{
-"t": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZmJHSXhBZml4Q3p4YWxqQmRpVkR0MlZsVVhqNFNLWGoya3kxNDRkclN0WjNoUE42Q3lpSkxkc3l3eGFISGtSb3JGY0dUdEk2emwyQW52aVhwMlYzQTVwTG9PdU5nYnZsZF9V?oc=5",
-"s": "The Register",
-"c": "Koding og agenter",
-"ts": 1798181539
 }
 ],
 "nodate": [
