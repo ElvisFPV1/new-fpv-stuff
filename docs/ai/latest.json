@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:34:44Z",
+"updated": "2027-01-01T12:12:06Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "Physical AI’s big year came with warning signs of a possible slowdown",
+"u": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+"s": "Ars Technica",
+"c": "AI ellers",
+"ts": 1798804859
+},
 {
 "t": "The Rundown’s 2027 AI predictions",
 "u": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions",
@@ -1093,7 +1100,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
