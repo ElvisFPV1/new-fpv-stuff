@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T19:22:22Z",
+"updated": "2027-01-01T19:32:37Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -1243,7 +1243,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
