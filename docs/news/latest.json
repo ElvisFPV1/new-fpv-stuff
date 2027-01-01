@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T14:31:49Z",
+"updated": "2027-01-01T14:50:21Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 14
 },
 {
 "name": "Defense Express",
@@ -1707,13 +1707,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798211580
-},
-{
-"t": "Moldova Detonates Thermobaric Drone Warhead, Origin Not Yet Known",
-"u": "https://dronexl.co/2026/12/25/moldova-soroca-drone-90-kg-thermobaric-warhead/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798209960
 }
 ],
 "nodate": [
