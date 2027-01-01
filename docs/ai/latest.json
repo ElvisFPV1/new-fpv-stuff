@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T08:38:58Z",
+"updated": "2027-01-01T08:52:16Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -337,6 +337,13 @@
 "ts": 1798790471
 },
 {
+"t": "No needle needed! Play your records with an iPhone camera and GPT instead",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMS00YzNrSTEwWWhPTWFWcDA0SWFYMFE0TmxIVUlxXzVFenZtN2Y0enluLWtXUEktTWpIemtwTTkwT0JUdmFuWGFIanNYZnhZeUVfUVRlNEhLWkdyMWg2VGg2WkxwZ01hNWc?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798784453
+},
+{
 "t": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV2hSQWxubmQ3SE5nME1hM2pldVFDSVAyaktYT0lpa1EtYlhHQ2xhOGFUZlV3TXFIckhOdkRkbG1fOVFSaEd2V2t2TlduQ0NtTXNHOW05YkZpWFVYcjBibzdzSl9OMHhhOXc?oc=5",
 "s": "The Register",
@@ -363,13 +370,6 @@
 "s": "SiliconANGLE",
 "c": "Koding og agenter",
 "ts": 1798768572
-},
-{
-"t": "No needle needed! Play your records with an iPhone camera and GPT instead",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMS00YzNrSTEwWWhPTWFWcDA0SWFYMFE0TmxIVUlxXzVFenZtN2Y0enluLWtXUEktTWpIemtwTTkwT0JUdmFuWGFIanNYZnhZeUVfUVRlNEhLWkdyMWg2VGg2WkxwZ01hNWc?oc=5",
-"s": "The Register",
-"c": "AI ellers",
-"ts": 1798767639
 },
 {
 "t": "AI isn't out of control. Its CEOs are",

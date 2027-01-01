@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T08:03:17Z",
+"updated": "2027-01-01T08:52:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1904,6 +1904,7 @@
 "https://www.forsvaretsforum.no/angrepsdroner-droner-forsvaret/haeren-i-dronekrig-pa-rena/533656",
 "https://www.forsvaretsforum.no/anskaffelser-danmark-droner/velger-flere-droner-fremfor-stridsvogner/537847",
 "https://www.forsvaretsforum.no/asia-droner-laservapen/skjot-ned-droner-med-laser/529353",
+"https://www.forsvaretsforum.no/danmark-droner-luftvern/danmarks-nye-kjoretoy-kan-avskjaere-droner/539058",
 "https://www.forsvaretsforum.no/danmark-droner-ukraina/ukraina-skal-produsere-droner-i-danmark/539152",
 "https://www.forsvaretsforum.no/donasjon-droner-materiell/kadetter-finansierte-flere-titalls-droner-til-ukraina/531237",
 "https://www.forsvaretsforum.no/drone-droner-forsvaret/ny-luftovervaking-i-finnmark-skal-oppdage-droner/530980",
