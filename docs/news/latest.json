@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T05:02:07Z",
+"updated": "2027-01-01T05:19:44Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Happy New Year From DroneXL, and All the Best for 2027",
+"u": "https://dronexl.co/2027/01/01/happy-new-year-from-dronexl-2027/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798779600
+},
 {
 "t": "Trump ble fortalt at droner kunne sendes mot Mar-a-Lago",
 "u": "https://www.nrk.no/nyheter/trump-ble-fortalt-at-droner-kunne-sendes-mot-mar-a-lago-1.18099193",

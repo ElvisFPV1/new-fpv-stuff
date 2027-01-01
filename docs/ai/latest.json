@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T05:02:07Z",
+"updated": "2027-01-01T05:19:44Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -356,6 +356,13 @@
 "s": "The Register",
 "c": "AI ellers",
 "ts": 1798767639
+},
+{
+"t": "AI isn't out of control. Its CEOs are",
+"u": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798766418
 },
 {
 "t": "South Korea exports post best year in more than half a century on AI boom",
