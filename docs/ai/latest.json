@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T18:42:01Z",
+"updated": "2027-01-01T19:01:10Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -44,12 +44,12 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/",
-"ok": true
+"ok": false
 },
 {
 "name": "The Register",
 "url": "https://www.theregister.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "ZDNET",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "No Film School",
@@ -144,7 +144,7 @@
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": true
+"ok": false
 },
 {
 "name": "Runway",
