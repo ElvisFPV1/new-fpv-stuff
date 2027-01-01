@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:12:04Z",
+"updated": "2027-01-01T11:21:55Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Product Hunt",
@@ -1093,7 +1093,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
