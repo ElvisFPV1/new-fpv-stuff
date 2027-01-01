@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T02:12:05Z",
+"updated": "2027-01-01T02:24:26Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -268,7 +268,7 @@
 ]
 },
 {
-"t": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+"t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
 "c": "AI ellers",
 "ts": 1798769074,
 "l": [
@@ -330,7 +330,7 @@
 ],
 "items": [
 {
-"t": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+"t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
 "u": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
 "s": "SiliconANGLE",
 "c": "AI ellers",
@@ -384,6 +384,13 @@
 "s": "The Register",
 "c": "AI ellers",
 "ts": 1798758300
+},
+{
+"t": "2026’s biggest power play",
+"u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798757412
 },
 {
 "t": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
@@ -1420,13 +1427,6 @@
 "s": "Google",
 "c": "Chatboter og modeller",
 "ts": 1798473600
-},
-{
-"t": "2026’s biggest power play",
-"u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-"s": "The Verge",
-"c": "AI ellers",
-"ts": 1798472487
 },
 {
 "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
