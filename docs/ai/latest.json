@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T14:13:19Z",
+"updated": "2027-01-01T14:22:28Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -249,25 +249,6 @@
 ],
 "hot": [
 {
-"t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-"c": "AI ellers",
-"ts": 1798794107,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWM3bm85QWY5Y0ZRaE5jcG5XTkwtWFJHVU9VQ040ZFlFTDhoMDFsM0xKUk1qdndIZHhvVV9xNC13eEVzNkxIWWd1dmtIUVhoakJYc3dfWVJXUWxYZ3BsMGFmUnVTbWpkTEJKRk1zdm5qcld5QzlsY01Nd2JSeUdVQ05IN1NVNU9pWWhsLXRNOXNLRWh4YWpmTjRXWEsxM1VOTUlzTWYwdWVCRFJZ?oc=5"
-},
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
-},
-{
-"s": "Hacker News",
-"u": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-}
-]
-},
-{
 "t": "Google reports Gemini model code theft from testing environment",
 "c": "AI ellers",
 "ts": 1798656055,
@@ -313,6 +294,21 @@
 {
 "s": "ZDNET",
 "u": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+}
+]
+},
+{
+"t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+"c": "AI ellers",
+"ts": 1798794107,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWM3bm85QWY5Y0ZRaE5jcG5XTkwtWFJHVU9VQ040ZFlFTDhoMDFsM0xKUk1qdndIZHhvVV9xNC13eEVzNkxIWWd1dmtIUVhoakJYc3dfWVJXUWxYZ3BsMGFmUnVTbWpkTEJKRk1zdm5qcld5QzlsY01Nd2JSeUdVQ05IN1NVNU9pWWhsLXRNOXNLRWh4YWpmTjRXWEsxM1VOTUlzTWYwdWVCRFJZ?oc=5"
+},
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
 }
 ]
 },
@@ -465,6 +461,13 @@
 "s": "Reuters",
 "c": "AI ellers",
 "ts": 1798761903
+},
+{
+"t": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+"u": "https://tldr.tech/ai/2027-01-01",
+"s": "TLDR AI",
+"c": "Koding og agenter",
+"ts": 1798761600
 },
 {
 "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
