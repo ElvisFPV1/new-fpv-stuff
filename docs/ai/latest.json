@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T08:03:17Z",
+"updated": "2027-01-01T08:11:36Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -484,7 +484,7 @@
 "ts": 1798751555
 },
 {
-"t": "Metal: A fast security model that scores threats in one pass",
+"t": "Perplexity Computer – Add a GPU: A fast security model that scores threats in one pass",
 "u": "https://www.producthunt.com/products/perplexity-ai",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1051,7 +1051,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
