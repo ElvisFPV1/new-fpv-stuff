@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T04:45:40Z",
+"updated": "2027-01-01T04:51:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 14
 },
 {
 "name": "Defense Express",
@@ -281,6 +281,13 @@
 {
 "t": "Trump ble fortalt at droner kunne sendes mot Mar-a-Lago",
 "u": "https://www.nrk.no/nyheter/trump-ble-fortalt-at-droner-kunne-sendes-mot-mar-a-lago-1.18099193",
+"s": "NRK",
+"c": "Norge",
+"ts": 1798778185
+},
+{
+"t": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
+"u": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193",
 "s": "NRK",
 "c": "Norge",
 "ts": 1798778185
