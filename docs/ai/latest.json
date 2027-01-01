@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T20:21:29Z",
+"updated": "2027-01-01T20:23:55Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "Lía Studio: AI studio for creating product photography, ads, and video content",
+"u": "https://www.toolify.ai/tool/l-a-studio",
+"s": "Toolify",
+"c": "Nye verktøy",
+"ts": 1798834236
+},
 {
 "t": "How to regain control of your feed if you’re sticking with social media",
 "u": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -2309,6 +2316,7 @@
 "https://www.futuretools.io/tools/flowhow-dbb934af",
 "https://www.futuretools.io/tools/mixinflow-46ab18b5",
 "https://www.futuretools.io/tools/slop-sans-04064748",
-"https://www.futuretools.io/tools/firegoat-893f2c84"
+"https://www.futuretools.io/tools/firegoat-893f2c84",
+"https://www.toolify.ai/tool/l-a-studio"
 ]
 }
