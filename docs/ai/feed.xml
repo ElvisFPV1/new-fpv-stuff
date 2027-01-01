@@ -1,5 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI-nyheter</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai</link><description>Daglige AI-nyheter på norsk</description><language>nb</language><atom:link href="https://elvisfpv1.github.io/new-fpv-stuff/ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Elyx: gratis designprogram der ChatGPT eller Claude gjør endringene</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/elyx-gratis-designprogram-der-chatgpt-eller-claude-gjor-endr</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/elyx-gratis-designprogram-der-chatgpt-eller-claude-gjor-endr</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>To av grunnleggerne bak Sketch har laget Elyx, et program for å tegne skjermbilder og nettsider sammen med AI. Det kom ut av betatesting 17. desember. Du markerer noe på lerretet, trykker Kommando-J og skriver hva du vil ha endret, for eksempel at en knapp skal synes bedre.
+
+Programmet har ingen egen AI. Du kobler til abonnementet du allerede har på ChatGPT eller Claude, og det er grensene der som gjelder. Redigeringsprogrammet er gratis på Mac, Windows og Linux, og du trenger ikke konto hos Elyx. Gratisutgaven kjører én AI-agent om gangen.
+
+På Mac kreves Apple-brikke og macOS Tahoe 26 eller nyere. Saken vi har lest, er en lanseringsomtale og ikke en test.
+
+Kilder: 9to5Mac, Elyx – last ned</description></item>
+<item><title>Claude kan logge inn på nettsider for deg – men foreløpig bare i USA</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/claude-kan-logge-inn-pa-nettsider-for-deg-men-forelopig-bare</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/claude-kan-logge-inn-pa-nettsider-for-deg-men-forelopig-bare</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>Claude kan nå lagre innlogginger og bruke dem når den gjør oppgaver i nettleseren. Funksjonen er i beta og rulles ut til betalende brukere i USA. Anthropic har ikke oppgitt noen dato for andre land, så i Norge må du vente.
+
+Det er verdt å kjenne forskjellen på de to valgene. «Ask every time» er standard og krever at du godkjenner hver innlogging med en passnøkkel. Velger du «Always allow», logger Claude inn uten å spørre, og da er det Anthropic som har nøkkelen til passordet.
+
+Den største risikoen er skjulte instruksjoner på nettsider eller i e-poster som lurer en innlogget AI til å gjøre noe du ikke ba om. Anthropic sier vernet deres minsker faren, men ikke fjerner den, og fraråder å la Claude handle eller sende meldinger etter timeplan.
+
+Kilder: Anthropic – hjelpeside, The Next Web</description></item>
+<item><title>SlipFresh gjør kvitteringer om til en oversikt over matinnkjøpene</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/slipfresh-gjor-kvitteringer-om-til-en-oversikt-over-matinnkj</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/slipfresh-gjor-kvitteringer-om-til-en-oversikt-over-matinnkj</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>SlipFresh leser dagligvarekvitteringer med AI og lager en oversikt over hva du har kjøpt. Versjon 1.20 er nettopp omtalt i Apple World Todays ukentlige programrunde. Familien kan dele oversikten via iCloud.
+
+Appen er gratis å laste ned og har ti gratis skanninger. Deretter koster den 1,99 dollar i måneden eller 9,99 dollar i året i USA. Omtalen sier ikke om den forstår norske kvitteringer, så bruk gratisskanningene til å sjekke det før du betaler.
+
+Kilder: Apple World Today</description></item>
+<item><title>Tre småverktøy fra nyttårsaften: fjern vokal, søk i bilder og tale til tekst</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/tre-smaverktoy-fra-nyttarsaften-fjern-vokal-sok-i-bilder-og</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/tre-smaverktoy-fra-nyttarsaften-fjern-vokal-sok-i-bilder-og</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>Tre små prosjekter ble lagt fram på Hacker News på nyttårsaften. Instrumental Maker fjerner vokalen fra en låt og kjører i nettleseren på din egen maskin. Picgrep lar deg søke i bilder etter innhold og tekst, med søk som «katt på sofa, uten hund». Det tredje er talegjenkjenning på omtrent 16 MB, også det laget for nettleseren.
+
+Dette er helt ferske prosjekter. Vi har bare kunnet lese lanseringsoversikten, ikke utviklernes egne sider, og kjenner derfor verken pris, språk eller begrensninger. Prøv dem med filer som ikke er private.
+
+Kilder: Instrumental Maker, Picgrep, Tale til tekst i nettleseren, Launch Index</description></item>
+<item><title>Grok 5 er ute i lukket beta – dette vet vi om tilgangen</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/grok-5-er-ute-i-lukket-beta-dette-vet-vi-om-tilgangen</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/grok-5-er-ute-i-lukket-beta-dette-vet-vi-om-tilgangen</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Chatboter og modeller</category><description>Elon Musk kunngjorde natt til 31. desember at Grok 5 er klar for et utvalg brukere. Ifølge Computing for Geeks oppgir søknadssiden hos Grok at betaen er lukket, men også åpen for Ultra-brukere. Utviklertilgangen gjelder bare utvalgte bedrifter. Ingen av kildene oppgir når alle andre får den, eller noe om Norge.
+
+Selskapets egen tabell gir Grok 5 60 poeng på Artificial Analysis&#x27; samleindeks, mot 34 for Grok 4.7 og 65 for Claude Opus 5.6. Musk hevder også at den slår alle offentlige toppmodeller på noen ingeniørtester hos Tesla og SpaceX, men har ikke lagt fram tall for dem.
+
+Nettstedet GrokShelf advarer mot svindel: Tilbud om betatilgang på e-post eller i direktemeldinger bør du regne som falske. For de fleste er det fortsatt Grok 4.7 som gjelder.
+
+Kilder: Computing for Geeks, GrokShelf, SiliconANGLE</description></item>
+<item><title>Claude sendte titler på samtaler til et svindelkontrollfirma</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/claude-sendte-titler-pa-samtaler-til-et-svindelkontrollfirma</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/claude-sendte-titler-pa-samtaler-til-et-svindelkontrollfirma</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Chatboter og modeller</category><description>Anthropic erkjenner at titler på samtaler, prosjekter og artefakter i Claude ved en feil er delt med Sift, et firma som leter etter svindel. Ifølge Superpower Daily gjaldt det Claude på nett og på datamaskinen, i alle abonnementer, fra juni 2024 til desember 2026. En tittel kan gjengi ordrett det du spurte om.
+
+Anthropic sier at selve samtalene ikke ble delt. I noen tilfeller kan Sift også ha fått posisjonen til mobilen, hvis appen hadde lov til å bruke den. Selskapet sier det retter feilen og får dataene slettet, og at det nå går gjennom delingen med alle andre leverandører.
+
+Dette bør du gjøre: Oppdater mobilappen til versjon 1.260709 eller nyere, start skrivebordsprogrammet på nytt og last inn åpne Claude-faner på nytt. Saken kommer i tillegg til Umber Finch, den skjulte modulen vi skrev om i går. Det er ikke påvist noen kobling mellom de to.
+
+Kilder: Superpower Daily, Chip Dispatch</description></item>
+<item><title>ElevenLabs kan dubbe sang til over 90 språk</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/elevenlabs-kan-dubbe-sang-til-over-90-sprak</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/elevenlabs-kan-dubbe-sang-til-over-90-sprak</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Bilde, video og lyd</category><description>Dubbing v2.5 fra ElevenLabs oversetter både tale og sang uten at du må skille ut vokalen først. Den kom 15. desember og finnes i nettverktøyet ElevenCreative, i ElevenMusic og for utviklere.
+
+Du kan laste opp filer på inntil 1 GB og 180 minutter, med opptil 32 ulike stemmer. Gratisutgaven legger vannmerke på resultatet, det gjør ikke betalingsutgavene. Kildene oppgir ikke minuttprisen, bare at den er den samme som for forrige versjon. De nevner heller ikke norsk spesielt, så se etter det i språklista før du laster opp noe langt.
+
+ElevenLabs hevder at feilene i teksten er redusert med 60 prosent, men har ikke vist hvordan det er målt. Du må ha rettighetene til det du laster opp, også musikken.
+
+Kilder: TechHelp, AI.info, ElevenLabs</description></item>
+<item><title>Spilte av en LP med mobilkamera og kode fra GPT</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/spilte-av-en-lp-med-mobilkamera-og-kode-fra-gpt</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/spilte-av-en-lp-med-mobilkamera-og-kode-fra-gpt</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Bilde, video og lyd</category><description>Utvikleren Matt Beton filmet en roterende vinylplate med en iPhone 17 Pro Max og fikk lyden ut av bildene, helt uten stift. Programmet som gjorde rillene om til lyd, ble skrevet av OpenAIs modell GPT-6.3 Astra.
+
+Ideen er ikke ny: Forskere begynte å teste optisk avlesing av plater i 2003, og Library of Congress har brukt det siden 2006. Det nye er at én person kan gjøre det med en telefon og en chatbot. Beton har lagt ut både bilder og kode.
+
+Regn ikke med å få det til på første forsøk. Han filmet i 4K med sterkt lys, omtrent 25 millimeter over plata, i mer enn 20 omdreininger. En annen som prøvde en enklere variant, var ikke fornøyd med lyden.
+
+Kilder: The Next Web, Matt Beton – framgangsmåten</description></item>
+<item><title>ChatGPT-programmet sendte kode til OpenAI selv med alle brytere av</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/chatgpt-programmet-sendte-kode-til-openai-selv-med-alle-bryt</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/chatgpt-programmet-sendte-kode-til-openai-selv-med-alle-bryt</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Koding og agenter</category><description>Har du brukt Codex i ChatGPT-programmet på datamaskinen siden juni, kan det ha sendt kode fra prosjektet ditt til OpenAI, selv om du hadde slått av både trening og statistikk. Firmaet Mooth testet på Mac: Et enkelt «hi» i et kodeprosjekt var nok til å sende tre filer. Det samme er vist på Linux.
+
+Det som gikk ut, var endringer som ikke var lagret i Git ennå, og nye filer som ikke sto i .gitignore, altså lista over filer Git skal overse. I testen fulgte en fil av typen .env.local med i klartekst. Slike filer inneholder ofte passord og nøkler.
+
+OpenAI bekreftet feilen på nyttårsaften og stoppet den på egne servere. Selskapet sier dataene ikke ble brukt, og at de slettes. Det kan ikke fortelle hvem som er rammet, eller hvilke filer det fikk. Gratis, Plus, Pro og en del Team-konti er berørt, mens Codex i terminalen ikke er det.
+
+Lå det nøkler i filer som ikke var unntatt, bør du bytte dem nå. Legg deretter .env*, *.pem og *.key i .gitignore. Bruker du bare ChatGPT til vanlige samtaler, er det ingenting i kildene som tyder på at dette gjelder deg.
+
+Kilder: Mooth – oppdagelsen, SecurityOnline, DSGN by HL</description></item>
+<item><title>Fra i dag koster Gemini Flash det dobbelte for utviklere</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/fra-i-dag-koster-gemini-flash-det-dobbelte-for-utviklere</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/fra-i-dag-koster-gemini-flash-det-dobbelte-for-utviklere</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Koding og agenter</category><description>Har du laget noe eget som bruker Gemini 3.8 Flash eller 3.6 Flash gjennom Googles API, dobles prisen fra 1. januar. En million tokens inn går fra 0,75 til 1,50 dollar, og ut fra 3,75 til 7,50 dollar. Tokens er de små tekstbitene modellen regner i.
+
+Gratisnivået for de to modellene består, ifølge LeanOps. Flash-Lite blir ikke dyrere, og jobber som kan vente, koster fortsatt halvparten når de sendes samlet. Kildene handler bare om utviklertilgangen, ikke om Gemini-appen.
+
+Kilder: LeanOps, AI Weekly</description></item>
+<item><title>NOCA fra NVIDIA styrer en datamaskin for deg – i et lukket miljø</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/noca-fra-nvidia-styrer-en-datamaskin-for-deg-i-et-lukket-mil</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/noca-fra-nvidia-styrer-en-datamaskin-for-deg-i-et-lukket-mil</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Kjør selv</category><description>NVIDIA har lagt ut NOCA, en åpen verktøykasse for AI som bruker mus, tastatur og programmer på en egen, avskilt maskin. Den er gratis med Apache 2.0-lisens, men kalles eksperimentell og er rettet mot forskere. Første utgave er datert 16. desember.
+
+Den kjører på Linux eller Mac med Apple-brikke, og på Windows gjennom WSL2. Du trenger Docker og må selv koble til en språkmodell, så det kan koste penger per bruk. Det er ikke oppgitt noe krav om NVIDIA-skjermkort.
+
+Dette er for deg som er vant til terminalen. AI-en får samme tilgang som brukerkontoen den styrer, så gi den en egen konto uten private filer.
+
+Kilder: DigiAlps, NVIDIA – installasjon</description></item>
+<item><title>River-1-Base er åpen for alle, men får ikke plass hjemme</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/river-1-base-er-apen-for-alle-men-far-ikke-plass-hjemme</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/river-1-base-er-apen-for-alle-men-far-ikke-plass-hjemme</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Kjør selv</category><description>River AI la på nyttårsaften ut River-1-Base, en modell med 2,66 billioner parametere. Selskapet sier fire personer laget den på rundt 60 dager. Hvem som helst kan laste den ned fra Hugging Face, men filene er på omtrent 5,3 terabyte.
+
+Selv komprimert trenger den nær 1,9 terabyte skjermkortminne, altså utstyr fra et datasenter. En Mac Studio med 128 GB er langt unna. Den er heller ingen ferdig chatbot, men en grunnmodell andre kan bygge videre på. Perplexity har sagt at de vil gjøre det.
+
+Resultatene i River AIs egne tester er ikke bekreftet av andre, og selskapet innrømmer at den ligger bak DeepSeeks grunnmodell på andre språk enn engelsk. Lisensen krever dessuten at modeller som trenes med den, får navn som begynner på «River-1».
+
+Kilder: tbreak, i10X News, Hugging Face</description></item>
+<item><title>California krever merking av AI-bilder fra i dag</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/california-krever-merking-av-ai-bilder-fra-i-dag</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/california-krever-merking-av-ai-bilder-fra-i-dag</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>AI ellers</category><description>Fra 1. januar må store nettplattformer i California vise om bilder, video og lyd er laget med AI når filen har slik merking, og de kan ikke bevisst fjerne den. Det gjelder tjenester med over to millioner brukere i måneden.
+
+Nettsteder der man laster ned AI-modeller, kan heller ikke bevisst tilby bilde-, video- og lydmodeller som mangler skjult merking. Det kan få følger for åpne modeller du kjører selv, for der kan merkingen ofte slås av. Loven tar forbehold om hva som er teknisk mulig, og ingen vet ennå hvor strengt det blir tolket.
+
+Tekst er ikke omfattet. Husk også at et bilde uten merking ikke dermed er ekte.
+
+Kilder: ChronoVerify, Pasquale Pillitteri</description></item>
 <item><title>Things lar ChatGPT og Claude rydde i gjøremålslista di</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/things-lar-chatgpt-og-claude-rydde-i-gjoremalslista-di</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2026-12-31/things-lar-chatgpt-og-claude-rydde-i-gjoremalslista-di</guid><pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>Gjøremålsappen Things, som Apple kåret til årets Mac-app i 2026, kan nå kobles til AI-assistenter. Støtten kom med versjon 3.26 den 22. desember og er en åpen betatest for alle brukere.
 
 Det finnes to måter å koble til på. Kjører koblingen lokalt på Mac-en, kan ChatGPT eller Claude lese listene dine, flytte og utsette oppgaver og krysse dem av. Går den via Things Cloud, virker den også på tvers av enheter og med Grok, men da kan assistenten bare legge til nye oppgaver, ikke lese dem du har.

@@ -1,0 +1,320 @@
+{
+  "date": "2027-01-01",
+  "title": "ChatGPT-programmet sendte kode til OpenAI tross avslått deling – og Grok 5 er ute i lukket beta",
+  "intro": "Godt nytt år! To av de største AI-programmene for datamaskinen har sendt fra seg mer enn brukerne visste om, og i begge tilfeller er det noe du bør gjøre selv. Ellers handler det om et gratis designprogram, dubbing som kan synge, og en gigantisk åpen modell. Noen av verktøyene er fra siste halvdel av desember, men er ikke omtalt her før.",
+  "sections": [
+    {
+      "name": "Nye verktøy",
+      "stories": [
+        {
+          "title": "Elyx: gratis designprogram der ChatGPT eller Claude gjør endringene",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/elyxr.webp?resize=1200,628",
+          "imageCredit": "9to5Mac",
+          "imageAlt": "Designprogrammet Elyx på Mac",
+          "paras": [
+            "To av grunnleggerne bak Sketch har laget Elyx, et program for å tegne skjermbilder og nettsider sammen med AI. Det kom ut av betatesting 17. desember. Du markerer noe på lerretet, trykker Kommando-J og skriver hva du vil ha endret, for eksempel at en knapp skal synes bedre.",
+            "Programmet har ingen egen AI. Du kobler til abonnementet du allerede har på ChatGPT eller Claude, og det er grensene der som gjelder. Redigeringsprogrammet er gratis på Mac, Windows og Linux, og du trenger ikke konto hos Elyx. Gratisutgaven kjører én AI-agent om gangen.",
+            "På Mac kreves Apple-brikke og macOS Tahoe 26 eller nyere. Saken vi har lest, er en lanseringsomtale og ikke en test."
+          ],
+          "links": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/"
+            },
+            {
+              "name": "Elyx – last ned",
+              "url": "https://elyx.design/#download"
+            }
+          ]
+        },
+        {
+          "title": "Claude kan logge inn på nettsider for deg – men foreløpig bare i USA",
+          "image": "https://media.thenextweb.com/2026/12/claude-website-homepage-thinking-partner-screen.jpg",
+          "imageCredit": "The Next Web",
+          "imageAlt": "Forsiden til Claude på en skjerm",
+          "paras": [
+            "Claude kan nå lagre innlogginger og bruke dem når den gjør oppgaver i nettleseren. Funksjonen er i beta og rulles ut til betalende brukere i USA. Anthropic har ikke oppgitt noen dato for andre land, så i Norge må du vente.",
+            "Det er verdt å kjenne forskjellen på de to valgene. «Ask every time» er standard og krever at du godkjenner hver innlogging med en passnøkkel. Velger du «Always allow», logger Claude inn uten å spørre, og da er det Anthropic som har nøkkelen til passordet.",
+            "Den største risikoen er skjulte instruksjoner på nettsider eller i e-poster som lurer en innlogget AI til å gjøre noe du ikke ba om. Anthropic sier vernet deres minsker faren, men ikke fjerner den, og fraråder å la Claude handle eller sende meldinger etter timeplan."
+          ],
+          "links": [
+            {
+              "name": "Anthropic – hjelpeside",
+              "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+            }
+          ]
+        },
+        {
+          "title": "SlipFresh gjør kvitteringer om til en oversikt over matinnkjøpene",
+          "paras": [
+            "SlipFresh leser dagligvarekvitteringer med AI og lager en oversikt over hva du har kjøpt. Versjon 1.20 er nettopp omtalt i Apple World Todays ukentlige programrunde. Familien kan dele oversikten via iCloud.",
+            "Appen er gratis å laste ned og har ti gratis skanninger. Deretter koster den 1,99 dollar i måneden eller 9,99 dollar i året i USA. Omtalen sier ikke om den forstår norske kvitteringer, så bruk gratisskanningene til å sjekke det før du betaler."
+          ],
+          "links": [
+            {
+              "name": "Apple World Today",
+              "url": "https://appleworld.today/2026/12/software-announcements-for-december-28-december-31/"
+            }
+          ]
+        },
+        {
+          "title": "Tre småverktøy fra nyttårsaften: fjern vokal, søk i bilder og tale til tekst",
+          "paras": [
+            "Tre små prosjekter ble lagt fram på Hacker News på nyttårsaften. Instrumental Maker fjerner vokalen fra en låt og kjører i nettleseren på din egen maskin. Picgrep lar deg søke i bilder etter innhold og tekst, med søk som «katt på sofa, uten hund». Det tredje er talegjenkjenning på omtrent 16 MB, også det laget for nettleseren.",
+            "Dette er helt ferske prosjekter. Vi har bare kunnet lese lanseringsoversikten, ikke utviklernes egne sider, og kjenner derfor verken pris, språk eller begrensninger. Prøv dem med filer som ikke er private."
+          ],
+          "links": [
+            {
+              "name": "Instrumental Maker",
+              "url": "https://instrumental-maker.com/"
+            },
+            {
+              "name": "Picgrep",
+              "url": "https://github.com/sunmodza/picgrep"
+            },
+            {
+              "name": "Tale til tekst i nettleseren",
+              "url": "https://chuanqisun.github.io/warp-stt/"
+            },
+            {
+              "name": "Launch Index",
+              "url": "https://launchindex.ai/day/2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chatboter og modeller",
+      "stories": [
+        {
+          "title": "Grok 5 er ute i lukket beta – dette vet vi om tilgangen",
+          "image": "https://computingforgeeks.com/wp-content/uploads/2027/01/grok-5-beta-api.png",
+          "imageCredit": "Computing for Geeks",
+          "imageAlt": "Illustrasjon til saken om Grok 5 beta",
+          "paras": [
+            "Elon Musk kunngjorde natt til 31. desember at Grok 5 er klar for et utvalg brukere. Ifølge Computing for Geeks oppgir søknadssiden hos Grok at betaen er lukket, men også åpen for Ultra-brukere. Utviklertilgangen gjelder bare utvalgte bedrifter. Ingen av kildene oppgir når alle andre får den, eller noe om Norge.",
+            "Selskapets egen tabell gir Grok 5 60 poeng på Artificial Analysis' samleindeks, mot 34 for Grok 4.7 og 65 for Claude Opus 5.6. Musk hevder også at den slår alle offentlige toppmodeller på noen ingeniørtester hos Tesla og SpaceX, men har ikke lagt fram tall for dem.",
+            "Nettstedet GrokShelf advarer mot svindel: Tilbud om betatilgang på e-post eller i direktemeldinger bør du regne som falske. For de fleste er det fortsatt Grok 4.7 som gjelder."
+          ],
+          "links": [
+            {
+              "name": "Computing for Geeks",
+              "url": "https://computingforgeeks.com/grok-5-beta-api/"
+            },
+            {
+              "name": "GrokShelf",
+              "url": "https://grokshelf.com/news/grok-5-beta"
+            },
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+            }
+          ]
+        },
+        {
+          "title": "Claude sendte titler på samtaler til et svindelkontrollfirma",
+          "paras": [
+            "Anthropic erkjenner at titler på samtaler, prosjekter og artefakter i Claude ved en feil er delt med Sift, et firma som leter etter svindel. Ifølge Superpower Daily gjaldt det Claude på nett og på datamaskinen, i alle abonnementer, fra juni 2024 til desember 2026. En tittel kan gjengi ordrett det du spurte om.",
+            "Anthropic sier at selve samtalene ikke ble delt. I noen tilfeller kan Sift også ha fått posisjonen til mobilen, hvis appen hadde lov til å bruke den. Selskapet sier det retter feilen og får dataene slettet, og at det nå går gjennom delingen med alle andre leverandører.",
+            "Dette bør du gjøre: Oppdater mobilappen til versjon 1.260709 eller nyere, start skrivebordsprogrammet på nytt og last inn åpne Claude-faner på nytt. Saken kommer i tillegg til Umber Finch, den skjulte modulen vi skrev om i går. Det er ikke påvist noen kobling mellom de to."
+          ],
+          "links": [
+            {
+              "name": "Superpower Daily",
+              "url": "https://superpowerdaily.com/posts/anthropic-acknowledges-sending-claude-chat-titles-to-fraud-prevention-vendor"
+            },
+            {
+              "name": "Chip Dispatch",
+              "url": "https://chipdispatch.com/articles/anthropic-cut-claude-desktop-chat-titles-after-sift-tracker-audit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bilde, video og lyd",
+      "stories": [
+        {
+          "title": "ElevenLabs kan dubbe sang til over 90 språk",
+          "image": "https://techhelp.ca/wp-content/uploads/2026/12/elevenlabs-dubbing-v2-5-featured.jpg",
+          "imageCredit": "TechHelp",
+          "imageAlt": "Illustrasjon til saken om ElevenLabs Dubbing v2.5",
+          "paras": [
+            "Dubbing v2.5 fra ElevenLabs oversetter både tale og sang uten at du må skille ut vokalen først. Den kom 15. desember og finnes i nettverktøyet ElevenCreative, i ElevenMusic og for utviklere.",
+            "Du kan laste opp filer på inntil 1 GB og 180 minutter, med opptil 32 ulike stemmer. Gratisutgaven legger vannmerke på resultatet, det gjør ikke betalingsutgavene. Kildene oppgir ikke minuttprisen, bare at den er den samme som for forrige versjon. De nevner heller ikke norsk spesielt, så se etter det i språklista før du laster opp noe langt.",
+            "ElevenLabs hevder at feilene i teksten er redusert med 60 prosent, men har ikke vist hvordan det er målt. Du må ha rettighetene til det du laster opp, også musikken."
+          ],
+          "links": [
+            {
+              "name": "TechHelp",
+              "url": "https://techhelp.ca/elevenlabs-dubbing-v2-5/"
+            },
+            {
+              "name": "AI.info",
+              "url": "https://ai.info/news/elevenlabs-dubbing-v2-5-song-dubbing"
+            },
+            {
+              "name": "ElevenLabs",
+              "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+            }
+          ]
+        },
+        {
+          "title": "Spilte av en LP med mobilkamera og kode fra GPT",
+          "image": "https://media.thenextweb.com/2026/12/stephen-harlan-uFRUlkiSN9Q-unsplash.jpg",
+          "imageCredit": "Stephen Harlan / Unsplash, via The Next Web",
+          "imageAlt": "Vinylplate på en platespiller",
+          "paras": [
+            "Utvikleren Matt Beton filmet en roterende vinylplate med en iPhone 17 Pro Max og fikk lyden ut av bildene, helt uten stift. Programmet som gjorde rillene om til lyd, ble skrevet av OpenAIs modell GPT-6.3 Astra.",
+            "Ideen er ikke ny: Forskere begynte å teste optisk avlesing av plater i 2003, og Library of Congress har brukt det siden 2006. Det nye er at én person kan gjøre det med en telefon og en chatbot. Beton har lagt ut både bilder og kode.",
+            "Regn ikke med å få det til på første forsøk. Han filmet i 4K med sterkt lys, omtrent 25 millimeter over plata, i mer enn 20 omdreininger. En annen som prøvde en enklere variant, var ikke fornøyd med lyden."
+          ],
+          "links": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
+            },
+            {
+              "name": "Matt Beton – framgangsmåten",
+              "url": "https://mattbeton.com/blog/vinyl-reconstruction.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Koding og agenter",
+      "stories": [
+        {
+          "title": "ChatGPT-programmet sendte kode til OpenAI selv med alle brytere av",
+          "image": "https://securityonline.info/wp-content/uploads/2027/01/chatgpt-desktop-privacy-bug.webp",
+          "imageCredit": "SecurityOnline",
+          "imageAlt": "Illustrasjon til saken om personvernfeilen i ChatGPT Desktop",
+          "paras": [
+            "Har du brukt Codex i ChatGPT-programmet på datamaskinen siden juni, kan det ha sendt kode fra prosjektet ditt til OpenAI, selv om du hadde slått av både trening og statistikk. Firmaet Mooth testet på Mac: Et enkelt «hi» i et kodeprosjekt var nok til å sende tre filer. Det samme er vist på Linux.",
+            "Det som gikk ut, var endringer som ikke var lagret i Git ennå, og nye filer som ikke sto i .gitignore, altså lista over filer Git skal overse. I testen fulgte en fil av typen .env.local med i klartekst. Slike filer inneholder ofte passord og nøkler.",
+            "OpenAI bekreftet feilen på nyttårsaften og stoppet den på egne servere. Selskapet sier dataene ikke ble brukt, og at de slettes. Det kan ikke fortelle hvem som er rammet, eller hvilke filer det fikk. Gratis, Plus, Pro og en del Team-konti er berørt, mens Codex i terminalen ikke er det.",
+            "Lå det nøkler i filer som ikke var unntatt, bør du bytte dem nå. Legg deretter .env*, *.pem og *.key i .gitignore. Bruker du bare ChatGPT til vanlige samtaler, er det ingenting i kildene som tyder på at dette gjelder deg."
+          ],
+          "links": [
+            {
+              "name": "Mooth – oppdagelsen",
+              "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+            },
+            {
+              "name": "SecurityOnline",
+              "url": "https://securityonline.info/chatgpt-desktop-privacy-bug/"
+            },
+            {
+              "name": "DSGN by HL",
+              "url": "https://dsgnbyhl.com/en/blog/openai-chatgpt-desktop-privacy-bypass-codex-diff/"
+            }
+          ]
+        },
+        {
+          "title": "Fra i dag koster Gemini Flash det dobbelte for utviklere",
+          "image": "https://leanopstech.com/images/blog/gemini-flash-price-increase-2027.jpg",
+          "imageCredit": "LeanOps",
+          "imageAlt": "Illustrasjon til saken om prisøkningen på Gemini Flash",
+          "paras": [
+            "Har du laget noe eget som bruker Gemini 3.8 Flash eller 3.6 Flash gjennom Googles API, dobles prisen fra 1. januar. En million tokens inn går fra 0,75 til 1,50 dollar, og ut fra 3,75 til 7,50 dollar. Tokens er de små tekstbitene modellen regner i.",
+            "Gratisnivået for de to modellene består, ifølge LeanOps. Flash-Lite blir ikke dyrere, og jobber som kan vente, koster fortsatt halvparten når de sendes samlet. Kildene handler bare om utviklertilgangen, ikke om Gemini-appen."
+          ],
+          "links": [
+            {
+              "name": "LeanOps",
+              "url": "https://leanopstech.com/blog/gemini-flash-price-increase-2027/"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kjør selv",
+      "stories": [
+        {
+          "title": "NOCA fra NVIDIA styrer en datamaskin for deg – i et lukket miljø",
+          "image": "https://digialps.com/wp-content/uploads/2026/12/nvidia-noca-cover.jpg",
+          "imageCredit": "DigiAlps",
+          "imageAlt": "Illustrasjon til saken om NVIDIA NOCA",
+          "paras": [
+            "NVIDIA har lagt ut NOCA, en åpen verktøykasse for AI som bruker mus, tastatur og programmer på en egen, avskilt maskin. Den er gratis med Apache 2.0-lisens, men kalles eksperimentell og er rettet mot forskere. Første utgave er datert 16. desember.",
+            "Den kjører på Linux eller Mac med Apple-brikke, og på Windows gjennom WSL2. Du trenger Docker og må selv koble til en språkmodell, så det kan koste penger per bruk. Det er ikke oppgitt noe krav om NVIDIA-skjermkort.",
+            "Dette er for deg som er vant til terminalen. AI-en får samme tilgang som brukerkontoen den styrer, så gi den en egen konto uten private filer."
+          ],
+          "links": [
+            {
+              "name": "DigiAlps",
+              "url": "https://digialps.com/nvidia-noca-open-computer-agent-what-it-needs/"
+            },
+            {
+              "name": "NVIDIA – installasjon",
+              "url": "https://docs.nvidia.com/noca/docs/quickstart/installation"
+            }
+          ]
+        },
+        {
+          "title": "River-1-Base er åpen for alle, men får ikke plass hjemme",
+          "image": "https://i10x.ai/news/wp-content/uploads/2026/12/river-1-base-title-20261231.webp",
+          "imageCredit": "i10X News",
+          "imageAlt": "Illustrasjon til saken om River-1-Base",
+          "paras": [
+            "River AI la på nyttårsaften ut River-1-Base, en modell med 2,66 billioner parametere. Selskapet sier fire personer laget den på rundt 60 dager. Hvem som helst kan laste den ned fra Hugging Face, men filene er på omtrent 5,3 terabyte.",
+            "Selv komprimert trenger den nær 1,9 terabyte skjermkortminne, altså utstyr fra et datasenter. En Mac Studio med 128 GB er langt unna. Den er heller ingen ferdig chatbot, men en grunnmodell andre kan bygge videre på. Perplexity har sagt at de vil gjøre det.",
+            "Resultatene i River AIs egne tester er ikke bekreftet av andre, og selskapet innrømmer at den ligger bak DeepSeeks grunnmodell på andre språk enn engelsk. Lisensen krever dessuten at modeller som trenes med den, får navn som begynner på «River-1»."
+          ],
+          "links": [
+            {
+              "name": "tbreak",
+              "url": "https://tbreak.com/river-1-base-open-weight-ai-local-hardware/"
+            },
+            {
+              "name": "i10X News",
+              "url": "https://i10x.ai/news/river-1-base-open-weight-model-license-benchmarks"
+            },
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/riverai-org/River-1-Base"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI ellers",
+      "stories": [
+        {
+          "title": "California krever merking av AI-bilder fra i dag",
+          "image": "https://pasqualepillitteri.it/uploads/img/news/california-watermark-hugging-face-cover.webp",
+          "imageCredit": "Pasquale Pillitteri",
+          "imageAlt": "Illustrasjon til saken om Californias merkekrav",
+          "paras": [
+            "Fra 1. januar må store nettplattformer i California vise om bilder, video og lyd er laget med AI når filen har slik merking, og de kan ikke bevisst fjerne den. Det gjelder tjenester med over to millioner brukere i måneden.",
+            "Nettsteder der man laster ned AI-modeller, kan heller ikke bevisst tilby bilde-, video- og lydmodeller som mangler skjult merking. Det kan få følger for åpne modeller du kjører selv, for der kan merkingen ofte slås av. Loven tar forbehold om hva som er teknisk mulig, og ingen vet ennå hvor strengt det blir tolket.",
+            "Tekst er ikke omfattet. Husk også at et bilde uten merking ikke dermed er ekte."
+          ],
+          "links": [
+            {
+              "name": "ChronoVerify",
+              "url": "https://chronoverify.com/blog/california-sb-1000-ab-853-eu-article-50-2027"
+            },
+            {
+              "name": "Pasquale Pillitteri",
+              "url": "https://pasqualepillitteri.it/en/news/48282/california-bans-ai-models-without-watermarks-hugging-face"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Gjør du bare én ting i dag: Start Claude-programmet på nytt, og sjekk om du har nøkler liggende i kodeprosjekter du har åpnet i ChatGPT-programmet."
+}

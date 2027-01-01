@@ -1,6 +1,10 @@
 {
   "posts": [
     {
+      "date": "2027-01-01",
+      "title": "ChatGPT-programmet sendte kode til OpenAI tross avslått deling – og Grok 5 er ute i lukket beta"
+    },
+    {
       "date": "2026-12-31",
       "title": "Telegram slipper gratis tale-til-tekst som virker uten nett – og gjøremålsappen Things kobles til ChatGPT og Claude"
     }
