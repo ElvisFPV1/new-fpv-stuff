@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:22:25Z",
+"updated": "2027-01-01T17:36:03Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -249,25 +249,6 @@
 ],
 "hot": [
 {
-"t": "Google reports Gemini model code theft from testing environment",
-"c": "AI ellers",
-"ts": 1798656055,
-"l": [
-{
-"s": "AlternativeTo",
-"u": "https://alternativeto.net/news/2026/12/google-reports-gemini-model-code-theft-from-testing-environment/"
-},
-{
-"s": "The Register",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWXB3YlBEU0VWOU9XOWc2LXZuVi1GUm9HMkc4X3RCYWVTUXduWXRVMmloQTlaY2xBcFVrOWRHWG5iNW12cWxZTmlMVWJESjZLSXNubklVM2pia2xNQ3RBaDlYS2dicFBzMGc?oc=5"
-},
-{
-"s": "The Decoder",
-"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2dId2lrMW40WUdwUkJuNkFQYmdIdkV3RXdKeXYzNmxMQ25HbWxmVTFFNVNMZnVhckdzOU50V2pIa3JlbDJqb3pUWmJKNWNXckJqUWMzTmVBT0FoZ1ZWaUhMeHE5ZkZJS1lCNEFaRUJmSlNBZ3RZYklDQ0hKNzNnNHFKSkNzUkU?oc=5"
-}
-]
-},
-{
 "t": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
 "c": "AI ellers",
 "ts": 1798822607,
@@ -324,6 +305,21 @@
 {
 "s": "SiliconANGLE",
 "u": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+}
+]
+},
+{
+"t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+"c": "AI ellers",
+"ts": 1798769074,
+"l": [
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/"
+},
+{
+"s": "Reuters",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
 }
 ]
 }
@@ -393,6 +389,13 @@
 "ts": 1798819145
 },
 {
+"t": "- the-decoder.com",
+"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOGNWQl96QVNyNWhoaWc5LVZsekx6RGRXdE9NbUxPQXB6ZkJ1djBJb1FCcUQ5VU1GQl9ldnVIRHJWWmcyXzBsS0ROTnBNNk1jV0tSMmpweVE3dEZtOWRENXJDT0hGcHlHNy1FODN4czZvZWxQSmZKT2U2Q1BMYzdPTDhRdFNCaW5rYXRacWJKVWJtNVpqdGU4aUdfek8yaXRPRTNZOUEyQ2JXSGdTamxGd00tdk16V213ZlhXSko1UkRRNi1nR0pOSFM4Vk10d0NlbEVvM3ZmNGtTdFBpTjlGVmZJS0FGUQ?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798817192
+},
+{
 "t": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
 "u": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
 "s": "Hacker News",
@@ -453,7 +456,7 @@
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TSFRIYURzc1c2MHRmMzNEaW1kaHhneDdEQVF1dkdwMl9OT2dsYjRSbmtXMTByU1BrUU9BWUFTXzRoY3ZtN1ZXX2I0Zmhvcm9TR05QZE9ZX1VfcTBvSmhfVmhZNEhzREQyVFE?oc=5",
 "s": "The Register",
 "c": "AI ellers",
-"ts": 1798795020
+"ts": 1798795127
 },
 {
 "t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
@@ -853,13 +856,6 @@
 "s": "Creative Bloq",
 "c": "Bilde, video og lyd",
 "ts": 1798722000
-},
-{
-"t": "- the-decoder.com",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb011WTVBcmphSl9zTnlRVUZBNTFhRm8xWDZ4LTU1UjFUSU02N2xVNTFkcUJUWmJHVWloYlVQTVhsa3RTS08tNk40SlpUczN4T2UwejJneFZxYm9KS3FBUXpvbl92T1BPT0VJMTlEM1hyZ1JEUkEybktsN1pCZ1gteUp4bTluNG5iaE93eE9yYkVjY2hMZ0tvQUJXdG5sYXhTQ3FTVUpQUnBfN0N0RnI0U3VlekxhY3VM?oc=5",
-"s": "The Decoder",
-"c": "AI ellers",
-"ts": 1798721046
 },
 {
 "t": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
