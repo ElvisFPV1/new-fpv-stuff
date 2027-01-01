@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T10:22:04Z",
+"updated": "2027-01-01T11:02:53Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "The Rundown’s 2027 AI predictions",
+"u": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions",
+"s": "The Rundown AI",
+"c": "AI ellers",
+"ts": 1798801200
+},
 {
 "t": "The rise of the alt AI accelerators",
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TSFRIYURzc1c2MHRmMzNEaW1kaHhneDdEQVF1dkdwMl9OT2dsYjRSbmtXMTByU1BrUU9BWUFTXzRoY3ZtN1ZXX2I0Zmhvcm9TR05QZE9ZX1VfcTBvSmhfVmhZNEhzREQyVFE?oc=5",
@@ -1086,7 +1093,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
