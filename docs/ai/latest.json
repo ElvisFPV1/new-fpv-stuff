@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:12:33Z",
+"updated": "2027-01-01T17:22:25Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+"u": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798823570
+},
 {
 "t": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -1371,6 +1378,13 @@
 "s": "Product Hunt",
 "c": "Nye verktøy",
 "ts": 1798580296
+},
+{
+"t": "Ajax-9B-GGUF (model) from pewdsiepie",
+"u": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
+"s": "Hugging Face",
+"c": "Kjør selv",
+"ts": 1798577237
 },
 {
 "t": "Datasette video advent calendar retrospective",
