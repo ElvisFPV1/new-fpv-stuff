@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T05:19:44Z",
+"updated": "2027-01-01T05:25:40Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -330,6 +330,13 @@
 ],
 "items": [
 {
+"t": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV2hSQWxubmQ3SE5nME1hM2pldVFDSVAyaktYT0lpa1EtYlhHQ2xhOGFUZlV3TXFIckhOdkRkbG1fOVFSaEd2V2t2TlduQ0NtTXNHOW05YkZpWFVYcjBibzdzSl9OMHhhOXc?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798779649
+},
+{
 "t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
 "u": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
 "s": "SiliconANGLE",
@@ -398,13 +405,6 @@
 "s": "Simon Willison",
 "c": "Chatboter og modeller",
 "ts": 1798760016
-},
-{
-"t": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV2hSQWxubmQ3SE5nME1hM2pldVFDSVAyaktYT0lpa1EtYlhHQ2xhOGFUZlV3TXFIckhOdkRkbG1fOVFSaEd2V2t2TlduQ0NtTXNHOW05YkZpWFVYcjBibzdzSl9OMHhhOXc?oc=5",
-"s": "The Register",
-"c": "AI ellers",
-"ts": 1798758300
 },
 {
 "t": "2026’s biggest power play",
@@ -1226,7 +1226,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
