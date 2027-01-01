@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T15:11:48Z",
+"updated": "2027-01-01T15:31:40Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -337,6 +337,13 @@
 "ts": 1798815512
 },
 {
+"t": "Anthropic to audit data practices, vendor ties after privacy incidents",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798812429
+},
+{
 "t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
 "u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
 "s": "The Decoder",
@@ -412,13 +419,6 @@
 "s": "The Register",
 "c": "AI ellers",
 "ts": 1798779649
-},
-{
-"t": "Anthropic to audit data practices, vendor ties after privacy incidents",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798773284
 },
 {
 "t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
@@ -1142,7 +1142,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
