@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T10:12:00Z",
+"updated": "2027-01-01T10:39:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1760,13 +1760,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798196280
-},
-{
-"t": "SpaceX Says It Capped Ukraine's Starshield at 80 mph Over Drone Use",
-"u": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use/",
-"s": "DroneXL",
-"c": "Krigen i Ukraina",
-"ts": 1798194660
 }
 ],
 "nodate": [
