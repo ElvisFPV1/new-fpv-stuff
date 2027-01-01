@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:02:31Z",
+"updated": "2027-01-01T17:12:33Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -631,6 +631,13 @@
 "ts": 1798749538
 },
 {
+"t": "2027 will be the year of the AI backlash",
+"u": "https://siliconangle.com/2026/12/31/2027-will-be-the-year-of-the-ai-backlash/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798749056
+},
+{
 "t": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
 "s": "Reuters",
@@ -1198,7 +1205,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
