@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T09:21:58Z",
+"updated": "2027-01-01T09:39:06Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -783,6 +783,13 @@
 "s": "The Decoder",
 "c": "AI ellers",
 "ts": 1798710957
+},
+{
+"t": "Agnes-3.1-Pro (image text to text) from Agnes-AI",
+"u": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+"s": "Hugging Face",
+"c": "Kjør selv",
+"ts": 1798710600
 },
 {
 "t": "Agnes-3.1-Flash (image text to text) from Agnes-AI",
