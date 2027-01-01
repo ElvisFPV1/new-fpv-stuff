@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T09:39:06Z",
+"updated": "2027-01-01T09:43:54Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "The rise of the alt AI accelerators",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TSFRIYURzc1c2MHRmMzNEaW1kaHhneDdEQVF1dkdwMl9OT2dsYjRSbmtXMTByU1BrUU9BWUFTXzRoY3ZtN1ZXX2I0Zmhvcm9TR05QZE9ZX1VfcTBvSmhfVmhZNEhzREQyVFE?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798795020
+},
 {
 "t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs - the-decoder.com",
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWM3bm85QWY5Y0ZRaE5jcG5XTkwtWFJHVU9VQ040ZFlFTDhoMDFsM0xKUk1qdndIZHhvVV9xNC13eEVzNkxIWWd1dmtIUVhoakJYc3dfWVJXUWxYZ3BsMGFmUnVTbWpkTEJKRk1zdm5qcld5QzlsY01Nd2JSeUdVQ05IN1NVNU9pWWhsLXRNOXNLRWh4YWpmTjRXWEsxM1VOTUlzTWYwdWVCRFJZ?oc=5",
@@ -1079,7 +1086,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
