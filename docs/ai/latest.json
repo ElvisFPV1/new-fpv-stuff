@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T01:45:17Z",
+"updated": "2027-01-01T01:58:07Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -268,6 +268,21 @@
 ]
 },
 {
+"t": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+"c": "Koding og agenter",
+"ts": 1798768572,
+"l": [
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+},
+{
+"s": "Hacker News",
+"u": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+}
+]
+},
+{
 "t": "River AI releases cutting-edge River-1-Base model developed in 60 days",
 "c": "AI ellers",
 "ts": 1798763114,
@@ -311,24 +326,16 @@
 "u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
 }
 ]
-},
-{
-"t": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
-"c": "AI ellers",
-"ts": 1798585852,
-"l": [
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
-},
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+"u": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+"s": "SiliconANGLE",
+"c": "Koding og agenter",
+"ts": 1798768572
+},
 {
 "t": "River AI releases cutting-edge River-1-Base model developed in 60 days",
 "u": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
@@ -1191,7 +1198,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
