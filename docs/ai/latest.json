@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T02:03:57Z",
+"updated": "2027-01-01T02:12:05Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -144,7 +144,7 @@
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": false
+"ok": true
 },
 {
 "name": "Runway",
@@ -268,6 +268,21 @@
 ]
 },
 {
+"t": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+"c": "AI ellers",
+"ts": 1798769074,
+"l": [
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/"
+},
+{
+"s": "Reuters",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
+}
+]
+},
+{
 "t": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
 "c": "Koding og agenter",
 "ts": 1798768572,
@@ -311,24 +326,16 @@
 "u": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
 }
 ]
-},
-{
-"t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-"c": "AI ellers",
-"ts": 1798623694,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/"
-},
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+"u": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798769074
+},
 {
 "t": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
 "u": "https://latent.space/p/ainews-grok-5/",
@@ -377,13 +384,6 @@
 "s": "The Register",
 "c": "AI ellers",
 "ts": 1798758300
-},
-{
-"t": "2026’s biggest power play",
-"u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-"s": "The Verge",
-"c": "AI ellers",
-"ts": 1798757412
 },
 {
 "t": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
@@ -1205,7 +1205,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1420,6 +1420,13 @@
 "s": "Google",
 "c": "Chatboter og modeller",
 "ts": 1798473600
+},
+{
+"t": "2026’s biggest power play",
+"u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798472487
 },
 {
 "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
