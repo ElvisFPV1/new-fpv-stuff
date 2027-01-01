@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:48:54Z",
+"updated": "2027-01-01T12:55:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -1753,13 +1753,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798204620
-},
-{
-"t": "X-BAT Unmanned Fighter Completes First Vertical Tests on Cables",
-"u": "https://militarnyi.com/en/news/x-bat-unmanned-fighter-completes-first-vertical-tests-on-cables/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1798203062
 }
 ],
 "nodate": [
