@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T10:02:41Z",
+"updated": "2027-01-01T10:12:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -228,21 +228,6 @@
 {
 "s": "sUAS News",
 "u": "https://www.suasnews.com/2026/12/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave/"
-}
-]
-},
-{
-"t": "Should You Buy DJI Goggles 3 or N3 Just for Analog FPV?",
-"c": "Hobby og FPV",
-"ts": 1798745914,
-"l": [
-{
-"s": "Oscar Liang",
-"u": "https://oscarliang.com/buy-dji-g3-n3-analog/"
-},
-{
-"s": "First Quadcopter",
-"u": "https://www.firstquadcopter.com/news/analog-fpv-on-dji-goggles-n3-with-the-openn3display-mod/"
 }
 ]
 },
@@ -1782,13 +1767,6 @@
 "s": "DroneXL",
 "c": "Krigen i Ukraina",
 "ts": 1798194660
-},
-{
-"t": "Bardwell: Visor Edges TinkerGlass on DJI Goggles 3 Analog",
-"u": "https://dronexl.co/2026/12/25/bardwell-visor-vs-tinkerglass-dji-goggles-3-analog-shootout/",
-"s": "DroneXL",
-"c": "Hobby og FPV",
-"ts": 1798192980
 }
 ],
 "nodate": [
