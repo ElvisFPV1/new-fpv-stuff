@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T16:32:54Z",
+"updated": "2027-01-01T16:57:57Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -377,6 +377,13 @@
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798819145
+},
+{
+"t": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+"u": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798815889
 },
 {
 "t": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
