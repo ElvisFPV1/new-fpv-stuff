@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T00:32:12Z",
+"updated": "2027-01-01T01:00:02Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -277,7 +277,7 @@
 "u": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
 },
 {
-"s": "Simon Willison",
+"s": "Hacker News",
 "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
 }
 ]
@@ -337,11 +337,18 @@
 "ts": 1798763114
 },
 {
+"t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+"u": "https://news.ycombinator.com/item?id=51140488",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798761518
+},
+{
 "t": "Grok 5 and River-1-Base",
 "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-"s": "Simon Willison",
+"s": "Hacker News",
 "c": "Chatboter og modeller",
-"ts": 1798760016
+"ts": 1798760431
 },
 {
 "t": "2026’s biggest power play",
@@ -356,6 +363,27 @@
 "s": "SiliconANGLE",
 "c": "Chatboter og modeller",
 "ts": 1798756514
+},
+{
+"t": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+"u": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798754710
+},
+{
+"t": "Ask HN: Good Alternatives to Claude?",
+"u": "https://news.ycombinator.com/item?id=51139409",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798754700
+},
+{
+"t": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+"u": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798754700
 },
 {
 "t": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
@@ -472,6 +500,13 @@
 {
 "t": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
 "u": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798734144
+},
+{
+"t": "Claude Sift Beacon Evidence",
+"u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
 "s": "Hacker News",
 "c": "Chatboter og modeller",
 "ts": 1798734144
@@ -615,13 +650,6 @@
 "s": "Hacker News",
 "c": "AI ellers",
 "ts": 1798708593
-},
-{
-"t": "Claude Sift Beacon Evidence",
-"u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-"s": "Hacker News",
-"c": "Chatboter og modeller",
-"ts": 1798707046
 },
 {
 "t": "California outlaws free AI tools that won't tag your pictures",
