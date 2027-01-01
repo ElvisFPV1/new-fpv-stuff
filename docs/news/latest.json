@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T05:19:44Z",
+"updated": "2027-01-01T08:03:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -278,6 +278,20 @@
 }
 ],
 "items": [
+{
+"t": "Nye droneregler i 2027 – dette må du vite før du flyr",
+"u": "https://www.dronemag.no/nye-droneregler-i-2027-dette-ma-du-vite-for-du-flyr/",
+"s": "Dronemagasinet",
+"c": "Norge",
+"ts": 1798790437
+},
+{
+"t": "CIA-kilder: Cubanske droner kunne ikke nå USA",
+"u": "https://www.forsvaretsforum.no/cuba-donald-trump-droner/cia-kilder-cubanske-droner-kunne-ikke-na-usa/540982",
+"s": "Forsvarets forum",
+"c": "Norge",
+"ts": 1798789708
+},
 {
 "t": "Happy New Year From DroneXL, and All the Best for 2027",
 "u": "https://dronexl.co/2027/01/01/happy-new-year-from-dronexl-2027/",
