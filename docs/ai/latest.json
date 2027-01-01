@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T18:01:50Z",
+"updated": "2027-01-01T18:13:05Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "No Film School",
@@ -325,6 +325,13 @@
 }
 ],
 "items": [
+{
+"t": "How to regain control of your feed if you’re sticking with social media",
+"u": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+"s": "TechCrunch",
+"c": "Nye verktøy",
+"ts": 1798826400
+},
 {
 "t": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
 "u": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",

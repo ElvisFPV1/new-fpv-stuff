@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:22:25Z",
+"updated": "2027-01-01T18:13:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1720,13 +1720,6 @@
 "s": "sUAS News",
 "c": "Norden",
 "ts": 1798222898
-},
-{
-"t": "AeroUnity™ Initiative opens Founding Member Preview for air, ground and aquatic systems training",
-"u": "https://www.suasnews.com/2026/12/aerounity-initiative-opens-founding-member-preview-for-air-ground-and-aquatic-systems-training/",
-"s": "sUAS News",
-"c": "Resten av verden",
-"ts": 1798222323
 }
 ],
 "nodate": [
