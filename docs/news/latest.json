@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T12:55:50Z",
+"updated": "2027-01-01T13:25:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1746,13 +1746,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798205340
-},
-{
-"t": "Belgian Drone Dealer and FN Herstal Warned of Drone or Arson Threat",
-"u": "https://dronexl.co/2026/12/25/belgium-defense-firms-drone-arson-threat-fn-herstal-aerial-solutions/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798204620
 }
 ],
 "nodate": [
