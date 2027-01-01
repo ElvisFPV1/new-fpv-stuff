@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T08:11:36Z",
+"updated": "2027-01-01T08:38:58Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -666,6 +666,13 @@
 "ts": 1798728162
 },
 {
+"t": "StarVessel: A coding agent that shows what went into each model request",
+"u": "https://www.producthunt.com/products/starvessel",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798726126
+},
+{
 "t": "Here’s to a Year of Innovating Interestingly",
 "u": "https://spectrum.ieee.org/weird-times-in-tech",
 "s": "IEEE Spectrum",
@@ -1051,7 +1058,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
