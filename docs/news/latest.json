@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T20:32:06Z",
+"updated": "2027-01-01T20:42:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -229,6 +229,20 @@
 }
 ],
 "items": [
+{
+"t": "Shield AI Says Hivemind Fired Fury's AIM-120, Not Whether It Hit",
+"u": "https://dronexl.co/2027/01/01/shield-ai-hivemind-yfq-44a-fury-aim-120-live-target-drone/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798834740
+},
+{
+"t": "Moog Fires Three Guns From One Drone-Killer Turret for Army Contest",
+"u": "https://dronexl.co/2027/01/01/moog-mr-sled-live-fire-m-shorad-increment-4-drone-killer/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798834020
+},
 {
 "t": "DOJ Calls Pentagon's Drone Defense 'Inadequate' in Trump Arch Appeal",
 "u": "https://dronexl.co/2027/01/01/trump-arch-doj-fourth-circuit-reply-fixed-counter-drone-sensors/",
