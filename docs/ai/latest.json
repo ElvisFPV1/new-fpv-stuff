@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T07:38:51Z",
+"updated": "2027-01-01T07:41:58Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
