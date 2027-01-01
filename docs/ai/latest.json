@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T15:31:40Z",
+"updated": "2027-01-01T15:59:05Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "FeedTrix",
+"u": "https://www.futuretools.io/tools/feedtrix-e91e35cd",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798819145
+},
 {
 "t": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
 "u": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
@@ -2188,6 +2195,7 @@
 "https://theresanaiforthat.com/ai/new-years-resolutions-by-base44/",
 "https://theresanaiforthat.com/ai/pixmas/",
 "https://theresanaiforthat.com/ai/hypertxt/",
-"https://theresanaiforthat.com/ai/wp-now/"
+"https://theresanaiforthat.com/ai/wp-now/",
+"https://www.futuretools.io/tools/feedtrix-e91e35cd"
 ]
 }

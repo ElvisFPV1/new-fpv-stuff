@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T15:50:38Z",
+"updated": "2027-01-01T15:59:05Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -274,6 +274,20 @@
 }
 ],
 "items": [
+{
+"t": "Cuba har trolig testet droner i over et år, ifølge amerikansk etterretning",
+"u": "https://www.nrk.no/nyheter/cuba-har-trolig-testet-droner-i-over-et-ar_-ifolge-amerikansk-etterretning-1.18099208",
+"s": "NRK",
+"c": "Norge",
+"ts": 1798818921
+},
+{
+"t": "DJI's Non-Compete Listed 202 Rivals, Even Google's Drone Unit",
+"u": "https://dronexl.co/2027/01/01/dji-non-compete-202-companies-bambu-lab-tao-ye/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798817340
+},
 {
 "t": "“Coming Soon”: Ukrainian Drone Maker Teases a Mysterious New Flying Weapon",
 "u": "https://united24media.com/defense-tech/coming-soon-ukrainian-drone-maker-teases-a-mysterious-new-flying-weapon-25748",
