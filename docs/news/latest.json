@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T20:23:55Z",
+"updated": "2027-01-01T20:32:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 14
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -224,21 +224,6 @@
 {
 "s": "NRK",
 "u": "https://www.nrk.no/nyheter/trump-ble-fortalt-at-droner-kunne-sendes-mot-mar-a-lago-1.18099193"
-}
-]
-},
-{
-"t": "DJI Mini 5 Pro owners, it’s time for a software check",
-"c": "Resten av verden",
-"ts": 1798701405,
-"l": [
-{
-"s": "DroneDJ",
-"u": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/"
-},
-{
-"s": "DroneXL",
-"u": "https://dronexl.co/2026/12/29/dji-mini-5-pro-after-one-year-flytpath-best-travel-drone-2026/"
 }
 ]
 }
