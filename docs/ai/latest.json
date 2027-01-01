@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:41:32Z",
+"updated": "2027-01-01T17:59:07Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -1012,6 +1012,13 @@
 "ts": 1798675200
 },
 {
+"t": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"u": "https://huggingface.co/blog/agentic-resource-discovery",
+"s": "Hugging Face",
+"c": "Koding og agenter",
+"ts": 1798675200
+},
+{
 "t": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LSlNhWEpsZWtXbzQxSFJHaEdUZTIyUUdXVHlPYjREQ0VubzVvWXNnMTd0blU5Z3JhREE0QzlyaGlvVFNpLTJEQVc0dTBCSWl5VlE4U2RVSE1wdTlNTXFid3VzemhsZUhlbmc?oc=5",
 "s": "The Register",
@@ -1208,7 +1215,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -1317,13 +1324,6 @@
 "u": "https://tldr.tech/ai/2026-12-30",
 "s": "TLDR AI",
 "c": "AI ellers",
-"ts": 1798588800
-},
-{
-"t": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-"u": "https://huggingface.co/blog/agentic-resource-discovery",
-"s": "Hugging Face",
-"c": "Koding og agenter",
 "ts": 1798588800
 },
 {
