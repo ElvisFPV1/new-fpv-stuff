@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T01:32:14Z",
+"updated": "2027-01-01T01:45:17Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -337,6 +337,13 @@
 "ts": 1798763114
 },
 {
+"t": "Sovereign funds cut US investments as Asia and AI attract more capital",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798761903
+},
+{
 "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
 "u": "https://news.ycombinator.com/item?id=51140488",
 "s": "Hacker News",
@@ -505,6 +512,13 @@
 "ts": 1798734144
 },
 {
+"t": "Claude Sift Beacon Evidence",
+"u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798734144
+},
+{
 "t": "Is anthropomorphism skewing our understanding of AI risks?",
 "u": "https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/",
 "s": "SiliconANGLE",
@@ -643,13 +657,6 @@
 "s": "Hacker News",
 "c": "AI ellers",
 "ts": 1798708593
-},
-{
-"t": "Claude Sift Beacon Evidence",
-"u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-"s": "Hacker News",
-"c": "Chatboter og modeller",
-"ts": 1798707046
 },
 {
 "t": "California outlaws free AI tools that won't tag your pictures",
@@ -1184,7 +1191,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
