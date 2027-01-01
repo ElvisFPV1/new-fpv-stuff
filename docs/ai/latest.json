@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T09:06:01Z",
+"updated": "2027-01-01T09:14:52Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -332,6 +332,13 @@
 {
 "t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs - the-decoder.com",
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWM3bm85QWY5Y0ZRaE5jcG5XTkwtWFJHVU9VQ040ZFlFTDhoMDFsM0xKUk1qdndIZHhvVV9xNC13eEVzNkxIWWd1dmtIUVhoakJYc3dfWVJXUWxYZ3BsMGFmUnVTbWpkTEJKRk1zdm5qcld5QzlsY01Nd2JSeUdVQ05IN1NVNU9pWWhsLXRNOXNLRWh4YWpmTjRXWEsxM1VOTUlzTWYwdWVCRFJZ?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798794107
+},
+{
+"t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+"u": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
 "s": "The Decoder",
 "c": "AI ellers",
 "ts": 1798794107
@@ -1065,7 +1072,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
