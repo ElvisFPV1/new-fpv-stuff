@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T16:02:51Z",
+"updated": "2027-01-01T16:13:00Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -270,7 +270,7 @@
 {
 "t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
 "c": "Chatboter og modeller",
-"ts": 1798809831,
+"ts": 1798819311,
 "l": [
 {
 "s": "The Decoder",
@@ -330,6 +330,27 @@
 ],
 "items": [
 {
+"t": "Slop Sans",
+"u": "https://www.futuretools.io/tools/slop-sans-04064748",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798819980
+},
+{
+"t": "Firegoat",
+"u": "https://www.futuretools.io/tools/firegoat-893f2c84",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798819980
+},
+{
+"t": "Mixinflow",
+"u": "https://www.futuretools.io/tools/mixinflow-46ab18b5",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798819980
+},
+{
 "t": "EEATClean",
 "u": "https://www.futuretools.io/tools/eeatclean-dca88697",
 "s": "FutureTools",
@@ -342,6 +363,13 @@
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798819371
+},
+{
+"t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+"u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+"s": "The Decoder",
+"c": "Chatboter og modeller",
+"ts": 1798819311
 },
 {
 "t": "FeedTrix",
@@ -363,13 +391,6 @@
 "s": "Reuters",
 "c": "AI ellers",
 "ts": 1798812429
-},
-{
-"t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-"u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-"s": "The Decoder",
-"c": "Chatboter og modeller",
-"ts": 1798809831
 },
 {
 "t": "Ask HN: What career will you switch to when AI replaces developers?",
@@ -1163,7 +1184,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -2215,6 +2236,9 @@
 "https://www.futuretools.io/tools/eeatclean-dca88697",
 "https://www.futuretools.io/tools/casily-36d9931b",
 "https://www.futuretools.io/tools/intellislide-002384c3",
-"https://www.futuretools.io/tools/flowhow-dbb934af"
+"https://www.futuretools.io/tools/flowhow-dbb934af",
+"https://www.futuretools.io/tools/mixinflow-46ab18b5",
+"https://www.futuretools.io/tools/slop-sans-04064748",
+"https://www.futuretools.io/tools/firegoat-893f2c84"
 ]
 }
