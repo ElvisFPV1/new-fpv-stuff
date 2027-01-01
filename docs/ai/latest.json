@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T12:12:06Z",
+"updated": "2027-01-01T12:48:34Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -268,6 +268,21 @@
 ]
 },
 {
+"t": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+"c": "Koding og agenter",
+"ts": 1798803832,
+"l": [
+{
+"s": "Reuters",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5"
+},
+{
+"s": "ZDNET",
+"u": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+}
+]
+},
+{
 "t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
 "c": "AI ellers",
 "ts": 1798769074,
@@ -311,21 +326,6 @@
 "u": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
 }
 ]
-},
-{
-"t": "River AI releases cutting-edge River-1-Base model developed in 60 days",
-"c": "AI ellers",
-"ts": 1798763114,
-"l": [
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
-},
-{
-"s": "Simon Willison",
-"u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
-}
-]
 }
 ],
 "items": [
@@ -335,6 +335,13 @@
 "s": "Ars Technica",
 "c": "AI ellers",
 "ts": 1798804859
+},
+{
+"t": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+"s": "Reuters",
+"c": "Koding og agenter",
+"ts": 1798803832
 },
 {
 "t": "The Rundown’s 2027 AI predictions",
@@ -384,6 +391,13 @@
 "s": "The Register",
 "c": "AI ellers",
 "ts": 1798779649
+},
+{
+"t": "Anthropic to audit data practices, vendor ties after privacy incidents",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798773284
 },
 {
 "t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
