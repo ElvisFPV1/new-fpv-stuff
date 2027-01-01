@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T15:59:05Z",
+"updated": "2027-01-01T16:02:51Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,20 @@
 }
 ],
 "items": [
+{
+"t": "EEATClean",
+"u": "https://www.futuretools.io/tools/eeatclean-dca88697",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798819371
+},
+{
+"t": "IntelliSlide",
+"u": "https://www.futuretools.io/tools/intellislide-002384c3",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798819371
+},
 {
 "t": "FeedTrix",
 "u": "https://www.futuretools.io/tools/feedtrix-e91e35cd",
@@ -1149,7 +1163,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
@@ -2196,6 +2210,11 @@
 "https://theresanaiforthat.com/ai/pixmas/",
 "https://theresanaiforthat.com/ai/hypertxt/",
 "https://theresanaiforthat.com/ai/wp-now/",
-"https://www.futuretools.io/tools/feedtrix-e91e35cd"
+"https://www.futuretools.io/tools/feedtrix-e91e35cd",
+"https://www.futuretools.io/tools/favwise-ae6fe223",
+"https://www.futuretools.io/tools/eeatclean-dca88697",
+"https://www.futuretools.io/tools/casily-36d9931b",
+"https://www.futuretools.io/tools/intellislide-002384c3",
+"https://www.futuretools.io/tools/flowhow-dbb934af"
 ]
 }

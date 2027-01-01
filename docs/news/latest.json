@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T15:59:05Z",
+"updated": "2027-01-01T16:02:51Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -254,21 +254,6 @@
 {
 "s": "DroneLife",
 "u": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/"
-}
-]
-},
-{
-"t": "Autoflight 2-tonne cargo eVTOLs start trial flights in complex Hong Kong airspace",
-"c": "Resten av verden",
-"ts": 1798626864,
-"l": [
-{
-"s": "Unmanned Airspace",
-"u": "https://www.unmannedairspace.info/uncategorized/autoflight-2-tonne-cargo-evtols-start-trial-flights-in-complex-hong-kong-airspace/"
-},
-{
-"s": "DroneLife",
-"u": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/"
 }
 ]
 }
