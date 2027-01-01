@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T15:11:48Z",
+"updated": "2027-01-01T15:21:53Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 14
 },
 {
 "name": "Defense Express",
@@ -259,6 +259,13 @@
 }
 ],
 "items": [
+{
+"t": "“Coming Soon”: Ukrainian Drone Maker Teases a Mysterious New Flying Weapon",
+"u": "https://united24media.com/defense-tech/coming-soon-ukrainian-drone-maker-teases-a-mysterious-new-flying-weapon-25748",
+"s": "United24 Media",
+"c": "Krigen i Ukraina",
+"ts": 1798816896
+},
 {
 "t": "P1-SUN developers tease apparent new interceptor missile",
 "u": "https://militarnyi.com/en/news/p1-sun-developers-tease-apparent-new-interceptor-missile/",
@@ -1707,13 +1714,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798212420
-},
-{
-"t": "Musk Calls Panetta a 'Traitor' Over Demand for Starlink Testimony",
-"u": "https://dronexl.co/2026/12/25/musk-calls-panetta-traitor-starlink-ukraine-investigation/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798211580
 }
 ],
 "nodate": [
@@ -1824,6 +1824,7 @@
 "https://united24media.com/defense-tech/ukraines-vatag-ground-robot-can-now-travel-for-up-to-12-hours-without-stopping-24877",
 "https://united24media.com/defense-tech/us-made-puma-drones-were-grounded-by-electronic-warfare-ukraine-has-now-upgraded-them-to-fight-back-24528",
 "https://united24media.com/war-in-ukraine/russia-is-developing-a-new-geran-6-missile-and-its-speed-could-be-a-problem-for-ukraine-24493",
+"https://united24media.com/war-in-ukraine/ukraines-operation-whale-took-drone-warfare-to-new-heights-with-flying-drones-airdropping-explosive-robots-25317",
 "https://www.commercialuavnews.com/aed-delivery-drone-racing-delivery-crash",
 "https://www.commercialuavnews.com/drones-environmental-intelligence-platforms-offshore-operations",
 "https://www.commercialuavnews.com/flytbase-launches-octane-platform-oil-gas-enterprise-drone-programs",
