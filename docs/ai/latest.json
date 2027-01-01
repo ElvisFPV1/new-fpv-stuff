@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T13:31:50Z",
+"updated": "2027-01-01T13:48:52Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -621,6 +621,13 @@
 "ts": 1798739775
 },
 {
+"t": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798738849
+},
+{
 "t": "SwarmPane",
 "u": "https://www.futuretools.io/tools/swarmpane-56b7d3f9",
 "s": "FutureTools",
@@ -878,13 +885,6 @@
 "s": "Latent Space",
 "c": "Bilde, video og lyd",
 "ts": 1798698829
-},
-{
-"t": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798697040
 },
 {
 "t": "Anthropic Claude Desktop Privacy Class Action Complaint",

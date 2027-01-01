@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T13:31:50Z",
+"updated": "2027-01-01T13:48:52Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -213,25 +213,6 @@
 ]
 },
 {
-"t": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
-"c": "Resten av verden",
-"ts": 1798559777,
-"l": [
-{
-"s": "DroneLife",
-"u": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/"
-},
-{
-"s": "Unmanned Airspace",
-"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ondas-secures-usd-15-million-follow-on-order-for-ironwave-systems/"
-},
-{
-"s": "sUAS News",
-"u": "https://www.suasnews.com/2026/12/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave/"
-}
-]
-},
-{
 "t": "\"Magyar\" has created a scientific institute, MADE Institute, where technologies for unmanned warfare will be developed",
 "c": "Krigen i Ukraina",
 "ts": 1798633740,
@@ -258,6 +239,21 @@
 {
 "s": "DroneLife",
 "u": "https://dronelife.com/2026/12/29/hong-kong-tests-heavy-lift-drone-and-two-ton-cargo-evtol/"
+}
+]
+},
+{
+"t": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Robotic System",
+"c": "Resten av verden",
+"ts": 1798559777,
+"l": [
+{
+"s": "DroneLife",
+"u": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/"
+},
+{
+"s": "Unmanned Airspace",
+"u": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/ondas-secures-usd-15-million-follow-on-order-for-ironwave-systems/"
 }
 ]
 }
@@ -1732,13 +1728,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798207020
-},
-{
-"t": "Georgia Speeding Stop Nets Large Drone Allegedly Bound for Prison",
-"u": "https://dronexl.co/2026/12/25/georgia-traffic-stop-drone-wilcox-state-prison/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798206180
 }
 ],
 "nodate": [
