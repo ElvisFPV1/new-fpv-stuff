@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T19:13:43Z",
+"updated": "2027-01-01T19:22:22Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -403,6 +403,13 @@
 "ts": 1798818140
 },
 {
+"t": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798817971
+},
+{
 "t": "2027 will be the year of the AI backlash",
 "u": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
 "s": "SiliconANGLE",
@@ -429,6 +436,13 @@
 "s": "The Decoder",
 "c": "AI ellers",
 "ts": 1798815512
+},
+{
+"t": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798815375
 },
 {
 "t": "Anthropic to audit data practices, vendor ties after privacy incidents",
@@ -1229,7 +1243,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
