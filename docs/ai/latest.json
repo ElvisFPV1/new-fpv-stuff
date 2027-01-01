@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T01:58:07Z",
+"updated": "2027-01-01T02:03:57Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -144,7 +144,7 @@
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": true
+"ok": false
 },
 {
 "name": "Runway",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+"u": "https://latent.space/p/ainews-grok-5/",
+"s": "Latent Space",
+"c": "Chatboter og modeller",
+"ts": 1798769002
+},
 {
 "t": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
 "u": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
