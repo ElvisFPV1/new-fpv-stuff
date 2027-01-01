@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T14:50:21Z",
+"updated": "2027-01-01T15:11:48Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 14
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -259,6 +259,13 @@
 }
 ],
 "items": [
+{
+"t": "P1-SUN developers tease apparent new interceptor missile",
+"u": "https://militarnyi.com/en/news/p1-sun-developers-tease-apparent-new-interceptor-missile/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798815354
+},
 {
 "t": "DJI’s latest enterprise drone updates focus on regulatory compliance",
 "u": "https://dronedj.com/2027/01/01/dji-matrice-enterprise-drone-firmware/",
