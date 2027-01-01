@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T01:05:16Z",
+"updated": "2027-01-01T04:45:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -278,6 +278,13 @@
 }
 ],
 "items": [
+{
+"t": "Trump ble fortalt at droner kunne sendes mot Mar-a-Lago",
+"u": "https://www.nrk.no/nyheter/trump-ble-fortalt-at-droner-kunne-sendes-mot-mar-a-lago-1.18099193",
+"s": "NRK",
+"c": "Norge",
+"ts": 1798778185
+},
 {
 "t": "Should You Buy DJI Goggles 3 or N3 Just for Analog FPV?",
 "u": "https://oscarliang.com/buy-dji-g3-n3-analog/",
