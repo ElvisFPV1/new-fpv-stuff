@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T20:42:06Z",
+"updated": "2027-01-01T20:52:07Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -342,6 +342,13 @@
 "s": "TechCrunch",
 "c": "Nye verktøy",
 "ts": 1798826400
+},
+{
+"t": "SpaceX takes ownership of all inputs to Grok",
+"u": "https://twitter.com/Senerman/status/2138786177440219534",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798825061
 },
 {
 "t": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
