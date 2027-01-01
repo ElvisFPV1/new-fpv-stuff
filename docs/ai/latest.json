@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T14:50:21Z",
+"updated": "2027-01-01T15:00:31Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+"u": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798815512
+},
 {
 "t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
 "u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
