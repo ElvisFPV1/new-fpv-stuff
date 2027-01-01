@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T16:02:51Z",
+"updated": "2027-01-01T16:32:54Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -260,11 +260,25 @@
 ],
 "items": [
 {
+"t": "Trump Signs ROTOR Act, Starting a 90-Day Clock on DC Drone Routes",
+"u": "https://dronexl.co/2027/01/01/trump-signs-rotor-act-faa-drone-route-review-washington/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798819380
+},
+{
 "t": "Cuba har trolig testet droner i over et år, ifølge amerikansk etterretning",
 "u": "https://www.nrk.no/nyheter/cuba-har-trolig-testet-droner-i-over-et-ar_-ifolge-amerikansk-etterretning-1.18099208",
 "s": "NRK",
 "c": "Norge",
 "ts": 1798818921
+},
+{
+"t": "Ben Biggs' Drone Averaged 727 km/h. Guinness Still Lists Luke Bell",
+"u": "https://dronexl.co/2027/01/01/ben-biggs-blackbird-727-kmh-cape-town-guinness-bell/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798818360
 },
 {
 "t": "DJI's Non-Compete Listed 202 Rivals, Even Google's Drone Unit",
