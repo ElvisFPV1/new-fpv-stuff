@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T20:10:36Z",
+"updated": "2027-01-01T20:21:29Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -249,6 +249,25 @@
 ],
 "hot": [
 {
+"t": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+"c": "Koding og agenter",
+"ts": 1798768572,
+"l": [
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+},
+{
+"s": "TLDR AI",
+"u": "https://tldr.tech/ai/2027-01-01"
+},
+{
+"s": "Hacker News",
+"u": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+}
+]
+},
+{
 "t": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
 "c": "AI ellers",
 "ts": 1798822607,
@@ -294,21 +313,6 @@
 ]
 },
 {
-"t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-"c": "AI ellers",
-"ts": 1798794107,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWM3bm85QWY5Y0ZRaE5jcG5XTkwtWFJHVU9VQ040ZFlFTDhoMDFsM0xKUk1qdndIZHhvVV9xNC13eEVzNkxIWWd1dmtIUVhoakJYc3dfWVJXUWxYZ3BsMGFmUnVTbWpkTEJKRk1zdm5qcld5QzlsY01Nd2JSeUdVQ05IN1NVNU9pWWhsLXRNOXNLRWh4YWpmTjRXWEsxM1VOTUlzTWYwdWVCRFJZ?oc=5"
-},
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
-}
-]
-},
-{
 "t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
 "c": "AI ellers",
 "ts": 1798769074,
@@ -325,13 +329,6 @@
 }
 ],
 "items": [
-{
-"t": "Lía Studio: AI studio for creating product photography, ads, and video content",
-"u": "https://www.toolify.ai/tool/l-a-studio",
-"s": "Toolify",
-"c": "Nye verktøy",
-"ts": 1798834236
-},
 {
 "t": "How to regain control of your feed if you’re sticking with social media",
 "u": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -352,6 +349,13 @@
 "s": "The Verge",
 "c": "AI ellers",
 "ts": 1798822607
+},
+{
+"t": "Newer Claude seems more willing to implement user tracking",
+"u": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798821510
 },
 {
 "t": "Slop Sans",
@@ -2305,7 +2309,6 @@
 "https://www.futuretools.io/tools/flowhow-dbb934af",
 "https://www.futuretools.io/tools/mixinflow-46ab18b5",
 "https://www.futuretools.io/tools/slop-sans-04064748",
-"https://www.futuretools.io/tools/firegoat-893f2c84",
-"https://www.toolify.ai/tool/l-a-studio"
+"https://www.futuretools.io/tools/firegoat-893f2c84"
 ]
 }
