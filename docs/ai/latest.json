@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T22:10:51Z",
+"updated": "2027-01-01T22:23:00Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -365,6 +365,13 @@
 "ts": 1798825061
 },
 {
+"t": "- the-decoder.com",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTDlHWU0xRkVCQWFUbmc0aDFrRVdaMVJSMnlsX29JRnpqMzlhallheGhDYkJFaElHM1hFeTdoMnpCejd1Uk81OTJvUlFKbDVYZVdZVE9zdTB4RHc1cWxJYkxwTzJoTjdwZnlwa09QWXBJb3Brel9KRXh3NzlheVFKSlEtQi11MTl2X1JKVzBaM2RVenpyZkVCcUFPMEVzQzdjbmhXTzRYVmlPUzMyT05KdmpUSXZ1Y0IyU3c?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798825016
+},
+{
 "t": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
 "u": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
 "s": "The Decoder",
@@ -454,13 +461,6 @@
 "s": "SiliconANGLE",
 "c": "AI ellers",
 "ts": 1798817456
-},
-{
-"t": "- the-decoder.com",
-"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOGNWQl96QVNyNWhoaWc5LVZsekx6RGRXdE9NbUxPQXB6ZkJ1djBJb1FCcUQ5VU1GQl9ldnVIRHJWWmcyXzBsS0ROTnBNNk1jV0tSMmpweVE3dEZtOWRENXJDT0hGcHlHNy1FODN4czZvZWxQSmZKT2U2Q1BMYzdPTDhRdFNCaW5rYXRacWJKVWJtNVpqdGU4aUdfek8yaXRPRTNZOUEyQ2JXSGdTamxGd00tdk16V213ZlhXSko1UkRRNi1nR0pOSFM4Vk10d0NlbEVvM3ZmNGtTdFBpTjlGVmZJS0FGUQ?oc=5",
-"s": "The Decoder",
-"c": "AI ellers",
-"ts": 1798817192
 },
 {
 "t": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
@@ -1282,7 +1282,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
