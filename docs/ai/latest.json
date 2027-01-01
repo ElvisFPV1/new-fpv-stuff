@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T00:12:54Z",
+"updated": "2027-01-01T00:32:12Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -268,6 +268,21 @@
 ]
 },
 {
+"t": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+"c": "AI ellers",
+"ts": 1798763114,
+"l": [
+{
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
+},
+{
+"s": "Simon Willison",
+"u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+}
+]
+},
+{
 "t": "Alibaba's Qwen-Image-3.5 promises pixel-level stability through hundreds of edits",
 "c": "Bilde, video og lyd",
 "ts": 1798657200,
@@ -311,24 +326,16 @@
 "u": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
 }
 ]
-},
-{
-"t": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-"c": "AI ellers",
-"ts": 1798542010,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVNGZ0Q1cVdpQUY4cTNnU2RaTmNEUnhaTHRBVUw2TWVudVlTMzRacmhFTzZoVTBPZWpXS1dIQjZTRlBqNk5rM2hfcjZ3TWIyemdMVEhQZEYtRE9fbHBuS1pwNEdjMm9TeDkxUU9CblpoN2JpRkYwTXRGZ19GSnR6UGNURGppeGp4Q0Z2LTlpUDk0Nm1CZWU4MWtaU2JMZFh0c0N5eTBLT0lYdUtR?oc=5"
-},
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+"u": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798763114
+},
 {
 "t": "Grok 5 and River-1-Base",
 "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
