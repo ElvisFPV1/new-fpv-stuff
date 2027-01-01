@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:10:17Z",
+"updated": "2027-01-01T21:22:40Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -229,6 +229,13 @@
 }
 ],
 "items": [
+{
+"t": "Indian Wells Joins Sheriff Drone Program, Asks Residents Afterward",
+"u": "https://dronexl.co/2027/01/01/indian-wells-riverside-sheriff-drone-first-responder-meeting-january-4/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798836960
+},
 {
 "t": "Thermal Drone Finds Shar-Pei Puppy Trapped Between I-95 and SR 528",
 "u": "https://dronexl.co/2027/01/01/thermal-drone-finds-shar-pei-puppy-i-95-sr-528-brevard-florida/",

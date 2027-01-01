@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:10:17Z",
+"updated": "2027-01-01T21:22:41Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -14,7 +14,7 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "VentureBeat",
@@ -44,12 +44,12 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/",
-"ok": true
+"ok": false
 },
 {
 "name": "The Register",
 "url": "https://www.theregister.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "ZDNET",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "Product Hunt",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "No Film School",
@@ -144,7 +144,7 @@
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": true
+"ok": false
 },
 {
 "name": "Runway",
@@ -330,18 +330,18 @@
 ],
 "items": [
 {
+"t": "Plaud says a hacker may have accessed your private recordings and conversations",
+"u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798837727
+},
+{
 "t": "Lía Studio: AI studio for creating product photography, ads, and video content",
 "u": "https://www.toolify.ai/tool/l-a-studio",
 "s": "Toolify",
 "c": "Nye verktøy",
 "ts": 1798834236
-},
-{
-"t": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798828492
 },
 {
 "t": "How to regain control of your feed if you’re sticking with social media",
@@ -1275,7 +1275,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
