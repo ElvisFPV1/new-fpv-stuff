@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:59:07Z",
+"updated": "2027-01-01T18:01:50Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "No Film School",
@@ -1215,7 +1215,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
