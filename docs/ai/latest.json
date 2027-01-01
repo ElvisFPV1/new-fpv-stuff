@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T23:24:23Z",
+"updated": "2027-01-01T23:26:26Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "Product Hunt",
@@ -2092,13 +2092,6 @@
 "s": "GitHub",
 "c": "Kjør selv",
 "ts": 1798272049
-},
-{
-"t": "2026 was the year AI pace-quitting became a thing",
-"u": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-"s": "TechCrunch",
-"c": "AI ellers",
-"ts": 1798241129
 }
 ],
 "nodate": [
