@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T18:22:51Z",
+"updated": "2027-01-01T18:31:32Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -403,6 +403,13 @@
 "ts": 1798818140
 },
 {
+"t": "2027 will be the year of the AI backlash",
+"u": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+"s": "SiliconANGLE",
+"c": "AI ellers",
+"ts": 1798817456
+},
+{
 "t": "- the-decoder.com",
 "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOGNWQl96QVNyNWhoaWc5LVZsekx6RGRXdE9NbUxPQXB6ZkJ1djBJb1FCcUQ5VU1GQl9ldnVIRHJWWmcyXzBsS0ROTnBNNk1jV0tSMmpweVE3dEZtOWRENXJDT0hGcHlHNy1FODN4czZvZWxQSmZKT2U2Q1BMYzdPTDhRdFNCaW5rYXRacWJKVWJtNVpqdGU4aUdfek8yaXRPRTNZOUEyQ2JXSGdTamxGd00tdk16V213ZlhXSko1UkRRNi1nR0pOSFM4Vk10d0NlbEVvM3ZmNGtTdFBpTjlGVmZJS0FGUQ?oc=5",
 "s": "The Decoder",
@@ -653,13 +660,6 @@
 "s": "Product Hunt",
 "c": "Nye verktøy",
 "ts": 1798749538
-},
-{
-"t": "2027 will be the year of the AI backlash",
-"u": "https://siliconangle.com/2026/12/31/2027-will-be-the-year-of-the-ai-backlash/",
-"s": "SiliconANGLE",
-"c": "AI ellers",
-"ts": 1798749056
 },
 {
 "t": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
@@ -1229,7 +1229,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
