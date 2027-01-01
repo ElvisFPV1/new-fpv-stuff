@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T08:52:16Z",
+"updated": "2027-01-01T09:06:01Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs - the-decoder.com",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWM3bm85QWY5Y0ZRaE5jcG5XTkwtWFJHVU9VQ040ZFlFTDhoMDFsM0xKUk1qdndIZHhvVV9xNC13eEVzNkxIWWd1dmtIUVhoakJYc3dfWVJXUWxYZ3BsMGFmUnVTbWpkTEJKRk1zdm5qcld5QzlsY01Nd2JSeUdVQ05IN1NVNU9pWWhsLXRNOXNLRWh4YWpmTjRXWEsxM1VOTUlzTWYwdWVCRFJZ?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798794107
+},
 {
 "t": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
 "u": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
