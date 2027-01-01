@@ -1,0 +1,220 @@
+{
+  "date": "2027-01-01",
+  "title": "Blackbird satte fartsrekord på 727 km/t – og ukrainske SkyFall lanserer ny navigasjonsmodul mot jamming",
+  "intro": "Årets første utgave handler om dronedeler som skyller i land på estiske strender, et kroatisk droneselskap som vil etablere seg i Virginia, og hva CIA faktisk mener om Cubas droner. Vi ser også på en terahertz-sensor som skal slå radar, en ny tiårsavtale for politidroner i California, en 3D-printet quadkopter som gikk over 740 km/t, og SkyFalls nye QUATTRO v6-modul som skal holde droner på kurs under russisk jamming. Godt nytt år!",
+  "sections": [
+    {
+      "name": "Norden",
+      "stories": [
+        {
+          "title": "Dronedeler fra Ukraina skyller i land på estiske strender",
+          "image": "https://image.forsvaretsforum.no/540932.jpg?imageId=540932&x=0&y=14.17&cropw=100&croph=71.67&panox=0&panoy=14.17&panow=100&panoh=71.67&width=1200&height=683",
+          "imageCredit": "Hendrik Osula, AP, NTB, via Forsvarets forum",
+          "imageAlt": "Strand ved Østersjøen i Estland",
+          "paras": [
+            "Flere dronefragmenter har skylt i land på estiske strender ved Østersjøen de siste dagene, melder Forsvarets forum med NTB. Sprengstoffeksperter fra estiske myndigheter har gått gjennom strendene i regionen Ida-Virumaa nesten hver dag den siste uka.",
+            "Funnene er gjort langs kysten mellom Saka og Vaivina nordøst i landet. Noen deler fløt et stykke fra land, og mannskapene har til tider brukt båt for å hente inn skrogdeler fra sjøen.",
+            "Estlands statskringkaster ERR mener delene trolig stammer fra ukrainske droner, og lokalavisen Pohjarannik skriver at ukrainsk skrift var lesbar på noen av bitene. Ukraina har gjentatte ganger sendt droner og missiler mot russiske oljeeksporthavner i Finskebukta og mot mål i Nordvest-Russland nær grensen til Estland.",
+            "Det er ikke første gang dronedeler dukker opp på estiske strender. Myndighetene ber folk om ikke å røre eller ta med seg deler de finner, men varsle politiet."
+          ],
+          "links": [
+            {
+              "name": "Forsvarets forum",
+              "url": "https://www.forsvaretsforum.no/droner-estland-russland/dronedeler-flyter-opp-pa-estiske-strender/540918"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Europa",
+      "stories": [
+        {
+          "title": "Kroatiske Technologic vil bygge dronecampus i Virginia – men uten tall",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/army-paratrooper-screwdriver-fpv-drone-frame-assembly.webp",
+          "imageCredit": "U.S. Army, Sgt. Jose Lora, via DroneXL",
+          "imageAlt": "Soldat monterer en FPV-droneramme (arkivbilde, ikke Technologic)",
+          "paras": [
+            "Technologic Industry fra Samobor like utenfor Zagreb har signert en intensjonsavtale med Praetorian Fund om en campus på rundt 100 000 kvadratfot (om lag 9300 kvadratmeter) i Praetorian Park i Chesapeake i Virginia. Anlegget skal ligge i et sikret område på 200 acres for myndighetsleverandører, skåret ut av et område på over 4000 acres.",
+            "Også søsterselskapene Defence LogiQ (forsvar) og AgroLogiQ (landbruk) skal etter planen sette opp produksjon der. Toppsjef Orsat Zovko kaller USA et viktig marked for selskapets UAV-teknologi.",
+            "DroneXL påpeker at kunngjøringen mangler både investeringsbeløp, antall arbeidsplasser og byggestart, og at Technologics nettside ikke nevner noen dronemodell. Fra før har kroatiske Orqa sagt at fabrikken i Osijek kan lage 280 000 NDAA-godkjente droner i året."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/31/croatian-drone-maker-technologic-chesapeake-virginia-letter-of-intent/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "CIA: Cubanskproduserte droner kunne ikke nå USA",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/us-cuba-strike-drone-on-scale.webp",
+          "imageCredit": "Marco Rubio, via X / DroneXL",
+          "imageAlt": "Drone fra de amerikanske angrepene i Havanna, fotografert på en vekt",
+          "paras": [
+            "Nytt i saken om USAs angrep på droneanlegg i Havanna: To amerikanske tjenestemenn sier til CBS News at CIA har vurdert at droner produsert på Cuba ikke har rekkevidde til å nå det amerikanske fastlandet. CNN meldte det først.",
+            "Havanna ligger rundt 166 km fra Key West, og de fleste anslagene for rekkevidden til hobbyskroget Skywalker X8 er kortere enn det. Vurderingen gjelder bare droner laget på Cuba, ikke eventuelle importerte. Trump har pekt på Iran som kilde, noe Irans utenriksminister avviser. Cubas president Miguel Díaz-Canel sier landet ikke er en trussel.",
+            "Ledende demokrater i etterretningskomiteene i Kongressen sier de ikke har sett bevis for en umiddelbar trussel, og vil forsøke å få på plass begrensninger neste uke. Militarnyi skriver at amerikansk etterretning heller ikke fant missiler."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/31/cia-cuban-made-drones-couldnt-reach-us-officials-say/"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/us-intelligence-finds-no-evidence-to-support-trumps-claims-of-cuban-threat-drones-lack-the-range-no-missiles-found/"
+            }
+          ]
+        },
+        {
+          "title": "US Army betaler Teradar 11,5 millioner dollar for terahertz-sensorer mot droner",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/allen-control-systems-bullfrog-m240-falcon-peak-yuma.webp",
+          "imageCredit": "Dept. of War / SSgt. Colten Tessness, via DroneXL",
+          "imageAlt": "Våpenstasjon mot droner under test (arkivbilde, ikke Teradar)",
+          "paras": [
+            "Oppstartsselskapet Teradar fra Boston har fått en SBIR Phase III-kontrakt på 11,5 millioner dollar fra den amerikanske hæren for VPATS (Vehicle Protection Active Terahertz Sensors). Sensorene skal oppdage små droner fra militære kjøretøy i regn, snø, tåke, røyk, is og motlys.",
+            "Teradar hevder 20 ganger høyere oppløsning enn tilsvarende radar, men har ikke oppgitt noen deteksjonsrekkevidde. For å bestå må selskapet vise at VPATS kan oppdage flere små droner samtidig. Pengene kommer gjennom Pentagon-programmet APFIT.",
+            "Forrige kontrakt, fra mars 2026, var på 1,9 millioner dollar med Lockheed Martin som testpartner. Teradar ble grunnlagt i 2020 av Matt Carey og hentet 150 millioner dollar i november 2025, med blant andre Lockheed Martin Ventures på eiersiden."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/31/army-teradar-11-5-million-terahertz-drone-sensors-vpats/"
+            }
+          ]
+        },
+        {
+          "title": "Buena Park binder seg til Axon og Skydio i ti år – fem dronedokker",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/10/skydio-x10-dock-rooftop-launch.webp",
+          "imageCredit": "Skydio, via DroneXL",
+          "imageAlt": "Skydio X10 letter fra en dokk på et tak",
+          "paras": [
+            "Bystyret i Buena Park i California stemte 3–2 for en tiårsavtale med Axon verdt 9,95 millioner dollar. Avtalen dekker kroppskameraer, Taser, bilkameraer og et drone-som-førsteinnsats-program bygget på Skydio, og gjelder fra 1. august 2027 til 31. juli 2037.",
+            "Droneprogrammet vokser fra ett til fem Skydio-dokker, med tre X10-patruljesett og ett R10-sett. Dronedelen utgjør rundt 1,57 millioner dollar, om lag 16 prosent av kontrakten, og inkluderer også Dedrone-utstyr mot droner.",
+            "Siden januar 2026 har byens drone rykket ut på over 1000 oppdrag med under to minutters snittresponstid, og funnet 361 personer."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/31/buena-park-axon-10-year-skydio-drone-contract-3-2-vote/"
+            }
+          ]
+        },
+        {
+          "title": "Politidrone fant savnet gutt ved jernbanespor i Aurora",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/09/dji-matrice-4t-thermal-camera-commercial-uav-expo.webp",
+          "imageCredit": "DroneXL",
+          "imageAlt": "DJI Matrice 4T med termisk kamera (arkivbilde)",
+          "paras": [
+            "En politidrone med varmekamera hjalp til med å finne en savnet 14 år gammel gutt i Aurora i Illinois. Han hadde løpt fra skolen inn i skogen ved siden av trafikkerte jernbanespor, og ble funnet i god behold.",
+            "Dronen lettet fra et tak rett etter nødanropet og flyr i rundt 71 km/t i 61 meters høyde. Sentralen fikk jernbanen til å stanse togene under søket. Programmet deles mellom Aurora og Kane County Sheriff's Office og startet for om lag to måneder siden."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/31/aurora-illinois-police-drone-finds-missing-boy-train-tracks/"
+            }
+          ]
+        },
+        {
+          "title": "AutoFlights ubemannede totonns-eVTOL flyr i Hongkong",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/autoflight-v2000cg-hong-kong-20261229.webp",
+          "imageCredit": "AutoFlight, via DroneXL",
+          "imageAlt": "AutoFlight V2000CG CarryAll i Hongkong",
+          "paras": [
+            "Kinesiske AutoFlight har gjennomført Hongkongs første demonstrasjon av en ubemannet eVTOL i totonnsklassen. V2000CG CarryAll har maks startvekt på 2000 kg og kan bære opptil 400 kg.",
+            "Flytestene startet i Mui Wo 9. desember under myndighetenes Regulatory Sandbox X, og har så langt gitt ti flydager og 31 tokt. Testingen varer til 22. januar 2027. Saken bygger på en pressemelding fra AutoFlight."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/31/autoflight-2-tonne-evtol-hong-kong-regulatory-sandbox-x-demo/"
+            }
+          ]
+        },
+        {
+          "title": "Opprørere i Myanmar angrep jagerfly med FPV-drone koblet til Starlink",
+          "image": "https://s.militarnyi.com/mncVqiWe97jil87i/i/1200x630/p/7/c9/b8fab74301b26e53a304fcee1df6ec97.png",
+          "imageCredit": "War Noir / X, via Militarnyi",
+          "imageAlt": "K-8 Karakorum sett gjennom kameraet på en FPV-drone",
+          "paras": [
+            "Motstandsstyrker i Myanmar angrep et Hongdu K-8 Karakorum treningsjetfly fra juntaens flyvåpen med en FPV-drone 30. desember, på Ketumati flybase ved Taungoo i Bago-regionen. Dronenheten Warazein Drone Force tok på seg angrepet, som skal være del av andre fase av operasjonen Thunderbolt.",
+            "Ut fra videoen ser FPV-dronen ut til å ha hatt en Starlink-terminal om bord. Opprørerne sier minst ett fly ble skadet og at det begynte å brenne, men OSINT-forskeren Armata stiller spørsmål ved hvor effektivt angrepet var.",
+            "K-8 er et tosetes treningsfly utviklet av Kina og Pakistan som også brukes til lette angrep. Myanmar har hatt mellom 50 og 62 slike fly."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/rebel-fpv-drone-with-starlink-attacks-myanmar-juntas-k-8-jet/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Blackbird gikk 727,4 km/t i snitt – australier vant Bambu Labs fartsløp",
+          "image": "https://dronelife.com/wp-content/uploads/2026/12/Ben-Biggs-at-Competition-3-e1798733589982.jpg",
+          "imageCredit": "DRONELIFE",
+          "imageAlt": "Ben Biggs med fartsdronen Blackbird under konkurransen",
+          "paras": [
+            "Den australske flyingeniøren Ben Biggs vant Bambu Labs firedagers Let's Make It Fund Drone Race i Cape Town i slutten av november. Den 3D-printede quadkopteren hans, Blackbird, nådde 743 km/t i én retning og 727,4 km/t i snitt over begge retninger – over to runder og uten å krasje.",
+            "Ifølge DroneLife er det raskere enn gjeldende Guinness-rekord. Guinness tar for tiden ikke imot nye rekordsøknader, så deltakerne publiserer sine egne tall.",
+            "Den sørafrikanske far-og-sønn-duoen Mike og Luke Bell fikk problemer med sin nye V5, og fløy i stedet eldre V4-droner til 608 km/t. Rekorden deres i én retning fra 2025 er 657,59 km/t. MIT-studenten John Xu deltok også. Alle printet rammer og strukturdeler på Bambu Lab-printere, og det var verken pengepremier eller pokaler.",
+            "Biggs har bygget fartsdroner i rundt to og et halvt år og planlegger allerede et nytt design som skal klare over 800 km/t."
+          ],
+          "links": [
+            {
+              "name": "DroneLife",
+              "url": "https://dronelife.com/2026/12/31/blackbird-drone-makes-record-time-at-bambu-lab-race-in-south-africa/"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/rekord-shvydkosti-dlia-droniv-1798718992"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "SkyFall lanserer QUATTRO v6: trebånds navigasjonsmodul mot jamming og spoofing",
+          "image": "https://storage.united24media.com/og/2/45/92aa706b5f33dc4f7f7e0bcfc7f31452.webp",
+          "imageCredit": "SkyFall, via United24 Media",
+          "imageAlt": "Navigasjonsmodulen QUATTRO v6 fra SkyFall",
+          "paras": [
+            "Ukrainske SkyFall, kjent for den tunge bombedronen Vampire, har lansert navigasjonsmodulen QUATTRO v6. Den skal holde droner og bakkeroboter på kurs når fienden jammer eller forfalsker satellittsignaler. Grunnlegger Ihor Rybakov kunngjorde modulen nyttårsaften.",
+            "Modulen jobber samtidig på de tre satellittbåndene L1, L2 og L5, slik at navigasjonen kan fortsette selv om ett bånd blir jammet. En egenutviklet algoritme, trent på data fra fronten, oppdager falske koordinater automatisk og blokkerer dem. Operatøren ser interferensnivå og status for hver navigasjonskanal i sanntid, og programvaren kan oppdateres eksternt for å tilpasses ny russisk elektronisk krigføring uten å bytte maskinvare.",
+            "SkyFall sier utviklingen bygger på data fra over to millioner kampoppdrag fløyet av Vampire-droner med tidligere QUATTRO-versjoner. Modulen er testet sammen med 20 kampavdelinger i de ukrainske forsvarsstyrkene, og passer også på andre produsenters plattformer.",
+            "Selskapet kan produsere over 20 000 moduler i måneden på egne SMT-linjer, og oppgir at prisen er rundt halvparten av tilsvarende produkter."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/ukraines-skyfall-unveils-new-quattro-v6-navigation-module-to-protect-drones-from-ew/"
+            },
+            {
+              "name": "dev.ua",
+              "url": "https://dev.ua/en/news/skyfall-predstavyla-quattro-v6-1798711040"
+            },
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/ukraines-skyfall-unveils-jam-resistant-drone-module-built-from-2-million-combat-missions-25719"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var årets første utgave. Neste utgave kommer i morgen tidlig."
+}
