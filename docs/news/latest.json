@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T14:13:19Z",
+"updated": "2027-01-01T14:31:49Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 14
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1714,13 +1714,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798209960
-},
-{
-"t": "Canada Will Purchase 840 FPV Drones for Military Testing",
-"u": "https://militarnyi.com/en/news/canada-will-purchase-840-fpv-drones-for-military-testing/",
-"s": "Militarnyi",
-"c": "Hobby og FPV",
-"ts": 1798208547
 }
 ],
 "nodate": [

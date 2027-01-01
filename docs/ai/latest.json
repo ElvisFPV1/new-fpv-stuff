@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T14:22:28Z",
+"updated": "2027-01-01T14:31:50Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -659,7 +659,7 @@
 "ts": 1798735255
 },
 {
-"t": "Graphify: An open source map of your codebase for your coding agents",
+"t": "Graphify: Shared context for your team and AI coding agents",
 "u": "https://www.producthunt.com/products/graphify-4",
 "s": "Product Hunt",
 "c": "Nye verktøy",
