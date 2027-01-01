@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T20:52:07Z",
+"updated": "2027-01-01T21:10:17Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Product Hunt",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -335,6 +335,13 @@
 "s": "Toolify",
 "c": "Nye verktøy",
 "ts": 1798834236
+},
+{
+"t": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798828492
 },
 {
 "t": "How to regain control of your feed if you’re sticking with social media",

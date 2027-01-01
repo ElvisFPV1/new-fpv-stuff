@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T20:52:07Z",
+"updated": "2027-01-01T21:10:17Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -230,11 +230,25 @@
 ],
 "items": [
 {
+"t": "Thermal Drone Finds Shar-Pei Puppy Trapped Between I-95 and SR 528",
+"u": "https://dronexl.co/2027/01/01/thermal-drone-finds-shar-pei-puppy-i-95-sr-528-brevard-florida/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798836180
+},
+{
 "t": "Mystery explosions in Iran: US denies strike, data shows GPS jammed nine hours earlier",
 "u": "https://www.suasnews.com/2027/01/mystery-explosions-in-iran-us-denies-strike-data-shows-gps-jammed-nine-hours-earlier/",
 "s": "sUAS News",
 "c": "Resten av verden",
 "ts": 1798835558
+},
+{
+"t": "Douglas County Sheriff Flies Drones Before $22.8M Axon Deal Starts",
+"u": "https://dronexl.co/2027/01/01/douglas-county-colorado-sheriff-drone-first-responder-program/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798835460
 },
 {
 "t": "ZenaTech Advances ZenaDrone IQ Rover Autonomous Ground Robot Prototype Testing in the UAE",
