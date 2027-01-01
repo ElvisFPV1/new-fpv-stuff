@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T13:48:52Z",
+"updated": "2027-01-01T14:02:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 14
 },
 {
 "name": "Defense Express",
@@ -1721,13 +1721,6 @@
 "s": "Militarnyi",
 "c": "Hobby og FPV",
 "ts": 1798208547
-},
-{
-"t": "Seoul's Drone Light Show Beats Housing and Childcare in City Vote",
-"u": "https://dronexl.co/2026/12/25/seoul-han-river-drone-light-show-voted-top-city-initiative-2026/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798207020
 }
 ],
 "nodate": [
