@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T18:13:05Z",
+"updated": "2027-01-01T18:22:51Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -394,6 +394,13 @@
 "s": "FutureTools",
 "c": "Nye verktøy",
 "ts": 1798819145
+},
+{
+"t": "The frustrations of Show HN in the AI age",
+"u": "https://timjansen.id/p/feed/post/21",
+"s": "Hacker News",
+"c": "Nye verktøy",
+"ts": 1798818140
 },
 {
 "t": "- the-decoder.com",
@@ -1222,7 +1229,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
+"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
