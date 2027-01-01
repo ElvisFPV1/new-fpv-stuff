@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T13:25:53Z",
+"updated": "2027-01-01T13:31:50Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -287,6 +287,21 @@
 ]
 },
 {
+"t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+"c": "Chatboter og modeller",
+"ts": 1798809831,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+},
+{
+"s": "TLDR AI",
+"u": "https://tldr.tech/ai/2026-12-31"
+}
+]
+},
+{
 "t": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
 "c": "Koding og agenter",
 "ts": 1798803832,
@@ -315,24 +330,16 @@
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
 }
 ]
-},
-{
-"t": "South Korea exports post best year in more than half a century on AI boom",
-"c": "AI ellers",
-"ts": 1798765551,
-"l": [
-{
-"s": "Reuters",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5"
-},
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
-}
-]
 }
 ],
 "items": [
+{
+"t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+"u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+"s": "The Decoder",
+"c": "Chatboter og modeller",
+"ts": 1798809831
+},
 {
 "t": "Ask HN: What career will you switch to when AI replaces developers?",
 "u": "https://news.ycombinator.com/item?id=51146328",

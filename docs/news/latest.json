@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T13:25:53Z",
+"updated": "2027-01-01T13:31:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1739,13 +1739,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798206180
-},
-{
-"t": "Hong Kong Flies 2,000 Christmas Drones, Plans 5,000 for December 30",
-"u": "https://dronexl.co/2026/12/25/hong-kong-2000-drone-christmas-show-5000-december-30/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798205340
 }
 ],
 "nodate": [
