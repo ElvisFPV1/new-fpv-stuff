@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T01:00:02Z",
+"updated": "2027-01-01T01:05:16Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -277,7 +277,7 @@
 "u": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
 },
 {
-"s": "Hacker News",
+"s": "Simon Willison",
 "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
 }
 ]
@@ -346,9 +346,16 @@
 {
 "t": "Grok 5 and River-1-Base",
 "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-"s": "Hacker News",
+"s": "Simon Willison",
 "c": "Chatboter og modeller",
-"ts": 1798760431
+"ts": 1798760016
+},
+{
+"t": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV2hSQWxubmQ3SE5nME1hM2pldVFDSVAyaktYT0lpa1EtYlhHQ2xhOGFUZlV3TXFIckhOdkRkbG1fOVFSaEd2V2t2TlduQ0NtTXNHOW05YkZpWFVYcjBibzdzSl9OMHhhOXc?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798758300
 },
 {
 "t": "2026’s biggest power play",
@@ -477,13 +484,6 @@
 "ts": 1798737902
 },
 {
-"t": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV2hSQWxubmQ3SE5nME1hM2pldVFDSVAyaktYT0lpa1EtYlhHQ2xhOGFUZlV3TXFIckhOdkRkbG1fOVFSaEd2V2t2TlduQ0NtTXNHOW05YkZpWFVYcjBibzdzSl9OMHhhOXc?oc=5",
-"s": "The Register",
-"c": "AI ellers",
-"ts": 1798737668
-},
-{
 "t": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
 "s": "Reuters",
@@ -500,13 +500,6 @@
 {
 "t": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
 "u": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-"s": "Hacker News",
-"c": "Chatboter og modeller",
-"ts": 1798734144
-},
-{
-"t": "Claude Sift Beacon Evidence",
-"u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
 "s": "Hacker News",
 "c": "Chatboter og modeller",
 "ts": 1798734144
@@ -650,6 +643,13 @@
 "s": "Hacker News",
 "c": "AI ellers",
 "ts": 1798708593
+},
+{
+"t": "Claude Sift Beacon Evidence",
+"u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798707046
 },
 {
 "t": "California outlaws free AI tools that won't tag your pictures",

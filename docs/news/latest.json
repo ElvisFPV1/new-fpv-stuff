@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:21:52Z",
+"updated": "2027-01-01T01:05:16Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -18,8 +18,8 @@
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 20
+"n": 19
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1832,6 +1832,7 @@
 "https://en.defence-ua.com/news/ukrainian_wild_division_drone_operators_thwart_russian_infantry_infiltration_attempt_in_camouflage_video-20736.html",
 "https://en.defence-ua.com/news/what_drone_did_ukraines_military_intelligence_use_to_disable_bridge_supplying_russian_forces_in_crimea-20855.html",
 "https://en.defence-ua.com/news/what_is_known_about_pelargonia_drone_russias_latest_geran_5k_variant_with_a_200_kg_warhead-20778.html",
+"https://en.defence-ua.com/news/what_makes_the_anti_drone_protection_on_ukraines_national_guard_oncilla_armored_vehicles_so_interesting-20933.html",
 "https://en.defence-ua.com/news/will_the_hydis_projectselected_by_eu_as_ballistic_and_hypersonic_missile_interceptorhinder_ukrainian_freyja_initiative_with_fp_7xx_interceptor-20810.html",
 "https://en.defence-ua.com/weapon_and_tech/53t6_interceptor_from_a_135_amur_could_form_basis_for_new_kamerton_missile_system_what_we_know_about_this_weapon-20823.html",
 "https://en.defence-ua.com/weapon_and_tech/americas_1980s_abrams_ttb_tested_an_unmanned_turret_paved_the_way_for_a_140mm_block_iii_but_ended_up_in_museum-20671.html",
