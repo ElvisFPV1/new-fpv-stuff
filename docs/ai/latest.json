@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T03:13:14Z",
+"updated": "2027-01-01T03:35:20Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -298,6 +298,21 @@
 ]
 },
 {
+"t": "South Korea exports post best year in more than half a century on AI boom",
+"c": "AI ellers",
+"ts": 1798765551,
+"l": [
+{
+"s": "Reuters",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5"
+},
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+}
+]
+},
+{
 "t": "River AI releases cutting-edge River-1-Base model developed in 60 days",
 "c": "AI ellers",
 "ts": 1798763114,
@@ -309,21 +324,6 @@
 {
 "s": "Simon Willison",
 "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
-}
-]
-},
-{
-"t": "Alibaba's Qwen-Image-3.5 promises pixel-level stability through hundreds of edits",
-"c": "Bilde, video og lyd",
-"ts": 1798657200,
-"l": [
-{
-"s": "AlternativeTo",
-"u": "https://alternativeto.net/news/2026/12/alibaba-s-qwen-image-3-5-promises-pixel-level-stability-through-hundreds-of-edits/"
-},
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
 }
 ]
 }
@@ -349,6 +349,20 @@
 "s": "SiliconANGLE",
 "c": "Koding og agenter",
 "ts": 1798768572
+},
+{
+"t": "No needle needed! Play your records with an iPhone camera and GPT instead",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMS00YzNrSTEwWWhPTWFWcDA0SWFYMFE0TmxIVUlxXzVFenZtN2Y0enluLWtXUEktTWpIemtwTTkwT0JUdmFuWGFIanNYZnhZeUVfUVRlNEhLWkdyMWg2VGg2WkxwZ01hNWc?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798767639
+},
+{
+"t": "South Korea exports post best year in more than half a century on AI boom",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798765551
 },
 {
 "t": "River AI releases cutting-edge River-1-Base model developed in 60 days",
@@ -440,13 +454,6 @@
 "s": "Reuters",
 "c": "AI ellers",
 "ts": 1798748767
-},
-{
-"t": "No needle needed! Play your records with an iPhone camera and GPT instead",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMS00YzNrSTEwWWhPTWFWcDA0SWFYMFE0TmxIVUlxXzVFenZtN2Y0enluLWtXUEktTWpIemtwTTkwT0JUdmFuWGFIanNYZnhZeUVfUVRlNEhLWkdyMWg2VGg2WkxwZ01hNWc?oc=5",
-"s": "The Register",
-"c": "AI ellers",
-"ts": 1798746333
 },
 {
 "t": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
@@ -1212,7 +1219,7 @@
 "ts": 1798552803
 },
 {
-"t": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
+"t": "ActionMeshV2 by Meta: Split any song into vocals, drums, bass and the rest",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
