@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T10:51:06Z",
+"updated": "2027-01-02T11:00:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 14
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1726,13 +1726,6 @@
 "s": "DroneLife",
 "c": "Resten av verden",
 "ts": 1798290019
-},
-{
-"t": "Kataib Hezbollah Claims Attack on US Base in Kuwait, Doesn't Name It",
-"u": "https://dronexl.co/2026/12/26/kataib-hezbollah-claims-us-base-kuwait-drones-iraq/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798282620
 }
 ],
 "nodate": [
