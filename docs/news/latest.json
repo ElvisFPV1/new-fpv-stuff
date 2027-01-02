@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T10:02:46Z",
+"updated": "2027-01-02T10:22:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1747,13 +1747,6 @@
 "s": "DroneXL",
 "c": "Norden",
 "ts": 1798281000
-},
-{
-"t": "Kazakhstan's President Orders a Drone Law the October Plan Left Out",
-"u": "https://dronexl.co/2026/12/26/kazakhstan-tokayev-separate-law-unmanned-systems/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798280100
 }
 ],
 "nodate": [
