@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T12:25:50Z",
+"updated": "2027-01-02T12:33:18Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -14,7 +14,7 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "VentureBeat",
@@ -44,12 +44,12 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/",
-"ok": false
+"ok": true
 },
 {
 "name": "The Register",
 "url": "https://www.theregister.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "ZDNET",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "No Film School",
@@ -144,7 +144,7 @@
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": false
+"ok": true
 },
 {
 "name": "Runway",
@@ -330,11 +330,32 @@
 ],
 "items": [
 {
+"t": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+"u": "https://data.pewdiepie.com/",
+"s": "Hacker News",
+"c": "Kjør selv",
+"ts": 1798891096
+},
+{
+"t": "Teaching Novice Computing and Programming in the Agentic AI Era",
+"u": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+"s": "Hacker News",
+"c": "Koding og agenter",
+"ts": 1798890515
+},
+{
 "t": "China's proposed AI law would protect open-source developers from liability",
 "u": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
 "s": "The Decoder",
 "c": "Kjør selv",
 "ts": 1798888882
+},
+{
+"t": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798884188
 },
 {
 "t": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
@@ -517,13 +538,6 @@
 "s": "Hacker News",
 "c": "Nye verktøy",
 "ts": 1798818140
-},
-{
-"t": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798817971
 },
 {
 "t": "2027 will be the year of the AI backlash",
