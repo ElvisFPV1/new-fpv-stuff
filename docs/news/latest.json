@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T15:44:06Z",
+"updated": "2027-01-02T15:51:58Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 24
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -244,6 +244,13 @@
 }
 ],
 "items": [
+{
+"t": "Drones Attacked Area Around Russian Azot Chemical Plant for Several Hours Straight",
+"u": "https://militarnyi.com/en/news/drones-attacked-area-around-russian-azot-chemical-plant-for-several-hours-straight/",
+"s": "Militarnyi",
+"c": "Krigen i Ukraina",
+"ts": 1798904306
+},
 {
 "t": "US Special Operations Buys $2M of AI Drones Without Competition",
 "u": "https://dronexl.co/2027/01/02/soceur-hornet-bumblebee-drones-2-million-no-competition/",
