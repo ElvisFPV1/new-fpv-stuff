@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:23:28Z",
+"updated": "2027-01-02T18:36:20Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -103,8 +103,8 @@
 },
 {
 "name": "Breaking Defense",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Oscar Liang",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -1819,13 +1819,6 @@
 "s": "NRK",
 "c": "Krigen i Ukraina",
 "ts": 1798313996
-},
-{
-"t": "Quantum Systems Wins NATO Twister Drone Deal, No Orders Announced",
-"u": "https://dronexl.co/2026/12/26/quantum-systems-twister-nato-nspa-framework-contract/",
-"s": "DroneXL",
-"c": "Europa",
-"ts": 1798309680
 }
 ],
 "nodate": [

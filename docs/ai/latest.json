@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:23:28Z",
+"updated": "2027-01-02T18:36:20Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -400,6 +400,13 @@
 "ts": 1798903951
 },
 {
+"t": "- the-decoder.com",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUko4TVFrRVFYZnN6cW9kVGR6Z082eTFSbTYzSEtTOHYzMjBnal9JS2FsdGI5aEhIWEtvNXdKR1FObmRkOFU1R3JkQ3JQUXJZcWNDc3hCYWdTMG9WaTVERFVoTkk3ZnRqVWpNUWdxWnl4LUN3aGdyc2lrdjFOR184dTBrV2ZKNWJFUG9Lenl2cTVHc2VHSndIUVZhQXNDOENLUEFmSU9UNzN1MDlKYlJoRzgtRGJRM3Bt?oc=5",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798903819
+},
+{
 "t": "Letting AI suggest research topics could narrow the scope of science",
 "u": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
 "s": "The Decoder",
@@ -435,6 +442,13 @@
 "ts": 1798895651
 },
 {
+"t": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzOTF5dHJaTEVULTJmQ3dCWXJ1YVFhN0lXMllfdEtTMkJXYWx0YnBlZU5ULWZIMTgtQTFiN3cxMTV0RzZVZDZUT2RKbzlULTNGQVVta2R6YmlYR01DTWthbUlYdXA0aHpY?oc=5",
+"s": "The Register",
+"c": "AI ellers",
+"ts": 1798893360
+},
+{
 "t": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
 "u": "https://data.pewdiepie.com/",
 "s": "Hacker News",
@@ -454,13 +468,6 @@
 "s": "The Decoder",
 "c": "Kjør selv",
 "ts": 1798888882
-},
-{
-"t": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzOTF5dHJaTEVULTJmQ3dCWXJ1YVFhN0lXMllfdEtTMkJXYWx0YnBlZU5ULWZIMTgtQTFiN3cxMTV0RzZVZDZUT2RKbzlULTNGQVVta2R6YmlYR01DTWthbUlYdXA0aHpY?oc=5",
-"s": "The Register",
-"c": "AI ellers",
-"ts": 1798885035
 },
 {
 "t": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
@@ -643,13 +650,6 @@
 "s": "SiliconANGLE",
 "c": "AI ellers",
 "ts": 1798817456
-},
-{
-"t": "- the-decoder.com",
-"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOGNWQl96QVNyNWhoaWc5LVZsekx6RGRXdE9NbUxPQXB6ZkJ1djBJb1FCcUQ5VU1GQl9ldnVIRHJWWmcyXzBsS0ROTnBNNk1jV0tSMmpweVE3dEZtOWRENXJDT0hGcHlHNy1FODN4czZvZWxQSmZKT2U2Q1BMYzdPTDhRdFNCaW5rYXRacWJKVWJtNVpqdGU4aUdfek8yaXRPRTNZOUEyQ2JXSGdTamxGd00tdk16V213ZlhXSko1UkRRNi1nR0pOSFM4Vk10d0NlbEVvM3ZmNGtTdFBpTjlGVmZJS0FGUQ?oc=5",
-"s": "The Decoder",
-"c": "AI ellers",
-"ts": 1798817192
 },
 {
 "t": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
@@ -2274,13 +2274,6 @@
 "s": "TechCrunch",
 "c": "AI ellers",
 "ts": 1798320632
-},
-{
-"t": "Study finds AI chatbots abandon safe medical advice when users push back",
-"u": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-"s": "TechCrunch",
-"c": "Chatboter og modeller",
-"ts": 1798309512
 }
 ],
 "nodate": [
