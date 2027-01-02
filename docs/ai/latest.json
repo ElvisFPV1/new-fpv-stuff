@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T13:23:44Z",
+"updated": "2027-01-02T13:32:21Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -330,7 +330,7 @@
 ],
 "items": [
 {
-"t": "Developers keep rubber-stamping requests from AI agents, so Google is automating the checks",
+"t": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
 "u": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
 "s": "The Decoder",
 "c": "Koding og agenter",
