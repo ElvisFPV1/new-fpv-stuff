@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T07:02:04Z",
+"updated": "2027-01-02T07:41:56Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 14
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -229,6 +229,13 @@
 }
 ],
 "items": [
+{
+"t": "RYDR Aero, an Australian company founded in 2026 with a vision to make personal flight as commonplace as driving a car",
+"u": "https://www.suasnews.com/2027/01/rydr-aero-an-australian-company-founded-in-2026-with-a-vision-to-make-personal-flight-as-commonplace-as-driving-a-car/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798873873
+},
 {
 "t": "Iran: Har startet droneangrep mot amerikanske baser",
 "u": "https://www.nrk.no/nyheter/iran_-har-startet-droneangrep-mot-amerikanske-baser-1.18099222",
