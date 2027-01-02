@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:03:45Z",
+"updated": "2027-01-02T01:21:26Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "2026 in LLMs: The year of tools in a loop",
+"u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+"s": "Simon Willison",
+"c": "Chatboter og modeller",
+"ts": 1798847898
+},
 {
 "t": "Plaud says a hacker may have accessed your private recordings and conversations",
 "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
