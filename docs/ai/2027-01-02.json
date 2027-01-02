@@ -1,0 +1,266 @@
+{
+  "date": "2027-01-02",
+  "title": "Plaud: fremmede har hentet lydopptak – og Meta deler sanger i spor gratis",
+  "intro": "Bruker du en AI-opptaker fra Plaud, bør du sjekke e-posten i dag. Ellers er det stille i romjula, så vi har også tatt med noen gode verktøy fra de siste dagene i desember som ikke er omtalt her før: gratis stemmestyring av Mac, et program som skiller vokal fra musikk, og en enkel vei inn i AI på egen maskin.",
+  "sections": [
+    {
+      "name": "Nye verktøy",
+      "stories": [
+        {
+          "title": "flyhigh: styr Mac-en med stemmen, gratis og med AI-en du selv velger",
+          "image": "https://www.techjuice.pk/wp-content/uploads/2026/12/free-skydive-alternative-flyhigh-feature.jpg",
+          "imageCredit": "TechJuice",
+          "imageAlt": "Illustrasjon til saken om flyhigh for Mac",
+          "paras": [
+            "flyhigh er et lite program som åpner apper, klikker, skriver og ordner filer på Mac når du ber om det. Det presenteres som et gratis alternativ til OpenAIs Skydive, som ifølge TechJuice krever macOS 26 og et av de dyrere abonnementene. flyhigh skal klare seg med macOS 11 og bruker nesten ikke minne.",
+            "Du installerer med én linje i Terminal og gir tilgang til mikrofon og Tilgjengelighet. Stemmedelen er en egen nedlasting på 77 MB. Programmet er gratis til privat bruk, men ikke kommersielt. Du kobler til en AI-modell selv, og den kan koste penger hvis den ikke kjører på din egen maskin.",
+            "Vær litt forsiktig: Det du sier, teksten i vinduet foran og titlene på vinduene sendes til modellen du velger. Bare en lokal modell holder alt på Mac-en. Utvikleren har kun testet på Intel, ikke på Apple-brikker, og ingen uavhengige har prøvd påstanden om at det er bedre enn andre. Les installasjonsskriptet før du kjører det."
+          ],
+          "links": [
+            {
+              "name": "GitHub – flyhigh",
+              "url": "https://github.com/hirodefi/flyhigh"
+            },
+            {
+              "name": "TechJuice",
+              "url": "https://www.techjuice.pk/flyhigh-free-skydive-alternative-mac/"
+            }
+          ]
+        },
+        {
+          "title": "Hermes Mobile: styr din egen AI-agent fra iPhone",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&resize=1200,628",
+          "imageCredit": "9to5Mac",
+          "imageAlt": "Hermes Mobile på iPhone",
+          "paras": [
+            "Nous Research har en app for deg som kjører Hermes Agent, en AI med åpen kildekode som utfører oppgaver på din egen maskin eller server. Fra telefonen kan du snakke med agenten, følge flere på én gang og sette opp faste oppgaver. Den støtter også Siri, Snarveier og lås med Face ID.",
+            "Appen finnes til iPhone og iPad med versjon 26 eller nyere, og til Android. 9to5Mac skriver at den er gratis å laste ned, mens Thurrott oppgir 9,99 dollar i måneden eller 4,99 i uka. Sjekk derfor hva App Store viser før du starter et abonnement. Kildene sier ikke noe om norske priser.",
+            "Uten en Hermes-agent som allerede kjører et sted, har du liten nytte av appen. 9to5Mac advarer om at skytjenesten Hermes Cloud kan koste opptil 60 prosent mer når du kjøper gjennom appen i USA enn direkte."
+          ],
+          "links": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/"
+            },
+            {
+              "name": "Thurrott",
+              "url": "https://www.thurrott.com/a-i/345016/hermes-agent-1-0-comes-to-mobile"
+            },
+            {
+              "name": "App Store",
+              "url": "https://apps.apple.com/app/id6807440627"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bilde, video og lyd",
+      "stories": [
+        {
+          "title": "Meta Stem Fission skiller vokal, trommer og bass – gratis på egen maskin",
+          "image": "https://pasqualepillitteri.it/uploads/img/news/meta-stem-fission-separa-voce-strumenti-cover.webp",
+          "imageCredit": "Pasquale Pillitteri",
+          "imageAlt": "Illustrasjon til saken om Meta Stem Fission",
+          "paras": [
+            "Stem Fission fra Meta deler en ferdig låt i fire spor: vokal, trommer, bass og resten. Det er nyttig hvis du vil lage karaoke, øve på et instrument eller bruke vokalen i en miks. Både program og modeller er gratis med MIT-lisens, og du trenger ingen konto.",
+            "Det finnes ingen vanlig app. Du installerer det fra GitHub og kjører det i terminalen. Den lille modellen trenger rundt 4 GB skjermkortminne og den store rundt 7 GB. Et NVIDIA-kort anbefales. Uten det brukes prosessoren, men Meta har ikke oppgitt hvor lang tid det tar, heller ikke på Mac. Du kan høre eksempler på stemfission.com først.",
+            "Gitar og tangenter havner sammen i sporet for «resten». I Metas egen blindtest fikk resultatet 3,89 poeng, mot 2,85 for det mye brukte programmet Demucs, men det var bare elleve personer som lyttet. Resultater på konsertopptak eller dårlig lyd er ikke lagt fram."
+          ],
+          "links": [
+            {
+              "name": "Pasquale Pillitteri",
+              "url": "https://pasqualepillitteri.it/en/news/49735/meta-stem-fission-remove-vocals-from-songs"
+            },
+            {
+              "name": "explainx.ai",
+              "url": "https://explainx.ai/blog/meta-stem-fission-open-source-music-stem-separation-mit-license-beats-logic-pro-demucs-december-2026"
+            },
+            {
+              "name": "GitHub – Stem Fission",
+              "url": "https://github.com/facebookresearch/stem-fission"
+            }
+          ]
+        },
+        {
+          "title": "Ideogram Canvas lager hele bildeserier i én omgang",
+          "image": "https://i.ytimg.com/vi/30ieWgeICbM/maxresdefault.jpg",
+          "imageCredit": "Ideogram / YouTube",
+          "imageAlt": "Bilde fra Ideograms video om Canvas",
+          "paras": [
+            "I den nye utgaven av Ideogram Canvas kobler du sammen bokser for tekst, bilde, video og 3D. Oppsettet lagres, så du kan kjøre det på nytt med andre bilder eller tekster. Ett eksempel er fire antrekk, tre språk og tre formater, som gir 36 annonser på én gang.",
+            "Du kan velge mellom Ideograms egen modell og flere andre, blant dem Nano Banana 3 og Kling 4.0. Ifølge Geekiki betaler du med kreditter uten å måtte ha abonnement, og et vanlig bilde koster omtrent 4 til 6 cent. Regn ut hele serien før du starter, for alle kombinasjonene telles.",
+            "Det kjører i nettleseren. Vær klar over at bilder laget med gratisutgaven av Ideogram er synlige for andre, ifølge Laptop251. Kildene er uenige om hvilke funksjoner som er med gratis, så se på prissiden før du planlegger noe større."
+          ],
+          "links": [
+            {
+              "name": "Geekiki",
+              "url": "https://geekiki.com/blog/ideogram-canvas-texto-imagem-video-3d-fluxos-reutilizaveis?lang=en"
+            },
+            {
+              "name": "Laptop251",
+              "url": "https://laptop251.com/ideogram-canvas-what-the-infinite-ai-image-workspace-does-and-costs/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Koding og agenter",
+      "stories": [
+        {
+          "title": "Lag en iPhone-app med Codex og prøv den i nettleseren",
+          "image": "https://www.igeeksblog.com/wp-content/uploads/2026/12/codex-cloud-iphone-app-preview-featured.jpg",
+          "imageCredit": "iGeeksBlog",
+          "imageAlt": "Forhåndsvisning av en iPhone-app i Codex Cloud",
+          "paras": [
+            "Codex Cloud i ChatGPT kan nå vise en levende forhåndsvisning av iPhone- og iPad-apper mens de blir laget. Arbeidet skjer på OpenAIs maskiner, så du kan beskrive en idé fra telefonen og teste resultatet uten å ha Xcode, Apples utviklerprogram.",
+            "Det krever ChatGPT Plus, Pro eller Business. Gratis og Go er ikke med. Funksjonen kom 28. desember og virker på nett, datamaskin og mobil. Kildene nevner ikke Norge spesielt.",
+            "Skal appen faktisk inn på telefonen din, trenger du fortsatt en Mac med Xcode. Forhåndsvisningen støtter heller ikke alt i SwiftUI, Apples verktøy for å bygge skjermbilder. Dette passer derfor best til å prøve ut en idé. OpenAI lagrer arbeidsmiljøet i inntil sju dager."
+          ],
+          "links": [
+            {
+              "name": "iGeeksBlog",
+              "url": "https://www.igeeksblog.com/codex-cloud-iphone-app-previews/"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+            }
+          ]
+        },
+        {
+          "title": "Google vil gi gratis plass til apper laget med Codex og Claude Code",
+          "paras": [
+            "Google AI Studio skal snart kunne legge ut apper som er laget med konkurrentenes kodeverktøy, blant dem Codex og Claude Code. Det sa Logan Kilpatrick i Google 27. desember. Foreløpig er det bare for noen få testere, og verken dato eller grenser for bruken er kjent.",
+            "Vil du ikke vente, kan du allerede bygge og publisere en app inne i AI Studio. Startnivået gir opptil ti gratis apper til personlige kontoer som oppfyller kravene, uten betalingskort. Jobbkontoer i Workspace er ikke med. Bruker appen AI når den kjører, betales det for seg."
+          ],
+          "links": [
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/paullovelace/google-ai-studio-will-let-codex-and-claude-code-deploy-apps-free-rival-agents-get-hosting-but-2lhl"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kjør selv",
+      "stories": [
+        {
+          "title": "Slik kommer du i gang med AI på egen maskin",
+          "image": "https://pasqualepillitteri.it/uploads/img/news/ai-in-locale-2027-da-dove-cominciare-cover.webp",
+          "imageCredit": "Pasquale Pillitteri",
+          "imageAlt": "Illustrasjon til guiden om lokal AI",
+          "paras": [
+            "Med en lokal modell blir samtalene liggende på maskinen din, og du slipper abonnement. To nye guider gir omtrent samme råd: Sjekk først hvor mye minne du har, installer ett program, og last ned en modell som får plass.",
+            "LM Studio er et greit sted å starte. Det er til Mac med Apple-brikke og macOS 14 eller nyere, Windows og Linux, og 16 GB minne anbefales. Ollama er alternativet, også for Intel-Mac, men der går det bare på prosessoren.",
+            "Med 8 GB minne kan du prøve qwen3.5:4b, som er på 3,3 GB. Med 16 GB foreslår den ene guiden qwen3.5:9b på 6,6 GB, mens den andre anbefaler 24 GB på Mac for samme modell. Blir maskinen treg, går du ned et hakk. Unngå modeller som slutter på «:cloud» i Ollama, for de kjører på en server og ikke hos deg."
+          ],
+          "links": [
+            {
+              "name": "Pasquale Pillitteri – startguide",
+              "url": "https://pasqualepillitteri.it/en/news/51590/how-to-start-with-local-ai-in-2027"
+            },
+            {
+              "name": "Dev Repository – modeller etter minne",
+              "url": "https://dev-repository.com/en/best-local-llms-january-2027-vram-mac-guide/"
+            }
+          ]
+        },
+        {
+          "title": "PewDiePie har lagt ut sin egen AI-modell, Ajax-9B",
+          "image": "https://hol.org/blog/ajax-9b-weights/opengraph-image",
+          "imageCredit": "HOL",
+          "imageAlt": "Illustrasjon til saken om Ajax-9B",
+          "paras": [
+            "YouTube-profilen Felix Kjellberg, kjent som PewDiePie, har gjort modellen Ajax-9B tilgjengelig for alle. Den er en tilpasset utgave av Qwen 3.5 og er laget for å gjøre oppgaver i hans eget gratisprogram Odysseus. Lisensen er Apache 2.0.",
+            "Det finnes egne utgaver for Mac med Apple-brikke, og den minste av dem er på rundt 7,5 GB og ment for maskiner med 16 GB minne. Andre kan bruke GGUF-filer fra omtrent 6 GB. På Hugging Face heter kontoen «pewdsiepie», med en ekstra s, så se etter den riktige.",
+            "Modellen er endret slik at den sjeldnere sier nei, og testresultatene er hans egne. Viktigst: På Windows kjører agenten kommandoer uten avskjerming, med samme tilgang som deg, og vernet mot skjulte instruksjoner er avslått fra start. Bruk den ikke på en maskin med viktige filer før du har satt deg inn i innstillingene."
+          ],
+          "links": [
+            {
+              "name": "HOL",
+              "url": "https://hol.org/blog/ajax-9b-weights"
+            },
+            {
+              "name": "Windows Forum",
+              "url": "https://windowsforum.com/news/pewdiepies-ajax-9b-qwen-based-local-ai-for-odysseus-windows-hardware-and-security.459481/"
+            },
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/pewdsiepie/Ajax-9B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI ellers",
+      "stories": [
+        {
+          "title": "Plaud: fremmede har hatt tilgang til kunders opptak – sjekk dette nå",
+          "image": "https://www.androidpure.com/wp-content/uploads/2027/01/plaud-note-ai-voice-recorder-front.webp",
+          "imageCredit": "Android Pure",
+          "imageAlt": "Plaud Note, en AI-opptaker",
+          "paras": [
+            "Plaud, som lager små AI-opptakere for møter og samtaler, sier at uvedkommende har fått tak i lydopptak, utskrifter og AI-sammendrag fra en del brukere. Filene lå i selskapets skylagring. Innbruddet ble oppdaget 15. desember, men først 31. desember var det klart hvilke filer det gjaldt.",
+            "Plaud sier tilgangen er stengt, at politiet er varslet, og at det ikke er sett tegn til misbruk. Selskapet oppgir ikke hvor mange som er rammet. Du får foreløpig heller ikke se hvilke av dine egne filer det gjelder, men det skal komme.",
+            "Se etter varsel i e-posten, også i søppelposten. Ikke trykk på lenker i den, men skriv inn security.plaud.ai/notice selv, for slike saker blir ofte utnyttet av svindlere. Slå på totrinnsbekreftelse. Har du tatt opp andre, kan det være riktig å si fra til dem. Plaud tilbyr 90 ekstra dager med abonnement som plaster på såret."
+          ],
+          "links": [
+            {
+              "name": "Android Pure",
+              "url": "https://www.androidpure.com/plaud-data-breach-recordings/"
+            },
+            {
+              "name": "SmartScope",
+              "url": "https://smartscope.blog/en/blog/plaud-unauthorized-access-recordings-check-emails-enable-2fa-2027/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic beklager og vil granske egen datainnsamling",
+          "image": "https://cdn.theoutpost.ai/files/article_577357_IZHORTPCJ_5_KF_5_NFMHHB_6_KB_32_BM_1798790567633_cc6397333a.jpg",
+          "imageCredit": "The Outpost",
+          "imageAlt": "Illustrasjon til saken om Anthropics gransking",
+          "paras": [
+            "Etter de to personvernsakene vi har skrevet om de siste dagene, har Anthropics teknologisjef Rahul Patil beklaget at selskapet var for tregt med å fortelle om dem. Anthropic skal gå gjennom hva som samles inn og hvilke leverandører som får data, kutte det som ikke trengs, og offentliggjøre prinsipper for personvern.",
+            "Den skjulte kontrollen i Claude-programmet gikk ifølge selskapet fra 15. til 27. desember på under ti prosent av kontoene og leste ikke samtaler eller dokumenter. Slettingen er i gang. Rådet fra i går står: Oppdater appene og start Claude på nytt."
+          ],
+          "links": [
+            {
+              "name": "The Outpost",
+              "url": "https://theoutpost.ai/news-story/anthropic-apologizes-for-slow-disclosure-of-privacy-incidents-and-orders-audits-39094/"
+            }
+          ]
+        },
+        {
+          "title": "New York krever varsel om alvorlige AI-hendelser innen 72 timer",
+          "image": "https://media.nacionale.kabineti.net/uploads/desk_dc490c25b8_472baa992b.jpg",
+          "imageCredit": "Nacionale",
+          "imageAlt": "Illustrasjon til saken om AI-loven i New York",
+          "paras": [
+            "Fra 1. januar må selskapene bak de aller største AI-modellene melde fra til delstaten New York innen 72 timer hvis noe alvorlig skjer. Er det umiddelbar fare, er fristen 24 timer. De må også legge fram en plan for sikkerheten. Boten kan bli opptil én million dollar første gang og tre millioner ved gjentakelse.",
+            "Loven gjelder utviklere med over 500 millioner dollar i omsetning. Seks står i registeret, blant dem OpenAI, Anthropic og Google. Appene du bruker til daglig, endres ikke av loven."
+          ],
+          "links": [
+            {
+              "name": "Nacionale",
+              "url": "https://www.nacionale.com/en/articles/what-is-new-york-raise-act-ai-safety-law-january-1-2027-who-it-covers-72-hour-reporting"
+            },
+            {
+              "name": "New York State DFS",
+              "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Gjør du bare én ting i dag: Har du en Plaud, se etter varselet og slå på totrinnsbekreftelse. Har du ikke det, er LM Studio et fint lite helgeprosjekt."
+}

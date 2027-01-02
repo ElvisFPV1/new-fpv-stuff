@@ -1,5 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI-nyheter</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai</link><description>Daglige AI-nyheter på norsk</description><language>nb</language><atom:link href="https://elvisfpv1.github.io/new-fpv-stuff/ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>flyhigh: styr Mac-en med stemmen, gratis og med AI-en du selv velger</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/flyhigh-styr-mac-en-med-stemmen-gratis-og-med-ai-en-du-selv</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/flyhigh-styr-mac-en-med-stemmen-gratis-og-med-ai-en-du-selv</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>flyhigh er et lite program som åpner apper, klikker, skriver og ordner filer på Mac når du ber om det. Det presenteres som et gratis alternativ til OpenAIs Skydive, som ifølge TechJuice krever macOS 26 og et av de dyrere abonnementene. flyhigh skal klare seg med macOS 11 og bruker nesten ikke minne.
+
+Du installerer med én linje i Terminal og gir tilgang til mikrofon og Tilgjengelighet. Stemmedelen er en egen nedlasting på 77 MB. Programmet er gratis til privat bruk, men ikke kommersielt. Du kobler til en AI-modell selv, og den kan koste penger hvis den ikke kjører på din egen maskin.
+
+Vær litt forsiktig: Det du sier, teksten i vinduet foran og titlene på vinduene sendes til modellen du velger. Bare en lokal modell holder alt på Mac-en. Utvikleren har kun testet på Intel, ikke på Apple-brikker, og ingen uavhengige har prøvd påstanden om at det er bedre enn andre. Les installasjonsskriptet før du kjører det.
+
+Kilder: GitHub – flyhigh, TechJuice</description></item>
+<item><title>Hermes Mobile: styr din egen AI-agent fra iPhone</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/hermes-mobile-styr-din-egen-ai-agent-fra-iphone</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/hermes-mobile-styr-din-egen-ai-agent-fra-iphone</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>Nous Research har en app for deg som kjører Hermes Agent, en AI med åpen kildekode som utfører oppgaver på din egen maskin eller server. Fra telefonen kan du snakke med agenten, følge flere på én gang og sette opp faste oppgaver. Den støtter også Siri, Snarveier og lås med Face ID.
+
+Appen finnes til iPhone og iPad med versjon 26 eller nyere, og til Android. 9to5Mac skriver at den er gratis å laste ned, mens Thurrott oppgir 9,99 dollar i måneden eller 4,99 i uka. Sjekk derfor hva App Store viser før du starter et abonnement. Kildene sier ikke noe om norske priser.
+
+Uten en Hermes-agent som allerede kjører et sted, har du liten nytte av appen. 9to5Mac advarer om at skytjenesten Hermes Cloud kan koste opptil 60 prosent mer når du kjøper gjennom appen i USA enn direkte.
+
+Kilder: 9to5Mac, Thurrott, App Store</description></item>
+<item><title>Meta Stem Fission skiller vokal, trommer og bass – gratis på egen maskin</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/meta-stem-fission-skiller-vokal-trommer-og-bass-gratis-pa-eg</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/meta-stem-fission-skiller-vokal-trommer-og-bass-gratis-pa-eg</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>Bilde, video og lyd</category><description>Stem Fission fra Meta deler en ferdig låt i fire spor: vokal, trommer, bass og resten. Det er nyttig hvis du vil lage karaoke, øve på et instrument eller bruke vokalen i en miks. Både program og modeller er gratis med MIT-lisens, og du trenger ingen konto.
+
+Det finnes ingen vanlig app. Du installerer det fra GitHub og kjører det i terminalen. Den lille modellen trenger rundt 4 GB skjermkortminne og den store rundt 7 GB. Et NVIDIA-kort anbefales. Uten det brukes prosessoren, men Meta har ikke oppgitt hvor lang tid det tar, heller ikke på Mac. Du kan høre eksempler på stemfission.com først.
+
+Gitar og tangenter havner sammen i sporet for «resten». I Metas egen blindtest fikk resultatet 3,89 poeng, mot 2,85 for det mye brukte programmet Demucs, men det var bare elleve personer som lyttet. Resultater på konsertopptak eller dårlig lyd er ikke lagt fram.
+
+Kilder: Pasquale Pillitteri, explainx.ai, GitHub – Stem Fission</description></item>
+<item><title>Ideogram Canvas lager hele bildeserier i én omgang</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/ideogram-canvas-lager-hele-bildeserier-i-en-omgang</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/ideogram-canvas-lager-hele-bildeserier-i-en-omgang</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>Bilde, video og lyd</category><description>I den nye utgaven av Ideogram Canvas kobler du sammen bokser for tekst, bilde, video og 3D. Oppsettet lagres, så du kan kjøre det på nytt med andre bilder eller tekster. Ett eksempel er fire antrekk, tre språk og tre formater, som gir 36 annonser på én gang.
+
+Du kan velge mellom Ideograms egen modell og flere andre, blant dem Nano Banana 3 og Kling 4.0. Ifølge Geekiki betaler du med kreditter uten å måtte ha abonnement, og et vanlig bilde koster omtrent 4 til 6 cent. Regn ut hele serien før du starter, for alle kombinasjonene telles.
+
+Det kjører i nettleseren. Vær klar over at bilder laget med gratisutgaven av Ideogram er synlige for andre, ifølge Laptop251. Kildene er uenige om hvilke funksjoner som er med gratis, så se på prissiden før du planlegger noe større.
+
+Kilder: Geekiki, Laptop251</description></item>
+<item><title>Lag en iPhone-app med Codex og prøv den i nettleseren</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/lag-en-iphone-app-med-codex-og-prov-den-i-nettleseren</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/lag-en-iphone-app-med-codex-og-prov-den-i-nettleseren</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>Koding og agenter</category><description>Codex Cloud i ChatGPT kan nå vise en levende forhåndsvisning av iPhone- og iPad-apper mens de blir laget. Arbeidet skjer på OpenAIs maskiner, så du kan beskrive en idé fra telefonen og teste resultatet uten å ha Xcode, Apples utviklerprogram.
+
+Det krever ChatGPT Plus, Pro eller Business. Gratis og Go er ikke med. Funksjonen kom 28. desember og virker på nett, datamaskin og mobil. Kildene nevner ikke Norge spesielt.
+
+Skal appen faktisk inn på telefonen din, trenger du fortsatt en Mac med Xcode. Forhåndsvisningen støtter heller ikke alt i SwiftUI, Apples verktøy for å bygge skjermbilder. Dette passer derfor best til å prøve ut en idé. OpenAI lagrer arbeidsmiljøet i inntil sju dager.
+
+Kilder: iGeeksBlog, The Next Web</description></item>
+<item><title>Google vil gi gratis plass til apper laget med Codex og Claude Code</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/google-vil-gi-gratis-plass-til-apper-laget-med-codex-og-clau</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/google-vil-gi-gratis-plass-til-apper-laget-med-codex-og-clau</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>Koding og agenter</category><description>Google AI Studio skal snart kunne legge ut apper som er laget med konkurrentenes kodeverktøy, blant dem Codex og Claude Code. Det sa Logan Kilpatrick i Google 27. desember. Foreløpig er det bare for noen få testere, og verken dato eller grenser for bruken er kjent.
+
+Vil du ikke vente, kan du allerede bygge og publisere en app inne i AI Studio. Startnivået gir opptil ti gratis apper til personlige kontoer som oppfyller kravene, uten betalingskort. Jobbkontoer i Workspace er ikke med. Bruker appen AI når den kjører, betales det for seg.
+
+Kilder: DEV Community</description></item>
+<item><title>Slik kommer du i gang med AI på egen maskin</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/slik-kommer-du-i-gang-med-ai-pa-egen-maskin</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/slik-kommer-du-i-gang-med-ai-pa-egen-maskin</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>Kjør selv</category><description>Med en lokal modell blir samtalene liggende på maskinen din, og du slipper abonnement. To nye guider gir omtrent samme råd: Sjekk først hvor mye minne du har, installer ett program, og last ned en modell som får plass.
+
+LM Studio er et greit sted å starte. Det er til Mac med Apple-brikke og macOS 14 eller nyere, Windows og Linux, og 16 GB minne anbefales. Ollama er alternativet, også for Intel-Mac, men der går det bare på prosessoren.
+
+Med 8 GB minne kan du prøve qwen3.5:4b, som er på 3,3 GB. Med 16 GB foreslår den ene guiden qwen3.5:9b på 6,6 GB, mens den andre anbefaler 24 GB på Mac for samme modell. Blir maskinen treg, går du ned et hakk. Unngå modeller som slutter på «:cloud» i Ollama, for de kjører på en server og ikke hos deg.
+
+Kilder: Pasquale Pillitteri – startguide, Dev Repository – modeller etter minne</description></item>
+<item><title>PewDiePie har lagt ut sin egen AI-modell, Ajax-9B</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/pewdiepie-har-lagt-ut-sin-egen-ai-modell-ajax-9b</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/pewdiepie-har-lagt-ut-sin-egen-ai-modell-ajax-9b</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>Kjør selv</category><description>YouTube-profilen Felix Kjellberg, kjent som PewDiePie, har gjort modellen Ajax-9B tilgjengelig for alle. Den er en tilpasset utgave av Qwen 3.5 og er laget for å gjøre oppgaver i hans eget gratisprogram Odysseus. Lisensen er Apache 2.0.
+
+Det finnes egne utgaver for Mac med Apple-brikke, og den minste av dem er på rundt 7,5 GB og ment for maskiner med 16 GB minne. Andre kan bruke GGUF-filer fra omtrent 6 GB. På Hugging Face heter kontoen «pewdsiepie», med en ekstra s, så se etter den riktige.
+
+Modellen er endret slik at den sjeldnere sier nei, og testresultatene er hans egne. Viktigst: På Windows kjører agenten kommandoer uten avskjerming, med samme tilgang som deg, og vernet mot skjulte instruksjoner er avslått fra start. Bruk den ikke på en maskin med viktige filer før du har satt deg inn i innstillingene.
+
+Kilder: HOL, Windows Forum, Hugging Face</description></item>
+<item><title>Plaud: fremmede har hatt tilgang til kunders opptak – sjekk dette nå</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/plaud-fremmede-har-hatt-tilgang-til-kunders-opptak-sjekk-det</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/plaud-fremmede-har-hatt-tilgang-til-kunders-opptak-sjekk-det</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>AI ellers</category><description>Plaud, som lager små AI-opptakere for møter og samtaler, sier at uvedkommende har fått tak i lydopptak, utskrifter og AI-sammendrag fra en del brukere. Filene lå i selskapets skylagring. Innbruddet ble oppdaget 15. desember, men først 31. desember var det klart hvilke filer det gjaldt.
+
+Plaud sier tilgangen er stengt, at politiet er varslet, og at det ikke er sett tegn til misbruk. Selskapet oppgir ikke hvor mange som er rammet. Du får foreløpig heller ikke se hvilke av dine egne filer det gjelder, men det skal komme.
+
+Se etter varsel i e-posten, også i søppelposten. Ikke trykk på lenker i den, men skriv inn security.plaud.ai/notice selv, for slike saker blir ofte utnyttet av svindlere. Slå på totrinnsbekreftelse. Har du tatt opp andre, kan det være riktig å si fra til dem. Plaud tilbyr 90 ekstra dager med abonnement som plaster på såret.
+
+Kilder: Android Pure, SmartScope, The Verge</description></item>
+<item><title>Anthropic beklager og vil granske egen datainnsamling</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/anthropic-beklager-og-vil-granske-egen-datainnsamling</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/anthropic-beklager-og-vil-granske-egen-datainnsamling</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>AI ellers</category><description>Etter de to personvernsakene vi har skrevet om de siste dagene, har Anthropics teknologisjef Rahul Patil beklaget at selskapet var for tregt med å fortelle om dem. Anthropic skal gå gjennom hva som samles inn og hvilke leverandører som får data, kutte det som ikke trengs, og offentliggjøre prinsipper for personvern.
+
+Den skjulte kontrollen i Claude-programmet gikk ifølge selskapet fra 15. til 27. desember på under ti prosent av kontoene og leste ikke samtaler eller dokumenter. Slettingen er i gang. Rådet fra i går står: Oppdater appene og start Claude på nytt.
+
+Kilder: The Outpost</description></item>
+<item><title>New York krever varsel om alvorlige AI-hendelser innen 72 timer</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/new-york-krever-varsel-om-alvorlige-ai-hendelser-innen-72-ti</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-02/new-york-krever-varsel-om-alvorlige-ai-hendelser-innen-72-ti</guid><pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate><category>AI ellers</category><description>Fra 1. januar må selskapene bak de aller største AI-modellene melde fra til delstaten New York innen 72 timer hvis noe alvorlig skjer. Er det umiddelbar fare, er fristen 24 timer. De må også legge fram en plan for sikkerheten. Boten kan bli opptil én million dollar første gang og tre millioner ved gjentakelse.
+
+Loven gjelder utviklere med over 500 millioner dollar i omsetning. Seks står i registeret, blant dem OpenAI, Anthropic og Google. Appene du bruker til daglig, endres ikke av loven.
+
+Kilder: Nacionale, New York State DFS</description></item>
 <item><title>Elyx: gratis designprogram der ChatGPT eller Claude gjør endringene</title><link>https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/elyx-gratis-designprogram-der-chatgpt-eller-claude-gjor-endr</link><guid isPermaLink="true">https://elvisfpv1.github.io/new-fpv-stuff/#ai/2027-01-01/elyx-gratis-designprogram-der-chatgpt-eller-claude-gjor-endr</guid><pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate><category>Nye verktøy</category><description>To av grunnleggerne bak Sketch har laget Elyx, et program for å tegne skjermbilder og nettsider sammen med AI. Det kom ut av betatesting 17. desember. Du markerer noe på lerretet, trykker Kommando-J og skriver hva du vil ha endret, for eksempel at en knapp skal synes bedre.
 
 Programmet har ingen egen AI. Du kobler til abonnementet du allerede har på ChatGPT eller Claude, og det er grensene der som gjelder. Redigeringsprogrammet er gratis på Mac, Windows og Linux, og du trenger ikke konto hos Elyx. Gratisutgaven kjører én AI-agent om gangen.
