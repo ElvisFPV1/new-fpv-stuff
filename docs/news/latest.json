@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T12:51:50Z",
+"updated": "2027-01-02T13:11:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -1748,13 +1748,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798304400
-},
-{
-"t": "KrateoSky Launches With a New Model for Building an American Drone Giant",
-"u": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
-"s": "DroneLife",
-"c": "Resten av verden",
-"ts": 1798290019
 }
 ],
 "nodate": [
