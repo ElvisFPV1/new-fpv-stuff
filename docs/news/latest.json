@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T13:11:50Z",
+"updated": "2027-01-02T14:12:09Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 14
 },
 {
 "name": "Defense Express",
@@ -1838,6 +1838,7 @@
 "https://en.defence-ua.com/weapon_and_tech/what_is_this_drone_matryoshka_concept_unveiled_in_us_could_it_actually_work-20578.html",
 "https://militarnyi.com/en/news/drones-attack-sites-in-russian-rostov-on-don-causing-power-supply-problems/",
 "https://militarnyi.com/en/news/japan-cuts-missile-purchases-drone-orders/",
+"https://militarnyi.com/en/news/liutyi-drones-carry-out-large-scale-attack-on-russias-perm/",
 "https://united24media.com/defense-tech/german-ukrainian-defense-venture-rolls-out-10000-drones-in-ten-months-and-is-already-scaling-up-25236",
 "https://united24media.com/defense-tech/germanys-new-eur67b-space-weapons-plan-includes-lasers-jamming-and-robotic-satellites-24934",
 "https://united24media.com/defense-tech/meet-pike-and-stryzh-ukraines-new-strike-drones-with-satellite-connectivity-and-extended-range-25123",

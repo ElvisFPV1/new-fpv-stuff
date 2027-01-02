@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T14:09:47Z",
+"updated": "2027-01-02T14:12:09Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -139,7 +139,7 @@
 {
 "name": "Adobe Blog",
 "url": "https://blog.adobe.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Canva",
