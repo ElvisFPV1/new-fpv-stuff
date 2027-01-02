@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T16:10:00Z",
+"updated": "2027-01-02T16:21:33Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -449,13 +449,6 @@
 "ts": 1798852487
 },
 {
-"t": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798845840
-},
-{
 "t": "Fluid: GPU machines for AI agents that you can pause and fork",
 "u": "https://www.producthunt.com/products/fluid-8",
 "s": "Product Hunt",
@@ -624,6 +617,13 @@
 "ts": 1798817192
 },
 {
+"t": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798817040
+},
+{
 "t": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
 "u": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
 "s": "Hacker News",
@@ -782,7 +782,7 @@
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
 "s": "Reuters",
 "c": "AI ellers",
-"ts": 1798761720
+"ts": 1798761903
 },
 {
 "t": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
