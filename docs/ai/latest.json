@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T14:51:46Z",
+"updated": "2027-01-02T15:08:54Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -2218,13 +2218,6 @@
 "s": "SiliconANGLE",
 "c": "AI ellers",
 "ts": 1798300820
-},
-{
-"t": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-"u": "https://spectrum.ieee.org/analog-ai-chips",
-"s": "IEEE Spectrum",
-"c": "AI ellers",
-"ts": 1798297202
 }
 ],
 "nodate": [
