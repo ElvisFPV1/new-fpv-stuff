@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T15:11:56Z",
+"updated": "2027-01-02T15:22:05Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -330,6 +330,13 @@
 ],
 "items": [
 {
+"t": "Letting AI suggest research topics could narrow the scope of science",
+"u": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798902660
+},
+{
 "t": "New US limits on China's access to advanced AI chip technology take effect",
 "u": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
 "s": "The Decoder",
@@ -398,13 +405,6 @@
 "s": "The Decoder",
 "c": "AI ellers",
 "ts": 1798883201
-},
-{
-"t": "US restricts China's access to AI chips following Nvidia scandal",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798868946
 },
 {
 "t": "iClare Mail: Open-source email client with an AI agent you control",
@@ -608,6 +608,13 @@
 "s": "Reuters",
 "c": "AI ellers",
 "ts": 1798815375
+},
+{
+"t": "US restricts China's access to AI chips following Nvidia scandal",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798813860
 },
 {
 "t": "Ask HN: What tools are you using to avoid AI lock in?",
