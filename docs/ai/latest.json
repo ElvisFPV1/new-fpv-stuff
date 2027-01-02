@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T13:42:13Z",
+"updated": "2027-01-02T14:09:47Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -139,7 +139,7 @@
 {
 "name": "Adobe Blog",
 "url": "https://blog.adobe.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "Canva",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "Can indie games survive 2027? Developers fear AI slop is burying creativity",
+"u": "https://www.creativebloq.com/news/can-indie-games-survive-2027-developers-fear-ai-slop-is-burying-creativity",
+"s": "Creative Bloq",
+"c": "Koding og agenter",
+"ts": 1798898400
+},
 {
 "t": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
 "u": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
