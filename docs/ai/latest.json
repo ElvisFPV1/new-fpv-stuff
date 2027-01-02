@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T19:22:19Z",
+"updated": "2027-01-02T19:25:13Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -344,13 +344,6 @@
 "ts": 1798916005
 },
 {
-"t": "Plaud says a hacker may have accessed your private recordings and conversations",
-"u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-"s": "The Verge",
-"c": "AI ellers",
-"ts": 1798915337
-},
-{
 "t": "A bad week for Anthropic and privacy",
 "u": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
 "s": "TechCrunch",
@@ -491,6 +484,13 @@
 "ts": 1798888882
 },
 {
+"t": "Canva Connector for ChatGPT: Create & Edit Designs",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSU5sM2VwMzJEd3VQclMxQVRwZWJkVmx2V3pHNUpBeU1KLTF1NzFWOGtHQXZpSkd0eHhSeWxPUzZBbVJhdGM3V0FOOUtPUm5uOUpYMWxCdkFvdG9tVFE?oc=5",
+"s": "Canva",
+"c": "Bilde, video og lyd",
+"ts": 1798886969
+},
+{
 "t": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
 "u": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
 "s": "The Decoder",
@@ -524,6 +524,13 @@
 "s": "Product Hunt",
 "c": "Nye verktøy",
 "ts": 1798841917
+},
+{
+"t": "Plaud says a hacker may have accessed your private recordings and conversations",
+"u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798840518
 },
 {
 "t": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
