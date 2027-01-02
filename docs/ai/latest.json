@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:36:20Z",
+"updated": "2027-01-02T18:46:02Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -144,7 +144,7 @@
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": true
+"ok": false
 },
 {
 "name": "Runway",
