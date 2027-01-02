@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T15:08:54Z",
+"updated": "2027-01-02T15:32:31Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -244,6 +244,20 @@
 }
 ],
 "items": [
+{
+"t": "Henderson Police Drones Head for 2027 Launch With a Smaller Grant",
+"u": "https://dronexl.co/2027/01/02/henderson-police-drone-first-responder-725000-grant/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798902780
+},
+{
+"t": "California Drone Pilots Now Risk $75,000 for Interfering at Wildfires",
+"u": "https://dronexl.co/2027/01/02/california-ab-1749-drone-wildfire-penalty-75000/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798901760
+},
 {
 "t": "Cuba’s Drone Program Relies Heavily on China, US Spy Chiefs Say",
 "u": "https://dronexl.co/2027/01/02/cuba-drone-program-china-parts-intelligence-letter/",

@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T15:22:05Z",
+"updated": "2027-01-02T15:32:31Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,41 @@
 }
 ],
 "items": [
+{
+"t": "Remindly",
+"u": "https://www.futuretools.io/tools/remindly-df7ba0b2",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798903951
+},
+{
+"t": "VoicePixie",
+"u": "https://www.futuretools.io/tools/voicepixie-0963cb3a",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798903951
+},
+{
+"t": "CursorMake",
+"u": "https://www.futuretools.io/tools/cursormake-7ad6b1d3",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798903951
+},
+{
+"t": "LayerGrab",
+"u": "https://www.futuretools.io/tools/layergrab-6ce5cd54",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798903951
+},
+{
+"t": "NotebookLM Ultra Exporter",
+"u": "https://www.futuretools.io/tools/notebooklm-ultra-exporter-9e0fc189",
+"s": "FutureTools",
+"c": "Nye verktøy",
+"ts": 1798903951
+},
 {
 "t": "Letting AI suggest research topics could narrow the scope of science",
 "u": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
@@ -2471,6 +2506,13 @@
 "https://www.futuretools.io/tools/mixinflow-46ab18b5",
 "https://www.futuretools.io/tools/slop-sans-04064748",
 "https://www.futuretools.io/tools/firegoat-893f2c84",
-"https://www.toolify.ai/tool/l-a-studio"
+"https://www.toolify.ai/tool/l-a-studio",
+"https://www.futuretools.io/tools/filterprompt-03581a15",
+"https://www.futuretools.io/tools/notebooklm-ultra-exporter-9e0fc189",
+"https://www.futuretools.io/tools/kivren-181b87c0",
+"https://www.futuretools.io/tools/voicepixie-0963cb3a",
+"https://www.futuretools.io/tools/cursormake-7ad6b1d3",
+"https://www.futuretools.io/tools/layergrab-6ce5cd54",
+"https://www.futuretools.io/tools/remindly-df7ba0b2"
 ]
 }
