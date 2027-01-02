@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T09:51:06Z",
+"updated": "2027-01-02T10:01:04Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -2176,13 +2176,6 @@
 "s": "Wired",
 "c": "Chatboter og modeller",
 "ts": 1798281000
-},
-{
-"t": "You’ll Need to Update Your Phone More Often Now",
-"u": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-"s": "Wired",
-"c": "AI ellers",
-"ts": 1798279200
 }
 ],
 "nodate": [

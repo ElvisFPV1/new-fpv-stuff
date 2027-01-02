@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T07:45:34Z",
+"updated": "2027-01-02T10:01:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -1771,6 +1771,7 @@
 "https://digitalstate.gov.ua/news/tech/brave1-to-present-ukrainian-drones-and-defense-tech-to-us-investors",
 "https://digitalstate.gov.ua/news/tech/ukraine-launches-national-student-fpv-drone-racing-league-to-boost-miltech-skills",
 "https://digitalstate.gov.ua/news/tech/v-ukrayini-zapuskaiut-mission-control-yedynu-tsyfrovu-systemu-upravlinnia-dronamy",
+"https://en.defence-ua.com/analysis/25_of_the_force_35_of_russian_casualties_how_ukraines_drone_branch_rewrote_modern_warfare-20940.html",
 "https://en.defence-ua.com/analysis/fp_2_behemoth_darts_blyskavka_hornet_how_ukraines_middle_strike_attack_drones_are_used_against_russia_deployment_evolution_of_class-20820.html",
 "https://en.defence-ua.com/analysis/jet_powered_drones_account_for_up_to_100_of_some_russian_air_attacks_on_ukraine-20877.html",
 "https://en.defence-ua.com/analysis/since_1990s_russians_have_wanted_to_launch_jet_powered_drones_from_their_bm_30_smerch_mlrs_how_is_project_progressing-20666.html",
