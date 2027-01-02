@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:36:20Z",
+"updated": "2027-01-02T19:41:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,8 +13,8 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 30
 },
 {
 "name": "Politiforum",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -99,12 +99,12 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 20
+"n": 19
 },
 {
 "name": "Breaking Defense",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 15
 },
 {
 "name": "Oscar Liang",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -1812,13 +1812,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798315380
-},
-{
-"t": "Polen: Russisk drone krenkte polsk luftrom",
-"u": "https://www.nrk.no/nyheter/polen_-russisk-drone-krenkte-polsk-luftrom-1.18098478",
-"s": "NRK",
-"c": "Krigen i Ukraina",
-"ts": 1798313996
 }
 ],
 "nodate": [

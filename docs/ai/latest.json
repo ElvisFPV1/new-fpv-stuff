@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T19:34:37Z",
+"updated": "2027-01-02T19:41:57Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -351,6 +351,13 @@
 "ts": 1798916005
 },
 {
+"t": "Canva Connector for ChatGPT: Create & Edit Designs",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSU5sM2VwMzJEd3VQclMxQVRwZWJkVmx2V3pHNUpBeU1KLTF1NzFWOGtHQXZpSkd0eHhSeWxPUzZBbVJhdGM3V0FOOUtPUm5uOUpYMWxCdkFvdG9tVFE?oc=5",
+"s": "Canva",
+"c": "Bilde, video og lyd",
+"ts": 1798914334
+},
+{
 "t": "A bad week for Anthropic and privacy",
 "u": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
 "s": "TechCrunch",
@@ -477,6 +484,13 @@
 "ts": 1798891096
 },
 {
+"t": "PewDiePie releases ‘uncensored’ AI model he trained at home",
+"u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798891096
+},
+{
 "t": "Teaching Novice Computing and Programming in the Agentic AI Era",
 "u": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
 "s": "Hacker News",
@@ -489,13 +503,6 @@
 "s": "The Decoder",
 "c": "Kjør selv",
 "ts": 1798888882
-},
-{
-"t": "Canva Connector for ChatGPT: Create & Edit Designs",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSU5sM2VwMzJEd3VQclMxQVRwZWJkVmx2V3pHNUpBeU1KLTF1NzFWOGtHQXZpSkd0eHhSeWxPUzZBbVJhdGM3V0FOOUtPUm5uOUpYMWxCdkFvdG9tVFE?oc=5",
-"s": "Canva",
-"c": "Bilde, video og lyd",
-"ts": 1798886969
 },
 {
 "t": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
