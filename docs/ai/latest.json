@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T07:52:04Z",
+"updated": "2027-01-02T08:02:04Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -342,6 +342,20 @@
 "s": "Hacker News",
 "c": "Chatboter og modeller",
 "ts": 1798852487
+},
+{
+"t": "Fluid: GPU machines for AI agents that you can pause and fork",
+"u": "https://www.producthunt.com/products/fluid-8",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798842706
+},
+{
+"t": "Lusor: Let your AI agent use real apps on iPhone and Android",
+"u": "https://www.producthunt.com/products/lusor",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798841917
 },
 {
 "t": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -1042,6 +1056,13 @@
 "s": "Hacker News",
 "c": "Nye verktøy",
 "ts": 1798704001
+},
+{
+"t": "Pastry: A Mac design app you share with Claude, Codex and Cursor",
+"u": "https://www.producthunt.com/products/pastry-2",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798701417
 },
 {
 "t": "Kelvin: Design circuit boards by hand or by prompt",
@@ -2120,13 +2141,6 @@
 "s": "Wired",
 "c": "AI ellers",
 "ts": 1798279200
-},
-{
-"t": "Tundra: Ampere-first LLM inference engine.",
-"u": "https://github.com/alesha-pro/Tundra",
-"s": "GitHub",
-"c": "Kjør selv",
-"ts": 1798272049
 }
 ],
 "nodate": [
