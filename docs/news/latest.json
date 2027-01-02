@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T12:08:38Z",
+"updated": "2027-01-02T12:51:50Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -244,6 +244,13 @@
 }
 ],
 "items": [
+{
+"t": "On some F-Drones production lines, 80% of the workers are women. Among them are former manicurists and eyelash extension artists.",
+"u": "https://dev.ua/en/news/maistry-manikiuru-miltech-1798885551",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798894020
+},
 {
 "t": "\"Coming soon.\" SkyFall, known for its P1-SUN interceptor drones, has released a teaser of a possible interceptor missile",
 "u": "https://dev.ua/en/news/tyzer-rakety-perekhopliuvacha-skyfall-1798889234",
