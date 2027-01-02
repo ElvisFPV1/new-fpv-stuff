@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T05:11:54Z",
+"updated": "2027-01-02T05:28:55Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Product Hunt",
