@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T19:41:57Z",
+"updated": "2027-01-02T19:51:54Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 19
+"n": 18
 },
 {
 "name": "Breaking Defense",
@@ -259,6 +259,13 @@
 }
 ],
 "items": [
+{
+"t": "Would a TBS Mojito GT Answer the Navy’s $5,000 ISR Flying Wing Call?",
+"u": "https://www.suasnews.com/2027/01/would-a-tbs-mojito-gt-answer-the-navys-5000-isr-flying-wing-call/",
+"s": "sUAS News",
+"c": "Resten av verden",
+"ts": 1798918349
+},
 {
 "t": "Omaha's New Year's Drone Show Took 400 Drones, Six People, Six Months",
 "u": "https://dronexl.co/2027/01/02/omaha-new-years-eve-drone-show-400-drones-fantasy-verge-aero/",

@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T19:41:57Z",
+"updated": "2027-01-02T19:51:54Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "Product Hunt",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": true
+"ok": false
 },
 {
 "name": "Hugging Face",
@@ -268,6 +268,21 @@
 ]
 },
 {
+"t": "We do open source, and how that is changing in ubiquitous AI",
+"c": "Kjør selv",
+"ts": 1798915940,
+"l": [
+{
+"s": "Hacker News",
+"u": "https://www.pushing-pixels.org/2026/12/31/why-we-do-open-source-and-how-that-is-changing-in-the-world-of-ubiquitous-ai.html"
+},
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/"
+}
+]
+},
+{
 "t": "US restricts China's access to AI chips following Nvidia scandal",
 "c": "AI ellers",
 "ts": 1798910392,
@@ -298,21 +313,6 @@
 ]
 },
 {
-"t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-"c": "Chatboter og modeller",
-"ts": 1798819311,
-"l": [
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
-},
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
-}
-]
-},
-{
 "t": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
 "c": "Koding og agenter",
 "ts": 1798803832,
@@ -330,11 +330,25 @@
 ],
 "items": [
 {
+"t": "6 Years of Work Stolen with AI: Felt Like \"A Stab in the Chest\"",
+"u": "https://www.levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest/",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798918564
+},
+{
 "t": "Plaud says a hacker may have accessed your private recordings and conversations",
 "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
 "s": "The Verge",
 "c": "AI ellers",
 "ts": 1798917276
+},
+{
+"t": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+"u": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798916716
 },
 {
 "t": "Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
@@ -349,6 +363,13 @@
 "s": "TechCrunch",
 "c": "AI ellers",
 "ts": 1798916005
+},
+{
+"t": "We do open source, and how that is changing in ubiquitous AI",
+"u": "https://www.pushing-pixels.org/2026/12/31/why-we-do-open-source-and-how-that-is-changing-in-the-world-of-ubiquitous-ai.html",
+"s": "Hacker News",
+"c": "Kjør selv",
+"ts": 1798915940
 },
 {
 "t": "Canva Connector for ChatGPT: Create & Edit Designs",
@@ -491,7 +512,7 @@
 "ts": 1798891096
 },
 {
-"t": "Teaching Novice Computing and Programming in the Agentic AI Era",
+"t": "Teaching novice computing and programming in the agentic AI era",
 "u": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
 "s": "Hacker News",
 "c": "Koding og agenter",
@@ -521,9 +542,9 @@
 {
 "t": "2026 in LLMs: The year of tools in a loop",
 "u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-"s": "Hacker News",
+"s": "Simon Willison",
 "c": "Chatboter og modeller",
-"ts": 1798852487
+"ts": 1798847898
 },
 {
 "t": "Fluid: GPU machines for AI agents that you can pause and fork",
