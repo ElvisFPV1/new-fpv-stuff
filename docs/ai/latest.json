@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T13:11:51Z",
+"updated": "2027-01-02T13:21:56Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -139,7 +139,7 @@
 {
 "name": "Adobe Blog",
 "url": "https://blog.adobe.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "Canva",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "Developers keep rubber-stamping requests from AI agents, so Google is automating the checks",
+"u": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+"s": "The Decoder",
+"c": "Koding og agenter",
+"ts": 1798895651
+},
 {
 "t": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
 "u": "https://data.pewdiepie.com/",
@@ -691,7 +698,7 @@
 "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
 "s": "Reuters",
 "c": "AI ellers",
-"ts": 1798765551
+"ts": 1798765500
 },
 {
 "t": "River AI releases cutting-edge River-1-Base model developed in 60 days",
