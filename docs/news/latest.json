@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:21:26Z",
+"updated": "2027-01-02T01:51:57Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 17
+"n": 18
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 14
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -229,6 +229,13 @@
 }
 ],
 "items": [
+{
+"t": "Iran: Har startet droneangrep mot amerikanske baser",
+"u": "https://www.nrk.no/nyheter/iran_-har-startet-droneangrep-mot-amerikanske-baser-1.18099222",
+"s": "NRK",
+"c": "Norge",
+"ts": 1798854302
+},
 {
 "t": "Indian Wells Joins Sheriff Drone Program, Asks Residents Afterward",
 "u": "https://dronexl.co/2027/01/01/indian-wells-riverside-sheriff-drone-first-responder-meeting-january-4/",
