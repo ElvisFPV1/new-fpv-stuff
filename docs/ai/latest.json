@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T07:45:34Z",
+"updated": "2027-01-02T07:52:04Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -44,12 +44,12 @@
 {
 "name": "Reuters",
 "url": "https://www.reuters.com/technology/",
-"ok": false
+"ok": true
 },
 {
 "name": "The Register",
 "url": "https://www.theregister.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "ZDNET",
@@ -124,7 +124,7 @@
 {
 "name": "PetaPixel",
 "url": "https://petapixel.com/",
-"ok": false
+"ok": true
 },
 {
 "name": "No Film School",
@@ -144,7 +144,7 @@
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": false
+"ok": true
 },
 {
 "name": "Runway",
@@ -1310,7 +1310,7 @@
 "ts": 1798637214
 },
 {
-"t": "Stem Fission by Meta: Split any song into vocals, drums, bass and the rest",
+"t": "Stem Fission by Meta: Turn a video into a moving 3D model",
 "u": "https://www.producthunt.com/products/meta",
 "s": "Product Hunt",
 "c": "Nye verktøy",
