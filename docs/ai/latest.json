@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T14:12:09Z",
+"updated": "2027-01-02T14:25:45Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -329,6 +329,13 @@
 }
 ],
 "items": [
+{
+"t": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+"u": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+"s": "The Decoder",
+"c": "Koding og agenter",
+"ts": 1798899140
+},
 {
 "t": "Can indie games survive 2027? Developers fear AI slop is burying creativity",
 "u": "https://www.creativebloq.com/news/can-indie-games-survive-2027-developers-fear-ai-slop-is-burying-creativity",

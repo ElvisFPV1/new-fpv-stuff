@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T14:12:09Z",
+"updated": "2027-01-02T14:25:45Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": true,
-"n": 1
+"ok": false,
+"n": 0
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 14
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1801,6 +1801,7 @@
 "https://en.defence-ua.com/news/ukraines_3rd_assault_brigade_uses_ground_robot_to_tow_american_m119_howitzer_video-20651.html",
 "https://en.defence-ua.com/news/ukraines_armed_forces_use_klyn_drone_swarm_controlled_by_single_operator_in_combat_for_first_time-20732.html",
 "https://en.defence-ua.com/news/ukraines_forces_strike_russian_rubicon_drone_center_in_occupied_berdiansk_for_third_time-20655.html",
+"https://en.defence-ua.com/news/ukraines_myrotvorets_ground_robot_can_carry_as_much_cargo_as_50_soldiers-20955.html",
 "https://en.defence-ua.com/news/ukraines_national_guard_hits_russian_rocket_artillery_and_infantry_in_drone_operations-20846.html",
 "https://en.defence-ua.com/news/ukraines_sbs_strikes_primorsko_akhtarsk_airfield_used_to_launch_shahed_drones-20809.html",
 "https://en.defence-ua.com/news/ukrainian_air_defenses_shoot_down_more_than_8500_russian_uavs_in_one_week-20821.html",
