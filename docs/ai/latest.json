@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T19:51:54Z",
+"updated": "2027-01-02T20:01:56Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -104,7 +104,7 @@
 {
 "name": "Toolify",
 "url": "https://www.toolify.ai/",
-"ok": false
+"ok": true
 },
 {
 "name": "Hugging Face",
@@ -542,9 +542,9 @@
 {
 "t": "2026 in LLMs: The year of tools in a loop",
 "u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-"s": "Simon Willison",
+"s": "Hacker News",
 "c": "Chatboter og modeller",
-"ts": 1798847898
+"ts": 1798852487
 },
 {
 "t": "Fluid: GPU machines for AI agents that you can pause and fork",
