@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:35:03Z",
+"updated": "2027-01-02T17:43:04Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 10
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -213,6 +213,21 @@
 ]
 },
 {
+"t": "DJI Updates Four Enterprise Drones for Rules It Doesn't Name",
+"c": "Resten av verden",
+"ts": 1798910160,
+"l": [
+{
+"s": "DroneXL",
+"u": "https://dronexl.co/2027/01/02/dji-enterprise-firmware-regulatory-matrice-400-matrice-4-5t-mavic-3e/"
+},
+{
+"s": "DroneDJ",
+"u": "https://dronedj.com/2027/01/01/dji-matrice-enterprise-drone-firmware/"
+}
+]
+},
+{
 "t": "\"Coming soon.\" SkyFall, known for its P1-SUN interceptor drones, has released a teaser of a possible interceptor missile",
 "c": "Krigen i Ukraina",
 "ts": 1798890240,
@@ -244,6 +259,13 @@
 }
 ],
 "items": [
+{
+"t": "DJI Updates Four Enterprise Drones for Rules It Doesn't Name",
+"u": "https://dronexl.co/2027/01/02/dji-enterprise-firmware-regulatory-matrice-400-matrice-4-5t-mavic-3e/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798910160
+},
 {
 "t": "Echodyne Is Hiring a Senior PCB Design Engineer in Kirkland",
 "u": "https://dronexl.co/2027/01/02/echodyne-is-hiring-a-senior-pcb-design-engineer-in-kirkland/",
