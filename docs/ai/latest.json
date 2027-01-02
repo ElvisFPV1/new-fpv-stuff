@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:10:16Z",
+"updated": "2027-01-02T18:21:00Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -268,17 +268,17 @@
 ]
 },
 {
-"t": "New US limits on China's access to advanced AI chip technology take effect",
+"t": "US restricts China's access to AI chips following Nvidia scandal",
 "c": "AI ellers",
-"ts": 1798900009,
+"ts": 1798910392,
 "l": [
-{
-"s": "The Decoder",
-"u": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/"
-},
 {
 "s": "Reuters",
 "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5"
+},
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/"
 }
 ]
 },
@@ -307,8 +307,8 @@
 "u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
 },
 {
-"s": "TLDR AI",
-"u": "https://tldr.tech/ai/2026-12-31"
+"s": "SiliconANGLE",
+"u": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
 }
 ]
 },
@@ -330,11 +330,32 @@
 ],
 "items": [
 {
+"t": "A bad week for Anthropic and privacy",
+"u": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+"s": "TechCrunch",
+"c": "AI ellers",
+"ts": 1798913550
+},
+{
 "t": "Ponder This Challenge - January 2027 - The Busy Beaver Alarm Clock",
 "u": "https://research.ibm.com/blog/ponder-this-january-2027?utm_medium=rss&utm_source=rss",
 "s": "IBM Research",
 "c": "AI ellers",
 "ts": 1798911000
+},
+{
+"t": "US restricts China's access to AI chips following Nvidia scandal",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798910392
+},
+{
+"t": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVm9IYW5pRVA1RlZrRGFmcFphek5CX25zbFB4VHFWdVVTdHBKdlgxZlg5UmVWWkl1Z0JrMWlJam1MbmRJNlk0U2s1b1JyaXJUWlFYWjJMOEpTdWRXQWhQZlpORTUzX1lLa09ieEhZUjB0QXBRbzlnUWNSRzNqMWdsbUQyM3lHbzM1TnJ6M3kxenFNQUFlZEgwaEo0c3N0YlFnWnd2NjltaTFtSVlIdmRTYldKVEtabmpobG9RSTVn?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798909185
 },
 {
 "t": "AI doesn't seem to have lifted productivity",
@@ -657,13 +678,6 @@
 "s": "Reuters",
 "c": "AI ellers",
 "ts": 1798815375
-},
-{
-"t": "US restricts China's access to AI chips following Nvidia scandal",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798813860
 },
 {
 "t": "Ask HN: What tools are you using to avoid AI lock in?",

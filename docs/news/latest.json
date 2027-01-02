@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:10:15Z",
+"updated": "2027-01-02T18:21:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -259,6 +259,13 @@
 }
 ],
 "items": [
+{
+"t": "Omaha's New Year's Drone Show Took 400 Drones, Six People, Six Months",
+"u": "https://dronexl.co/2027/01/02/omaha-new-years-eve-drone-show-400-drones-fantasy-verge-aero/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798912260
+},
 {
 "t": "DJI Updates Four Enterprise Drones for Rules It Doesn't Name",
 "u": "https://dronexl.co/2027/01/02/dji-enterprise-firmware-regulatory-matrice-400-matrice-4-5t-mavic-3e/",
@@ -1819,13 +1826,6 @@
 "s": "DroneXL",
 "c": "Europa",
 "ts": 1798309680
-},
-{
-"t": "Trump Says Nvidia Chips in Iranian Drones 'Aren't Very Good'",
-"u": "https://dronexl.co/2026/12/26/trump-nvidia-chips-iranian-drones-not-very-good/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798308900
 }
 ],
 "nodate": [
