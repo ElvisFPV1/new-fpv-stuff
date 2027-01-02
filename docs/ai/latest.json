@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T02:30:50Z",
+"updated": "2027-01-02T02:40:38Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -1476,6 +1476,13 @@
 "s": "Hugging Face",
 "c": "Kjør selv",
 "ts": 1798577237
+},
+{
+"t": "Ajax-9B (image text to text) from pewdsiepie",
+"u": "https://huggingface.co/pewdsiepie/Ajax-9B",
+"s": "Hugging Face",
+"c": "Kjør selv",
+"ts": 1798577225
 },
 {
 "t": "Datasette video advent calendar retrospective",
