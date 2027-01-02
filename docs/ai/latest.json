@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T06:01:56Z",
+"updated": "2027-01-02T06:13:52Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -330,11 +330,18 @@
 ],
 "items": [
 {
+"t": "US restricts China's access to AI chips following Nvidia scandal",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798868946
+},
+{
 "t": "2026 in LLMs: The year of tools in a loop",
 "u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-"s": "Simon Willison",
+"s": "Hacker News",
 "c": "Chatboter og modeller",
-"ts": 1798847898
+"ts": 1798852487
 },
 {
 "t": "Plaud says a hacker may have accessed your private recordings and conversations",
