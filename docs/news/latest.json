@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T10:31:59Z",
+"updated": "2027-01-02T10:51:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 14
 },
 {
 "name": "Defense Express",
@@ -1733,13 +1733,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798282620
-},
-{
-"t": "Liutyi Drones Carry Out Large-Scale Attack on Russia’s Perm",
-"u": "https://militarnyi.com/en/news/liutyi-drones-carry-out-large-scale-attack-on-russias-perm/",
-"s": "Militarnyi",
-"c": "Krigen i Ukraina",
-"ts": 1798281534
 }
 ],
 "nodate": [

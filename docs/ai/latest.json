@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T10:31:59Z",
+"updated": "2027-01-02T10:51:06Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -561,6 +561,13 @@
 "ts": 1798812739
 },
 {
+"t": "Anthropic to audit data practices, vendor ties after privacy incidents",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798812429
+},
+{
 "t": "Ask HN: What career will you switch to when AI replaces developers?",
 "u": "https://news.ycombinator.com/item?id=51146328",
 "s": "Hacker News",
@@ -629,13 +636,6 @@
 "s": "The Register",
 "c": "AI ellers",
 "ts": 1798779649
-},
-{
-"t": "Anthropic to audit data practices, vendor ties after privacy incidents",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798773240
 },
 {
 "t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
