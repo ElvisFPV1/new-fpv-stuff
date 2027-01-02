@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:13:05Z",
+"updated": "2027-01-02T17:35:03Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -1818,13 +1818,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798307160
-},
-{
-"t": "Florida Police Flew Three Drones in Search for Porch Theft Suspect",
-"u": "https://dronexl.co/2026/12/26/st-cloud-police-three-drones-porch-pirate-arrest/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798306380
 }
 ],
 "nodate": [
