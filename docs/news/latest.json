@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T15:32:31Z",
+"updated": "2027-01-02T15:44:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -13,13 +13,13 @@
 },
 {
 "name": "Forsvarets forum",
-"ok": true,
-"n": 30
+"ok": false,
+"n": 0
 },
 {
 "name": "Politiforum",
-"ok": true,
-"n": 24
+"ok": false,
+"n": 0
 },
 {
 "name": "NRK",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": true,
-"n": 18
+"ok": false,
+"n": 0
 },
 {
 "name": "Unmanned Airspace",
@@ -68,8 +68,8 @@
 },
 {
 "name": "Droneblog",
-"ok": true,
-"n": 10
+"ok": false,
+"n": 0
 },
 {
 "name": "DroneLife",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 15
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -244,6 +244,13 @@
 }
 ],
 "items": [
+{
+"t": "US Special Operations Buys $2M of AI Drones Without Competition",
+"u": "https://dronexl.co/2027/01/02/soceur-hornet-bumblebee-drones-2-million-no-competition/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798903860
+},
 {
 "t": "Henderson Police Drones Head for 2027 Launch With a Smaller Grant",
 "u": "https://dronexl.co/2027/01/02/henderson-police-drone-first-responder-725000-grant/",
