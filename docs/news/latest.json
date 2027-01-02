@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:53:00Z",
+"updated": "2027-01-02T18:10:15Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -99,7 +99,7 @@
 {
 "name": "The War Zone",
 "ok": true,
-"n": 19
+"n": 20
 },
 {
 "name": "Breaking Defense",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": true,
-"n": 50
+"ok": false,
+"n": 0
 },
 {
 "name": "Defense Express",
@@ -1826,13 +1826,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798308900
-},
-{
-"t": "Japan's $82.8B Defense Budget Funds 3 of 17 MQ-9B Drones in Year One",
-"u": "https://dronexl.co/2026/12/26/japan-record-defense-budget-drones-mq-9b/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798308060
 }
 ],
 "nodate": [

@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:43:04Z",
+"updated": "2027-01-02T18:10:16Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -298,6 +298,21 @@
 ]
 },
 {
+"t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+"c": "Chatboter og modeller",
+"ts": 1798819311,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+},
+{
+"s": "TLDR AI",
+"u": "https://tldr.tech/ai/2026-12-31"
+}
+]
+},
+{
 "t": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
 "c": "Koding og agenter",
 "ts": 1798803832,
@@ -311,21 +326,6 @@
 "u": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
 }
 ]
-},
-{
-"t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
-"c": "AI ellers",
-"ts": 1798769074,
-"l": [
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/"
-},
-{
-"s": "Reuters",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
-}
-]
 }
 ],
 "items": [
@@ -335,6 +335,13 @@
 "s": "IBM Research",
 "c": "AI ellers",
 "ts": 1798911000
+},
+{
+"t": "AI doesn't seem to have lifted productivity",
+"u": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798907562
 },
 {
 "t": "Remindly",
