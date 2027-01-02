@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T08:52:52Z",
+"updated": "2027-01-02T08:55:56Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -84,7 +84,7 @@
 {
 "name": "There's An AI For That",
 "url": "https://theresanaiforthat.com/",
-"ok": true
+"ok": false
 },
 {
 "name": "Product Hunt",
@@ -370,6 +370,13 @@
 "s": "The Verge",
 "c": "AI ellers",
 "ts": 1798840518
+},
+{
+"t": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+"u": "https://spacexsi.com/legal/terms-of-service",
+"s": "Hacker News",
+"c": "Chatboter og modeller",
+"ts": 1798839854
 },
 {
 "t": "Detecting speech without AI in just 18 KiB of C",
