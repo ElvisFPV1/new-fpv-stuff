@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T18:46:02Z",
+"updated": "2027-01-02T18:52:58Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -144,7 +144,7 @@
 {
 "name": "Canva",
 "url": "https://www.canva.com/newsroom/",
-"ok": false
+"ok": true
 },
 {
 "name": "Runway",
@@ -330,6 +330,13 @@
 ],
 "items": [
 {
+"t": "Plaud says a hacker may have accessed your private recordings and conversations",
+"u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798915337
+},
+{
 "t": "A bad week for Anthropic and privacy",
 "u": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
 "s": "TechCrunch",
@@ -503,13 +510,6 @@
 "s": "Product Hunt",
 "c": "Nye verktøy",
 "ts": 1798841917
-},
-{
-"t": "Plaud says a hacker may have accessed your private recordings and conversations",
-"u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-"s": "The Verge",
-"c": "AI ellers",
-"ts": 1798840518
 },
 {
 "t": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
