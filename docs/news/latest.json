@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T14:25:45Z",
+"updated": "2027-01-02T14:51:46Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -28,8 +28,8 @@
 },
 {
 "name": "CUAS Hub",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 18
 },
 {
 "name": "Unmanned Airspace",
@@ -118,8 +118,8 @@
 },
 {
 "name": "First Quadcopter",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 1
 },
 {
 "name": "Airbuzz",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -244,6 +244,13 @@
 }
 ],
 "items": [
+{
+"t": "Cuba Confirms It Built Drones at Bombed Site, Claims 6-Mile Range",
+"u": "https://dronexl.co/2027/01/02/cuba-confirms-drone-factory-six-mile-range/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798899660
+},
 {
 "t": "On some F-Drones production lines, 80% of the workers are women. Among them are former manicurists and eyelash extension artists.",
 "u": "https://dev.ua/en/news/maistry-manikiuru-miltech-1798885551",
