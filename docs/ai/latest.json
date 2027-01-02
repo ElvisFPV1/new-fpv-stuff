@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T14:25:45Z",
+"updated": "2027-01-02T14:31:43Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -268,6 +268,21 @@
 ]
 },
 {
+"t": "New US limits on China's access to advanced AI chip technology take effect",
+"c": "AI ellers",
+"ts": 1798900009,
+"l": [
+{
+"s": "The Decoder",
+"u": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/"
+},
+{
+"s": "Reuters",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5"
+}
+]
+},
+{
 "t": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
 "c": "AI ellers",
 "ts": 1798822607,
@@ -311,24 +326,16 @@
 "u": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
 }
 ]
-},
-{
-"t": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
-"c": "AI ellers",
-"ts": 1798769074,
-"l": [
-{
-"s": "SiliconANGLE",
-"u": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/"
-},
-{
-"s": "Reuters",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
-}
-]
 }
 ],
 "items": [
+{
+"t": "New US limits on China's access to advanced AI chip technology take effect",
+"u": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+"s": "The Decoder",
+"c": "AI ellers",
+"ts": 1798900009
+},
 {
 "t": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
 "u": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
