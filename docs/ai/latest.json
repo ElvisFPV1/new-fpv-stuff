@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T19:25:13Z",
+"updated": "2027-01-02T19:34:37Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -330,6 +330,13 @@
 ],
 "items": [
 {
+"t": "Plaud says a hacker may have accessed your private recordings and conversations",
+"u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+"s": "The Verge",
+"c": "AI ellers",
+"ts": 1798917276
+},
+{
 "t": "Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
 "u": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
 "s": "The Decoder",
@@ -524,13 +531,6 @@
 "s": "Product Hunt",
 "c": "Nye verktøy",
 "ts": 1798841917
-},
-{
-"t": "Plaud says a hacker may have accessed your private recordings and conversations",
-"u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-"s": "The Verge",
-"c": "AI ellers",
-"ts": 1798840518
 },
 {
 "t": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
