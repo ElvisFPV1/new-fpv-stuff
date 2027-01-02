@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:32:11Z",
+"updated": "2027-01-02T02:30:50Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -342,6 +342,13 @@
 "s": "The Verge",
 "c": "AI ellers",
 "ts": 1798840518
+},
+{
+"t": "Detecting speech without AI in just 18 KiB of C",
+"u": "https://arxiv.org/abs/2612.49265",
+"s": "Hacker News",
+"c": "Bilde, video og lyd",
+"ts": 1798836843
 },
 {
 "t": "Lía Studio: AI studio for creating product photography, ads, and video content",
