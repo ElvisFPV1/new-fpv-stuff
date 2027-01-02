@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T16:10:00Z",
+"updated": "2027-01-02T16:32:06Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 50
+"n": 15
 },
 {
 "name": "Defense Express",
@@ -244,6 +244,13 @@
 }
 ],
 "items": [
+{
+"t": "Ukraine Stopped 34 of 46 Jet Drones as Russia's New Year Truce Ended",
+"u": "https://dronexl.co/2027/01/02/russia-resumes-drone-strikes-new-year-truce-ends-sumy/",
+"s": "DroneXL",
+"c": "Krigen i Ukraina",
+"ts": 1798905960
+},
 {
 "t": "Hegseth Confirms Drone Strikes on Iran but Won't Say Which Drones",
 "u": "https://dronexl.co/2027/01/02/hegseth-drone-strikes-iran-unnamed-drones-embassies-riyadh-doha/",
