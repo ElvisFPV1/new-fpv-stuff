@@ -1,0 +1,277 @@
+{
+  "date": "2027-01-02",
+  "title": "Trump bekrefter Mar-a-Lago-varselet om droner – og SkyFall viser frem et mystisk nytt avskjæringsvåpen",
+  "intro": "Lørdagens utgave starter med hva Dronemagasinet varsler om droneåret 2027 i Norge: forbudssoner rundt 40 helikopterplasser, strengere krav til elektronisk identifikasjon og enklere BVLOS-flyging. Ute i verden bekrefter Trump at han ble advart om at cubanske droner kunne sendes mot Mar-a-Lago, GPS-signalene over Persiabukta falt ut timer før mystiske eksplosjoner i Iran, og DJIs konkurranseklausul med 202 navngitte rivaler vekker oppsikt. For FPV-flygerne ser vi på om DJI Goggles 3 eller N3 er verdt pengene bare for analog video, og fra Ukraina kommer både et nytt SkyFall-våpen og ferske tall for hvor mye fiberoptiske FPV-droner og avskjæringsdroner landet bestilte i 2026.",
+  "sections": [
+    {
+      "name": "Norge",
+      "stories": [
+        {
+          "title": "Droneåret 2027: Forbudssoner rundt helikopterplasser, strengere e-ID og enklere BVLOS",
+          "image": "https://dkhputyikvd0p.cloudfront.net/wp-content/uploads/2026/12/31104728/droneregler-pa-en-endelos-handleliste.png",
+          "imageCredit": "Illustrasjon: KI, via Dronemagasinet",
+          "imageAlt": "Illustrasjon av droneregler på en lang handleliste",
+          "paras": [
+            "Dronemagasinet åpnet det nye året med en lang gjennomgang av regelendringene norske droneflygere må forholde seg til i 2027. Magasinet mener 2027 kan bli et av de viktigste årene for droneregelverket siden de felles EU-reglene trådte i kraft.",
+            "Hovedpunktene i den åpne delen av saken er fire: forbud mot droneflyging ved 40 norske helikopterlandingsplasser, strengere krav til elektronisk identifikasjon (e-ID), høyere gebyrer for operatører og enklere tilgang til flyging utenfor synsrekkevidde (BVLOS). Norske myndigheter ønsker nye geografiske restriksjoner og endrede operatørgebyrer, mens EASA jobber med omfattende endringer i det europeiske regelverket. Detaljene og tallene ligger bak betalingsmuren.",
+            "Helikopterforbudet er det best dokumenterte punktet. Luftfartstilsynet sendte 10. november på høring et forslag om UAS-geografiske soner med en radius på én kilometer rundt 40 helikopterlandingsplasser ved sykehus og luftambulansebaser. Innenfor sonene blir det i utgangspunktet forbudt å fly drone fra bakken og opp til 120 meter uten særskilt tillatelse. Forslaget skal etter planen gjelde fra 1. juli 2027, og restriksjonen er tenkt permanent – døgnet rundt, hele året, uavhengig av om det er helikoptre i lufta. Ifølge Dronemagasinet berøres rundt 180 000 mennesker, og bare rundt fire av plassene bor nesten 60 000."
+          ],
+          "links": [
+            {
+              "name": "Dronemagasinet: Nye droneregler i 2027",
+              "url": "https://www.dronemag.no/nye-droneregler-i-2027-dette-ma-du-vite-for-du-flyr/"
+            },
+            {
+              "name": "Dronemagasinet: Restriksjoner rundt 40 helikopterplasser",
+              "url": "https://www.dronemag.no/vil-innfore-dronerestriksjoner-rundt-40-helikopterplasser-kan-bli-permanente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resten av verden",
+      "stories": [
+        {
+          "title": "Trump bekrefter Mar-a-Lago-varselet – amerikanske tjenestemenn peker på små sjødroner",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/mar-a-lago-palm-beach-florida.webp",
+          "imageCredit": "Jud McCranie, CC BY-SA 4.0, via Wikimedia Commons / DroneXL",
+          "imageAlt": "Mar-a-Lago i Palm Beach sett fra lufta",
+          "paras": [
+            "Vi har tidligere skrevet om Reuters-opplysningene om at Trump ble varslet om iranske droner på Cuba. Nytt nyttårsdag er at Trump selv bekreftet det overfor NBC News i Palm Beach: Han sier han ble orientert om israelsk etterretning som gikk ut på at cubanske droner kunne rettes mot Mar-a-Lago. – Det er ikke farlig så lenge vi vet om det, sa presidenten, og la til at USA har et godt forsvar.",
+            "To amerikanske tjenestemenn sa til NBC at mandagens angrep mot Havana delvis skyldtes frykt for små, sprengladede sjødroner som kunne ramme skipstrafikk, med Hormuzstredet som forbilde. Bilder publisert etter angrepet viste små vingedroner, rader med små båtskrog og en torpedoformet sylinder.",
+            "Samtidig har CBS News, med henvisning til to kilder, meldt at CIA vurderer at cubanskproduserte droner ikke kan nå det amerikanske fastlandet, og ifølge Reuters har ikke amerikanske etterretningstjenester bekreftet varselet. Cubas president Miguel Díaz-Canel skrev på X at landene kan løse uenighetene gjennom dialog uten forhåndsbetingelser. NRK omtalte også Trumps bekreftelse."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2027/01/01/trump-confirms-mar-a-lago-cuba-drone-briefing-sea-drones/"
+            },
+            {
+              "name": "NRK",
+              "url": "https://www.nrk.no/nyheter/trump-ble-fortalt-at-droner-kunne-sendes-mot-mar-a-lago-1.18099193"
+            }
+          ]
+        },
+        {
+          "title": "GPS-en over Persiabukta falt ut ni timer før mystiske eksplosjoner i Bandar Abbas",
+          "image": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2027/01/lumantir-1200x630-1.png?fit=1200%2C630&ssl=1",
+          "imageCredit": "Lumantir, via sUAS News",
+          "imageAlt": "Grafikk fra Lumantir om GPS-forstyrrelser",
+          "paras": [
+            "Natt til 1. januar, klokken 02.23 lokal tid, meldte innbyggere i havnebyen Bandar Abbas sør i Iran om to kraftige smell rett etter hverandre som fikk hus til å riste. USA avviser å ha angrepet, og provinsmyndighetene sier flyplassen ikke ble truffet. Trump sa på nyttårsfesten sin at han ikke hadde hørt om eksplosjonene.",
+            "Den brasilianske flydataplattformen Lumantir, som lagrer flyposisjoner og rapporter om GPS-kvalitet, har sett på tallene i sUAS News. En vanlig dag melder rundt seks av hundre fly over Gulfen om dårlig GPS. Klokken 14 UTC nyttårsaften var andelen 40 av hundre – ni timer før smellene – og forfatterne teller 58 fly med problemer i løpet av den timen. GPS-en i Gulfen falt også ut 26. desember, verst over Qatar.",
+            "Forfatterne tolker det selv som en liten militær handling mot noen få kystpunkter, kanskje et begrenset angrep eller iransk luftvern som skjøt, men understreker at dataene ikke viser hvem som sto bak. Jamming brukes i konfliktsoner for å lure droner og missiler som navigerer med satellitt, og sivile fly blir fanget i samme støy. En video som ble delt på Instagram den natten viste seg å være fra havneeksplosjonen i samme by i april 2025. NRK meldte samtidig at Iran selv hevder å ha startet droneangrep mot amerikanske baser."
+          ],
+          "links": [
+            {
+              "name": "sUAS News",
+              "url": "https://www.suasnews.com/2027/01/mystery-explosions-in-iran-us-denies-strike-data-shows-gps-jammed-nine-hours-earlier/"
+            },
+            {
+              "name": "NRK: Iran har startet droneangrep mot amerikanske baser",
+              "url": "https://www.nrk.no/nyheter/iran_-har-startet-droneangrep-mot-amerikanske-baser-1.18099222"
+            }
+          ]
+        },
+        {
+          "title": "DJIs konkurranseklausul listet 202 rivaler – også Googles droneavdeling",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/dji-sky-city-headquarters-shenzhen.webp",
+          "imageCredit": "花浅葱, CC0, via Wikimedia Commons / DroneXL",
+          "imageAlt": "DJIs hovedkontor Sky City i Shenzhen",
+          "paras": [
+            "Striden mellom DJI og 3D-printerprodusenten Bambu Lab har fått en ny vri. Bambu Lab-sjef Tao Ye, som var rundt åtte år i DJI – blant annet som produktsjef for Mavic Pro og senere leder for forbrukerdronene – publiserte 30. desember konkurranseklausulen han signerte i DJI, uten kommentar.",
+            "En journalist i Yicai telte 202 selskaper og institutter på listen, blant dem droneforskningen til Google, Amazon og Qualcomm og Xiaomis quadkopteravdeling. DJI kan endre listen på egen hånd og varsle den ansatte på e-post, og et varsel til en gammel adresse regnes som levert.",
+            "Voldgiftsnemnder har allerede gått imot tre tidligere DJI-ansatte som gikk til Bambu Lab, der avtalene listet 18–21 selskaper hver. Avgjørelsene er ikke endelige, og Bambu Lab sier de dekker de ansattes saksomkostninger. Ifølge Sina får rundt 95 prosent av dem som slutter i DJI ingen konkurranseklausul, mens resten får halv gjennomsnittlig månedslønn mens den varer. DJI hadde ikke kommentert saken per 31. desember."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2027/01/01/dji-non-compete-202-companies-bambu-lab-tao-ye/"
+            }
+          ]
+        },
+        {
+          "title": "«Zenmuse P2» dukker opp i koreansk radioregister – seks år etter P1",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2020/10/DJI-Zenmuse-P1-on-M300-RTK-copy.jpg",
+          "imageCredit": "DJI, via DroneXL",
+          "imageAlt": "Dagens Zenmuse P1-kamera montert på en Matrice 300 RTK (arkivbilde)",
+          "paras": [
+            "Sør-Koreas radioforskningsbyrå godkjente 21. desember en DJI-enhet med navnet «ZENMUSE P2», modell ZP2 og sertifikatnummer R-R-dji-ZP2. Registeret inneholder ingen bilder, spesifikasjoner eller beskrivelse av enheten, og DJI har ikke annonsert noe produkt med det navnet.",
+            "Navnet peker mot en etterfølger til Zenmuse P1, kartleggingskameraet fra oktober 2020 med 45 megapiksler fullformat og global lukker på 1/2000 sekund. DJI lover 3 cm horisontal og 5 cm vertikal nøyaktighet uten bakkekontrollpunkter med P1, som nå selges sammen med Matrice 400. Bildet over viser P1, ikke den nye enheten."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/31/dji-zenmuse-p2-korea-radio-registry-zp2/"
+            }
+          ]
+        },
+        {
+          "title": "Ny firmware for Matrice 400, Matrice 4 og Mavic 3 Enterprise – handler om regelverk, ikke nye funksjoner",
+          "image": "https://dronedj.com/wp-content/uploads/sites/2/2025/12/dji-matrice-4-enterprise-drone-us-construction-companies.jpg?quality=82&strip=all&resize=1200,628",
+          "imageCredit": "DJI, via DroneDJ",
+          "imageAlt": "DJI Matrice 4-drone",
+          "paras": [
+            "DJI har sluppet en runde firmware for proffdronene sine. Matrice 400 får flyfirmware v19.03.20.03, kontroller v19.03.00.06 og DJI Pilot 2 v19.3.5.6 – og brukere må oppdatere Zenmuse L2-, P1- og H30-nyttelastene via SD-kort. Matrice 4E og 4T får v19.03.05.01, Matrice 5T v19.03.05.05 og Mavic 3M v19.03.05.05, mens Mavic 3T Advanced og 3T/3E blir stående på v17.01.05.08. Batteristasjonen BS100 får v01.00.00.13.",
+            "Ifølge DroneDJ gir DJI ingen detaljert liste over endringene utover at de gjelder regelverksetterlevelse og feilrettinger. Det kommer ingen nye flymoduser eller ytelsesforbedringer, så for operatører i Norge er det mest en oppdatering å ta før neste oppdrag – gjerne etter å ha sjekket at nyttelastene er oppdatert først."
+          ],
+          "links": [
+            {
+              "name": "DroneDJ",
+              "url": "https://dronedj.com/2027/01/01/dji-matrice-enterprise-drone-firmware/"
+            }
+          ]
+        },
+        {
+          "title": "Moog skjøt med tre våpen fra samme antidrone-tårn – MR SLED skal inn i US Armys konkurranse",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/moog-mr-sled-infantry-squad-vehicle-30mm-turret.webp",
+          "imageCredit": "Moog, via DroneXL",
+          "imageAlt": "MR SLED-våpentårn med 30 mm kanon på et lett kjøretøy",
+          "paras": [
+            "Vi skrev nylig at US Army mangler dronevern for lett infanteri og har bedt industrien om løsninger i M-SHORAD Increment 4. Nå har Moog vist sitt svar: I desember skjøt selskapet med en M240, en M2 .50-kaliber og en XM914 30 mm kanon fra ett og samme MR SLED-tårn, mot mål i lufta og på bakken, både stillestående og i fart. Testen brukte også aktive og passive radarer.",
+            "MR SLED er en mindre utgave av Moogs RIwP-familie, og rundt 90 prosent av delene er felles. Moog sier det veier under 950 pund (rundt 430 kg) mot rundt 2500 pund for standardversjonen. Systemet er laget for å slå ut droner i gruppe 1 til 3, og 30 mm-kanonen skyter XM1223-granater med luftdetonering.",
+            "Hver leverandør som velges kan levere opptil fire prototyper innen seks til åtte måneder. Spørsmål skal inn innen 22. januar og løsningsbeskrivelser innen 5. februar. Moog planlegger en ny skarpskyting i vår med missiler og flere sammenkoblede tårn."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2027/01/01/moog-mr-sled-live-fire-m-shorad-increment-4-drone-killer/"
+            }
+          ]
+        },
+        {
+          "title": "Politidrone var over søkeområdet på ni sekunder – Douglas County starter tiårsavtale med Axon",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/12/axon-air-skydio-drone-hovering-over-dock.webp",
+          "imageCredit": "Axon, via DroneXL",
+          "imageAlt": "Skydio-drone over en dokkingstasjon",
+          "paras": [
+            "Douglas County i Colorado startet sitt Drone as First Responder-program 15. desember. Dagen etter hjalp en drone med å finne en etterlyst mistenkt på en parkeringsplass. Ifølge avdelingssjef Dan McMillan var dronen over søkeområdet ni sekunder etter at den ble bestilt – det var kontorets fjerde oppdrag den dagen.",
+            "Tiårskontrakten med Axon er på nesten 22,8 millioner dollar og trer i kraft 1. januar 2027. Den omfatter 20 droner, med 1,9 millioner dollar det første året og fire hurtigdroner planlagt i 2028. Samtidig erstattes fylkets 50 Flock-kameraer for skiltgjenkjenning med 100 Axon Outpost-kameraer, og skiltdata lagres i 30 dager. Dronene når to til tre miles fra start, og McMillan understreker at de ikke er et generelt overvåkingsverktøy."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2027/01/01/douglas-county-colorado-sheriff-drone-first-responder-program/"
+            }
+          ]
+        },
+        {
+          "title": "Indian Wells sa ja til politidroner – innbyggerne får et møte etterpå",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2026/11/skydio-dfr-docks-rooftop-three-units.webp",
+          "imageCredit": "Skydio, via DroneXL",
+          "imageAlt": "Tre dronedokker på et tak",
+          "paras": [
+            "Bystyret i Indian Wells i California har allerede vedtatt å bli med i Riverside County Sheriffs dronesamarbeid, men innbyggermøtet holdes først mandag 4. januar. Ordningen skal også omfatte Palm Desert og Rancho Mirage; Palm Desert utsatte sin avstemning i november og har nytt møte 7. januar.",
+            "Byene valgte Axon blant fire tilbydere, og det regionale programmet er anslått til rundt 3,85 millioner dollar over fem år. Indian Wells ba i desember om en tilleggsbevilgning på 700 000 dollar. Dronene skal bare fly på oppdrag, ikke patruljere, de kan ikke bære våpen, og de skal ikke brukes til innvandringskontroll. Hver flyging skal vises i sheriffens åpenhetsportal."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2027/01/01/indian-wells-riverside-sheriff-drone-first-responder-meeting-january-4/"
+            }
+          ]
+        },
+        {
+          "title": "Termisk drone fant valp som hadde sittet fast i 32 timer mellom to motorveier",
+          "image": "https://cdn.dronexl.co/wp-content/uploads/2027/01/space-coast-drone-pet-recovery-chris-carter-matrice-4td.webp",
+          "imageCredit": "Space Coast Drone Pet Recovery, via DroneXL",
+          "imageAlt": "Chris Carter med sin termiske søkedrone",
+          "paras": [
+            "Den ti måneder gamle shar-pei-valpen Mochi stakk av fra en bilulykke på SR 528 i Florida en søndagskveld og ble sittende rundt 32 timer ved et autovern med trafikk på begge sider, der I-95 møter SR 528.",
+            "Veteranen Chris Carter i Space Coast Drone Pet Recovery fant varmesignaturen fra rundt 46 meters høyde med en DJI Matrice 4TD og AL1-lyskaster. Han holdt dronen over hunden og loset eieren fram, og Mochi var hjemme rundt 04.30. Carter fant rundt 30 kjæledyr i 2026 og tar 129 dollar per søketime."
+          ],
+          "links": [
+            {
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2027/01/01/thermal-drone-finds-shar-pei-puppy-i-95-sr-528-brevard-florida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hobby og FPV",
+      "stories": [
+        {
+          "title": "Goggles 3 eller N3 bare for analog FPV? Oscar Liang anbefaler N3 – men venter med firmware 01.00.1700",
+          "image": "https://oscarliang.com/wp-content/uploads/2026/12/DJI-Goggles-3-N3-analog.jpg",
+          "imageCredit": "Oscar Liang, via oscarliang.com",
+          "imageAlt": "DJI Goggles 3 og Goggles N3",
+          "paras": [
+            "Etter ukene med analog-mods for DJI-briller har Oscar Liang skrevet den praktiske kjøpsveiledningen: Lønner det seg å kjøpe DJI Goggles 3 eller N3 hvis du bare skal fly analogt? Begge brillene tar imot 5,8 GHz analog video med den innebygde maskinvaren og antennene, og de fleste modene, som Tinkerglass, er gratis.",
+            "For ren analog flyging ville Liang valgt N3 for pengene: rundt 261 dollar hos Flywoo, mot rundt 533 dollar for Goggles 3 (690 dollar hos RaceDayQuads). Goggles 3 er verdt ekstrautgiften hvis du vil ha OLED-skjermer, justerbar optikk, kompakt design, eller også flyr O4. Til sammenligning koster Skyzone SKY04X Pro rundt 548 dollar, pluss rundt 180 dollar for et RapidFire-modul.",
+            "Spesifikasjonene: Goggles 3 har doble 1080p micro-OLED på 100 Hz, 44 graders synsfelt og 3 ms til første piksel; N3 har én 1080p LCD på 60 Hz, 54 graders synsfelt og 4 ms. Begge har 19 ms for et helt bilde. I mottakstesten på 25 mW holdt Goggles 3 følge med SKY04X Pro med RapidFire ut til 700–800 meter, og var noen ganger bedre på refleksjoner.",
+            "Firmware-advarselen vi omtalte 29. desember gjelder fortsatt: På Goggles 3 fungerer modene på 01.00.1600, og Liang råder til å vente med DJIs 01.00.1700 til modutviklerne har bekreftet at den virker. I den nye guiden peker han i tillegg på risikoen ved å mode i det hele tatt: tapt garanti, en mulig «murstein» under installasjon og at DJI kan stenge for modene i en senere oppdatering."
+          ],
+          "links": [
+            {
+              "name": "Oscar Liang",
+              "url": "https://oscarliang.com/buy-dji-g3-n3-analog/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Krigen i Ukraina",
+      "stories": [
+        {
+          "title": "SkyFall viser frem mystisk oransje våpen – kan være en rask avskjærer med rakettbooster",
+          "image": "https://storage.united24media.com/og/a/a3/67c7cec03ab59811d64d7c6b07982a3a.jpg",
+          "imageCredit": "Ihor Rybakov/X, via United24 Media",
+          "imageAlt": "Slankt oransje missilliknende våpen med finner",
+          "paras": [
+            "SkyFall-gründer Ihor Rybakov la nyttårsaften ut et bilde på X med teksten «Coming soon…». Det viser et slankt, knallorange våpen med to sett mørke finner på skroget og fire finner til på en smalere bakdel i metall. Både United24 og Militarnyi omtaler det som et mulig nytt avskjæringsmissil for raske mål.",
+            "Defence Blog tolker bakdelen som en avtakbar rakettbooster; en booster kombinert med en kompakt jetmotor ville passe for en avskjærer som skal klatre raskt. Våpenet ligner Raytheons Coyote, men det er ingen tegn til noen forbindelse, og SkyFall har ikke sagt hva det skal brukes til.",
+            "SkyFalls nåværende jetavskjærer P1-SUN JetKiller, vist på Farnborough i juli, går ifølge selskapet opptil 370 km/t, har rekkevidde på opptil 30 km og kan operere opp til 9000 meter."
+          ],
+          "links": [
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/defense-tech/coming-soon-ukrainian-drone-maker-teases-a-mysterious-new-flying-weapon-25748"
+            },
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/p1-sun-developers-tease-apparent-new-interceptor-missile/"
+            }
+          ]
+        },
+        {
+          "title": "Ukraina godkjente 2500 nye våpen i 2026 – bestillingene av fiberoptiske FPV-droner økte 3,3 ganger",
+          "image": "https://storage.united24media.com/og/0/0c/01f5baa29904bf68020b499ddcc480c0.png",
+          "imageCredit": "UNITED24 Media/Oleksandr Manukians, via United24 Media",
+          "imageAlt": "Illustrasjon av et ukrainsk ballistisk missil",
+          "paras": [
+            "Ukrainas forsvarsdepartement oppsummerte 2026 nyttårsaften: Rundt 2500 nye våpen- og utstyrsmodeller ble godkjent for bruk i forsvaret, og over 91 prosent kommer fra ukrainske produsenter. Departementet anslår landets egen kapasitet til mer enn ti millioner droner i året.",
+            "Tallene for droner er tydelige. Forsvarsinnkjøpsbyråets dronekontrakter økte 2,3 ganger. Kontraktene for avskjæringsdroner ble femdoblet, bestillingene av fiberoptiske FPV-droner økte 3,3 ganger og bestillingene av bakkeroboter ble tredoblet. Ukrainske bakkeroboter gjennomførte over 203 000 oppdrag de første elleve månedene av 2026, og i november var det fire ganger så mange som i januar.",
+            "Gjennom Build with Ukraine-ordningen er det satt i gang tolv fellesprosjekter i utlandet; fire av dem har levert for over 65 millioner euro, blant annet mer enn 9000 droner. Forsvarsminister Jevhenij Khmara sier at flere ubemannede systemer ved fronten handler om å beskytte menneskeliv."
+          ],
+          "links": [
+            {
+              "name": "United24 Media",
+              "url": "https://united24media.com/war-in-ukraine/ukraine-cleared-nearly-2500-new-weapons-for-its-military-in-2026-over-91-made-at-home-25735"
+            }
+          ]
+        },
+        {
+          "title": "SBU pågrep offiser i dronebrigaden Achilles – mistenkt for å lekke oppskytinger av langtrekkende droner",
+          "image": "https://s.militarnyi.com/IHPCWoao50zmIuvQ/i/1200x630/p/1/bd/a31530109853d2ea81ca8bc95642ebd1.jpg",
+          "imageCredit": "SBU, via Militarnyi",
+          "imageAlt": "SBU-offiserer med den pågrepne offiseren i Kharkiv",
+          "paras": [
+            "Den ukrainske sikkerhetstjenesten SBU har pågrepet en fenrik i etterretningsgruppen til 429. separate brigade for ubemannede systemer «Achilles». Han er mistenkt for å ha rapportert om oppskytinger av ukrainske angreps- og rekognoseringsdroner dypt inn i Russland, samt posisjonene til kompaniets baser og ruter på østfronten.",
+            "Ifølge SBU ble han rekruttert via Telegram-kanaler for å finne kjæreste; kontakten var kona til en russisk soldat som samarbeider med russisk etterretning. Han ble pågrepet i Kharkiv nær et midlertidig oppstillingssted, er siktet etter paragraf 114-2 med strafferamme på inntil åtte år, og sitter varetektsfengslet uten kausjon. Siktelsen kan bli endret til høyforræderi."
+          ],
+          "links": [
+            {
+              "name": "Militarnyi",
+              "url": "https://militarnyi.com/en/news/mole-exposed-in-achilles-brigade-for-leaking-long-range-drone-launches-into-russias-rear/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": "Det var lørdagens dronenyheter. Neste utgave kommer i morgen tidlig."
+}
