@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T11:02:04Z",
+"updated": "2027-01-02T12:00:22Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -213,6 +213,21 @@
 ]
 },
 {
+"t": "\"Coming soon.\" SkyFall, known for its P1-SUN interceptor drones, has released a teaser of a possible interceptor missile",
+"c": "Krigen i Ukraina",
+"ts": 1798890240,
+"l": [
+{
+"s": "dev.ua",
+"u": "https://dev.ua/en/news/tyzer-rakety-perekhopliuvacha-skyfall-1798889234"
+},
+{
+"s": "Militarnyi",
+"u": "https://militarnyi.com/en/news/p1-sun-developers-tease-apparent-new-interceptor-missile/"
+}
+]
+},
+{
 "t": "Trump Confirms Mar-a-Lago Drone Warning as Officials Cite Sea Drones",
 "c": "Resten av verden",
 "ts": 1798816320,
@@ -229,6 +244,13 @@
 }
 ],
 "items": [
+{
+"t": "\"Coming soon.\" SkyFall, known for its P1-SUN interceptor drones, has released a teaser of a possible interceptor missile",
+"u": "https://dev.ua/en/news/tyzer-rakety-perekhopliuvacha-skyfall-1798889234",
+"s": "dev.ua",
+"c": "Krigen i Ukraina",
+"ts": 1798890240
+},
 {
 "t": "RYDR Aero, an Australian company founded in 2026 with a vision to make personal flight as commonplace as driving a car",
 "u": "https://www.suasnews.com/2027/01/rydr-aero-an-australian-company-founded-in-2026-with-a-vision-to-make-personal-flight-as-commonplace-as-driving-a-car/",
