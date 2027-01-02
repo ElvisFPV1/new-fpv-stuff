@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T00:13:19Z",
+"updated": "2027-01-02T00:32:08Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -482,6 +482,13 @@
 "s": "Reuters",
 "c": "AI ellers",
 "ts": 1798815375
+},
+{
+"t": "Ask HN: What tools are you using to avoid AI lock in?",
+"u": "https://news.ycombinator.com/item?id=51147014",
+"s": "Hacker News",
+"c": "AI ellers",
+"ts": 1798812739
 },
 {
 "t": "Anthropic to audit data practices, vendor ties after privacy incidents",
