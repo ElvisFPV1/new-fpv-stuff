@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T16:32:06Z",
+"updated": "2027-01-02T17:10:01Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -159,7 +159,7 @@
 {
 "name": "Militarnyi",
 "ok": true,
-"n": 15
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -244,6 +244,20 @@
 }
 ],
 "items": [
+{
+"t": "Firestorm Printed and Flew Two Air Force Drones It Had Never Seen",
+"u": "https://dronexl.co/2027/01/02/firestorm-labs-xcell-edwards-game-of-drones-air-force-design-files/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798908060
+},
+{
+"t": "Navy Wants a $5,000 Fold-Up Scout Drone, and Bids Close Wednesday",
+"u": "https://dronexl.co/2027/01/02/navy-sbir-5000-collapsible-fixed-wing-scout-drone-proposals-january-6/",
+"s": "DroneXL",
+"c": "Resten av verden",
+"ts": 1798906980
+},
 {
 "t": "Ukraine Stopped 34 of 46 Jet Drones as Russia's New Year Truce Ended",
 "u": "https://dronexl.co/2027/01/02/russia-resumes-drone-strikes-new-year-truce-ends-sumy/",
@@ -1797,13 +1811,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798306380
-},
-{
-"t": "Saronic Is Hiring a Mission Training Manager in Austin",
-"u": "https://dronexl.co/2026/12/26/saronic-is-hiring-a-mission-training-manager-in-austin/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798304400
 }
 ],
 "nodate": [
