@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:43:04Z",
+"updated": "2027-01-02T17:53:00Z",
 "sources": [
 {
 "name": "Dronemagasinet",
@@ -158,8 +158,8 @@
 },
 {
 "name": "Militarnyi",
-"ok": false,
-"n": 0
+"ok": true,
+"n": 50
 },
 {
 "name": "Defense Express",
@@ -1833,13 +1833,6 @@
 "s": "DroneXL",
 "c": "Resten av verden",
 "ts": 1798308060
-},
-{
-"t": "Irving Oil Now Decides Who Flies Drones Over Its Saint John Refinery",
-"u": "https://dronexl.co/2026/12/26/irving-oil-refinery-drone-restricted-airspace-saint-john/",
-"s": "DroneXL",
-"c": "Resten av verden",
-"ts": 1798307160
 }
 ],
 "nodate": [
