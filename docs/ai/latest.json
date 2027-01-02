@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T15:32:31Z",
+"updated": "2027-01-02T16:10:00Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -428,13 +428,6 @@
 "ts": 1798885035
 },
 {
-"t": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
-"s": "Reuters",
-"c": "AI ellers",
-"ts": 1798884188
-},
-{
 "t": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
 "u": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
 "s": "The Decoder",
@@ -454,6 +447,13 @@
 "s": "Hacker News",
 "c": "Chatboter og modeller",
 "ts": 1798852487
+},
+{
+"t": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+"s": "Reuters",
+"c": "AI ellers",
+"ts": 1798845840
 },
 {
 "t": "Fluid: GPU machines for AI agents that you can pause and fork",
@@ -2253,13 +2253,6 @@
 "s": "TechCrunch",
 "c": "Chatboter og modeller",
 "ts": 1798309512
-},
-{
-"t": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
-"u": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
-"s": "SiliconANGLE",
-"c": "AI ellers",
-"ts": 1798300820
 }
 ],
 "nodate": [
