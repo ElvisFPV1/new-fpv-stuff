@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T08:12:22Z",
+"updated": "2027-01-02T08:22:22Z",
 "sources": [
 {
 "name": "TechCrunch",
@@ -335,6 +335,13 @@
 "s": "Reuters",
 "c": "AI ellers",
 "ts": 1798868946
+},
+{
+"t": "iClare Mail: Open-source email client with an AI agent you control",
+"u": "https://www.producthunt.com/products/iclare-mail",
+"s": "Product Hunt",
+"c": "Nye verktøy",
+"ts": 1798859507
 },
 {
 "t": "2026 in LLMs: The year of tools in a loop",
